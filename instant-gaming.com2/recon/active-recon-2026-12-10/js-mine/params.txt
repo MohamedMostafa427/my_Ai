@@ -1,0 +1,46 @@
+# params.txt — request params / body keys mined from www + news bundles
+# query (&k=v), FormData.append/set, POST body object keys, URL-builder args
+
+## === IDENTIFIER params (ACCESS-CONTROL / IDOR surface) ===
+paymentId        partner invoice export & payment (?process=downloadPartnerInvoice&paymentId=) -> IDOR candidate
+partnerId        partner/affiliate dashboard scoping
+agreementId / agreement_id   paypal agreement (deletePaypalAgreement)
+address_id       billing address (save/select/deleteBillingAddress)
+card_id (cb_id / hipay_cb_id / hipay_cb_token)  stored card ref (deleteCard)
+user_id / userId / usid      user identifier / session
+session_id       session
+feedbackid / reviewid        feedback & review (delete_feedback_admin / delete_review_admin admin verbs)
+item_id / productId / prodid / platformId / plat_id   catalog item/platform
+guardId          2FA / security guard ref
+containerId / moduleId / modalId / div_id   client-side DOM ids (noise)
+
+## === AUTH / SSO / REDIRECT params ===
+sso_token        SSO token (FormData) — auth bridge
+external_login   external/social login flag
+redirect_to / redirectTo     post-login redirect  -> OPEN-REDIRECT candidate (login flow replaces location)
+showLoginBox     login modal trigger
+network          social network (facebook/google/apple) for registerFrom*
+guest            guest-checkout flag
+token            generic CSRF/session token field
+tfa_code         2FA code (confirm_tfa_code / confirm_disable_tfa_code)
+rname            real name (change_rname)
+
+## === PAYMENT / CARD body keys (mostly client->processor tokenization, PCI) ===
+cardNumber / cardnumber, cvv / cvc, expiry, iban, amount, currency
+hipay_cardnumber hipay_cvv hipay_expirydate hipay_cardholder hipay_cb_id hipay_cb_token hipay_ioBB hipay_BI
+pagbrasilCard
+# vendors: HiPay (primary tokenization: hipay.tokenize, hipay.getDeviceFingerprint, ApplePay, MBWay),
+#          Adyen (adyen-checkout, BLIK), PagBrasil, Revolut, PayPal(fraudnet c.paypal.com)
+
+## === CATALOG / SEARCH / LISTING params (news + www) ===
+query / searchQuery   search term
+cat[] / tags / facets / sort_by / per_page / page / fresh   catalog filtering + pagination
+promocode        coupon  -> business-logic candidate
+timeParam        partner report time filter (downloadGeneratedClicksFiltered)
+totalClicks / totalKeys   partner report counters
+igr              referral / affiliate ref param
+buttonName context newValue value type url render xd   misc UI/tracking
+utm_source utm_medium utm_campaign   tracking
+
+## === NEWS (Nuxt) misc ===
+accept ajax content-type title titleTemplate   headers/meta

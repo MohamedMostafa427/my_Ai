@@ -1,0 +1,53 @@
+{
+ "requests": [
+  {
+   "id": "www-preorder-22994",
+   "step": "3-www-pages",
+   "kind": "page",
+   "url": "https://www.instant-gaming.com/en/22994-buy-fable-premium-edition-xbox-series-x-s-pc-microsoft-store/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_product_22994-fable-premium-edition_PREORDER.html"
+  },
+  {
+   "id": "www-giftcard-18152",
+   "step": "3-www-pages",
+   "kind": "page",
+   "url": "https://www.instant-gaming.com/en/18152-buy-instant-gaming-gift-card-5-5-card-pc-mac-game-united-states/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_product_18152-instant-gaming-gift-card-5_GIFTCARD.html"
+  },
+  {
+   "id": "www-blog-article-23421",
+   "step": "3-www-pages",
+   "kind": "page",
+   "url": "https://www.instant-gaming.com/en/blog/23421-the-best-disney-games/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_blog_23421-the-best-disney-games.html"
+  },
+  {
+   "id": "www-developers-bloober-team",
+   "step": "3-www-pages",
+   "kind": "page",
+   "url": "https://www.instant-gaming.com/en/discover/developers/bloober-team/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_discover_developers_bloober-team.html"
+  },
+  {
+   "id": "www-giveaway-streamer-ANALISTABITS",
+   "step": "3-www-pages",
+   "kind": "page",
+   "url": "https://www.instant-gaming.com/es/giveaway/ANALISTABITS",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/es_giveaway_ANALISTABITS.html"
+  },
+  {
+   "id": "www-tutorial-steam",
+   "step": "3-www-pages",
+   "kind": "page",
+   "url": "https://www.instant-gaming.com/en/tutorial-steam",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_tutorial-steam.html"
+  },
+  {
+   "id": "www-promo-black-friday",
+   "step": "3-www-pages",
+   "kind": "page",
+   "url": "https://www.instant-gaming.com/en/black-friday/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_black-friday.html"
+  }
+ ]
+}

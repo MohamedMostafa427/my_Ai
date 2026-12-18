@@ -1,0 +1,1 @@
+"\n<script async data-gtmsrc=\"https://www.googletagmanager.com/gtag/js?id=AW-863222517\" type=\"text/gtmscript\"></script>\n<script type=\"text/gtmscript\">window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag(\"js\",new Date);gtag(\"config\",\"AW-863222517\");</script>"

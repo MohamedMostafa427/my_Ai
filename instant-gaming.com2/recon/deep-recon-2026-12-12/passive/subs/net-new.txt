@@ -1,0 +1,4 @@
+_dmarc.instant-gaming.com
+bastien-network-tmp.instant-gaming.com
+divi.instant-gaming.com
+footest.instant-gaming.com

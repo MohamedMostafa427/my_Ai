@@ -1,0 +1,22 @@
+# ig-igv2-js-en-wishlist.js vs sib-0803/www-wishlist.js [secondary(historical; newer prior already in baseline)]
+# lines added 125 removed 23; security-keyword lines: +9 -6
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++41: process: 'update_wishlist_display',
++42: usid: $('meta[name=ig-usid]').attr('content'),
++49: $.ajax({
++50: url: window.location.href,
++71: $productList.append($productList.children('.item').get().sort(comparatorsBySortType[selectedSortType]));
++95: $.ajax({
++97: url: $wishlistItem.find('a.cover').attr('href'),
++99: action2: 'removeFromWishlist',
++101: usid: $('meta[name=ig-usid]').attr('content')
+
+## REMOVED (security-keyword lines)
+-3: window.location.href = '?sort=' + $(this).val();
+-10: var action = 'removeFromWishlist';
+-11: $.ajax({
+-13: url: $li.find('a.cover,.ig-preorders-item-overlay').attr('href'),
+-15: action2: action,
+-17: usid: $('meta[name=ig-usid]').attr('content')

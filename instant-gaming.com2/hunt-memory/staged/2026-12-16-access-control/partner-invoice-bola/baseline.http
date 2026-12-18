@@ -1,0 +1,10 @@
+# BASELINE — legitimate owner B downloads own invoice 32900
+# Identity: B = ladnnin, uid 29394237 (partner, owns paymentId 32900)
+# Fire as in-page fetch in Chrome profile logged in as B (credentials:'include').
+GET /en/partnership/?process=downloadPartnerInvoice&paymentId=32900&v=1797400000000 HTTP/2
+Host: www.instant-gaming.com
+Cookie: {{B_COOKIE}}
+Accept: application/pdf,*/*
+Referer: https://www.instant-gaming.com/en/partnership/
+
+# Expected: 200 + content-type application/pdf = B's own invoice. Owner baseline.

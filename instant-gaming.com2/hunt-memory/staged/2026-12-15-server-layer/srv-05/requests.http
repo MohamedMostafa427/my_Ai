@@ -1,0 +1,19 @@
+# srv-05 — CONDITIONAL on srv-03 M5 = 200 JS. Unauth curl, no cookies.
+### H1
+GET /themes/igv2/modules/footer/ HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+
+### H2 — curl -I (use a .tpl name from H1 listing if available)
+HEAD /themes/igv2/modules/footer/footer.tpl HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+
+### H2b (only on H2 200)
+GET /themes/igv2/modules/footer/footer.tpl HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+Range: bytes=0-63
+
+### cleanup
+# none (read-only)

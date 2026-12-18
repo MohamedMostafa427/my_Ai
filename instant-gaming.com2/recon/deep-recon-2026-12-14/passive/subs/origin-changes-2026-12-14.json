@@ -1,0 +1,59 @@
+[
+ {
+  "host": "consent-api.instant-gaming.com",
+  "delta": "IPS-CHANGED-SAME-CLASS",
+  "prior_a": [
+   "192.178.204.121"
+  ],
+  "now_a": [
+   "192.178.202.121"
+  ],
+  "class": "Google custom-domain front (ghs.googlehosted.com)"
+ },
+ {
+  "host": "consent-api.staging.instant-gaming.com",
+  "delta": "IPS-CHANGED-SAME-CLASS",
+  "prior_a": [
+   "192.178.203.121"
+  ],
+  "now_a": [
+   "192.178.202.121"
+  ],
+  "class": "Google custom-domain front (ghs.googlehosted.com)"
+ },
+ {
+  "host": "email.email.instant-gaming.com",
+  "delta": "IPS-CHANGED-SAME-CLASS",
+  "prior_a": [
+   "34.102.239.211"
+  ],
+  "now_a": [
+   "34.110.180.34"
+  ],
+  "class": "Mailgun (GCP front)"
+ },
+ {
+  "host": "email.test-email.instant-gaming.com",
+  "delta": "IPS-CHANGED-SAME-CLASS",
+  "prior_a": [
+   "34.102.239.211"
+  ],
+  "now_a": [
+   "34.110.180.34"
+  ],
+  "class": "Mailgun (GCP front)"
+ },
+ {
+  "host": "tk.instant-gaming.com",
+  "delta": "IPS-CHANGED-SAME-CLASS",
+  "prior_a": [
+   "15.188.0.5",
+   "15.188.148.84"
+  ],
+  "now_a": [
+   "13.37.56.240",
+   "15.188.0.5"
+  ],
+  "class": "Wizaly (AWS eu-west-3)"
+ }
+]

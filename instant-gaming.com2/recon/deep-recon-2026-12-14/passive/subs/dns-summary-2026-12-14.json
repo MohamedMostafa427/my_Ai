@@ -1,0 +1,194 @@
+{
+ "resolvers": [
+  "1.1.1.1",
+  "8.8.8.8"
+ ],
+ "hosts_resolved": 106,
+ "class_counts": {
+  "1.1.1.1": {
+   "NODATA": 25,
+   "NXDOMAIN": 36,
+   "RESOLVES": 37,
+   "CNAME->RESOLVES": 8
+  },
+  "8.8.8.8": {
+   "NODATA": 25,
+   "NXDOMAIN": 36,
+   "RESOLVES": 37,
+   "CNAME->RESOLVES": 8
+  }
+ },
+ "wildcard_zones_detected": [
+  "staging.gaming-cdn.com",
+  "staging.igstaff.com",
+  "staging.instant-gaming.com"
+ ],
+ "controls": [
+  {
+   "host": "mm41q-nope-8813.igstaff.com",
+   "class": {
+    "1.1.1.1": "NXDOMAIN",
+    "8.8.8.8": "NXDOMAIN"
+   }
+  },
+  {
+   "host": "qq91zz-control.staging.gaming-cdn.com",
+   "class": {
+    "1.1.1.1": "RESOLVES",
+    "8.8.8.8": "RESOLVES"
+   }
+  },
+  {
+   "host": "qqzz-nope-8821.staging.igstaff.com",
+   "class": {
+    "1.1.1.1": "RESOLVES",
+    "8.8.8.8": "RESOLVES"
+   }
+  },
+  {
+   "host": "zq7v3x-nope.fb-analytics.com",
+   "class": {
+    "1.1.1.1": "NXDOMAIN",
+    "8.8.8.8": "NXDOMAIN"
+   }
+  },
+  {
+   "host": "zq7v3x-nope.staging.fb-analytics.com",
+   "class": {
+    "1.1.1.1": "NXDOMAIN",
+    "8.8.8.8": "NXDOMAIN"
+   }
+  },
+  {
+   "host": "zq7v3x-nope.staging.gaming-cdn.com",
+   "class": {
+    "1.1.1.1": "RESOLVES",
+    "8.8.8.8": "RESOLVES"
+   }
+  },
+  {
+   "host": "zq7x9-control.staging.igstaff.com",
+   "class": {
+    "1.1.1.1": "RESOLVES",
+    "8.8.8.8": "RESOLVES"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.fb-analytics.com",
+   "class": {
+    "1.1.1.1": "NXDOMAIN",
+    "8.8.8.8": "NXDOMAIN"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.gaming-cdn.com",
+   "class": {
+    "1.1.1.1": "NXDOMAIN",
+    "8.8.8.8": "NXDOMAIN"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.ig.team",
+   "class": {
+    "1.1.1.1": "NXDOMAIN",
+    "8.8.8.8": "NXDOMAIN"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.igstaff.com",
+   "class": {
+    "1.1.1.1": "NXDOMAIN",
+    "8.8.8.8": "NXDOMAIN"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.instant-gaming.com",
+   "class": {
+    "1.1.1.1": "NODATA",
+    "8.8.8.8": "NODATA"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.staging.fb-analytics.com",
+   "class": {
+    "1.1.1.1": "NXDOMAIN",
+    "8.8.8.8": "NXDOMAIN"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.staging.gaming-cdn.com",
+   "class": {
+    "1.1.1.1": "RESOLVES",
+    "8.8.8.8": "RESOLVES"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.staging.ig.team",
+   "class": {
+    "1.1.1.1": "NXDOMAIN",
+    "8.8.8.8": "NXDOMAIN"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.staging.igstaff.com",
+   "class": {
+    "1.1.1.1": "RESOLVES",
+    "8.8.8.8": "RESOLVES"
+   }
+  },
+  {
+   "host": "zzctl-cb5aa078.staging.instant-gaming.com",
+   "class": {
+    "1.1.1.1": "RESOLVES",
+    "8.8.8.8": "RESOLVES"
+   }
+  }
+ ],
+ "true_dangling_count": 0,
+ "true_dangling": [],
+ "takeover_suffix_live_count": 7,
+ "takeover_suffix_live": [
+  {
+   "host": "consent-api.instant-gaming.com",
+   "provider": "Google custom-domain front",
+   "chain": "consent-api.instant-gaming.com > ghs.googlehosted.com",
+   "reason": "cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)"
+  },
+  {
+   "host": "consent-api.staging.instant-gaming.com",
+   "provider": "Google custom-domain front",
+   "chain": "consent-api.staging.instant-gaming.com > ghs.googlehosted.com",
+   "reason": "cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)"
+  },
+  {
+   "host": "email.email.instant-gaming.com",
+   "provider": "Mailgun",
+   "chain": "email.email.instant-gaming.com > mailgun.org",
+   "reason": "cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)"
+  },
+  {
+   "host": "email.n.instant-gaming.com",
+   "provider": "Mailgun",
+   "chain": "email.n.instant-gaming.com > mailgun.org",
+   "reason": "cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)"
+  },
+  {
+   "host": "email.news.instant-gaming.com",
+   "provider": "Mailgun",
+   "chain": "email.news.instant-gaming.com > mailgun.org",
+   "reason": "cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)"
+  },
+  {
+   "host": "email.test-email.instant-gaming.com",
+   "provider": "Mailgun",
+   "chain": "email.test-email.instant-gaming.com > mailgun.org",
+   "reason": "cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)"
+  },
+  {
+   "host": "tk.instant-gaming.com",
+   "provider": "Wizaly",
+   "chain": "tk.instant-gaming.com > tk-instant-gaming-com.wizaly.net",
+   "reason": "cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)"
+  }
+ ]
+}

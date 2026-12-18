@@ -1,0 +1,6 @@
+host	count	scope
+clients2.google.com	1	OUT
+www.instant-gaming.com	82	in
+gaming-cdn.com	53	in
+tk.instant-gaming.com	32	in
+www.fb-analytics.com	1	in

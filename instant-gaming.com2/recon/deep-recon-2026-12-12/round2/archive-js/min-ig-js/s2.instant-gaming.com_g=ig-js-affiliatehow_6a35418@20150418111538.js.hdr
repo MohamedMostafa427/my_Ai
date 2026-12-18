@@ -1,0 +1,40 @@
+# wayback id_ fetch: https://web.archive.org/web/20150418111538id_/http://s2.instant-gaming.com/min/g=ig-js-affiliatehow&6a35418
+# final: https://web.archive.org/web/20150418111538id_/http://s2.instant-gaming.com/min/g=ig-js-affiliatehow&6a35418
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:09:28 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Sat, 18 Apr 2015 11:15:38 GMT
+x-archive-orig-connection: close
+x-archive-orig-expires: Sun, 17 Apr 2016 11:15:38 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-last-modified: Sat, 18 Apr 2015 11:07:56 GMT
+x-archive-orig-etag: W/"pub1429355276;gz"
+x-archive-orig-cache-control: max-age=31536000
+x-archive-orig-server: cloudflare-nginx
+x-archive-orig-cf-ray: 1d8ff3f4b6070651-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Sat, 18 Apr 2015 11:15:38 GMT
+link: <http://s2.instant-gaming.com/min/g=ig-js-affiliatehow&6a35418>; rel="original", <https://web.archive.org/web/timemap/link/http://s2.instant-gaming.com/min/g=ig-js-affiliatehow&6a35418>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/http://s2.instant-gaming.com/min/g=ig-js-affiliatehow&6a35418>; rel="timegate", <https://web.archive.org/web/20150418111538/http://s2.instant-gaming.com/min/g=ig-js-affiliatehow&6a35418>; rel="first memento"; datetime="Sat, 18 Apr 2015 11:15:38 GMT", <https://web.archive.org/web/20150418111538/http://s2.instant-gaming.com/min/g=ig-js-affiliatehow&6a35418>; rel="memento"; datetime="Sat, 18 Apr 2015 11:15:38 GMT", <https://web.archive.org/web/20150418111538/http://s2.instant-gaming.com/min/g=ig-js-affiliatehow&6a35418>; rel="last memento"; datetime="Sat, 18 Apr 2015 11:15:38 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: NO404-WKP-20150418103442-crawl345/NO404-WKP-20150418111004-04222.warc.gz
+server-timing: captures_list;dur=0.579280, exclusion.robots;dur=0.071810, exclusion.robots.policy;dur=0.059829, esindex;dur=0.009221, cdx.remote;dur=9.671415, LoadShardBlock;dur=495.277004, Locations.resolve;dur=322.421565, PetaboxLoader3.datanode;dur=326.100114, load_resource;dur=260.756456
+x-app-server: wwwb-app264-dc8
+x-ts: 200
+x-tr: 790
+server-timing: TR;dur=0,Tw;dur=403,Tc;dur=5
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

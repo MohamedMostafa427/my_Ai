@@ -1,0 +1,15 @@
+addToWishlist	js:com2-js-2026-12-10/www/ig-igv2-js-en-product.js;js:sib-corpus-2026-08-03/www/www-product.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+archive	js:sib-corpus-2026-08-03/www/www-supportThread.js;notes:sib/notes.md:L3573;notes:sib/notes.md:L970;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+checkReply	js:sib-corpus-2026-08-03/www/www-supportThread.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+delete_feedback_admin	js:com2-js-2026-12-10/www/ig-igv2-js-en-product.js;js:sib-corpus-2026-08-03/www/www-product.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+delete_review_admin	js:com2-js-2026-12-10/www/ig-igv2-js-en-home.js;js:com2-js-2026-12-10/www/ig-igv2-js-en-product.js;js:sib-corpus-2026-08-03/www/www-home.js;js:sib-corpus-2026-08-03/www/www-product.js;js:sib-corpus-2026-08-03/www/www-reviewPage.js;notes:sib/notes.md:L157;(+1 more)
+fetch	notes:sib/notes.md:L1780
+fetchUpcomingProducts	js:sib-corpus-2026-08-03/www/www-upcoming_games.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+getReplies	js:sib-corpus-2026-08-03/www/www-supportThread.js;notes:sib/notes.md:L1351(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+productFeedback	js:com2-js-2026-12-10/www/ig-igv2-js-en-product.js;js:sib-corpus-2026-08-03/www/www-product.js;notes:sib/notes.md:L3568(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+rateThread	js:sib-corpus-2026-08-03/www/www-supportThread.js;notes:sib/notes.md:L2495;notes:sib/notes.md:L3825;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+removeFromWishlist	js:com2-js-2026-12-10/www/ig-igv2-js-en-wishlist.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+review_load_more	js:com2-js-2026-12-10/www/ig-igv2-js-en-product.js;js:sib-corpus-2026-08-03/www/www-product.js;js:sib-corpus-2026-08-03/www/www-reviewPage.js;notes:sib/notes.md:L2776;notes:sib/notes.md:L2776(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+review_vote	js:com2-js-2026-12-10/www/ig-igv2-js-en-product.js;js:sib-corpus-2026-08-03/www/www-product.js;notes:sib/notes.md:L194;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+sendReply	js:sib-corpus-2026-08-03/www/www-supportThread.js;notes:sib/notes.md:L2494;notes:sib/notes.md:L3825;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+submit_review	js:com2-js-2026-12-10/www/ig-igv2-js-en-product.js;js:sib-corpus-2026-08-03/www/www-product.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv

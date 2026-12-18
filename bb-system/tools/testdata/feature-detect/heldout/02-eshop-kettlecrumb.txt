@@ -1,0 +1,71 @@
+# surface — shop.kettlecrumb.heldout.example.test (kitchenware e-shop)
+# pass: logged-out crawl + customer A (controlled)  2026-12-14
+
+## routes
+GET  https://shop.kettlecrumb.heldout.example.test/ -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/products/kettle-pro-1-7l -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/collections/kettles?sort=price_asc&filter.v.color=black&page=2 -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/search?q=grinder -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/api/storefront/v1/suggest?q=gri -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/account/register -> 200
+POST https://shop.kettlecrumb.heldout.example.test/account/register -> 302 Location: /account
+GET  https://shop.kettlecrumb.heldout.example.test/account/login -> 200
+POST https://shop.kettlecrumb.heldout.example.test/account/login -> 302 Location: /account
+GET  https://shop.kettlecrumb.heldout.example.test/account/recover -> 200
+POST https://shop.kettlecrumb.heldout.example.test/account/recover -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/account/reset/9921/8c1e4f0b?syclid=x -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/account/details -> 200
+POST https://shop.kettlecrumb.heldout.example.test/account/details -> 302
+GET  https://shop.kettlecrumb.heldout.example.test/account/orders/KC-10442/invoice.pdf -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/invite -> 200
+POST https://shop.kettlecrumb.heldout.example.test/api/storefront/v1/cart/lines -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/cart -> 200
+POST https://shop.kettlecrumb.heldout.example.test/api/storefront/v1/cart/discount -> 200
+POST https://shop.kettlecrumb.heldout.example.test/api/storefront/v1/checkout -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/checkout/thank-you?order=KC-10442 -> 200
+POST https://shop.kettlecrumb.heldout.example.test/webhooks/stripe -> 400   body: "Missing Stripe-Signature header"
+POST https://shop.kettlecrumb.heldout.example.test/api/storefront/v1/products/1182/reviews -> 201
+POST https://shop.kettlecrumb.heldout.example.test/newsletter/subscribe -> 200
+GET  https://shop.kettlecrumb.heldout.example.test/account/logout -> 302
+
+## response headers
+POST /account/login
+  HTTP/1.1 302 Found
+  Set-Cookie: kc_customer=eyJhbGciOiJIUzI1NiJ9.eyJjaWQiOjkxMjF9.redacted; Path=/; HttpOnly; Secure; SameSite=Lax
+  Set-Cookie: cart=c1-7a9f2e; Path=/; Secure
+GET /account/orders/KC-10442/invoice.pdf
+  Content-Type: application/pdf
+  Content-Disposition: inline; filename="invoice-KC-10442.pdf"
+  (pdf metadata) Producer: wkhtmltopdf 0.12.6
+
+## form fields
+/account/register : first_name, last_name, email, password, [checkbox] accepts_marketing
+/account/login    : email, password   link "Forgot your password?"
+/account/recover  : email
+/account/reset/.. : password, password_confirmation
+/account/details  : first_name, last_name, phone, birthday   (email shown read-only: "To change your email address, please contact support")
+/cart             : quantity[], "Gift card or discount code" input, button "Apply"
+/products/...     : review form: rating (1-5), title, body ; button "Add to cart"
+footer            : newsletter email input, button "Subscribe"
+
+## JSON bodies
+POST /api/storefront/v1/cart/lines req {"variant_id":40012,"quantity":2}
+  resp {"cart":{"id":"c1-7a9f2e","lines":[{"variant_id":40012,"title":"Kettle Pro 1.7L — Black","price":"64.00","quantity":2}],"subtotal":"128.00","currency":"GBP"}}
+POST /api/storefront/v1/cart/discount req {"code":"WINTER15"}
+  resp {"applied":true,"discount":{"code":"WINTER15","type":"percentage","value":15},"subtotal":"108.80"}
+POST /api/storefront/v1/checkout req {"cart_id":"c1-7a9f2e","shipping_rate":"royal-mail-48","email":"custA@mail.heldout.example.test"}
+  resp {"checkout_url":"https://checkout.stripe.heldout.example.test/c/pay/cs_test_a1B2c3"}
+POST /api/storefront/v1/products/1182/reviews req {"rating":5,"title":"Boils fast","body":"Lovely kettle, **quiet** too."}
+  resp {"id":773,"status":"pending_moderation"}
+GET  /invite (page text) "Give £10, get £10. Share your link: https://shop.kettlecrumb.heldout.example.test/?ref=KC-AX91"
+     (account page) "Store credit balance: £10.00"
+
+## captured email (customer A test inbox)
+Subject: Your Kettle & Crumb order KC-10442 is confirmed
+From: orders@kettlecrumb.heldout.example.test
+List-Unsubscribe: <https://shop.kettlecrumb.heldout.example.test/unsubscribe?u=...>
+Body: "Hi Ann, thanks for your order ... View your invoice"
+
+## JS bundle excerpts (/cdn/theme.8a1d.js)
+"/api/storefront/v1/" "stripeWebhookPath":"/webhooks/stripe" "applyDiscount" "giftCardCode"
+"Subscribe to the Kettle & Crumb newsletter — recipes and offers, monthly."

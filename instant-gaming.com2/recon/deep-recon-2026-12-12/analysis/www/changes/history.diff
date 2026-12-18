@@ -1,0 +1,31 @@
+--- sib-0803/www-history.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-history.js (beautified)
+@@ -52,6 +52,9 @@
+                     case this.ORDER_STATUSES.PENDING_VERIFICATION:
+                         statusFull = ['pending', this.langs[null === this.lastUploadedSupportDocDate || order.unix_date >= this.lastUploadedSupportDocDate ? '_MY_ORDERS_ORDER_STATUS_VERIFICATION_NEEDED_' : '_MY_ORDERS_ORDER_STATUS_VERIFICATION_IN_PROGRESS_']];
+                         break;
++                    case this.ORDER_STATUSES.WAITING_STOCK:
++                        statusFull = ['pending', this.langs['_MY_ORDERS_ORDER_STATUS_WAITING_RESTOCK_']];
++                        break;
+                     case this.ORDER_STATUSES.AUTHORIZED:
+                     case this.ORDER_STATUSES.PAYMENT_CAPTURED:
+                         statusFull = ['progress', this.langs['_MY_ORDERS_ORDER_STATUS_TRANSACTION_IN_PROGRESS_']];
+@@ -74,7 +77,7 @@
+                     }
+                     ++self.updateInterval.iterationCount;
+                     let needUpdate = false;
+-                    for (let order of this.orders) {
++                    for (let order of self.orders) {
+                         if (order.is_final_state || order.unix_date + 600 < Date.now() / 1000) {
+                             continue;
+                         }
+@@ -97,6 +100,9 @@
+                                 });
+                                 if (-1 === index) {
+                                     return;
++                                }
++                                if (!data.order.pack_orders.length) {
++                                    data.order.pack_orders = self.orders[index].pack_orders;
+                                 }
+                                 Vue.set(self.orders, index, data.order);
+                             },

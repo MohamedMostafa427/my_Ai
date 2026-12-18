@@ -1,0 +1,15 @@
+{
+  "lane_verify": "independent adversarial re-check, zero network traffic, desk-only",
+  "key_catches": [
+    "secrets S4: SPKI DER SHA-256 reproduces EXACTLY (4fa87b73..473d) proving the extracted key is identical, but the stated modulus SHA-256 (ab4acad1..872c3) does NOT reproduce with the documented 'openssl rsa -noout -modulus | sha256sum' (I get 44e12462..1520). Key identity is confirmed via SPKI; the modulus-fingerprint value is a recording error.",
+    "tokens lane honest limitation CONFIRMED: round2 inbox census is redacted-only (every per-user value is a [charset:length#kNN] placeholder, headers state 'No link opened/fetched'); decompositions reflect shapes+sibling model, not raw bytes.",
+    "missing: core-config also ships gleapApiToken (len 32) which the secrets lane never analyzed."
+  ],
+  "verified_crypto": {
+    "fastspring_spki_sha256_match": true,
+    "fastspring_modulus_sha256_match": false,
+    "chatwoot_key_sha256_match": true,
+    "rsa_openssl_check": "RSA key ok, 2048 bit (re-derived via pipe, key never printed/persisted)"
+  },
+  "note": "No key material printed or persisted; temp PEM shredded; only SHA-256 fingerprints (allowed) and <=2+2 masks emitted."
+}

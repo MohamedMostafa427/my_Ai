@@ -1,0 +1,235 @@
+{
+ "requests": [
+  {
+   "id": "auth-bundle-account",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-account.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-account.js"
+  },
+  {
+   "id": "auth-bundle-blogArticle",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-blogArticle.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-blogArticle.js"
+  },
+  {
+   "id": "auth-bundle-cartPage",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-cartPage.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-cartPage.js"
+  },
+  {
+   "id": "auth-bundle-category",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-category.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-category.js"
+  },
+  {
+   "id": "auth-bundle-contact",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-contact.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-contact.js"
+  },
+  {
+   "id": "auth-bundle-discordBot",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-discordBot.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-discordBot.js"
+  },
+  {
+   "id": "auth-bundle-discordConnect",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-discordConnect.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-discordConnect.js"
+  },
+  {
+   "id": "auth-bundle-feedback",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-feedback.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-feedback.js"
+  },
+  {
+   "id": "auth-bundle-giftCard",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-giftCard.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-giftCard.js"
+  },
+  {
+   "id": "auth-bundle-giveaway",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-giveaway.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-giveaway.js"
+  },
+  {
+   "id": "auth-bundle-history",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-history.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-history.js"
+  },
+  {
+   "id": "auth-bundle-historyDetails",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-historyDetails.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-historyDetails.js"
+  },
+  {
+   "id": "auth-bundle-lostpassword",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-lostpassword.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-lostpassword.js"
+  },
+  {
+   "id": "auth-bundle-partnership",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-partnership.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-partnership.js"
+  },
+  {
+   "id": "auth-bundle-payment",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-payment.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-payment.js"
+  },
+  {
+   "id": "auth-bundle-product",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-product.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-product.js"
+  },
+  {
+   "id": "auth-bundle-recap",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-recap.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-recap.js"
+  },
+  {
+   "id": "auth-bundle-redeem",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-redeem.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-redeem.js"
+  },
+  {
+   "id": "auth-bundle-register",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-register.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-register.js"
+  },
+  {
+   "id": "auth-bundle-reviewPage",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-reviewPage.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-reviewPage.js"
+  },
+  {
+   "id": "auth-bundle-search",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-search.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-search.js"
+  },
+  {
+   "id": "auth-bundle-subHome",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-subHome.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-subHome.js"
+  },
+  {
+   "id": "auth-bundle-supportThread",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-supportThread.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-supportThread.js"
+  },
+  {
+   "id": "auth-bundle-topsales",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-topsales.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-topsales.js"
+  },
+  {
+   "id": "auth-bundle-upcoming_games",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-upcoming_games.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-upcoming_games.js"
+  },
+  {
+   "id": "auth-bundle-userFriends",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-userFriends.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-userFriends.js"
+  },
+  {
+   "id": "auth-bundle-user_profile",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-user_profile.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-user_profile.js"
+  },
+  {
+   "id": "auth-bundle-wishlist",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-wishlist.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-wishlist.js"
+  },
+  {
+   "id": "auth-bundle-security",
+   "step": "1-auth-census",
+   "kind": "bundle",
+   "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-security.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-security.js"
+  },
+  {
+   "id": "auth-page-sign-in-apple",
+   "step": "2-auth-pages",
+   "kind": "page",
+   "url": "https://auth.instant-gaming.com/en/sign-in/apple/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/pages/en_sign-in_apple.html"
+  },
+  {
+   "id": "auth-page-create-an-account-news-sso",
+   "step": "2-auth-pages",
+   "kind": "page",
+   "url": "https://auth.instant-gaming.com/en/create-an-account/?redirect=b%3AaHR0cHM6Ly9uZXdzLmluc3RhbnQtZ2FtaW5nLmNvbS9lbi9hcGkvYXV0aGVudGljYXRpb24vbG9naW4%2FcmVkaXJlY3RUbz1iJTNBYUhSMGNITTZMeTl1WlhkekxtbHVjM1JoYm5RdFoyRnRhVzVuTG1OdmJTOWxiZyUzRCUzRA%3D%3D&external_login=1",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/pages/en_create-an-account_news-external-login.html"
+  },
+  {
+   "id": "auth-page-lost-password",
+   "step": "2-auth-pages",
+   "kind": "page",
+   "url": "https://auth.instant-gaming.com/en/lost-password/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/pages/en_lost-password.html"
+  },
+  {
+   "id": "auth-page-register",
+   "step": "2-auth-pages",
+   "kind": "page",
+   "url": "https://auth.instant-gaming.com/en/register/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/pages/en_register.html"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+live_file	prior_corpus	prior_file	role	lines_added	lines_removed	diff
+api_banner_partner_loader.js	sib-0803-other	www-api-banner-partner-loader.js	primary	20	20	changes/api_banner_partner_loader.diff
+ig-igv2-js-en-account.js	com2-1210	ig-igv2-js-en-account.js	primary	3	60	changes/account.diff
+ig-igv2-js-en-account.js	sib-0803	www-account.js	secondary(historical; newer prior already in baseline)	117	85	changes/account.vs-sib-0803.diff
+ig-igv2-js-en-blogArticle.js	sib-0803	www-blogArticle.js	primary	6	14	changes/blogArticle.diff
+ig-igv2-js-en-cartPage.js	com2-1210	ig-igv2-js-en-cartPage.js	identical	0	0	
+ig-igv2-js-en-cartPage.js	sib-0803	www-cartPage.js	identical	0	0	
+ig-igv2-js-en-category.js	sib-0803	www-category.js	identical	0	0	
+ig-igv2-js-en-contact.js	com2-1210	ig-igv2-js-en-contact.js	identical	0	0	
+ig-igv2-js-en-contact.js	sib-0803	www-contact.js	secondary(historical; newer prior already in baseline)	47	17	changes/contact.vs-sib-0803.diff
+ig-igv2-js-en-discordBot.js	sib-0803	www-discordBot.js	primary	8	6	changes/discordBot.diff
+ig-igv2-js-en-discordConnect.js	sib-0803	www-discordConnect.js	identical	0	0	
+ig-igv2-js-en-feedback.js	sib-0803	www-feedback.js	identical	0	0	
+ig-igv2-js-en-giftCard.js	-	-	no-prior-copy	0	0	
+ig-igv2-js-en-giveaway.js	com2-giveaway	ig-igv2-js-en-giveaway.js	identical	0	0	
+ig-igv2-js-en-history.js	sib-0803	www-history.js	primary	7	1	changes/history.diff
+ig-igv2-js-en-historyDetails.js	sib-0803	www-historyDetails.js	primary	40	14	changes/historyDetails.diff
+ig-igv2-js-en-home.js	com2-1210	ig-igv2-js-en-home.js	identical	0	0	
+ig-igv2-js-en-home.js	sib-0803	www-home.js	identical	0	0	
+ig-igv2-js-en-lostpassword.js	sib-0803	www-lostpassword.js	primary	6	1	changes/lostpassword.diff
+ig-igv2-js-en-partnership.js	com2-1210	ig-igv2-js-en-partnership.js	identical	0	0	
+ig-igv2-js-en-partnership.js	sib-0803	www-partnership.js	secondary(historical; newer prior already in baseline)	17	11	changes/partnership.vs-sib-0803.diff
+ig-igv2-js-en-payment.js	com2-1210	ig-igv2-js-en-payment.js	identical	0	0	
+ig-igv2-js-en-payment.js	sib-0803	www-payment.js	secondary(historical; newer prior already in baseline)	591	98	changes/payment.vs-sib-0803.diff
+ig-igv2-js-en-product.js	com2-1210	ig-igv2-js-en-product.js	identical	0	0	
+ig-igv2-js-en-product.js	sib-0803	www-product.js	secondary(historical; newer prior already in baseline)	46	23	changes/product.vs-sib-0803.diff
+ig-igv2-js-en-recap.js	-	-	no-prior-copy	0	0	
+ig-igv2-js-en-redeem.js	sib-0803	www-redeem.js	identical	0	0	
+ig-igv2-js-en-register.js	com2-1210	ig-igv2-js-en-register.js	identical	0	0	
+ig-igv2-js-en-reviewPage.js	sib-0803	www-reviewPage.js	identical	0	0	
+ig-igv2-js-en-search.js	com2-1210	ig-igv2-js-en-search.js	identical	0	0	
+ig-igv2-js-en-search.js	sib-0803	www-search.js	identical	0	0	
+ig-igv2-js-en-subHome.js	sib-0803	www-subHome.js	identical	0	0	
+ig-igv2-js-en-supportThread.js	sib-0803	www-supportThread.js	primary	1493	20	changes/supportThread.diff
+ig-igv2-js-en-topsales.js	sib-0803	www-topsales.js	primary	1	1	changes/topsales.diff
+ig-igv2-js-en-upcoming_games.js	sib-0803	www-upcoming_games.js	primary	6	0	changes/upcoming_games.diff
+ig-igv2-js-en-userFriends.js	-	-	no-prior-copy	0	0	
+ig-igv2-js-en-user_profile.js	sib-0803	www-user_profile.js	primary	66	68	changes/user_profile.diff
+ig-igv2-js-en-wishlist.js	com2-1210	ig-igv2-js-en-wishlist.js	identical	0	0	
+ig-igv2-js-en-wishlist.js	sib-0803	www-wishlist.js	secondary(historical; newer prior already in baseline)	125	23	changes/wishlist.vs-sib-0803.diff
+ig-igv2-js-en.js	com2-1210	ig-igv2-js-en.js	primary	48	11	changes/main.diff
+ig-igv2-js-en.js	sib-0803	www-core.js	secondary(historical; newer prior already in baseline)	867	4476	changes/main.vs-sib-0803.diff
+obh8___service_worker_66u0_sw.js	-	-	no-prior-copy	0	0	
+obh8_gtm.js	-	-	no-prior-copy	0	0	
+themes_igv2_js_jquery-3.6.3.min.js	-	-	no-prior-copy	0	0	
+themes_igv2_js_jquery.easing.1.4.2.min.js	-	-	no-prior-copy	0	0	
+themes_igv2_js_marked.min.js	sib-0803-other	www-marked.min.js	identical	0	0	
+themes_igv2_js_maximize-select2-height.min.js	-	-	no-prior-copy	0	0	
+themes_igv2_js_moment.min.js	-	-	no-prior-copy	0	0	
+themes_igv2_js_rollbar.js	-	-	no-prior-copy	0	0	
+themes_igv2_js_select2.min.js	-	-	no-prior-copy	0	0	
+themes_igv2_js_vue.js	-	-	no-prior-copy	0	0	
+themes_igv2_js_vue.min.js	-	-	no-prior-copy	0	0	
+themes_igv2_modules_tutorials_js_tabs.js	-	-	no-prior-copy	0	0	
+tools_twitch-js-2.0.0.b42.js	-	-	no-prior-copy	0	0	

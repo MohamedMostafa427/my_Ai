@@ -1,0 +1,280 @@
+package com.bumptech.glide.request;
+
+/* JADX INFO: compiled from: r8-map-id-77eeec36c51623496f03e31b2911a7230b7c895a75907ab14cee8adc2b4a3c83 */
+/* JADX INFO: loaded from: classes.dex */
+public final class b implements RequestCoordinator, l3.b {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private final Object f7130a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    private final RequestCoordinator f7131b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    private volatile l3.b f7132c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    private volatile l3.b f7133d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    private RequestCoordinator.RequestState f7134e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    private RequestCoordinator.RequestState f7135f;
+
+    public b(Object obj, RequestCoordinator requestCoordinator) {
+        RequestCoordinator.RequestState requestState = RequestCoordinator.RequestState.CLEARED;
+        this.f7134e = requestState;
+        this.f7135f = requestState;
+        this.f7130a = obj;
+        this.f7131b = requestCoordinator;
+    }
+
+    private boolean a(l3.b bVar) {
+        RequestCoordinator.RequestState requestState = this.f7134e;
+        RequestCoordinator.RequestState requestState2 = RequestCoordinator.RequestState.FAILED;
+        if (requestState != requestState2) {
+            return bVar.equals(this.f7132c);
+        }
+        if (!bVar.equals(this.f7133d)) {
+            return false;
+        }
+        RequestCoordinator.RequestState requestState3 = this.f7135f;
+        return requestState3 == RequestCoordinator.RequestState.SUCCESS || requestState3 == requestState2;
+    }
+
+    private boolean l() {
+        RequestCoordinator requestCoordinator = this.f7131b;
+        return requestCoordinator == null || requestCoordinator.f(this);
+    }
+
+    private boolean m() {
+        RequestCoordinator requestCoordinator = this.f7131b;
+        return requestCoordinator == null || requestCoordinator.d(this);
+    }
+
+    private boolean n() {
+        RequestCoordinator requestCoordinator = this.f7131b;
+        return requestCoordinator == null || requestCoordinator.e(this);
+    }
+
+    @Override // com.bumptech.glide.request.RequestCoordinator, l3.b
+    public boolean b() {
+        boolean z10;
+        synchronized (this.f7130a) {
+            try {
+                z10 = this.f7132c.b() || this.f7133d.b();
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        return z10;
+    }
+
+    @Override // com.bumptech.glide.request.RequestCoordinator
+    public void c(l3.b bVar) {
+        synchronized (this.f7130a) {
+            try {
+                if (bVar.equals(this.f7132c)) {
+                    this.f7134e = RequestCoordinator.RequestState.SUCCESS;
+                } else if (bVar.equals(this.f7133d)) {
+                    this.f7135f = RequestCoordinator.RequestState.SUCCESS;
+                }
+                RequestCoordinator requestCoordinator = this.f7131b;
+                if (requestCoordinator != null) {
+                    requestCoordinator.c(this);
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    @Override // l3.b
+    public void clear() {
+        synchronized (this.f7130a) {
+            try {
+                RequestCoordinator.RequestState requestState = RequestCoordinator.RequestState.CLEARED;
+                this.f7134e = requestState;
+                this.f7132c.clear();
+                if (this.f7135f != requestState) {
+                    this.f7135f = requestState;
+                    this.f7133d.clear();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    @Override // com.bumptech.glide.request.RequestCoordinator
+    public boolean d(l3.b bVar) {
+        boolean z10;
+        synchronized (this.f7130a) {
+            try {
+                z10 = m() && a(bVar);
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        return z10;
+    }
+
+    @Override // com.bumptech.glide.request.RequestCoordinator
+    public boolean e(l3.b bVar) {
+        boolean zN;
+        synchronized (this.f7130a) {
+            zN = n();
+        }
+        return zN;
+    }
+
+    @Override // com.bumptech.glide.request.RequestCoordinator
+    public boolean f(l3.b bVar) {
+        boolean z10;
+        synchronized (this.f7130a) {
+            try {
+                z10 = l() && bVar.equals(this.f7132c);
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        return z10;
+    }
+
+    @Override // l3.b
+    public boolean g() {
+        boolean z10;
+        synchronized (this.f7130a) {
+            try {
+                RequestCoordinator.RequestState requestState = this.f7134e;
+                RequestCoordinator.RequestState requestState2 = RequestCoordinator.RequestState.CLEARED;
+                z10 = requestState == requestState2 && this.f7135f == requestState2;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        return z10;
+    }
+
+    @Override // com.bumptech.glide.request.RequestCoordinator
+    public RequestCoordinator getRoot() {
+        RequestCoordinator root;
+        synchronized (this.f7130a) {
+            try {
+                RequestCoordinator requestCoordinator = this.f7131b;
+                root = requestCoordinator != null ? requestCoordinator.getRoot() : this;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        return root;
+    }
+
+    @Override // l3.b
+    public void h() {
+        synchronized (this.f7130a) {
+            try {
+                RequestCoordinator.RequestState requestState = this.f7134e;
+                RequestCoordinator.RequestState requestState2 = RequestCoordinator.RequestState.RUNNING;
+                if (requestState != requestState2) {
+                    this.f7134e = requestState2;
+                    this.f7132c.h();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    @Override // com.bumptech.glide.request.RequestCoordinator
+    public void i(l3.b bVar) {
+        synchronized (this.f7130a) {
+            try {
+                if (bVar.equals(this.f7133d)) {
+                    this.f7135f = RequestCoordinator.RequestState.FAILED;
+                    RequestCoordinator requestCoordinator = this.f7131b;
+                    if (requestCoordinator != null) {
+                        requestCoordinator.i(this);
+                    }
+                    return;
+                }
+                this.f7134e = RequestCoordinator.RequestState.FAILED;
+                RequestCoordinator.RequestState requestState = this.f7135f;
+                RequestCoordinator.RequestState requestState2 = RequestCoordinator.RequestState.RUNNING;
+                if (requestState != requestState2) {
+                    this.f7135f = requestState2;
+                    this.f7133d.h();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    @Override // l3.b
+    public boolean isRunning() {
+        boolean z10;
+        synchronized (this.f7130a) {
+            try {
+                RequestCoordinator.RequestState requestState = this.f7134e;
+                RequestCoordinator.RequestState requestState2 = RequestCoordinator.RequestState.RUNNING;
+                z10 = requestState == requestState2 || this.f7135f == requestState2;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        return z10;
+    }
+
+    @Override // l3.b
+    public boolean j() {
+        boolean z10;
+        synchronized (this.f7130a) {
+            try {
+                RequestCoordinator.RequestState requestState = this.f7134e;
+                RequestCoordinator.RequestState requestState2 = RequestCoordinator.RequestState.SUCCESS;
+                z10 = requestState == requestState2 || this.f7135f == requestState2;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        return z10;
+    }
+
+    @Override // l3.b
+    public boolean k(l3.b bVar) {
+        if (bVar instanceof b) {
+            b bVar2 = (b) bVar;
+            if (this.f7132c.k(bVar2.f7132c) && this.f7133d.k(bVar2.f7133d)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public void o(l3.b bVar, l3.b bVar2) {
+        this.f7132c = bVar;
+        this.f7133d = bVar2;
+    }
+
+    @Override // l3.b
+    public void pause() {
+        synchronized (this.f7130a) {
+            try {
+                RequestCoordinator.RequestState requestState = this.f7134e;
+                RequestCoordinator.RequestState requestState2 = RequestCoordinator.RequestState.RUNNING;
+                if (requestState == requestState2) {
+                    this.f7134e = RequestCoordinator.RequestState.PAUSED;
+                    this.f7132c.pause();
+                }
+                if (this.f7135f == requestState2) {
+                    this.f7135f = RequestCoordinator.RequestState.PAUSED;
+                    this.f7133d.pause();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+}

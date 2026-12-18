@@ -1,0 +1,63 @@
+# certspotter CT-log issuances (include_subdomains=true) — 2026-12-16 delta pass
+# Source: https://api.certspotter.com/v1/issuances?domain=<apex>&include_subdomains=true&expand=dns_names
+
+## instant-gaming.com
+*.instant-gaming.com
+instant-gaming.com
+clutch.instant-gaming.com
+tk.instant-gaming.com
+email.test-email.instant-gaming.com
+consent-api.instant-gaming.com
+www.instant-gaming.com
+email.instant-gaming.com
+ads.instant-gaming.com
+auth.instant-gaming.com
+staging.instant-gaming.com
+staging-news.instant-gaming.com
+news.instant-gaming.com
+ig-httpd.ig.ig-prod.instant-gaming.com
+*.staging.instant-gaming.com
+fps.instant-gaming.com
+email.email.instant-gaming.com
+email.n.instant-gaming.com
+consent-api.staging.instant-gaming.com
+*.staging-news.instant-gaming.com
+api.instant-gaming.com
+search.instant-gaming.com
+servers.instant-gaming.com
+# --- shared-certificate SAN co-tenants (NOT in-scope apexes) ---
+*.demo.pockethost.app
+*.demo.xrealm.com
+*.pockethost.app
+*.xrealm.com
+derhauge-servers.de
+pockethost.app
+xrealm.com
+
+## igstaff.com
+*.igstaff.com
+igstaff.com
+cftest.staging.igstaff.com
+*.int.igstaff.com
+*.staging.igstaff.com
+node-staging.igstaff.com
+staging.igstaff.com
+metabase.igstaff.com
+node.igstaff.com
+
+## ig.team
+*.ig.team
+ig.team
+node.ig.team
+gitlab-registry.ig.team
+gitlab.ig.team
+
+## gaming-cdn.com
+*.gaming-cdn.com
+gaming-cdn.com
+*.staging.gaming-cdn.com
+www.gaming-cdn.com
+
+## fb-analytics.com
+*.fb-analytics.com
+fb-analytics.com

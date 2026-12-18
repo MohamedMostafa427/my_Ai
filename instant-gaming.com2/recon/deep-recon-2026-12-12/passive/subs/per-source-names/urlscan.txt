@@ -1,0 +1,5 @@
+auth.instant-gaming.com
+email.n.instant-gaming.com
+instant-gaming.com
+news.instant-gaming.com
+www.instant-gaming.com

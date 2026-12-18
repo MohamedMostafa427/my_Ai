@@ -1,0 +1,6 @@
+url	status	bytes	note	saved_path
+https://igstaff.com/	401	421	Basic realm="IG ACP" (Apache 401 via CF) - gate unchanged; no login redirect, no JS referenced	/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/igstaff/_non200/root.html.401.body
+https://igstaff.com/px.js	401	421	Basic realm="IG ACP" (Apache 401 via CF) - gate unchanged; no login redirect, no JS referenced	/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/igstaff/_non200/px.js.401.body
+https://metabase.igstaff.com/app/dist/app-main.eacbc60610a7a5ea.js	400	230	nginx '400 No required SSL certificate was sent' - mTLS gate unchanged	/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/igstaff/metabase/_non200/app-main.eacbc60610a7a5ea.js.400.body
+# prior igstaff JS copies / ff.js: none found on disk (find over both trees)
+# not fetched (gate uniform 401 per root+px.js+2026-09-28 rehunt): /themes/shared/sprintf.min.js and 7 /themes/shared/vue-js/* files

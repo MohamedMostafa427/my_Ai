@@ -1,0 +1,143 @@
+logical	url	method	type	net_new_vs_prior_endpoints
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/fr/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/en/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/es/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/it/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/de/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/pt/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/br/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/da/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/nl/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/pl/?utm_source=dynamic_banner&utm_campaign=20153WARHA		stringLiteral	NEW
+www-api-banner-partner-loader.js	https://www.instant-gaming.com		stringLiteral	
+www-api-banner-partner-loader.js	https://www.instant-gaming.com/api/banner/partner/style.css		stringLiteral	
+account	/user/connect/discord?flash=0&fresh=1&context=register&redirect_to=EXPR	GET	locationAssignment	
+account	/user/connect/discord?flash=0&fresh=1&context=register&redirect_to=		stringLiteral	
+discordBot	/%s/discord/bot/me/		sprintf	
+discordBot	/%s/discord/bot/guilds/%s/		sprintf	
+discordBot	/themes/igv2/modules/discordBot/images/header-1.png		stringLiteral	
+discordBot	/themes/igv2/modules/discordBot/images/header-2.png		stringLiteral	
+discordBot	/themes/igv2/modules/discordBot/images/header-3.png		stringLiteral	
+discordBot	/themes/igv2/modules/discordBot/images/header-4.png		stringLiteral	
+historyDetails	/activate/		stringLiteral	
+historyDetails	/reveal/		stringLiteral	
+supportThread	/images/		stringLiteral	NEW
+supportThread	/generated/		stringLiteral	NEW
+userFriends	/tools/twitch_oauth_callback.php		stringLiteral	
+userFriends	/EXPR/user/me	POST	$.ajax	
+userFriends	/user/me		stringLiteral	
+userFriends	/tools/twitch-js-2.0.0.b42.js	GET	locationAssignment	
+userFriends	https://www.instant-gaming.com/discord/	GET	locationAssignment	
+userFriends	https://news.instant-gaming.com/	GET	window.open	
+user_profile	/tools/twitch_oauth_callback.php		stringLiteral	
+user_profile	/EXPR/user/me	POST	$.ajax	
+user_profile	/user/me		stringLiteral	
+user_profile	/tools/twitch-js-2.0.0.b42.js	GET	locationAssignment	
+user_profile	https://www.instant-gaming.com/discord/	GET	locationAssignment	
+user_profile	https://news.instant-gaming.com/	GET	window.open	
+main	/user/		stringLiteral	
+main	/tools/fancybox3/jquery.fancybox.min.js		stringLiteral	
+main	/maxresdefault.jpg		stringLiteral	
+main	/hqdefault.jpg		stringLiteral	
+main	/getDataLayer		stringLiteral	
+main	/themes/igv2/js/rollbar.js		$.getScript	
+main	https://consent-api.instant-gaming.com		stringLiteral	
+main	https://consent-api.staging.instant-gaming.com		stringLiteral	
+main	/EXPR/sign-in/apple/	POST	$.ajax	
+main	/sign-in/apple/		stringLiteral	
+main	/user/connect/discord?context=register&guest=1&redirect_to=EXPR	GET	locationAssignment	
+main	/user/connect/discord?context=register&guest=1&redirect_to=		stringLiteral	
+main	/sdk.js		stringLiteral	
+main	/EXPR/user/feedback	POST	$.ajax	
+main	/user/feedback		stringLiteral	
+main	/errorCorrectLevel:		stringLiteral	
+www:/obh8/_/service_worker/66u0/sw.js	/_/service_worker		f.indexOf	NEW
+www:/obh8/_/service_worker/66u0/sw.js	/g/collect		e.pathname.startsWith	NEW
+www:/obh8/gtm.js	/obh8/		stringLiteral	NEW
+www:/obh8/gtm.js	/g		stringLiteral	NEW
+www:/obh8/gtm.js	/as		stringLiteral	NEW
+www:/obh8/gtm.js	/gs		stringLiteral	NEW
+www:/obh8/gtm.js	/as/d/ccm/conversion		stringLiteral	NEW
+www:/obh8/gtm.js	/g/d/ccm/conversion		stringLiteral	NEW
+www:/obh8/gtm.js	/gs/ccm/conversion		stringLiteral	NEW
+www:/obh8/gtm.js	/d/ccm/form-data		stringLiteral	NEW
+www:/obh8/gtm.js	/analytics.js		stringLiteral	NEW
+www:/obh8/gtm.js	/_/service_worker/		b.indexOf	NEW
+www:/obh8/gtm.js	/sw_iframe.html		stringLiteral	NEW
+www:/obh8/gtm.js	/ccm/conversion		stringLiteral	NEW
+www:/obh8/gtm.js	/as/d		stringLiteral	NEW
+www:/obh8/gtm.js	/g/d		stringLiteral	NEW
+www:/obh8/gtm.js	/pagead/conversion		stringLiteral	NEW
+www:/obh8/gtm.js	/pagead/1p-conversion		stringLiteral	NEW
+www:/obh8/gtm.js	/pagead/uconversion		stringLiteral	NEW
+www:/obh8/gtm.js	/measurement/enhanced		stringLiteral	NEW
+www:/obh8/gtm.js	/d		stringLiteral	NEW
+www:/obh8/gtm.js	/as/p/c		stringLiteral	NEW
+www:/obh8/gtm.js	/ccm/collect		stringLiteral	NEW
+www:/obh8/gtm.js	/ccm/s/collect		stringLiteral	NEW
+www:/obh8/gtm.js	/pagead/set_partitioned_cookie		stringLiteral	NEW
+www:/obh8/gtm.js	/pagead/viewthroughconversion		stringLiteral	NEW
+www:/obh8/gtm.js	/rmkt/collect		stringLiteral	NEW
+www:/obh8/gtm.js	/pagead/form-data		stringLiteral	NEW
+www:/obh8/gtm.js	/ccm/form-data		stringLiteral	NEW
+www:/obh8/gtm.js	/travel/flights/click/conversion		stringLiteral	NEW
+www:/obh8/gtm.js	/ddm/activity		stringLiteral	NEW
+www:/obh8/gtm.js	/ag/g/c		stringLiteral	NEW
+www:/obh8/gtm.js	/ga/g/c		stringLiteral	NEW
+www:/obh8/gtm.js	/measurement/conversion		stringLiteral	NEW
+www:/obh8/gtm.js	/g/measurement/conversion		stringLiteral	NEW
+www:/obh8/gtm.js	/td		fl	NEW
+www:/obh8/gtm.js	/a		fl	NEW
+www:/obh8/gtm.js	/pagead/gen_204?id=tcfe		stringLiteral	NEW
+www:/obh8/gtm.js	/_/service_worker		stringLiteral	NEW
+www:/obh8/gtm.js	/a?v=3&t=l		stringLiteral	NEW
+www:/obh8/gtm.js	/gtag/js		stringLiteral	NEW
+www:/obh8/gtm.js	/gtm.js		stringLiteral	NEW
+www:/obh8/gtm.js	/gtag/destination		stringLiteral	NEW
+www:/obh8/gtm.js	/a?		stringLiteral	NEW
+www:/obh8/gtm.js	/g/collect		stringLiteral	NEW
+www:/obh8/gtm.js	/debug/bootstrap?id=		stringLiteral	NEW
+www:/obh8/	/obh8/		stringLiteral	NEW
+www:/obh8/	/g		stringLiteral	NEW
+www:/obh8/	/as		stringLiteral	NEW
+www:/obh8/	/gs		stringLiteral	NEW
+www:/obh8/	/as/d/ccm/conversion		stringLiteral	NEW
+www:/obh8/	/g/d/ccm/conversion		stringLiteral	NEW
+www:/obh8/	/gs/ccm/conversion		stringLiteral	NEW
+www:/obh8/	/d/ccm/form-data		stringLiteral	NEW
+www:/obh8/	/analytics.js		stringLiteral	NEW
+www:/obh8/	/_/service_worker/		b.indexOf	NEW
+www:/obh8/	/sw_iframe.html		stringLiteral	NEW
+www:/obh8/	/ccm/conversion		stringLiteral	NEW
+www:/obh8/	/as/d		stringLiteral	NEW
+www:/obh8/	/g/d		stringLiteral	NEW
+www:/obh8/	/pagead/conversion		stringLiteral	NEW
+www:/obh8/	/pagead/1p-conversion		stringLiteral	NEW
+www:/obh8/	/pagead/uconversion		stringLiteral	NEW
+www:/obh8/	/measurement/enhanced		stringLiteral	NEW
+www:/obh8/	/d		stringLiteral	NEW
+www:/obh8/	/as/p/c		stringLiteral	NEW
+www:/obh8/	/ccm/collect		stringLiteral	NEW
+www:/obh8/	/ccm/s/collect		stringLiteral	NEW
+www:/obh8/	/pagead/set_partitioned_cookie		stringLiteral	NEW
+www:/obh8/	/pagead/viewthroughconversion		stringLiteral	NEW
+www:/obh8/	/rmkt/collect		stringLiteral	NEW
+www:/obh8/	/pagead/form-data		stringLiteral	NEW
+www:/obh8/	/ccm/form-data		stringLiteral	NEW
+www:/obh8/	/travel/flights/click/conversion		stringLiteral	NEW
+www:/obh8/	/ddm/activity		stringLiteral	NEW
+www:/obh8/	/ag/g/c		stringLiteral	NEW
+www:/obh8/	/ga/g/c		stringLiteral	NEW
+www:/obh8/	/measurement/conversion		stringLiteral	NEW
+www:/obh8/	/g/measurement/conversion		stringLiteral	NEW
+www:/obh8/	/td		fl	NEW
+www:/obh8/	/a		fl	NEW
+www:/obh8/	/pagead/gen_204?id=tcfe		stringLiteral	NEW
+www:/obh8/	/_/service_worker		stringLiteral	NEW
+www:/obh8/	/a?v=3&t=l		stringLiteral	NEW
+www:/obh8/	/gtag/js		stringLiteral	NEW
+www:/obh8/	/gtm.js		stringLiteral	NEW
+www:/obh8/	/gtag/destination		stringLiteral	NEW
+www:/obh8/	/a?		stringLiteral	NEW
+www:/obh8/	/g/collect		stringLiteral	NEW
+www:/obh8/	/debug/bootstrap?id=		stringLiteral	NEW

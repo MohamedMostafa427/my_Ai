@@ -1,0 +1,4 @@
+verb	host	route	body_keys
+cartUpdateQuantity	www.instant-gaming.com	/en/cart/	productId,quantity,recomputeRecommendedItems,usid
+pay	www.instant-gaming.com	/en/payment/	address,bin,country_code,ct,ewallet,fullname,ioBB,is_ajax_response,merchant_id,merchant_name,payment-platform,paypal_save,pi,platform,platform_method,pp,s_spm,usid
+update_status	www.instant-gaming.com	/en/my-orders/{id}/	current_statuses,usid

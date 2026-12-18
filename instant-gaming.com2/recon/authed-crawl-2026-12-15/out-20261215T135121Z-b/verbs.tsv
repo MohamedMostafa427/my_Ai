@@ -1,0 +1,3 @@
+verb	host	route	body_keys
+update_nickname	www.instant-gaming.com	/en/settings/	
+update_nickname	www.instant-gaming.com	/en/settings/	nickname,usid

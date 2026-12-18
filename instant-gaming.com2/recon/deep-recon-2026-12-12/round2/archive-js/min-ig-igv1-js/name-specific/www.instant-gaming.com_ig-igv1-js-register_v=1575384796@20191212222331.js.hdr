@@ -1,0 +1,48 @@
+# wayback id_ fetch: https://web.archive.org/web/20191212222331id_/https://www.instant-gaming.com/min/ig-igv1-js-register.js?v=1575384796
+# final: https://web.archive.org/web/20191212222331id_/https://www.instant-gaming.com/min/ig-igv1-js-register.js?v=1575384796
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:11:28 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Thu, 12 Dec 2019 22:23:31 GMT
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: keep-alive
+x-archive-orig-cache-control: max-age=2678400
+x-archive-orig-cf-bgj: minify
+x-archive-orig-cf-polished: origSize=88455
+x-archive-orig-etag: W/"pub1575996102;gz"
+x-archive-orig-expires: Thu, 12 Dec 2019 22:35:17 GMT
+x-archive-orig-last-modified: Tue, 10 Dec 2019 16:41:42 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-cf-cache-status: HIT
+x-archive-orig-age: 1094
+x-archive-orig-expect-ct: max-age=604800, report-uri="https://report-uri.cloudflare.com/cdn-cgi/beacon/expect-ct"
+x-archive-orig-server: cloudflare
+x-archive-orig-cf-ray: 54431a6b48b87a80-LAX
+content-encoding: gzip
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Thu, 12 Dec 2019 22:23:31 GMT
+link: <https://www.instant-gaming.com/min/ig-igv1-js-register.js?v=1575384796>; rel="original", <https://web.archive.org/web/timemap/link/https://www.instant-gaming.com/min/ig-igv1-js-register.js?v=1575384796>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.instant-gaming.com/min/ig-igv1-js-register.js?v=1575384796>; rel="timegate", <https://web.archive.org/web/20191203150007/https://www.instant-gaming.com/min/ig-igv1-js-register.js?v=1575384796>; rel="first memento"; datetime="Tue, 03 Dec 2019 15:00:07 GMT", <https://web.archive.org/web/20191212222330/https://www.instant-gaming.com/min/ig-igv1-js-register.js?v=1575384796>; rel="prev memento"; datetime="Thu, 12 Dec 2019 22:23:30 GMT", <https://web.archive.org/web/20191212222331/https://www.instant-gaming.com/min/ig-igv1-js-register.js?v=1575384796>; rel="memento"; datetime="Thu, 12 Dec 2019 22:23:31 GMT", <https://web.archive.org/web/20191212222331/https://www.instant-gaming.com/min/ig-igv1-js-register.js?v=1575384796>; rel="last memento"; datetime="Thu, 12 Dec 2019 22:23:31 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: liveweb-20191212230154/liveweb-20191212212358-wwwb-spn06.us.archive.org.warc.gz
+server-timing: captures_list;dur=0.916474, exclusion.robots;dur=0.182594, exclusion.robots.policy;dur=0.093547, esindex;dur=0.012139, cdx.remote;dur=73.578404, LoadShardBlock;dur=488.974988, PetaboxLoader3.datanode;dur=339.791548, Locations.resolve;dur=447.782547, load_resource;dur=330.044031
+x-app-server: wwwb-app233-dc8
+x-ts: 200
+x-tr: 936
+server-timing: TR;dur=0,Tw;dur=1483,Tc;dur=1
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

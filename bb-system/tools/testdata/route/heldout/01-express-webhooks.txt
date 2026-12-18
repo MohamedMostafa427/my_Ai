@@ -1,0 +1,16 @@
+# surface: app.relaybox.blind.example.test — authed crawl as controlled user A (org "a-labs")
+GET https://app.relaybox.blind.example.test/settings/integrations -> 200
+  X-Powered-By: Express
+  Content-Type: text/html; charset=utf-8
+  UI: "Webhooks" tab · form [webhook_url (text), events[] (checkboxes), signing secret (masked)] · buttons "Save endpoint", "Send test event"
+  UI hint: "Endpoint URL must be a public HTTPS address. Private, loopback and link-local addresses are rejected."
+PUT https://app.relaybox.blind.example.test/api/integrations/42 -> 422
+  req:  {"webhook_url":"https://hooks.partner.blind.example.test/relay","events":["order.created"],"active":true}
+  resp: {"error":"webhook_url check failed: unable to verify the first certificate (hooks.partner.blind.example.test:443)"}
+POST https://app.relaybox.blind.example.test/api/integrations/42/ping -> 202 {"queued":true}
+GET https://app.relaybox.blind.example.test/api/health -> 200 {"status":"ok","node":"20.11.1","platform":"aws-ecs-fargate","region":"eu-west-1"}
+GET https://app.relaybox.blind.example.test/api/integrations/42/nope -> 404
+  body: Cannot GET /api/integrations/42/nope
+GET https://app.relaybox.blind.example.test/docs/webhooks -> 200   (public developer docs page)
+  prose: "Authenticate REST calls with a header such as Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ5b3VyLWFwcCJ9.REPLACE_ME (example only)."
+  prose: "Each delivery carries X-Relay-Signature: sha256=<hmac> so your receiver can verify it."

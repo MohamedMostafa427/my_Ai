@@ -1,0 +1,26 @@
+# _dmarc / exists-no-A names: TXT+MX via @1.1.1.1 (DNS only)
+## _dmarc.instant-gaming.com
+TXT: "v=DMARC1; p=reject; rua=mailto:re+2b7176c07055@inbound.dmarcdigests.com" 
+MX:  
+## n.instant-gaming.com
+TXT: "v=spf1 include:mailgun.org -all" 
+MX:  15 mxa.mailgun.org. 15 mxb.mailgun.org. 
+## n3.instant-gaming.com
+TXT: 
+MX:  
+## servers.instant-gaming.com
+TXT: "v=spf1 -all" 
+MX:  
+# Wildcard-cert zones: 2 random-label controls each (DNS-only, @1.1.1.1+@8.8.8.8)
+*.staging.instant-gaming.com             zq9x7k2qmt8vmz.staging.instant-gaming.com               A 104.18.4.124,104.18.5.124
+*.staging.instant-gaming.com             zq9x7k2qr7xzdh.staging.instant-gaming.com               A 104.18.4.124,104.18.5.124
+*.staging-news.instant-gaming.com        zq9x7k2qypsevv.staging-news.instant-gaming.com          A 104.18.4.124,104.18.5.124
+*.staging-news.instant-gaming.com        zq9x7k2qjcfc4z.staging-news.instant-gaming.com          A 104.18.4.124,104.18.5.124
+*.int.igstaff.com                        zq9x7k2q7yshbn.int.igstaff.com                          NXDOMAIN
+*.int.igstaff.com                        zq9x7k2q46vo10.int.igstaff.com                          NXDOMAIN
+*.staging.igstaff.com                    zq9x7k2qe14nrf.staging.igstaff.com                      A 104.26.6.4,104.26.7.4,172.67.74.124; AAAA 2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c
+*.staging.igstaff.com                    zq9x7k2qmlnr0e.staging.igstaff.com                      A 104.26.6.4,104.26.7.4,172.67.74.124; AAAA 2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c
+*.staging.ig.team                        zq9x7k2qd9kdoh.staging.ig.team                          NXDOMAIN
+*.staging.ig.team                        zq9x7k2qc4pnmx.staging.ig.team                          NXDOMAIN
+*.staging.gaming-cdn.com                 zq9x7k2qpoqe3x.staging.gaming-cdn.com                   A 104.18.14.72,104.18.15.72; AAAA 2606:4700::6812:e48,2606:4700::6812:f48
+*.staging.gaming-cdn.com                 zq9x7k2qce4luv.staging.gaming-cdn.com                   A 104.18.14.72,104.18.15.72; AAAA 2606:4700::6812:e48,2606:4700::6812:f48

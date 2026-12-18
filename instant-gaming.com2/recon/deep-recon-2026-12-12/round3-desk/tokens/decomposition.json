@@ -1,0 +1,105 @@
+{
+  "lane": "tokens",
+  "generated_utc": "2026-12-13",
+  "zero_traffic": true,
+  "note": "All per-user token VALUES in the round2 inbox census are redacted to shape placeholders [charset:length#kNN]; raw bytes are NOT on disk (census header: 'No link in this file was opened/fetched'). Offsets/markers/body chars therefore cannot be computed on disk and are marked INFERRED where sourced only from the sibling splice model. Nothing below is a real secret value.",
+  "accounts": {
+    "A_attacker_uid": 33257291,
+    "B_victim_uid": 33257714
+  },
+  "TD1_mailgun_click_decode": {
+    "source": "A-attacker/1.txt:35-45 (L3, activation button), token k08",
+    "wrapper_blob": "[b64url:340#k08] (redacted; raw not on disk)",
+    "decode_chain": "base64url -> zlib inflate -> url-decoded form (v=2)",
+    "decode_sizes_from_census": "340 b64url chars -> 255B -> zlib inflate 353B, eof=True tail=0B",
+    "recovered_form_fields": ["d","e","h","i","l","r","t","v"],
+    "l_destination": "https://www.instant-gaming.com/en/create-an-account/[uid(A):8d=33257291]-[alnum:32#k10]/?utm_source=email&utm_medium=transactional&utm_campaign=register",
+    "activation_token": {"id": "k10", "shape": "[alnum:32]", "charset": "[a-zA-Z0-9]", "raw_on_disk": false},
+    "t_tag": "register",
+    "r_recipient": "mbox:A-attacker (own mail.tm address; redacted)",
+    "note": "L1/k01 is the homepage /c/ link; the activation button is L3/k08 whose l= carries the create-an-account token k10."
+  },
+  "TD2_reset_token_decompose": {
+    "source": "A-attacker/2.txt:27 (L3, 'Change my password'), S19",
+    "url_shape": "https://www.instant-gaming.com/en/lost-password/[uid(A):8d]-[alnum:32#k38].[d:10#k39]/?...campaign=lost_password",
+    "uid_part": {"value": 33257291, "shape": "[d:8]", "meaning": "A's own account uid"},
+    "token_part": {"id": "k38", "shape": "[alnum:32]", "charset": "[a-zA-Z0-9]", "raw_on_disk": false},
+    "epoch_part": {
+      "id": "k39", "shape": "[d:10]", "raw_on_disk": false,
+      "census_annotation": "epoch value = mail.tm received -1 s",
+      "mail_received_utc": "2026-12-09T17:34:40+00:00",
+      "inferred_epoch_value": 1796837679,
+      "inferred_epoch_utc": "2026-12-09T17:34:39Z",
+      "basis": "INFERRED from received -1s per census; raw 10-digit value redacted"
+    },
+    "wire_format": "<32-char token>.<unix_ts>  == sibling live reset wire format exactly (PRIORS: '<32-char token>.<unix_ts>')"
+  },
+  "TD3_splice_model_fit": {
+    "model": "sibling PRIORS: 32-char token [00:02]=OFFSET(dec,zero-pad) [02:04]=LENGTH(dec,zero-pad) [04:32]=28-char lowercase-hex body with a LENGTH-char base62 MARKER spliced at absolute index OFFSET; marker stable per-account, crosses token classes; live reset LENGTH=6, markers e.g. F1usac/F1MW1H/D1cqnc (base62, char0 uppercase, char1='1').",
+    "disk_limitation": "Offset digits [00:02], marker window and body are NOT on disk (tokens redacted). Only length(=32) and charset class are observable. Marker identity A-activation==A-reset and B differs CANNOT be confirmed on disk.",
+    "A_activation_k10": {
+      "len": 32, "charset_class": "[alnum] = [a-zA-Z0-9] (admits uppercase base62 marker)",
+      "appended_epoch": false, "join": "uid-<token>",
+      "fit": "CHARSET-CONSISTENT with splice family; full fit UNVERIFIABLE on disk (no raw bytes; no self-describing header readable)",
+      "verdict": "plausible same-family, UNVERIFIED"
+    },
+    "A_reset_k38": {
+      "len": 32, "charset_class": "[alnum] = [a-zA-Z0-9]",
+      "appended_epoch": true, "epoch_sep": ".", "wire": "<token>.<unix_ts>",
+      "fit": "FITS model: 32-char base62 token + '.' + cleartext unix_ts == sibling live reset wire format exactly",
+      "verdict": "fits (structural); offset/marker not readable on disk"
+    },
+    "B_activation_k59": {
+      "len": 32, "charset_class": "[alnum] = [a-zA-Z0-9]",
+      "appended_epoch": false, "join": "uid-<token>",
+      "fit": "same shape as A_activation; CHARSET-CONSISTENT, full fit UNVERIFIABLE on disk",
+      "verdict": "plausible same-family, UNVERIFIED"
+    },
+    "per_account_marker_identity": {
+      "A_activation_vs_A_reset": "INDETERMINATE on disk (raw bytes redacted). Sibling PROVEN property predicts identical per-account marker across classes IF activation shares the splice generator -> PREDICTION: equal. INFERRED, needs raw tokens to confirm.",
+      "B_differs": "INDETERMINATE on disk. PREDICTION: B carries B's own per-account marker (!= A). INFERRED only."
+    }
+  },
+  "TD4_verify_device_decompose": {
+    "source": "A-attacker/3.txt:27 (L3, 'Verify your new device'), S31",
+    "url_shape": "https://www.instant-gaming.com/en/verify-device/[uid(A):8d]-[hex:32#k45]/?...campaign=steam_guard",
+    "uid_part": {"value": 33257291, "shape": "[d:8]"},
+    "token_part": {"id": "k45", "shape": "[hex:32]", "charset": "[a-z0-9] (pure lowercase hex, NO uppercase)", "raw_on_disk": false},
+    "appended_epoch": false,
+    "different_generator": true,
+    "reasoning": "Charset is pure lowercase hex [a-z0-9] with zero uppercase -> cannot contain a base62 marker (sibling markers carry uppercase, e.g. char0 always uppercase). No self-describing decimal header is distinguishable and no '.unix_ts' suffix. Consistent with a plain 128-bit hex / md5-style token, NOT the alnum splice family. Email body states link 'valid for 24 hours'.",
+    "verdict": "DIFFERENT generator from the activation/reset alnum splice family"
+  },
+  "TD5_reset_expiry_consumption": {
+    "sibling_sources": ["runsheet-pwreset-userid-binding-2026-07-25.md sec 12-14", "LENS1-abonnement-corpus.md"],
+    "known_behaviour": [
+      "A REJECTED completion tears down the reset context: after a rejected fire, GET /en/lost-password/?process=newpassword -> 302 /en/lost-password/, form gone (sec 12). One failed attempt destroys the reset session.",
+      "A used/spent link re-followed returns 302 -> /en/ identical to all-zeros control (sec 13 token state).",
+      "Reset flow rate limit is IP-keyed 3/hour (sec 12; LENS1).",
+      "Wire = <token>.<unix_ts>, ts a separate cleartext appended field.",
+      "No fixed hour-TTL documented for reset; consumption (one fire) is the dominant kill."
+    ],
+    "A_2026_12_09_reset_token_as_TL1_baseline": {
+      "usable": false,
+      "reasons": [
+        "Raw token bytes were NEVER captured: census states no link was opened/fetched; value is only a redacted shape -> nothing to mutate.",
+        "Token is ~4 days old (today 2026-12-13) and single-use; any prior use/attempt would have consumed it (sec 12/13).",
+        "Even a never-used token cannot be body-mutated without its raw bytes."
+      ],
+      "conclusion": "CANNOT serve as a TL1 baseline. TL1 requires a FRESH reset email to a controlled account with the raw 32-char token captured. Do NOT request or re-fire the 2026-12-09 token."
+    }
+  },
+  "TD6_TL1_requirements_and_oracle": {
+    "TL1_definition": "Take a LIVE freshly-issued reset token; read header [00:02]=off and [02:04]=len; mutate exactly ONE hex char of the body at an index outside [0:4] (header) AND outside [off, off+len) (marker window); keep the '.unix_ts' suffix and uid intact; re-fire the reset completion.",
+    "needs": [
+      "Controlled account (operator-owned) + a FRESH reset email with raw token captured via proxy",
+      "Ability to parse the self-describing header to locate the marker window",
+      "One token budget per probe; IP-keyed 3/hour; a rejected completion consumes the context -> must also fire an F0 control (fresh unmutated token) to distinguish 'body validated / binding held' from 'malformed request'"
+    ],
+    "exact_oracle_per_runsheet": {
+      "decisive": "NOT the 302 redirect shape. sec 13 gap 2 warns 302 + no auth Set-Cookie is ambiguous (a variant-c handler could still write).",
+      "rigorous_oracle": "process=validate_password password-oracle (sec 14): after completing the reset with the body-mutated token to set a KNOWN marker password, check on the account's own controlled session that POST /en/lost-password/?process=validate_password returns {\"success\":true} for the marker password; positive control = password= empty + access_token=zz -> {\"success\":true}. success:true for the marker password => the body-mutated token was ACCEPTED => body is unvalidated => effective strength collapses to the per-account marker.",
+      "honest_ceiling": "P2 / LOW token-design weakness (effective entropy ~marker), NOT an ATO: forging a victim token still needs their per-account marker (62^6 ~ 5.7e10)."
+    }
+  }
+}

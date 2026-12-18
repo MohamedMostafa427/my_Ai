@@ -1,0 +1,321 @@
+{
+ "action2_fresh": {
+  "home": [
+   "delete_review_admin"
+  ],
+  "product": [
+   "addToWishlist",
+   "delete_feedback_admin",
+   "delete_review_admin",
+   "productFeedback",
+   "review_load_more",
+   "review_vote",
+   "submit_review"
+  ],
+  "reviewPage": [
+   "delete_review_admin",
+   "review_load_more"
+  ],
+  "supportThread": [
+   "archive",
+   "checkReply",
+   "getReplies",
+   "rateThread",
+   "sendReply"
+  ],
+  "upcoming_games": [
+   "fetchUpcomingProducts"
+  ],
+  "wishlist": [
+   "removeFromWishlist"
+  ]
+ },
+ "action2_net_new": {},
+ "changed_strings": {
+  "account": {
+   "added": 1,
+   "removed": 16
+  },
+  "blogArticle": {
+   "added": 0,
+   "removed": 0
+  },
+  "discordBot": {
+   "added": 2,
+   "removed": 4
+  },
+  "history": {
+   "added": 1,
+   "removed": 0
+  },
+  "historyDetails": {
+   "added": 3,
+   "removed": 0
+  },
+  "lostpassword": {
+   "added": 0,
+   "removed": 0
+  },
+  "main": {
+   "added": 13,
+   "removed": 1
+  },
+  "supportThread": {
+   "added": 346,
+   "removed": 9
+  },
+  "topsales": {
+   "added": 1,
+   "removed": 1
+  },
+  "upcoming_games": {
+   "added": 0,
+   "removed": 0
+  },
+  "user_profile": {
+   "added": 21,
+   "removed": 10
+  },
+  "www-api-banner-partner-loader.js": {
+   "added": 11,
+   "removed": 11
+  }
+ },
+ "endpoints_net_new": {
+  "supportThread": [
+   "/images/",
+   "/generated/"
+  ],
+  "www-api-banner-partner-loader.js": [
+   "https://www.instant-gaming.com/fr/?utm_source=dynamic_banner&utm_campaign=20153WARHA",
+   "https://www.instant-gaming.com/en/?utm_source=dynamic_banner&utm_campaign=20153WARHA",
+   "https://www.instant-gaming.com/es/?utm_source=dynamic_banner&utm_campaign=20153WARHA",
+   "https://www.instant-gaming.com/it/?utm_source=dynamic_banner&utm_campaign=20153WARHA",
+   "https://www.instant-gaming.com/de/?utm_source=dynamic_banner&utm_campaign=20153WARHA",
+   "https://www.instant-gaming.com/pt/?utm_source=dynamic_banner&utm_campaign=20153WARHA",
+   "https://www.instant-gaming.com/br/?utm_source=dynamic_banner&utm_campaign=20153WARHA",
+   "https://www.instant-gaming.com/da/?utm_source=dynamic_banner&utm_campaign=20153WARHA",
+   "https://www.instant-gaming.com/nl/?utm_source=dynamic_banner&utm_campaign=20153WARHA",
+   "https://www.instant-gaming.com/pl/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+  ],
+  "www:/obh8/": [
+   "/obh8/",
+   "/g",
+   "/as",
+   "/gs",
+   "/as/d/ccm/conversion",
+   "/g/d/ccm/conversion",
+   "/gs/ccm/conversion",
+   "/d/ccm/form-data",
+   "/analytics.js",
+   "/_/service_worker/",
+   "/sw_iframe.html",
+   "/ccm/conversion",
+   "/as/d",
+   "/g/d",
+   "/pagead/conversion",
+   "/pagead/1p-conversion",
+   "/pagead/uconversion",
+   "/measurement/enhanced",
+   "/d",
+   "/as/p/c",
+   "/ccm/collect",
+   "/ccm/s/collect",
+   "/pagead/set_partitioned_cookie",
+   "/pagead/viewthroughconversion",
+   "/rmkt/collect",
+   "/pagead/form-data",
+   "/ccm/form-data",
+   "/travel/flights/click/conversion",
+   "/ddm/activity",
+   "/ag/g/c",
+   "/ga/g/c",
+   "/measurement/conversion",
+   "/g/measurement/conversion",
+   "/td",
+   "/a",
+   "/pagead/gen_204?id=tcfe",
+   "/_/service_worker",
+   "/a?v=3&t=l",
+   "/gtag/js",
+   "/gtm.js",
+   "/gtag/destination",
+   "/a?",
+   "/g/collect",
+   "/debug/bootstrap?id="
+  ],
+  "www:/obh8/_/service_worker/66u0/sw.js": [
+   "/_/service_worker",
+   "/g/collect"
+  ],
+  "www:/obh8/gtm.js": [
+   "/obh8/",
+   "/g",
+   "/as",
+   "/gs",
+   "/as/d/ccm/conversion",
+   "/g/d/ccm/conversion",
+   "/gs/ccm/conversion",
+   "/d/ccm/form-data",
+   "/analytics.js",
+   "/_/service_worker/",
+   "/sw_iframe.html",
+   "/ccm/conversion",
+   "/as/d",
+   "/g/d",
+   "/pagead/conversion",
+   "/pagead/1p-conversion",
+   "/pagead/uconversion",
+   "/measurement/enhanced",
+   "/d",
+   "/as/p/c",
+   "/ccm/collect",
+   "/ccm/s/collect",
+   "/pagead/set_partitioned_cookie",
+   "/pagead/viewthroughconversion",
+   "/rmkt/collect",
+   "/pagead/form-data",
+   "/ccm/form-data",
+   "/travel/flights/click/conversion",
+   "/ddm/activity",
+   "/ag/g/c",
+   "/ga/g/c",
+   "/measurement/conversion",
+   "/g/measurement/conversion",
+   "/td",
+   "/a",
+   "/pagead/gen_204?id=tcfe",
+   "/_/service_worker",
+   "/a?v=3&t=l",
+   "/gtag/js",
+   "/gtm.js",
+   "/gtag/destination",
+   "/a?",
+   "/g/collect",
+   "/debug/bootstrap?id="
+  ]
+ },
+ "hosts_net_new": {},
+ "verbs_fresh": {
+  "account": [
+   "activate_newsletter",
+   "confirm_disable_tfa_code",
+   "confirm_tfa_code",
+   "deleteBillingAddress",
+   "deleteCard",
+   "deletePaypalAgreement",
+   "edit_user_data",
+   "passkey_delete",
+   "passkey_register_options",
+   "passkey_register_verify",
+   "saveBillingAddress",
+   "selectBillingAddress",
+   "update_communication_settings",
+   "update_news_settings",
+   "update_profile_settings",
+   "update_wishlist_settings",
+   "validate_password"
+  ],
+  "blogArticle": [
+   "addReaction"
+  ],
+  "giveaway": [
+   "chooseProduct",
+   "followIg",
+   "followPartner",
+   "participate",
+   "update_nickname"
+  ],
+  "history": [
+   "update_status"
+  ],
+  "historyDetails": [
+   "cancel_preorder",
+   "order_mat",
+   "update_status"
+  ],
+  "main": [
+   "cartAdd",
+   "cartMoveToWishlist",
+   "cartUpdateQuantity",
+   "passkey_enroll_options",
+   "passkey_enroll_verify",
+   "passkey_login",
+   "passkey_options",
+   "prelogin",
+   "registerFromFacebook",
+   "registerFromGoogle",
+   "remove-cookie-neon",
+   "report",
+   "set-cookie-neon",
+   "user_report"
+  ],
+  "partnership": [
+   "change_rname",
+   "downloadGeneratedClicksFiltered",
+   "downloadPartnerInvoice",
+   "fetchMoreSales",
+   "partnerPayment",
+   "partner_register",
+   "setTimeParamToGetGeneratedClicksFiltered",
+   "setTimeParamToGetGeneratedVisitsFiltered",
+   "setTimeParamToGetLastSalesFiltered",
+   "switchPartner"
+  ],
+  "payment": [
+   "deleteCard",
+   "deletePaypalAgreement",
+   "pagbrasil_card_authorize",
+   "pagbrasil_oauth_token",
+   "revolut_saved_card_state",
+   "update_status"
+  ],
+  "supportThread": [
+   "supportThread"
+  ],
+  "userFriends": [
+   "add_friend",
+   "change_rname",
+   "confirm_friend",
+   "discord_achievement",
+   "facebook_achievement",
+   "getFriends",
+   "getUserGames",
+   "instagram_achievement",
+   "refuse_friend",
+   "remove_friend",
+   "toggle_feedback_ban",
+   "twitter_achievement",
+   "update_profile_settings",
+   "verify_twitch_follow",
+   "youtube_achievement"
+  ],
+  "user_profile": [
+   "add_friend",
+   "change_rname",
+   "confirm_friend",
+   "discord_achievement",
+   "facebook_achievement",
+   "getFriends",
+   "getUserGames",
+   "instagram_achievement",
+   "remove_friend",
+   "toggle_feedback_ban",
+   "twitter_achievement",
+   "update_profile_settings",
+   "verify_twitch_follow",
+   "youtube_achievement"
+  ],
+  "wishlist": [
+   "update_wishlist_display"
+  ]
+ },
+ "verbs_net_new": {
+  "userFriends": [
+   "getUserGames"
+  ],
+  "user_profile": [
+   "getUserGames"
+  ]
+ }
+}

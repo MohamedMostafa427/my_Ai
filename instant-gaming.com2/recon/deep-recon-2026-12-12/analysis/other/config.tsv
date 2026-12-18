@@ -1,0 +1,18 @@
+scope	key	value(redacted where session-scoped)	evidence
+news __NUXT__.config.public	apiBase	api	inline/news_en_06_6d415e775de6.js
+news __NUXT__.config.public	i18n	locales de/en/es/fr/it/pt; detectBrowserLanguage cookieKey i18n_redirected; redirectOn root; redirectStatusCode 302	inline/news_en_06_6d415e775de6.js
+news __NUXT__.config.app	baseURL / buildAssetsDir / cdnURL	/ ; /_nuxt/ ; ""	inline/news_en_06_6d415e775de6.js
+news __NUXT__	buildId / serverRendered / prerenderedAt	1ea74faf-5306-46a9-8f8c-99a75e70f1b4 ; false ; 1797008521973	inline/news_en_06_6d415e775de6.js
+news framework	vue	3.5.42 (no _payload / appManifest use -> payload-cache classes N/A)	beautified/news_Bz8yU5al.js:4568; BkUBPHdH.js:6834
+news window.appData.content	keys	categories(ids 1,3-7,9-29), emojis, ssid(64hex nonce), user{lang,feedback,avatar_url,profile_url}, user_permissions(null anon), clientLastVisit, urls{createAccount,search,preorders,networks}, defines, env(prod), mediasRules, latestBreakingNews, trendingProducts, totalPageCount	inline/news_en_09_91a76daa23c7.js
+news env helpers	getInstantGamingDomain/getAuthDomain/getCDNDomain	local|staging|www.instant-gaming.com ; auth.(local.|staging.)instant-gaming.com ; s1.local.gaming-cdn.com|gaming-cdn.com (env from appData.content.env)	beautified/news_DXb2zgSG.js:2161-2203
+news consent	consent-api host	consent-api.instant-gaming.com if location.host ~ ^(news|www)\.instant-gaming\.com$ else consent-api.staging.instant-gaming.com	beautified/news_1d95YD_Z.js:841
+news headers	security headers	XFO SAMEORIGIN; nosniff; NO CSP; NO HSTS; PHPSESSID without Secure (known, sib posture bundle C)	live/news/pages/en.html.hdr
+auth window	URLS / ASSETS_VERSION	WEB https://www.instant-gaming.com ; CDN https://gaming-cdn.com/ ; 9ce43c62	inline/auth_en_showLoginBox_04_e3251621e801.js
+auth window	loginOriginUrl / show2FA	null ; false	inline/auth_en_showLoginBox_10_1e0a8b0d53f0.js; inline/auth_en_showLoginBox_14_2f3a9e140de6.js
+auth inline	showRegister default	{closeRedirection:"https://news.instant-gaming.com"}	inline/auth_en_showLoginBox_12_d14300404a22.js
+auth inline	IG_APPLE_INIT	clientId com.instant-gaming.connect; scope 'name email'; redirectURI https://auth.instant-gaming.com/en/sign-in/apple/; usePopup true	inline/auth_en_showLoginBox_13_e7767d2a031c.js
+auth inline	searchEngineConfig.products.url	https://search.instant-gaming.com/search/products	inline/auth_en_showLoginBox_09_c1283c6a2c18.js
+auth consent	consentApiUrl()	auth.instant-gaming.com does not match ^(news|www)\.instant-gaming\.com$ -> consent-api.STAGING.instant-gaming.com (known: sib notes:3402, Info, not filable)	beautified/auth_ig-igv2-js-en.js:6674-6681, fetch :6710
+auth headers	security headers	XFO SAMEORIGIN; HSTS max-age=31536000 includeSubDomains; NO CSP; PHPSESSID Secure+HttpOnly (no SameSite)	live/auth/pages/en_showLoginBox.html.hdr
+tk headers	tag host	nginx (Wizaly, CNAME tk-instant-gaming-com.wizaly.net, no CF); Last-Modified 2026-08-19; CSP script-src none on the tag response itself (irrelevant to embedding origin)	live/tk/tag_50326_1.js.hdr

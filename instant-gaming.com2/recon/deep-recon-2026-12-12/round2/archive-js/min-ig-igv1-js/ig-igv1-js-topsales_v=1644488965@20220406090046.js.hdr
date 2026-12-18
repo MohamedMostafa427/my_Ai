@@ -1,0 +1,43 @@
+# wayback id_ fetch: https://web.archive.org/web/20220406090046id_/https://www.instant-gaming.com/min/ig-igv1-js-topsales.js?v=1644488965
+# final: https://web.archive.org/web/20220406090046id_/https://www.instant-gaming.com/min/ig-igv1-js-topsales.js?v=1644488965
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:07:35 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Wed, 06 Apr 2022 09:00:50 GMT
+x-archive-orig-connection: close
+x-archive-orig-expires: Wed, 06 Apr 2022 09:30:50 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-cache-control: max-age=2678400
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Tue, 05 Apr 2022 15:28:07 GMT
+x-archive-orig-etag: W/"pub1649172487;gz"
+x-archive-orig-cf-cache-status: MISS
+x-archive-orig-expect-ct: max-age=604800, report-uri="https://report-uri.cloudflare.com/cdn-cgi/beacon/expect-ct"
+x-archive-orig-server: cloudflare
+x-archive-orig-cf-ray: 6f7955da6b1297dc-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Wed, 06 Apr 2022 09:00:46 GMT
+link: <https://www.instant-gaming.com/min/ig-igv1-js-topsales.js?v=1644488965>; rel="original", <https://web.archive.org/web/timemap/link/https://www.instant-gaming.com/min/ig-igv1-js-topsales.js?v=1644488965>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.instant-gaming.com/min/ig-igv1-js-topsales.js?v=1644488965>; rel="timegate", <https://web.archive.org/web/20220406090046/https://www.instant-gaming.com/min/ig-igv1-js-topsales.js?v=1644488965>; rel="first memento"; datetime="Wed, 06 Apr 2022 09:00:46 GMT", <https://web.archive.org/web/20220406090046/https://www.instant-gaming.com/min/ig-igv1-js-topsales.js?v=1644488965>; rel="memento"; datetime="Wed, 06 Apr 2022 09:00:46 GMT", <https://web.archive.org/web/20220406090046/https://www.instant-gaming.com/min/ig-igv1-js-topsales.js?v=1644488965>; rel="last memento"; datetime="Wed, 06 Apr 2022 09:00:46 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: GDELT-20220406043526-crawl801/GDELT-20220406084546-00270.warc.gz
+server-timing: captures_list;dur=0.581330, exclusion.robots;dur=0.075890, exclusion.robots.policy;dur=0.059840, esindex;dur=0.010235, cdx.remote;dur=5.147023, LoadShardBlock;dur=217.310814, PetaboxLoader3.datanode;dur=105.157906, Locations.resolve;dur=331.775599, load_resource;dur=325.087065
+x-app-server: wwwb-app218-dc8
+x-ts: 200
+x-tr: 565
+server-timing: TR;dur=0,Tw;dur=862,Tc;dur=2
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

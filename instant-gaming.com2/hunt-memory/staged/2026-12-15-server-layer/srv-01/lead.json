@@ -1,0 +1,18 @@
+{"id":"srv-01","class":"web-cache-poisoning","endpoint":"GET www.instant-gaming.com /api/banner/partner/loader.js",
+"evidence":"recon/deep-recon-2026-12-12/live/www/js/api_banner_partner_loader.js(.hdr) (x-ig-cacheable:1, public max-age=2592000, cf HIT, last-modified=gen time); beautified config{} lines 65-70; /en/partnership/ loads it same-origin (recon/authed-crawl-2026-12-15/out-20261215T121827Z/bodies/html/*partnership*:4614); sibling notes.md:1899 (was BYPASS 2026-07-25)",
+"capability":"unauthenticated; ability to send custom headers",
+"hypothesis":"PHP generator builds config.domain/cssUrl/lang from a request header (X-Forwarded-Host family / XFP / port / Accept-Language) that is not in the CF cache key -> poisoned 30-day cached JS executed same-origin on www partnership page and on partner sites",
+"variable":"one forwarded-host-family header (detector attributes via per-header unique marker)",
+"expected_signal":"marker host/port/scheme/lang in config{} on the request, then the same marker on a header-less HIT of the same unique ?igqa= key",
+"rank":{"impact":"H","exploitability":"L","evidence":"M"},
+"staged_dir":"hunt-memory/staged/2026-12-15-server-layer/srv-01/","confirm_req":"requests.http#C2",
+"ladder":[
+ {"rung":0,"req":"requests.http#C0","oracle":"cf-cache-status MISS on never-used ?igqa nonce (query keyed)","stop_if":"HIT with age>0 -> query not keyed -> ABORT lead (shared key)"},
+ {"rung":0.5,"req":"requests.http#C0b","oracle":"identical repeat = HIT (private key isolated+cacheable)","stop_if":"not HIT -> uncached; C1 becomes reflection-only"},
+ {"rung":1,"req":"requests.http#C1","oracle":"any per-header marker in body / config{} differs from C0","stop_if":"no marker -> REFUTED"},
+ {"rung":2,"req":"requests.http#C2","oracle":"single attributed header reproduces marker on fresh key","stop_if":"not reproduced -> log flake, stop"},
+ {"rung":3,"req":"requests.http#C3","oracle":"header-less request to C2 key -> HIT + marker = cache poisoning proven (own key)","stop_if":"oracle fires -> STOP climbing"},
+ {"rung":4,"req":"requests.http#C4","oracle":"(operator decision; only if C2 reflection is raw in a JS string) unescaped quote breakout visible in body; console.log marker only","stop_if":"body proof -> STOP; never load in a page, never touch bare/?ver= keys"}],
+"on_block":{"likely_control":"CF keys only allow-listed params / strips query","next_experiment":"one probe with ?ver={{N}} (partner WordPress shape); HIT again -> abandon"},
+"unfired_preconditions":["C0 must show the query string is part of the cache key"],
+"floor_notes":"Only unique ?igqa= keys are ever written; markers are .invalid hosts; no X-Original-URL/X-Rewrite-URL (www WAF tripwire). Own-key entries cannot be purged (expire <=30d) - list them in evidence. Request files combined into requests.http (sections) rather than separate baseline/confirm/rung files."}

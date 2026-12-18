@@ -1,0 +1,39 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 301 
+date: Mon, 14 Dec 2026 16:10:30 GMT
+content-type: text/html; charset=UTF-8
+location: https://www.instant-gaming.com/en/10754-buy-xenonauts-2-pc-game-steam/
+server: cloudflare
+x-ig-cacheable: 1
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+vary: Accept-Encoding
+alt-svc: h3=":443"; ma=86400
+cache-control: public, max-age=30
+expires: Mon, 14 Dec 2026 16:11:00 GMT
+cf-cache-status: EXPIRED
+set-cookie: __cf_bm=D06HHLhJHp5EauxLJfLKdMLzFAY0BZLD.kaoJQUq14w-1797264630.5781825-1.0.1.1-.MoUdGaw7QN6TJotRKpcoJrwX2WJ5proXoqL9x2FZ.eUS_Pgdf8txhPZap5MDVAtdeuiKyXpY4lryeHqQBMF_x867xEFXjSIccR8_0Hyz3YHyCeG1AAh28Di.m5j.IAh; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Mon, 14 Dec 2026 16:40:30 GMT
+cf-ray: a69e7aa51d52376c-MRS
+
+HTTP/2 200 
+link: </themes/assets/store/store.css?v=9ce43c62>; as=style; rel=preload, </themes/assets/store/barlow-regular.woff2>; as=font; crossorigin; rel=preload; type=font/woff2, </themes/assets/store/barlow-medium.woff2>; as=font; crossorigin; rel=preload; type=font/woff2
+date: Mon, 14 Dec 2026 16:10:30 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+x-ig-cacheable: 1
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+vary: Accept-Encoding
+alt-svc: h3=":443"; ma=86400
+cache-control: public, max-age=30
+set-cookie: __cf_bm=SPRm4MHOjQJSlCf6iRb7jzoDgM84ff6PXFvKXKEPMIs-1797264630.7292533-1.0.1.1-1JONz6R77A18Xfov_ZzTA.uE8iB4qzYQNjgJPr8sPquqslZ7bfNbNl992ofAJi.ezc9NO6YVoZmxjvjHvBbWL6WmCmRHhoIpVmjGRGJUZcU8ftjDrlqanAEthzanCyWK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Mon, 14 Dec 2026 16:40:30 GMT
+last-modified: Mon, 14 Dec 2026 16:10:30 GMT
+expires: Mon, 14 Dec 2026 16:11:00 GMT
+cf-cache-status: MISS
+link: </themes/assets/store/store.css?v=c60f23d9>; rel=preload; as=style, </themes/assets/store/barlow-regular.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin, </themes/assets/store/barlow-medium.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin
+cf-ray: a69e7aa60fa9376c-MRS
+server-timing: earlyhints
+

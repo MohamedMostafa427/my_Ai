@@ -1,0 +1,5 @@
+verb	host	route	body_keys
+login	www.instant-gaming.com	/en/	email,password,tfa_code,usid
+passkey_options	www.instant-gaming.com	/en/	usid
+prelogin	www.instant-gaming.com	/en/	usid
+registerFromGoogle	www.instant-gaming.com	/en/create-an-account/	access_token,action,did,usid

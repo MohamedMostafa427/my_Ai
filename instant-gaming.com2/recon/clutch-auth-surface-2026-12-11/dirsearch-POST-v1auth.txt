@@ -1,0 +1,10 @@
+# Dirsearch started Fri Dec 11 16:39:10 2026 as: /usr/lib/python3/dist-packages/dirsearch/dirsearch.py -H User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:150.0) Gecko/20100101 Firefox/150.0 -u https://clutch.instant-gaming.com/v1/auth/ -m POST -w ../dir.txt
+
+204     0B   https://clutch.instant-gaming.com/v1/auth/logout
+415   135B   https://clutch.instant-gaming.com/v1/auth/login
+403     6KB  https://clutch.instant-gaming.com/v1/auth/error_log
+415   135B   https://clutch.instant-gaming.com/v1/auth/signup
+405   134B   https://clutch.instant-gaming.com/v1/auth/providers
+415   135B   https://clutch.instant-gaming.com/v1/auth/refresh
+415   135B   https://clutch.instant-gaming.com/v1/auth/recovery
+403     6KB  https://clutch.instant-gaming.com/v1/auth/access_log

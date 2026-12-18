@@ -1,0 +1,15 @@
+# srv-06 — in-page fetch in CDP window C (identity D gamer-26e8c53). >=2 s apart.
+### X0
+# fetch('/en/settings/',{credentials:'include',redirect:'manual'}).then(r=>({s:r.status,t:r.type}))
+
+### X1
+# fetch('/en/settings/',{credentials:'include',redirect:'manual',headers:{'X-Forwarded-For':'198.51.100.{{n}}'}}).then(r=>({s:r.status,t:r.type}))
+
+### X1b (only if X1 alive)
+# fetch('/en/settings/',{credentials:'include',redirect:'manual',headers:{'X-Real-IP':'198.51.100.{{n}}'}}).then(r=>({s:r.status,t:r.type}))
+
+### X2 (conditional on X1/X1b positive)
+# fetch('/en/settings/',{credentials:'include',redirect:'manual'}).then(r=>({s:r.status,t:r.type}))
+
+### cleanup
+# operator re-logs D in if the session was killed; check document.cookie has no stale auto.

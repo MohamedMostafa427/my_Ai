@@ -1,0 +1,15 @@
+{"id":"srv-02","class":"web-cache-deception","endpoint":"GET www.instant-gaming.com /en/getDataLayer | /en/settings/ | /en/partnership/ | /en/discord/me (+static-ext suffix or %3F/%23 delimiter)",
+"evidence":"recon/authed-crawl-2026-12-15/out-20261215T121827Z/resp-headers.tsv (all DYNAMIC no-store) + bodies/json/*getDataLayer* (usid) + *discord_me*; sibling notes.md:1732 (CF static-ext public rule live), :1738-1741 (f35 fix = router 404s extra segments; %3F/%23 not in the tested list), :1242-1247 (partnership/settings/discord absent from sweeps)",
+"capability":"attacker sends a crafted link to a logged-in victim (UI:R); anonymous read of the CF cache",
+"hypothesis":"a route outside the July fix (dispatcher JSON route, partnership, discord/me) or an encoded delimiter (%3F/%23) decoded by nginx/Apache/router reaches the authed handler while CF sees a .css path and caches it publicly",
+"variable":"path suffix: /igqa<N>.css vs %3Figqa<N>.css vs %23igqa<N>.css",
+"expected_signal":"anon: handler reached (200 JSON / login-302 with redirect=b:<route>) instead of Oops 404; authed populate then anon HIT carrying D's marker",
+"rank":{"impact":"M","exploitability":"L","evidence":"M"},
+"staged_dir":"hunt-memory/staged/2026-12-15-server-layer/srv-02/","confirm_req":"requests.http#W8+W9",
+"ladder":[
+ {"rung":1,"req":"requests.http#W1..W7","oracle":"anon response = handler reached (not Oops 404); CC public/MISS => cacheable","stop_if":"all 7 Oops 404 -> REFUTED"},
+ {"rung":2,"req":"requests.http#W8","oracle":"D-authed populate: 200 + cache-control public + MISS + D marker in body","stop_if":"no-store/DYNAMIC -> not cacheable -> stop"},
+ {"rung":3,"req":"requests.http#W9","oracle":"anon same URL: cf-cache-status HIT + D marker = WCD proven","stop_if":"oracle fires -> STOP; D logs out"}],
+"on_block":{"likely_control":"post-f35 router 404s extra segments uniformly","next_experiment":"one shot /en/getDataLayer;igqa<N>.css (';' refuted only on page routes)"},
+"unfired_preconditions":["W8/W9 only if a W1-W7 probe reaches a handler with cacheable CC"],
+"floor_notes":"Populate identity = throwaway D (gamer-26e8c53) only, never B/adnnin. Unique nonce paths = private keys. Cleanup = D logout (rotates PHPSESSID/usid/auto). Chain (validator only): leaked usid + blog REST controller enforces usid but not XRW (T1-2) + PHPSESSID no SameSite."}

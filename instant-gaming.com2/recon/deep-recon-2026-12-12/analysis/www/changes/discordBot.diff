@@ -1,0 +1,44 @@
+--- sib-0803/www-discordBot.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-discordBot.js (beautified)
+@@ -4534,10 +4534,6 @@
+         hasToken: {
+             type: Boolean,
+             required: true
+-        },
+-        discordClientId: {
+-            type: String,
+-            required: true
+         }
+     },
+     mixins: [Mixins.usid],
+@@ -4572,6 +4568,12 @@
+                     },
+                     statusCode: {
+                         401: () => {
++                            this.hasValidToken = false;
++                            window.igPopin.showWarning({
++                                message: window.globalLangs['_ERROR_OCCURRED_']
++                            });
++                        },
++                        503: () => {
+                             window.igPopin.showWarning({
+                                 message: window.globalLangs['_ERROR_OCCURRED_']
+                             });
+@@ -4582,7 +4584,7 @@
+                 });
+                 return;
+             }
+-            this.openPopup(sprintf('%s/user/connect/discord?context=discord_bot&redirect=%s/%s/discord/bot/callback/&flash=0%s', window.URLS.WEB, window.URLS.WEB, window.user.lang, isFresh ? '&fresh=1' : ''));
++            this.openPopup(sprintf('%s/user/connect/discord?context=discord_bot&redirect_to=%s/%s/discord/bot/callback/&flash=0%s', window.URLS.WEB, window.URLS.WEB, window.user.lang, isFresh ? '&fresh=1' : ''));
+             const eventName = 'callback.success';
+             const eventCallback = () => {
+                 window.removeEventListener(eventName, eventCallback);
+@@ -4591,7 +4593,7 @@
+             };
+             window.addEventListener(eventName, eventCallback);
+         }, addToServer(guild) {
+-            this.openPopup(sprintf('https://discord.com/oauth2/authorize?scope=bot+applications.commands&disable_guild_select=true&response_type=code&redirect_uri=%s&permissions=311654075392&client_id=%s&guild_id=%s', encodeURI(sprintf('%s/user/connect/discord?context=discord_bot_guild', window.URLS.WEB, window.URLS.WEB + '/discord/bot/callback/guild', )), this.discordClientId, guild.id));
++            this.openPopup(sprintf('%s/user/connect/discord?context=discord_bot_guild&guild_id=%s', window.URLS.WEB, encodeURIComponent(guild.id)));
+             const eventName = 'callback.guild.success';
+             const eventCallback = (data) => {
+                 window.removeEventListener(eventName, eventCallback);

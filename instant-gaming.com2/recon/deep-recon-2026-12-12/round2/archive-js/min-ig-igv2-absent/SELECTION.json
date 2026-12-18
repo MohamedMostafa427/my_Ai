@@ -1,0 +1,554 @@
+[
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-contest",
+  "n_captures": 704,
+  "newest_any_ts": "20240401131051",
+  "newest_any_status": "200",
+  "first_ts": "20220323044117",
+  "status_counts": {
+   "200": 681,
+   "-": 23
+  },
+  "n_200": 681,
+  "n_200_digests": 82,
+  "newest_200_ts": "20240401131051",
+  "newest_200_digest": "NAFO7UG3M7SVO7LF4Z7FPV4I6DGKHNUY",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-contest.js?v=1675172405",
+  "chosen_original": "https://www.instant-gaming.com/min/ig-igv2-js-contest.js?v=1675172405",
+  "chosen_ts": "20240401131051",
+  "chosen_digest": "NAFO7UG3M7SVO7LF4Z7FPV4I6DGKHNUY",
+  "chosen_mime": "application/x-javascript",
+  "saved_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/min-ig-igv2-absent/ig-igv2-js-contest_v=1675172405@20240401131051.js",
+  "bytes": 7660,
+  "sha256": "67856988d3f6f764c4c2e337aebf5f9661075b98d6d8297200a57d95c1553da9",
+  "digest_match": true,
+  "final_url": "https://web.archive.org/web/20240401131051id_/https://www.instant-gaming.com/min/ig-igv2-js-contest.js?v=1675172405",
+  "content_last_seen_ts": "20240401131051",
+  "content_first_seen_ts": "20240401131051",
+  "skipped": [],
+  "result": "OK",
+  "variant": "nolang"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-faq",
+  "n_captures": 26,
+  "newest_any_ts": "20240122074500",
+  "newest_any_status": "200",
+  "first_ts": "20220407155153",
+  "status_counts": {
+   "200": 22,
+   "-": 4
+  },
+  "n_200": 22,
+  "n_200_digests": 6,
+  "newest_200_ts": "20240122074500",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-faq.js?v=34308cf2",
+  "chosen_original": "https://www.instant-gaming.com/min/ig-igv2-js-faq.js?v=1661778792",
+  "chosen_ts": "20220829144113",
+  "chosen_digest": "YCYNXIRKGPSFWR2FIDDJUEQO3ACRJHNS",
+  "chosen_mime": "application/x-javascript",
+  "saved_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/min-ig-igv2-absent/ig-igv2-js-faq_v=1661778792@20220829144113.js",
+  "bytes": 178924,
+  "sha256": "8d293e61af94ab612e8d3163fee6a74be7b5bb528b4317153859e892200119a6",
+  "digest_match": false,
+  "final_url": "https://web.archive.org/web/20220829144113id_/https://www.instant-gaming.com/min/ig-igv2-js-faq.js?v=1661778792",
+  "content_last_seen_ts": "20220829144113",
+  "content_first_seen_ts": "20220829144113",
+  "skipped": [
+   "20240122074500:placeholder(3I42H3S6)"
+  ],
+  "result": "OK",
+  "variant": "nolang",
+  "note": "newest digest shared with ['faq', 'search', 'tutorials']; no name-specific capture archived",
+  "redaction": "email"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-en-privacy",
+  "n_captures": 3,
+  "newest_any_ts": "20261122010642",
+  "newest_any_status": "200",
+  "first_ts": "20261021202658",
+  "status_counts": {
+   "200": 3
+  },
+  "n_200": 3,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261122010642",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-en-privacy.js?v=f4960a8d",
+  "skipped": [
+   "20261122010642:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "en"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-privacy",
+  "n_captures": 114,
+  "newest_any_ts": "20260921030125",
+  "newest_any_status": "200",
+  "first_ts": "20220405182905",
+  "status_counts": {
+   "200": 113,
+   "-": 1
+  },
+  "n_200": 113,
+  "n_200_digests": 5,
+  "newest_200_ts": "20260921030125",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-privacy.js?v=ef0f84cf",
+  "chosen_original": "https://www.instant-gaming.com/min/ig-igv2-js-privacy.js?v=1653486424",
+  "chosen_ts": "20220530115452",
+  "chosen_digest": "IME3LID2JR63BMDWZFYEGCBPXTO65K32",
+  "chosen_mime": "application/x-javascript",
+  "saved_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/min-ig-igv2-absent/ig-igv2-js-privacy_v=1653486424@20220530115452.js",
+  "bytes": 175856,
+  "sha256": "3a4527fbdb58b160fe6913d3fc870a9e9d4259079c808150a1c65f4b2e6780af",
+  "digest_match": false,
+  "final_url": "https://web.archive.org/web/20220530115452id_/https://www.instant-gaming.com/min/ig-igv2-js-privacy.js?v=1653486424",
+  "content_last_seen_ts": "20220530115452",
+  "content_first_seen_ts": "20220530115452",
+  "skipped": [
+   "20260921030125:placeholder(3I42H3S6)",
+   "20260316110203:placeholder(BAZRAV2X,0B)",
+   "20250908162059:placeholder(IRQNSPKB,3B)"
+  ],
+  "result": "OK",
+  "variant": "nolang",
+  "note": "newest digest shared with ['category', 'faq', 'privacy', 'search', 'terms', 'tutorials']; no name-specific capture archived",
+  "redaction": "email"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-*prod",
+  "result": "NOT-ARCHIVED",
+  "skipped": [],
+  "n_captures": 0
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-en-promo_page",
+  "n_captures": 10,
+  "newest_any_ts": "20261128180804",
+  "newest_any_status": "200",
+  "first_ts": "20261123051404",
+  "status_counts": {
+   "200": 10
+  },
+  "n_200": 10,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261128180804",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-en-promo_page.js?v=7719306c",
+  "skipped": [
+   "20261128180804:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "en"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-promo_page",
+  "n_captures": 133,
+  "newest_any_ts": "20251229162022",
+  "newest_any_status": "200",
+  "first_ts": "20220805045855",
+  "status_counts": {
+   "200": 132,
+   "-": 1
+  },
+  "n_200": 132,
+  "n_200_digests": 9,
+  "newest_200_ts": "20251229162022",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=ddd104e3",
+  "chosen_original": "https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541",
+  "chosen_ts": "20220902201952",
+  "chosen_digest": "ZCBPZ3KBNEB3YHUFQIDDZWLIUCUUGCVK",
+  "chosen_mime": "application/x-javascript",
+  "saved_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/min-ig-igv2-absent/ig-igv2-js-promo_page_v=1662139541@20220902201952.js",
+  "bytes": 181725,
+  "sha256": "df0423508f5b69e359f5114a050eb9dd42bfe4563f4aca48a9db6a4c8045f3c8",
+  "digest_match": true,
+  "final_url": "https://web.archive.org/web/20220902201952id_/https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541",
+  "content_last_seen_ts": "20220902201952",
+  "content_first_seen_ts": "20220902201952",
+  "skipped": [
+   "20251229162022:placeholder(3I42H3S6)",
+   "20251201145147:placeholder(BAZRAV2X)",
+   "20241218121947:placeholder(IRQNSPKB)"
+  ],
+  "result": "OK",
+  "variant": "nolang",
+  "redaction": "email"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-en-terms",
+  "n_captures": 2,
+  "newest_any_ts": "20261122010607",
+  "newest_any_status": "200",
+  "first_ts": "20261122010552",
+  "status_counts": {
+   "200": 2
+  },
+  "n_200": 2,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261122010607",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-en-terms.js?v=f4960a8d",
+  "skipped": [
+   "20261122010607:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "en"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-terms",
+  "n_captures": 119,
+  "newest_any_ts": "20260921030106",
+  "newest_any_status": "200",
+  "first_ts": "20220405182907",
+  "status_counts": {
+   "200": 116,
+   "-": 3
+  },
+  "n_200": 116,
+  "n_200_digests": 7,
+  "newest_200_ts": "20260921030106",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-terms.js?v=ef0f84cf",
+  "chosen_original": "https://www.instant-gaming.com/min/ig-igv2-js-terms.js?v=1659720508",
+  "chosen_ts": "20220808105216",
+  "chosen_digest": "QN3PZMDA7JNBTL63SRXYY4MR7CVKDN7L",
+  "chosen_mime": "application/x-javascript",
+  "saved_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/min-ig-igv2-absent/ig-igv2-js-terms_v=1659720508@20220808105216.js",
+  "bytes": 178752,
+  "sha256": "093475f1f12c178f6800f7c7ac191fed3ff62d583f504f11ad3599a6129db81f",
+  "digest_match": false,
+  "final_url": "https://web.archive.org/web/20220808105216id_/https://www.instant-gaming.com/min/ig-igv2-js-terms.js?v=1659720508",
+  "content_last_seen_ts": "20220808105251",
+  "content_first_seen_ts": "20220808105216",
+  "skipped": [
+   "20260921030106:placeholder(3I42H3S6)",
+   "20260312013318:placeholder(BAZRAV2X)",
+   "20240521115720:placeholder(IRQNSPKB)"
+  ],
+  "result": "OK",
+  "variant": "nolang",
+  "redaction": "email"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-en-tutorials",
+  "n_captures": 6,
+  "newest_any_ts": "20261128194551",
+  "newest_any_status": "200",
+  "first_ts": "20261005151337",
+  "status_counts": {
+   "200": 6
+  },
+  "n_200": 6,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261128194551",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-en-tutorials.js?v=7719306c",
+  "skipped": [
+   "20261128194551:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "en"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-tutorials",
+  "n_captures": 308,
+  "newest_any_ts": "20260921030130",
+  "newest_any_status": "200",
+  "first_ts": "20220428001750",
+  "status_counts": {
+   "200": 306,
+   "-": 2
+  },
+  "n_200": 306,
+  "n_200_digests": 12,
+  "newest_200_ts": "20260921030130",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-tutorials.js?v=ef0f84cf",
+  "chosen_original": "https://www.instant-gaming.com/min/ig-igv2-js-tutorials.js?v=1661778792",
+  "chosen_ts": "20220829145728",
+  "chosen_digest": "YCYNXIRKGPSFWR2FIDDJUEQO3ACRJHNS",
+  "chosen_mime": "application/x-javascript",
+  "saved_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/min-ig-igv2-absent/ig-igv2-js-tutorials_v=1661778792@20220829145728.js",
+  "bytes": 178924,
+  "sha256": "8d293e61af94ab612e8d3163fee6a74be7b5bb528b4317153859e892200119a6",
+  "digest_match": false,
+  "final_url": "https://web.archive.org/web/20220829145728id_/https://www.instant-gaming.com/min/ig-igv2-js-tutorials.js?v=1661778792",
+  "content_last_seen_ts": "20220829145728",
+  "content_first_seen_ts": "20220829145728",
+  "skipped": [
+   "20260921030130:placeholder(3I42H3S6)",
+   "20260312092533:placeholder(BAZRAV2X)",
+   "20250326105527:placeholder(IRQNSPKB)"
+  ],
+  "result": "OK",
+  "variant": "nolang",
+  "note": "newest digest shared with ['faq', 'search', 'tutorials']; no name-specific capture archived",
+  "redaction": "email"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-*userLibrary",
+  "result": "NOT-ARCHIVED",
+  "skipped": [],
+  "n_captures": 0
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-en-blog",
+  "n_captures": 1,
+  "newest_any_ts": "20260923073109",
+  "newest_any_status": "200",
+  "first_ts": "20260923073109",
+  "status_counts": {
+   "200": 1
+  },
+  "n_200": 1,
+  "n_200_digests": 1,
+  "newest_200_ts": "20260923073109",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-en-blog.js?v=5398167f",
+  "skipped": [
+   "20260923073109:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "en"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-blog",
+  "n_captures": 68,
+  "newest_any_ts": "20260921030113",
+  "newest_any_status": "200",
+  "first_ts": "20250710090112",
+  "status_counts": {
+   "200": 68
+  },
+  "n_200": 68,
+  "n_200_digests": 2,
+  "newest_200_ts": "20260921030113",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-blog.js?v=ef0f84cf",
+  "skipped": [
+   "20260921030113:placeholder(3I42H3S6)",
+   "20260316110733:placeholder(BAZRAV2X)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "nolang"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-XX-blog",
+  "n_captures": 7,
+  "newest_any_ts": "20261129001919",
+  "newest_any_status": "200",
+  "first_ts": "20261019071102",
+  "status_counts": {
+   "200": 7
+  },
+  "n_200": 7,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261129001919",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-fr-blog.js?v=7719306c",
+  "skipped": [
+   "20261129001919:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "otherlang"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-en-dailyDeals",
+  "n_captures": 6,
+  "newest_any_ts": "20261202082229",
+  "newest_any_status": "200",
+  "first_ts": "20260926052711",
+  "status_counts": {
+   "200": 6
+  },
+  "n_200": 6,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261202082229",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-en-dailyDeals.js?v=f90e4410",
+  "skipped": [
+   "20261202082229:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "en"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-dailyDeals",
+  "n_captures": 15,
+  "newest_any_ts": "20260921030130",
+  "newest_any_status": "200",
+  "first_ts": "20260723102605",
+  "status_counts": {
+   "200": 15
+  },
+  "n_200": 15,
+  "n_200_digests": 1,
+  "newest_200_ts": "20260921030130",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-dailyDeals.js?v=ef0f84cf",
+  "skipped": [
+   "20260921030130:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "nolang"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-XX-dailyDeals",
+  "n_captures": 16,
+  "newest_any_ts": "20261209064725",
+  "newest_any_status": "200",
+  "first_ts": "20260924144545",
+  "status_counts": {
+   "200": 16
+  },
+  "n_200": 16,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261209064725",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-pt-dailyDeals.js?v=e16a5791",
+  "skipped": [
+   "20261209064725:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "otherlang"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-en-landing_pages",
+  "n_captures": 13,
+  "newest_any_ts": "20261211074353",
+  "newest_any_status": "200",
+  "first_ts": "20261012220625",
+  "status_counts": {
+   "200": 13
+  },
+  "n_200": 13,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261211074353",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-en-landing_pages.js?v=a97778a1",
+  "skipped": [
+   "20261211074353:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200",
+  "variant": "en"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-landing_pages",
+  "n_captures": 178,
+  "newest_any_ts": "20261011124051",
+  "newest_any_status": "200",
+  "first_ts": "20220722051405",
+  "status_counts": {
+   "200": 176,
+   "-": 2
+  },
+  "n_200": 176,
+  "n_200_digests": 10,
+  "newest_200_ts": "20261011124051",
+  "newest_200_digest": "E2AID46OQDJ4X6LH5Q7KQ7DWYZE4T7Y6",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=479a2511",
+  "chosen_original": "https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=479a2511",
+  "chosen_ts": "20261011124051",
+  "chosen_digest": "E2AID46OQDJ4X6LH5Q7KQ7DWYZE4T7Y6",
+  "chosen_mime": "application/x-javascript",
+  "saved_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/min-ig-igv2-absent/ig-igv2-js-landing_pages_v=479a2511@20261011124051.js",
+  "bytes": 405704,
+  "sha256": "380e494cb68ab3430449a4daea235063c1ec2e02c35b53591bef6bf1b6312ee4",
+  "digest_match": true,
+  "final_url": "https://web.archive.org/web/20261011124051id_/https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=479a2511",
+  "content_last_seen_ts": "20261011124051",
+  "content_first_seen_ts": "20261011124051",
+  "skipped": [],
+  "result": "OK",
+  "variant": "nolang",
+  "redaction": "email"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-landing_pages#newest-name-specific",
+  "n_captures": 5,
+  "newest_any_ts": "20220725122334",
+  "newest_any_status": "200",
+  "first_ts": "20220722051405",
+  "status_counts": {
+   "200": 5
+  },
+  "n_200": 5,
+  "n_200_digests": 1,
+  "newest_200_ts": "20220725122334",
+  "newest_200_digest": "KHKJ3MFEG2L4SBWNBMV5YHGOREDTE6OV",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=1658748363",
+  "chosen_original": "https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=1658748363",
+  "chosen_ts": "20220725122334",
+  "chosen_digest": "KHKJ3MFEG2L4SBWNBMV5YHGOREDTE6OV",
+  "chosen_mime": "application/x-javascript",
+  "saved_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/min-ig-igv2-absent/name-specific/www.instant-gaming.com_ig-igv2-js-landing_pages_v=1658748363@20220725122334.js",
+  "bytes": 178424,
+  "sha256": "eb93cc7472dfb7e472e828070a515ab3a5cb4f9e33c401354b7070288b71535d",
+  "digest_match": true,
+  "final_url": "https://web.archive.org/web/20220725122334id_/https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=1658748363",
+  "content_last_seen_ts": "20220725122334",
+  "content_first_seen_ts": "20220722051405",
+  "skipped": [],
+  "result": "OK",
+  "note": "chosen newest digest was shared with ['landing_pages', 'product']",
+  "redaction": "email"
+ },
+ {
+  "family": "min-ig-igv2-absent",
+  "item": "ig-igv2-js-terms#newest-name-specific",
+  "n_captures": 1,
+  "newest_any_ts": "20220705121813",
+  "newest_any_status": "200",
+  "first_ts": "20220705121813",
+  "status_counts": {
+   "200": 1
+  },
+  "n_200": 1,
+  "n_200_digests": 1,
+  "newest_200_ts": "20220705121813",
+  "newest_200_digest": "IYNM2IORQFQ6IAUN54W5HD7M3ZDJLMSH",
+  "newest_200_original": "https://www.instant-gaming.com/min/ig-igv2-js-terms.js?v=1657010160",
+  "chosen_original": "https://www.instant-gaming.com/min/ig-igv2-js-terms.js?v=1657010160",
+  "chosen_ts": "20220705121813",
+  "chosen_digest": "IYNM2IORQFQ6IAUN54W5HD7M3ZDJLMSH",
+  "chosen_mime": "application/x-javascript",
+  "saved_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/min-ig-igv2-absent/name-specific/www.instant-gaming.com_ig-igv2-js-terms_v=1657010160@20220705121813.js",
+  "bytes": 176732,
+  "sha256": "f0259d53ce27abbfcc6b87e90199ef6f51b2604a31a92c9faae45c8c5cb79c5b",
+  "digest_match": true,
+  "final_url": "https://web.archive.org/web/20220705121813id_/https://www.instant-gaming.com/min/ig-igv2-js-terms.js?v=1657010160",
+  "content_last_seen_ts": "20220705121813",
+  "content_first_seen_ts": "20220705121813",
+  "skipped": [],
+  "result": "OK",
+  "note": "chosen newest digest was shared with ['category', 'search', 'terms']",
+  "redaction": "email"
+ }
+]

@@ -1,0 +1,4 @@
+url	status	bytes	note	saved_path
+https://www.fb-analytics.com/eck/eck.min.js	404	236	Apache 404 via CF - archived evercookie loader (eck.min.js + eck_cache.php/eck_etag.php) is gone	/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/cdn/www.fb-analytics.com/eck/_non200/eck.min.js.404.body
+# s1.gaming-cdn.com: NXDOMAIN 2026-12-12 -> tools/jquery-1.10.2.min.js not requested
+# www.fb-analytics.com/eck/swfobject-2.2.min.js: not requested (stock lib of the removed evercookie bundle)

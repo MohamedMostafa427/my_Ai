@@ -1,0 +1,3 @@
+auth.instant-gaming.com
+auth.staging.instant-gaming.com
+news.instant-gaming.com

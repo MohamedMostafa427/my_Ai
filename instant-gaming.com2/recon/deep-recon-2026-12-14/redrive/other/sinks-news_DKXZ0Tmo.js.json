@@ -1,0 +1,49 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/DKXZ0Tmo.js",
+ "label": "news:DKXZ0Tmo.js",
+ "size": 767,
+ "cats": {
+  "cspt_gadget": [
+   {
+    "off": 224,
+    "match": "content:",
+    "ctx": "s t,i as n,o as r}from\"./DXb2zgSG.js\";function i(){let{getInstantGamingDomain:i}=n(),{lang:a}=r(),{isDev:o}=t();function s(t,n,r,s,c=null){let l=[],u=[];l.push({name:`description`,content:n},{name:`keywords`,content:r},{name:`fb:app_id`,content:`252070411609330`},{property:`twitter:title`,content:t},{property:`twitter:site`,content:`@InstantGaming`},{property:`twitt"
+   },
+   {
+    "off": 252,
+    "match": "content:",
+    "ctx": "2zgSG.js\";function i(){let{getInstantGamingDomain:i}=n(),{lang:a}=r(),{isDev:o}=t();function s(t,n,r,s,c=null){let l=[],u=[];l.push({name:`description`,content:n},{name:`keywords`,content:r},{name:`fb:app_id`,content:`252070411609330`},{property:`twitter:title`,content:t},{property:`twitter:site`,content:`@InstantGaming`},{property:`twitter:card`,content:`summary_la"
+   },
+   {
+    "off": 281,
+    "match": "content:",
+    "ctx": "tInstantGamingDomain:i}=n(),{lang:a}=r(),{isDev:o}=t();function s(t,n,r,s,c=null){let l=[],u=[];l.push({name:`description`,content:n},{name:`keywords`,content:r},{name:`fb:app_id`,content:`252070411609330`},{property:`twitter:title`,content:t},{property:`twitter:site`,content:`@InstantGaming`},{property:`twitter:card`,content:`summary_large_image`},{property:`twitte"
+   },
+   {
+    "off": 334,
+    "match": "content:",
+    "ctx": ");function s(t,n,r,s,c=null){let l=[],u=[];l.push({name:`description`,content:n},{name:`keywords`,content:r},{name:`fb:app_id`,content:`252070411609330`},{property:`twitter:title`,content:t},{property:`twitter:site`,content:`@InstantGaming`},{property:`twitter:card`,content:`summary_large_image`},{property:`twitter:creator`,content:`@InstantGaming`});let d=`favicon`"
+   },
+   {
+    "off": 370,
+    "match": "content:",
+    "ctx": "],u=[];l.push({name:`description`,content:n},{name:`keywords`,content:r},{name:`fb:app_id`,content:`252070411609330`},{property:`twitter:title`,content:t},{property:`twitter:site`,content:`@InstantGaming`},{property:`twitter:card`,content:`summary_large_image`},{property:`twitter:creator`,content:`@InstantGaming`});let d=`favicon`;o.value&&(d+=`-dev`),u.push({rel:`i"
+   },
+   {
+    "off": 421,
+    "match": "content:",
+    "ctx": "`keywords`,content:r},{name:`fb:app_id`,content:`252070411609330`},{property:`twitter:title`,content:t},{property:`twitter:site`,content:`@InstantGaming`},{property:`twitter:card`,content:`summary_large_image`},{property:`twitter:creator`,content:`@InstantGaming`});let d=`favicon`;o.value&&(d+=`-dev`),u.push({rel:`icon`,type:`image/x-icon`,href:`${i()}/${d}.ico`},{r"
+   },
+   {
+    "off": 480,
+    "match": "content:",
+    "ctx": "09330`},{property:`twitter:title`,content:t},{property:`twitter:site`,content:`@InstantGaming`},{property:`twitter:card`,content:`summary_large_image`},{property:`twitter:creator`,content:`@InstantGaming`});let d=`favicon`;o.value&&(d+=`-dev`),u.push({rel:`icon`,type:`image/x-icon`,href:`${i()}/${d}.ico`},{rel:`canonical`,href:s}),c!==null&&l.push({name:`seo-name`,c"
+   },
+   {
+    "off": 667,
+    "match": "content:",
+    "ctx": ":`@InstantGaming`});let d=`favicon`;o.value&&(d+=`-dev`),u.push({rel:`icon`,type:`image/x-icon`,href:`${i()}/${d}.ico`},{rel:`canonical`,href:s}),c!==null&&l.push({name:`seo-name`,content:c}),e({title:t,meta:l,link:u,htmlAttrs:{lang:a.value}})}return{buildMetas:s}}export{i as t};"
+   }
+  ]
+ }
+}

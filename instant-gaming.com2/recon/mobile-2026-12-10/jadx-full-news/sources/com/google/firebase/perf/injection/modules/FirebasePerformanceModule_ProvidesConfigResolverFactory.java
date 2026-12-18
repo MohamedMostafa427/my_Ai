@@ -1,0 +1,28 @@
+package com.google.firebase.perf.injection.modules;
+
+import com.google.firebase.perf.config.ConfigResolver;
+import x7.b;
+import x7.c;
+
+/* JADX INFO: compiled from: r8-map-id-e1c6f55ac485730347bd0a50f39895075f4465f320570ac22570ffed2288e77f */
+/* JADX INFO: loaded from: classes2.dex */
+public final class FirebasePerformanceModule_ProvidesConfigResolverFactory implements c {
+    private final FirebasePerformanceModule module;
+
+    private FirebasePerformanceModule_ProvidesConfigResolverFactory(FirebasePerformanceModule firebasePerformanceModule) {
+        this.module = firebasePerformanceModule;
+    }
+
+    public static FirebasePerformanceModule_ProvidesConfigResolverFactory create(FirebasePerformanceModule firebasePerformanceModule) {
+        return new FirebasePerformanceModule_ProvidesConfigResolverFactory(firebasePerformanceModule);
+    }
+
+    public static ConfigResolver providesConfigResolver(FirebasePerformanceModule firebasePerformanceModule) {
+        return (ConfigResolver) b.c(firebasePerformanceModule.providesConfigResolver());
+    }
+
+    @Override // y7.a
+    public ConfigResolver get() {
+        return providesConfigResolver(this.module);
+    }
+}

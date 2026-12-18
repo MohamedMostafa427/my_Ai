@@ -1,0 +1,108 @@
+--- sib-0907/userFriends
++++ live-1212/userFriends
+@@ -68,6 +68,34 @@
+     }
+ });;
+ $(function() {
++    $('#ig-profile-games-more').click(function() {
++        let $this = $(this);
++        let $container = $this.closest('.more-container');
++        let page = $this.data('page');
++        if (!page) {
++            page = 1;
++        }
++        $.ajax({
++            url: window.location.pathname,
++            method: 'POST',
++            data: {
++                process: 'getUserGames',
++                page: page + 1,
++                usid: $('meta[name=ig-usid]').attr('content')
++            },
++            dataType: 'JSON',
++            success: function(response) {
++                if (response && response.success && response.html) {
++                    $('#ig-profile-section-games').append(response.html);
++                }
++                if (!response || !response.success || !response.hasMore) {
++                    $container.hide();
++                }
++            }
++        });
++        $this.data('page', page + 1);
++        return false;
++    });
+     $('#ig-profile-friends-more').click(function() {
+         let $this = $(this);
+         let page = $this.data('page');
+@@ -206,14 +234,6 @@
+         });
+         return false;
+     });
+-    window.fbAsyncInit2 = function() {
+-        if ($('.ig-profile-achievement12.ig-profile-achievement-unactive').length > 0) {
+-            FB.Event.subscribe('edge.create', function(targetUrl) {
+-                $('.ig-minigame-overlay').trigger('click');
+-                verifyFbLike(false);
+-            });
+-        }
+-    };
+     const TWITCH_CLIENT_ID = '4gqjaizyhlijnkr34dfefm8dvko02f';
+ 
+     function login_with_twitch() {
+@@ -234,9 +254,7 @@
+             return false;
+         }
+         const {
+-            api,
+-            chat,
+-            chatConstants
++            api, chat, chatConstants
+         } = new TwitchJs({
+             token: twitchToken,
+             clientId: TWITCH_CLIENT_ID
+@@ -358,6 +376,44 @@
+         }, 2000);
+         return false;
+     });
++    const FEEDBACK_BAN_LANG = {
++        ban: 'Ban this user',
++        unban: 'Unban this user',
++        confirmBan: 'Are you sure you want to ban %s from posting any feedback on the site?' + ' This action can be reverted from the BO',
++        confirmUnban: 'Are you sure you want to let %s post feedback on the site again?',
++        cancel: 'Cancel'
++    };
++    $('.profile-feedback-ban').click(function() {
++        let $button = $(this);
++        let isBanned = '1' === String($button.data('banned'));
++        window.igConfirmPopin.show({
++            iconName: 'warning',
++            message: (isBanned ? FEEDBACK_BAN_LANG.confirmUnban : FEEDBACK_BAN_LANG.confirmBan).replace('%s', window.igSanitizeHtml($button.data('nickname'))),
++            cancelMessage: FEEDBACK_BAN_LANG.cancel,
++            onConfirm: function() {
++                $.ajax({
++                    url: window.location.href,
++                    method: 'POST',
++                    data: {
++                        process: 'toggle_feedback_ban',
++                        usid: $('meta[name=ig-usid]').attr('content')
++                    },
++                    dataType: 'JSON',
++                    success: function(response) {
++                        if (!response || !response.success) {
++                            window.igPopin.showWarning({
++                                message: (response && response.error) || 'Error'
++                            });
++                            return;
++                        }
++                        $button.data('banned', response.is_banned ? '1' : '0');
++                        $button.find('span').text(response.is_banned ? FEEDBACK_BAN_LANG.unban : FEEDBACK_BAN_LANG.ban);
++                    }
++                });
++            }
++        });
++        return false;
++    });
+     if (window.location.hash && window.location.hash.length > 0) {
+         let page_params = Array.from(new URLSearchParams(location.hash.substring(1)).keys()).reduce((sum, value, index, arr) => {
+             return Object.assign({

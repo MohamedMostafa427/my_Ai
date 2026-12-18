@@ -1,0 +1,7 @@
+endpoint	method	response_shape_key	rendered_sink	sink_escape	attacker_influenced_on_disk	evidence
+{lang}/api/articles/{id}	GET	content.article.html_content	v-html DeRZWLsq:1315	raw innerHTML	NO (editorial; Rayman html_content observed)	round2/live/news/pages/en_articles_23533-rayman-legends-review.html
+{lang}/api/articles/{id}	GET	content.article.review.html_summary	v-html DeRZWLsq:1344	raw innerHTML	NO (editorial; Rayman html_summary observed)	round2/live/.../en_articles_23533...html (html_summary = review prose)
+{lang}/api/categories/{slug}?page	GET	content.hits[].text_preview	v-html B0BJBb9y:1162	raw innerHTML	NO (editorial excerpt observed)	beautified/news_CUxUMl8_.js:84 ; round2 page text_preview = article excerpts
+{lang}/api/articles/search?query&page	GET	content.hits[].text_preview	v-html B0BJBb9y:1162 (via SearchContainer qCiR3Eb8)	raw innerHTML	UNKNOWN (reflects query param; whether echoed into a hits[] field unescaped is undetermined on disk)	beautified/news_jQmijgDn.js:24 ; qCiR3Eb8 renders hits through B0BJBb9y card
+{lang}/api/articles/{id}/comments	GET	comments[].content	linkify()+v-html DeRZWLsq:2079	escaped then linkify	NO (linkify HTML-escapes first; refuted sib f23)	beautified/news_DeRZWLsq.js:1807-1838,2079
+{lang}/api/{home,init,reviews,stories,guidelines,privacy,terms}	GET	static/editorial	various v-html	raw	NO (static legal/editorial)	analysis/other/sinks.tsv ; census route-templates

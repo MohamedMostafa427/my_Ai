@@ -1,0 +1,20 @@
+{
+  "id": "logic-01",
+  "endpoint": "POST www.instant-gaming.com /en/redeem/",
+  "evidence": "recon/authed-crawl-2026-12-15/out-20261215T142630Z/bodies/html/www.instant-gaming.com_en_redeem_.c78def230a96.html (form L4056-4084); evidence/injection-2026-12-15/JS-L4/20261215T160543Z-L4-redeem2-A.json (prior real fire shape); recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-redeem.js",
+  "capability": "authenticated controlled customer session (A), valid per-session usid",
+  "hypothesis": "Gift-code redemption (/en/redeem/, action=verify_giftcard) may expose a code-validity oracle (distinct invalid/used/not-found responses) or lack rate-limiting, and underlying wallet credit may be double-spendable via concurrent redeem (race) with a real code.",
+  "variable": "giftcode value (bogus well-formed string vs real code)",
+  "expected_signal": "invalid-code response: status, user-facing message string, presence/absence of rate-limit or Retry-After headers",
+  "rank": {"impact": "M", "exploitability": "L", "evidence": "H"},
+  "staged_dir": "hunt-memory/staged/2026-12-16-logic/redeem-giftcode-01/",
+  "confirm_req": "confirm.http",
+  "ladder": [
+    {"rung": 1, "req": "confirm.http", "oracle": "invalid-code outcome: message text + status + rate-limit/Retry-After headers captured in one benign request", "stop_if": "one request fired; do not iterate (iteration = brute, forbidden)"}
+  ],
+  "unfired_preconditions": [
+    "RUNG 2 double-spend race (concurrent redeem of ONE valid code): requires a REAL funded gift code = money movement. Money/payout lane PARKED (operator declined); already catalogued notes.md:380. BLOCKED by money floor -> not staged as fireable .http.",
+    "RUNG 3 validity-oracle brute (enumerate code space against the rung-1 oracle): FORBIDDEN by floor (no mass brute / automated abuse). Not staged."
+  ],
+  "floor_notes": "No user-id/object param on redeem (session-keyed e-wallet) -> no BOLA surface; operator dropped the IDOR class (notes.md:264). usid CSRF already refuted. Net-new angle is the LOGIC/oracle/rate-limit read only, bounded to one benign bogus-code probe."
+}

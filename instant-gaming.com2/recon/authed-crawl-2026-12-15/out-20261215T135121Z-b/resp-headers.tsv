@@ -1,0 +1,64 @@
+host	route	content-security-policy	access-control-allow-origin	access-control-allow-credentials	strict-transport-security	cache-control	x-frame-options	x-content-type-options	server	x-powered-by	cf-cache-status	vary	set-cookie(name|flags)
+gaming-cdn.com	/images/marketing/banners/{id}/homepage/en/1400x500/homepage-en.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		BYPASS	Accept-Encoding	ig_pid|path
+gaming-cdn.com	/images/marketing/banners/{id}/homepage/en/1920x620/homepage-en.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		BYPASS	Accept-Encoding	ig_pid|path
+gaming-cdn.com	/images/news/articles/{id}/cover/350x197/several-bandai-namco-games-including-elden-ring-and-the-blood-of-dawnwalker-are-compatible-with-xbox-disc-to-digital-now-cover6b213d7767c99.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/alchemy-factory-pc-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/archeage-chronicles-pc-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/assetto-corsa-pc-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/call-of-duty-modern-warfare-4-vault-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/cronos-lazarus-pc-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/ea-sports-fc-27-pc-ea-app-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/forza-horizon-5-pc-xbox-one-xbox-series-x-s-game-microsoft-store-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/hot-wheels-infinite-rush-pc-xbox-series-x-s-microsoft-store-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/human-fall-flat-pc-mac-game-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/no-more-room-in-hell-2-pc-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/psychonauts-2-pc-mac-game-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/red-dead-redemption-2-pc-game-rockstar-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/380x218/roblox-1000-robux-pc-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/450x258/archeage-chronicles-pc-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/450x258/eriksholm-the-stolen-dream-pc-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/450x258/exoprimal-xbox-series-x-s-xbox-one-game-microsoft-store-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+gaming-cdn.com	/images/products/{id}/450x258/xenonauts-2-pc-game-steam-cover.jpg				max-age=31536000; includeSubDomains	public, max-age=31536000			cloudflare		HIT	Accept-Encoding	
+tk.instant-gaming.com	/p/v.gif				max-age=31536000; includeSubDomains	no-cache, no-store, must-revalidate			nginx				
+tk.instant-gaming.com	/t/i.gif				max-age=31536000; includeSubDomains	no-cache, no-store, must-revalidate			nginx				
+tk.instant-gaming.com	/t/s.gif				max-age=31536000; includeSubDomains	no-cache, no-store, must-revalidate			nginx				
+www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.{hex}:1797338135:cOzkclJtOJqh1lfwIpvcBtpepkMdIdJOkSqemLNUNaw/{hex}								cloudflare				cf_clearance|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires __cf_bm|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires
+www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js					private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0		nosniff	cloudflare				__cf_bm|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires
+www.instant-gaming.com	/cdn-cgi/challenge-platform/scripts/jsd/main.js		*			max-age=300, stale-if-error=10800, stale-while-revalidate=10800, public			cloudflare				__cf_bm|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires
+www.instant-gaming.com	/en/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite auto|expires;Max-Age;path;secure;HttpOnly;SameSite PHPSESSID|path;secure;HttpOnly ig_pid|path __cf_bm|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires
+www.instant-gaming.com	/en/blog/{token}/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite
+www.instant-gaming.com	/en/blog/{token}/comments/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate, no-cache, private	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite
+www.instant-gaming.com	/en/settings/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite
+www.instant-gaming.com	/min/ig-igv2-js-en-account.js				max-age=31536000; includeSubDomains	public, max-age=2592000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/min/ig-igv2-js-en-blogArticle.js				max-age=31536000; includeSubDomains	public, max-age=2592000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/min/ig-igv2-js-en-home.js				max-age=31536000; includeSubDomains	public, max-age=2592000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/min/ig-igv2-js-en.js				max-age=31536000; includeSubDomains	public, max-age=2592000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/obh8/					private, max-age=900			cloudflare		DYNAMIC	Accept-Encoding	
+www.instant-gaming.com	/obh8/ag/g/c		https://www.instant-gaming.com	true		no-cache, no-store, must-revalidate			cloudflare		DYNAMIC		
+www.instant-gaming.com	/obh8/{token}					private, max-age=900			cloudflare		DYNAMIC	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/br.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/da.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/de.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/es.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/fr.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/gb.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/icon-comment.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/icon-communication.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/icon-customize.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/icon-edit.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/icon-error.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/icon-photo.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/icon-privacy.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/icon-user.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/icons-arrow-white.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/it.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/nl.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/pl.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/pt.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/store.css				max-age=31536000; includeSubDomains	public, max-age=2592000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/themes/igv2/images/avatar2.svg				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	

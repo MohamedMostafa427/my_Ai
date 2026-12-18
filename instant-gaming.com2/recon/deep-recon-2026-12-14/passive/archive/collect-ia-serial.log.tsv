@@ -1,0 +1,10 @@
+name	exit	lines	bytes	offline_retries	ts
+www-functional	3	0	0	0	2026-12-14T14:11:00Z
+ig-domain-since1212	0	7	160	0	2026-12-14T14:12:00Z
+www-tail-dirs	3	0	0	0	2026-12-14T14:12:00Z
+igstaff-domain	0	378	36713	0	2026-12-14T14:12:16Z
+igteam-domain	0	1062	80151	0	2026-12-14T14:12:47Z
+auth-host	0	750	77125	0	2026-12-14T14:13:23Z
+search-host	0	7	160	0	2026-12-14T14:14:24Z
+servers-host	0	43	3989	0	2026-12-14T14:14:58Z
+news-host	0	34450	5982542	0	2026-12-14T14:15:53Z

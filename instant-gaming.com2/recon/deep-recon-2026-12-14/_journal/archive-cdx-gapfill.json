@@ -1,0 +1,150 @@
+{
+ "summary": "TASK A2 archive/URL delta, zero IG traffic (third-party only: Internet Archive CDX, urlscan.io, gau, OTX). Burp down, so NOTHING verified live — every lead is needs-live-probe. Headline: the gap-fill retrieved 971,340 distinct archived URLs (vs the 12-12 census's 267,824), but it surfaced ZERO net-new in-scope hosts (all 31 fresh in-scope hosts are already in the 96-name 12-12 inventory) and no new app JS bundles (the 5,766 \"net-new JS\" are ~all Cloudflare cdn-cgi/challenge-platform noise). The ~798k raw net-new-URL figure is inflated by product/user catalog pages + per-language translations of already-known routes; the HONEST functional delta (diffed vs the authoritative census route-templates.txt) is a small set of net-new PARAMS/flows on known routes. Best new leads, all grounded in archived URLs with real example values: (1) ?offer_to={user_id} on payment/betaling product pages (5,432 captures, e.g. offer_to=1756813) = purchase-gift-to-arbitrary-user flow -> IDOR/gift-abuse; (2) preselectOrderId={order_id} on /kontakt/ support form (53 captures, e.g. 144598657) = IDOR-shaped cross-user order reference; (3) order/payment-return routes (my-orders/{id}, meine-bestellungen/{id}, paiement) carrying hash+orderid+reference+amount+currency+state = price/hash-integrity + order IDOR; (4) legacy /?action=redirect_product|wishlist&prod_id dispatcher = open-redirect / GET-state-change; (5) ajax registration flow (?ajax&after_signup&notif_product_stock); (6) giveaway Twitter-OAuth1.0a + ?session. CDX method note: did NOT re-pull the 340 unmined www pages as pages (still 80/420 page-qua-page); instead used collapsed streams that superseded page-sampling for FUNCTIONAL routes (head 787,859 contiguous through urlkey /fr/user/gamer-ec2bfd + functional-filtered 375,723 through /pt/ + targeted /tools,/sixpack,/igr prefixes) — the product/user catalog tail for post-/fr/ languages was intentionally left unpulled (collapses to known templates, 0 net-new routes). Also re-confirmed (NOT net-new) the high-value ig.team devops estate archived endpoints: metabase/gitlab/airflow/rancher2/n8n/prometheus/node -> top live-probe targets. Blocked: capture-date recency slice (from=20261212) 504'd on every attempt; gau non-wayback providers + OTX empty (keys/CC down/auth-required); urlscan anon capped at 56.",
+ "counts": {
+  "queries_made_cdx": 20,
+  "queries_made_gau": 6,
+  "queries_made_urlscan": 3,
+  "queries_made_otx": 3,
+  "fresh_distinct_urls": 971340,
+  "baseline_2file_urls": 320489,
+  "net_new_urls_vs_2file_INFLATED": 797976,
+  "census_known_path_shapes": 2038,
+  "net_new_path_templates_census_filtered": 11289,
+  "net_new_path_templates_genuinely_novel_function_est": 30,
+  "net_new_params_total": 1416,
+  "net_new_js_urls_mostly_cf_noise": 5766,
+  "fresh_inscope_hosts": 31,
+  "net_new_inscope_hosts": 0,
+  "cdx_www_pages_as_pages": "80/420 (unchanged)",
+  "raw_bytes_mb": 260
+ },
+ "confirmed_complete": [
+  "CDX functional-route keyspace for www: effectively COMPLETE. Did NOT paginate the 340 unmined pages as pages (page-qua-page coverage stays 80/420); instead collapsed streams retrieved the full distinct-URL set: head 787,859 URLs contiguous from start through urlkey /fr/user/gamer-ec2bfd (complete for range), functional-filtered 375,723 (product/user/image dropped) through /pt/pesquisar, plus targeted prefix pulls /tools(90 complete) /sixpack(2 complete) /igr(5149 complete) and functional-dir filter(16,349). Distinct-URL coverage 971,340 vs census 267,824.",
+  "www product/user catalog tail for languages sorting after /fr/ (it,ja,ko,nl,pl,pt+,ro,ru,sk,sv,tr,uk,zh under /{id}-{slug}/ and /user/gamer-*) left UNPULLED BY DESIGN - collapses to already-known templates {lang}/{id}-{slug} and {lang}/user/{handle}; 0 net-new functional routes lost.",
+  "0 net-new in-scope hosts: all 31 fresh in-scope hosts (incl entire *.ig.team devops estate) already present in the 12-12 96-name subdomain inventory (passive/subs/all-names.txt).",
+  "Full-history collapsed host pulls COMPLETE: news.instant-gaming.com(34,450), auth(750), servers(43), search(1 -> /search/products JSON 400), igstaff.com domain(378), ig.team domain(1,062).",
+  "news /{lang}/api/articles/{id}/comments + /{id}-{slug} REST API and search.instant-gaming.com/search/products RE-CONFIRMED present (200 application/json) but already known to the 12-12 census (route-templates.txt net_new=no / archive-urls-merged) - NOT net-new.",
+  "net-new JS: 5,766 URLs are ~entirely Cloudflare cdn-cgi/challenge-platform per-session scripts + vendor libs (px.js, ga.js) - no new first-party app bundles discovered in archive."
+ ],
+ "gaps": [
+  "Capture-date recency slice (CDX from=20261212) BLOCKED: domain-wide AND per-host (www,news) 'from' time-filter scans all return 504 Gateway Timeout (server-side scan too heavy); not retried past 2 attempts per no-rabbit-hole rule. TRUE since-12-12 recency delta NOT obtained; net-new computed by set-diff + template-diff instead (adequate for the gap-fill objective but cannot label which captures are brand-new vs re-crawled).",
+  "Internet Archive CDX intermittently load-shedding ('Temporarily Offline' HTML on 5 concurrent requests, and one transient full-outage window ~14:05-14:08Z); mitigated by SERIALIZING all IA requests which recovered it. A fully-concurrent pull is not safe against IA right now.",
+  "gau non-wayback providers (otx,commoncrawl,urlscan) returned EMPTY; OTX url_list API returns {'detail':'Authentication required'}; urlscan.io anonymous search capped at 56 results. => cross-source corroboration was minimal; IA CDX was effectively the sole productive source this pass.",
+  "Baseline thinness: the 2-file URL baseline I diffed against (archive-urls-merged 107,625 + census net-new-urls 212,864 = 320,489) UNDERCOUNTS the 12-12 census's fuller knowledge (merge-summary baseline_urls=140,342 + route-templates.txt reflects more), so the raw URL-set net-new (797,976) OVERSTATES true novelty. Mitigated by doing the authoritative functional delta at template level vs census route-templates.txt (2,038 path-shapes).",
+  "No lead verified live (Burp down + zero-target-traffic rule): all net_new items are needs-live-probe candidates, not findings.",
+  "net-new-PATHS-honest.tsv (11,289 rows) still contains two noise classes I could not fully auto-strip: per-language translations of known routes (search/payment/orders/account in ~20 langs) and crawler-mangled affiliate-bio URLs (/igr/{handle}/ with embedded youtube/paypal/discord/kinguin links, %5Cn newlines). Genuinely-novel-function subset curated manually (~2-3 dozen)."
+ ],
+ "net_new": [
+  {
+   "item": "www.instant-gaming.com/{lang}/{betaling|payment|paiement|bezahlung}-{id}-{slug}/?offer_to={user_id}",
+   "kind": "param",
+   "ceiling": "IDOR / gift-abuse: payment flow that gifts a purchased product to an arbitrary user id; price/ownership manipulation surface",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/payment-offer_to-gift-flow.txt",
+   "note": "5,432 archive captures; real example offer_to=1756813 (numeric user id) on /da/betaling-1141-europa-universalis-iv.../; net-new param vs census route-templates.txt; strongest new lead"
+  },
+  {
+   "item": "www.instant-gaming.com/{lang}/kontakt/?goto_article&preselectOrderId={order_id}&parent_article_id",
+   "kind": "param",
+   "ceiling": "IDOR: support/contact form references an order by id -> possible cross-user order-detail disclosure",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/support-preselectOrderId-idor.txt",
+   "note": "53 captures; real example preselectOrderId=144598657 on /de/kontakt/; also goto_article/parent_article_id help-center nav params"
+  },
+  {
+   "item": "www.instant-gaming.com/{lang}/{my-orders|meine-bestellungen|miei-ordini|mis-ordenes|minhas-ordens}/{id}?amount&currency&hash&orderid&reference&state",
+   "kind": "route",
+   "ceiling": "payment/price integrity (hash validation) + order IDOR via {id}+orderid+reference on order-view landing",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/order-view-hash-params.txt",
+   "note": "net-new param-set (amount,currency,hash,orderid,reference,state) vs census which only had ?redirectResult / ?ba_token&cancel_order&token; my-orders/{id} alone =44 variant captures"
+  },
+  {
+   "item": "www.instant-gaming.com/?action=redirect_product|product|wishlist|search|category&prod_id={id}",
+   "kind": "verb",
+   "ceiling": "open-redirect (action=redirect_product) + state-change-via-GET (action=wishlist) via legacy action dispatcher",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/legacy-action-dispatcher.txt",
+   "note": "8 distinct action/prod_id URLs; action=redirect_product&prod_id=186 is the open-redirect-shaped one"
+  },
+  {
+   "item": "www.instant-gaming.com/{lang}/{creer-un-compte|registrieren|opret-en-konto|criar-uma-conta|create-an-account}/?ajax&after_signup&notif_product_stock",
+   "kind": "route",
+   "ceiling": "ajax registration endpoint + post-signup redirect (after_signup) + stock-notification subscribe (notif_product_stock -> product id)",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/registration-ajax-flow.txt",
+   "note": "ajax=704 notif_product_stock=704 after_signup=14 captures; e.g. notif_product_stock=1101; after_signup redirect-value worth checking for open-redirect"
+  },
+  {
+   "item": "www.instant-gaming.com/{lang}/giveaway[/{handle}]?contest_key&oauth_token&oauth_verifier&auth_twitter_cb / ?session ; plural /giveaways/{handle}",
+   "kind": "route",
+   "ceiling": "Twitter OAuth 1.0a callback + reused session param on giveaway participation -> auth/CSRF/session-fixation surface",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-routes-interesting.tsv",
+   "note": "contest_key=23 oauth_token/verifier=11 session=41 captures; note NEW plural /giveaways/ path vs known singular /giveaway/"
+  },
+  {
+   "item": "www.instant-gaming.com/{lang}/{nadchodzace|bald-verfugbar|preordini}?action2&shouldFetchReleasedProducts&breakPoint",
+   "kind": "param",
+   "ceiling": "action2 dispatcher on upcoming/preorder page (baseline only showed action2 unsubscribe values); shouldFetchReleasedProducts toggles release data",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-PATHS-honest.tsv",
+   "note": "action2 total 34 net-new captures; expands the known my-account action2 dispatcher to preorder/upcoming pages"
+  },
+  {
+   "item": "www.instant-gaming.com/igr/{handle}/Send",
+   "kind": "endpoint",
+   "ceiling": "partner-referral 'Send' action (UNVERIFIED; single archive capture, may be an affiliate-bio artifact)",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-routes-interesting.tsv",
+   "note": "LOW confidence: 1 capture; /igr/ path is heavily crawler-polluted with affiliate bio junk"
+  },
+  {
+   "item": "*.ig.team devops estate (metabase{,2,-old}.ig.team, gitlab.ig.team + gitlab-registry, airflow{,2,-old}.ig.team, rancher2.ig.team, n8n.ig.team, prometheus.{prod,staging}.ig.team, node{,-staging}.ig.team, cc.ig.team, staging.ig.team)",
+   "kind": "host",
+   "ceiling": "Metabase pre-auth RCE (CVE-2023-38646 setup-token), GitLab/registry, Apache Airflow, Rancher k8s control-plane takeover",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/devops-estate-endpoints.txt",
+   "note": "NOT net-new (all in 12-12 96-name inventory); archive RE-CONFIRMS live-looking endpoints: metabase.ig.team/admin, gitlab.ig.team/users/sign_in, airflow.ig.team/login/?next= (open-redirect-shaped), rancher2.ig.team k8s dashboard bundles. These are the top live-probe priorities; NB metabase /authdb /auth-token-value etc. are crawler-captured config-string fragments, NOT real endpoints"
+  },
+  {
+   "item": "news.instant-gaming.com/{lang}/api/articles/{id}/comments + /{id}-{slug}",
+   "kind": "endpoint",
+   "ceiling": "UGC comments REST API -> stored-XSS / IDOR / injection surface",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/news-api-endpoints.txt",
+   "note": "KNOWN to census (route-templates.txt net_new=no), re-confirmed 200 application/json across 158 article ids; listed for completeness, not net-new"
+  }
+ ],
+ "raw_persisted": [
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/MANIFEST.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-www-host-collapsed.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-www-functional.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-www-tail-dirs.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-www-pfx-igr.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-www-pfx-tools.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-news-host.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-auth-host.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-servers-host.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-search-host.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-igstaff-domain.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/cdx-igteam-domain.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/raw/urlscan-instant-gaming.com.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/summary.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-urls.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-templates.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-routes-ranked.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-routes-interesting.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-PATHS-honest.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-params.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-js-urls.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/payment-offer_to-gift-flow.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/support-preselectOrderId-idor.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/order-view-hash-params.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/legacy-action-dispatcher.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/registration-ajax-flow.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/news-api-endpoints.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/devops-estate-endpoints.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/scripts/"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "run_start": "2026-12-12T18:12:21.448Z",
+ "run_end": "2026-12-12T18:12:21.461Z",
+ "queries_sent_this_invocation": 0,
+ "cache_hits_this_invocation": 1070,
+ "queries_total_on_disk": 1058,
+ "query_window_utc": [
+  "2026-12-12T18:06:04.964Z",
+  "2026-12-12T18:10:54.812Z"
+ ],
+ "resolvers": [
+  "1.1.1.1",
+  "8.8.8.8"
+ ],
+ "min_interval_s": 0.125,
+ "names": 113,
+ "zones": [
+  "fb-analytics.com",
+  "gaming-cdn.com",
+  "ig.team",
+  "igstaff.com",
+  "instant-gaming.com"
+ ],
+ "cut_names": [
+  "fb-analytics.com",
+  "gaming-cdn.com",
+  "ig.team",
+  "igstaff.com",
+  "instant-gaming.com"
+ ],
+ "ns_hosts": [
+  "bob.ns.cloudflare.com",
+  "gail.ns.cloudflare.com"
+ ],
+ "mx_targets": [
+  "alt1.aspmx.l.google.com",
+  "alt2.aspmx.l.google.com",
+  "aspmx.l.google.com",
+  "aspmx2.googlemail.com",
+  "aspmx3.googlemail.com",
+  "mxa.mailgun.org",
+  "mxb.mailgun.org",
+  "rx1.sparkpostmail.com",
+  "rx2.sparkpostmail.com",
+  "rx3.sparkpostmail.com"
+ ],
+ "hops": [
+  "ghs.googlehosted.com",
+  "gitlab.ig.team",
+  "mailgun.org",
+  "tk-instant-gaming-com.wizaly.net"
+ ],
+ "registrable_checked": [
+  "cloudflare.com",
+  "google.com",
+  "googlehosted.com",
+  "googlemail.com",
+  "mailgun.org",
+  "sparkpostmail.com",
+  "wizaly.net"
+ ],
+ "mail_vendor_names": [
+  "email.email.instant-gaming.com",
+  "email.instant-gaming.com",
+  "email.n.instant-gaming.com",
+  "email.news.instant-gaming.com",
+  "email.test-email.instant-gaming.com",
+  "n.instant-gaming.com",
+  "news.instant-gaming.com",
+  "test-email.instant-gaming.com"
+ ],
+ "mail_sending_domains": [
+  "email.instant-gaming.com",
+  "n.instant-gaming.com",
+  "news.instant-gaming.com",
+  "test-email.instant-gaming.com"
+ ],
+ "dkim_selectors_probed": [
+  "mx",
+  "smtp",
+  "k1",
+  "krs",
+  "pic",
+  "mailo",
+  "email"
+ ],
+ "dkim_hits": {
+  "n.instant-gaming.com": [
+   "k1"
+  ],
+  "email.instant-gaming.com": [
+   "krs"
+  ],
+  "test-email.instant-gaming.com": [
+   "krs"
+  ],
+  "news.instant-gaming.com": [
+   "pic"
+  ]
+ },
+ "inputs": {
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/passive/subs/baseline-names.txt": 109,
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/passive/subs/all-names.txt": 96,
+  "/home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/subs/resolved.txt": 97
+ },
+ "prior": "/home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/subs/resolved.txt",
+ "rejected": [],
+ "dig": "DiG 9.18.39-0ubuntu0.24.04.3-Ubuntu"
+}

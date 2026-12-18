@@ -1,0 +1,722 @@
+{
+ "_ALL_VERBS": {
+  "action2:addToWishlist": [
+   "ig-igv2-js-en-product.js"
+  ],
+  "action2:archive": [
+   "ig-igv2-js-en-supportThread.js"
+  ],
+  "action2:checkReply": [
+   "ig-igv2-js-en-supportThread.js"
+  ],
+  "action2:delete_feedback_admin": [
+   "ig-igv2-js-en-product.js"
+  ],
+  "action2:delete_review_admin": [
+   "ig-igv2-js-en-home.js",
+   "ig-igv2-js-en-product.js",
+   "ig-igv2-js-en-reviewPage.js"
+  ],
+  "action2:fetchUpcomingProducts": [
+   "ig-igv2-js-en-upcoming_games.js"
+  ],
+  "action2:getReplies": [
+   "ig-igv2-js-en-supportThread.js"
+  ],
+  "action2:productFeedback": [
+   "ig-igv2-js-en-product.js"
+  ],
+  "action2:rateThread": [
+   "ig-igv2-js-en-supportThread.js"
+  ],
+  "action2:removeFromWishlist": [
+   "ig-igv2-js-en-wishlist.js"
+  ],
+  "action2:review_load_more": [
+   "ig-igv2-js-en-product.js",
+   "ig-igv2-js-en-reviewPage.js"
+  ],
+  "action2:review_vote": [
+   "ig-igv2-js-en-product.js"
+  ],
+  "action2:sendReply": [
+   "ig-igv2-js-en-supportThread.js"
+  ],
+  "action2:submit_review": [
+   "ig-igv2-js-en-product.js"
+  ],
+  "action2:subscribeProductEmail": [
+   "ig-igv2-js-en-product.js"
+  ],
+  "action2:unsubscribeProductEmail": [
+   "ig-igv2-js-en-product.js"
+  ],
+  "action:delete_feedback_admin": [
+   "ig-igv2-js-en-feedback.js",
+   "ig-igv2-js-en-home.js"
+  ],
+  "action:gcl_setup": [
+   "obh8_gtm.js",
+   "obh8_loader_id-empty.js"
+  ],
+  "action:getNextBestGames": [
+   "ig-igv2-js-en-topsales.js"
+  ],
+  "action:loadFeedbacks": [
+   "ig-igv2-js-en-feedback.js"
+  ],
+  "action:product": [
+   "ig-igv2-js-en-product.js"
+  ],
+  "action:register": [
+   "ig-igv2-js-en.js"
+  ],
+  "activate_newsletter": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "addReaction": [
+   "ig-igv2-js-en-blogArticle.js"
+  ],
+  "add_friend": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "cancel_preorder": [
+   "ig-igv2-js-en-historyDetails.js"
+  ],
+  "cartAdd": [
+   "ig-igv2-js-en.js"
+  ],
+  "cartMoveToWishlist": [
+   "ig-igv2-js-en.js"
+  ],
+  "cartUpdateQuantity": [
+   "ig-igv2-js-en.js"
+  ],
+  "change_rname": [
+   "ig-igv2-js-en-partnership.js",
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "chooseProduct": [
+   "ig-igv2-js-en-giveaway.js"
+  ],
+  "confirm_disable_tfa_code": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "confirm_friend": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "confirm_tfa_code": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "deleteBillingAddress": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "deleteCard": [
+   "ig-igv2-js-en-account.js",
+   "ig-igv2-js-en-payment.js"
+  ],
+  "deletePaypalAgreement": [
+   "ig-igv2-js-en-account.js",
+   "ig-igv2-js-en-payment.js"
+  ],
+  "discord_achievement": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "downloadGeneratedClicksFiltered": [
+   "ig-igv2-js-en-partnership.js"
+  ],
+  "downloadPartnerInvoice": [
+   "ig-igv2-js-en-partnership.js"
+  ],
+  "edit_user_data": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "facebook_achievement": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "fetchMoreSales": [
+   "ig-igv2-js-en-partnership.js"
+  ],
+  "followIg": [
+   "ig-igv2-js-en-giveaway.js"
+  ],
+  "followPartner": [
+   "ig-igv2-js-en-giveaway.js"
+  ],
+  "getFriends": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "getUserGames": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "instagram_achievement": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "order_mat": [
+   "ig-igv2-js-en-historyDetails.js"
+  ],
+  "pagbrasil_card_authorize": [
+   "ig-igv2-js-en-payment.js"
+  ],
+  "pagbrasil_oauth_token": [
+   "ig-igv2-js-en-payment.js"
+  ],
+  "participate": [
+   "ig-igv2-js-en-giveaway.js"
+  ],
+  "partnerPayment": [
+   "ig-igv2-js-en-partnership.js"
+  ],
+  "partner_register": [
+   "ig-igv2-js-en-partnership.js"
+  ],
+  "passkey_delete": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "passkey_enroll_options": [
+   "ig-igv2-js-en.js"
+  ],
+  "passkey_enroll_verify": [
+   "ig-igv2-js-en.js"
+  ],
+  "passkey_login": [
+   "ig-igv2-js-en.js"
+  ],
+  "passkey_options": [
+   "ig-igv2-js-en.js"
+  ],
+  "passkey_register_options": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "passkey_register_verify": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "prelogin": [
+   "ig-igv2-js-en.js"
+  ],
+  "process:<dyn>": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "refuse_friend": [
+   "ig-igv2-js-en-userFriends.js"
+  ],
+  "registerFromFacebook": [
+   "ig-igv2-js-en.js"
+  ],
+  "registerFromGoogle": [
+   "ig-igv2-js-en.js"
+  ],
+  "remove-cookie-neon": [
+   "ig-igv2-js-en.js"
+  ],
+  "remove_friend": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "report": [
+   "ig-igv2-js-en.js"
+  ],
+  "revolut_saved_card_state": [
+   "ig-igv2-js-en-payment.js"
+  ],
+  "saveBillingAddress": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "selectBillingAddress": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "set-cookie-neon": [
+   "ig-igv2-js-en.js"
+  ],
+  "setTimeParamToGetGeneratedClicksFiltered": [
+   "ig-igv2-js-en-partnership.js"
+  ],
+  "setTimeParamToGetGeneratedVisitsFiltered": [
+   "ig-igv2-js-en-partnership.js"
+  ],
+  "setTimeParamToGetLastSalesFiltered": [
+   "ig-igv2-js-en-partnership.js"
+  ],
+  "supportThread": [
+   "ig-igv2-js-en-supportThread.js"
+  ],
+  "switchPartner": [
+   "ig-igv2-js-en-partnership.js"
+  ],
+  "toggle_feedback_ban": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "twitter_achievement": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "update_communication_settings": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "update_news_settings": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "update_nickname": [
+   "ig-igv2-js-en-giveaway.js"
+  ],
+  "update_profile_settings": [
+   "ig-igv2-js-en-account.js",
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "update_status": [
+   "ig-igv2-js-en-history.js",
+   "ig-igv2-js-en-historyDetails.js",
+   "ig-igv2-js-en-payment.js"
+  ],
+  "update_wishlist_display": [
+   "ig-igv2-js-en-wishlist.js"
+  ],
+  "update_wishlist_settings": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "user_report": [
+   "ig-igv2-js-en.js"
+  ],
+  "validate_password": [
+   "ig-igv2-js-en-account.js"
+  ],
+  "verify_twitch_follow": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ],
+  "youtube_achievement": [
+   "ig-igv2-js-en-userFriends.js",
+   "ig-igv2-js-en-user_profile.js"
+  ]
+ },
+ "_COUNTS": {
+  "app_bundles": 32,
+  "distinct_verbs": 91,
+  "endpoint_rows": 497,
+  "files": 45,
+  "param_rows": 189,
+  "pm_rows": 39,
+  "redirect_rows": 56,
+  "sink_rows": 362,
+  "verb_hits": 117
+ },
+ "api_banner_partner_loader.js": {
+  "actions": [],
+  "bytes": 8648,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-account.js": {
+  "actions": [],
+  "bytes": 107641,
+  "class": "app",
+  "verbs": [
+   "activate_newsletter",
+   "confirm_disable_tfa_code",
+   "confirm_tfa_code",
+   "deleteBillingAddress",
+   "deleteCard",
+   "deletePaypalAgreement",
+   "edit_user_data",
+   "passkey_delete",
+   "passkey_register_options",
+   "passkey_register_verify",
+   "saveBillingAddress",
+   "selectBillingAddress",
+   "update_communication_settings",
+   "update_news_settings",
+   "update_profile_settings",
+   "update_wishlist_settings",
+   "validate_password"
+  ]
+ },
+ "ig-igv2-js-en-blogArticle.js": {
+  "actions": [],
+  "bytes": 13552,
+  "class": "app",
+  "verbs": [
+   "addReaction"
+  ]
+ },
+ "ig-igv2-js-en-cartPage.js": {
+  "actions": [],
+  "bytes": 2774,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-category.js": {
+  "actions": [],
+  "bytes": 461,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-contact.js": {
+  "actions": [],
+  "bytes": 11672,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-discordBot.js": {
+  "actions": [],
+  "bytes": 93999,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-discordConnect.js": {
+  "actions": [],
+  "bytes": 878,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-feedback.js": {
+  "actions": [
+   "A1:delete_feedback_admin",
+   "A1:loadFeedbacks"
+  ],
+  "bytes": 1687,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-giftCard.js": {
+  "actions": [],
+  "bytes": 461,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-giveaway.js": {
+  "actions": [],
+  "bytes": 14520,
+  "class": "app",
+  "verbs": [
+   "chooseProduct",
+   "followIg",
+   "followPartner",
+   "participate",
+   "update_nickname"
+  ]
+ },
+ "ig-igv2-js-en-history.js": {
+  "actions": [],
+  "bytes": 3612,
+  "class": "app",
+  "verbs": [
+   "update_status"
+  ]
+ },
+ "ig-igv2-js-en-historyDetails.js": {
+  "actions": [],
+  "bytes": 23543,
+  "class": "app",
+  "verbs": [
+   "cancel_preorder",
+   "order_mat",
+   "update_status"
+  ]
+ },
+ "ig-igv2-js-en-home.js": {
+  "actions": [
+   "A1:delete_feedback_admin",
+   "A2:delete_review_admin"
+  ],
+  "bytes": 1054,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-lostpassword.js": {
+  "actions": [],
+  "bytes": 2060,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-partnership.js": {
+  "actions": [],
+  "bytes": 197064,
+  "class": "app",
+  "verbs": [
+   "change_rname",
+   "downloadGeneratedClicksFiltered",
+   "downloadPartnerInvoice",
+   "fetchMoreSales",
+   "partnerPayment",
+   "partner_register",
+   "setTimeParamToGetGeneratedClicksFiltered",
+   "setTimeParamToGetGeneratedVisitsFiltered",
+   "setTimeParamToGetLastSalesFiltered",
+   "switchPartner"
+  ]
+ },
+ "ig-igv2-js-en-payment.js": {
+  "actions": [],
+  "bytes": 163560,
+  "class": "app",
+  "verbs": [
+   "deleteCard",
+   "deletePaypalAgreement",
+   "pagbrasil_card_authorize",
+   "pagbrasil_oauth_token",
+   "revolut_saved_card_state",
+   "update_status"
+  ]
+ },
+ "ig-igv2-js-en-product.js": {
+  "actions": [
+   "A1:product",
+   "A2:addToWishlist",
+   "A2:delete_feedback_admin",
+   "A2:delete_review_admin",
+   "A2:productFeedback",
+   "A2:review_load_more",
+   "A2:review_vote",
+   "A2:submit_review",
+   "A2:subscribeProductEmail",
+   "A2:unsubscribeProductEmail"
+  ],
+  "bytes": 34635,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-recap.js": {
+  "actions": [],
+  "bytes": 16397,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-redeem.js": {
+  "actions": [],
+  "bytes": 190,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-register.js": {
+  "actions": [],
+  "bytes": 6290,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-reviewPage.js": {
+  "actions": [
+   "A2:delete_review_admin",
+   "A2:review_load_more"
+  ],
+  "bytes": 4818,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-search.js": {
+  "actions": [],
+  "bytes": 461,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-subHome.js": {
+  "actions": [],
+  "bytes": 730,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-supportThread.js": {
+  "actions": [
+   "A2:archive",
+   "A2:checkReply",
+   "A2:getReplies",
+   "A2:rateThread",
+   "A2:sendReply"
+  ],
+  "bytes": 51994,
+  "class": "app",
+  "verbs": [
+   "supportThread"
+  ]
+ },
+ "ig-igv2-js-en-topsales.js": {
+  "actions": [
+   "A1:getNextBestGames"
+  ],
+  "bytes": 1583,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-upcoming_games.js": {
+  "actions": [
+   "A2:fetchUpcomingProducts"
+  ],
+  "bytes": 6737,
+  "class": "app",
+  "verbs": []
+ },
+ "ig-igv2-js-en-userFriends.js": {
+  "actions": [],
+  "bytes": 11572,
+  "class": "app",
+  "verbs": [
+   "add_friend",
+   "change_rname",
+   "confirm_friend",
+   "discord_achievement",
+   "facebook_achievement",
+   "getFriends",
+   "getUserGames",
+   "instagram_achievement",
+   "refuse_friend",
+   "remove_friend",
+   "toggle_feedback_ban",
+   "twitter_achievement",
+   "update_profile_settings",
+   "verify_twitch_follow",
+   "youtube_achievement"
+  ]
+ },
+ "ig-igv2-js-en-user_profile.js": {
+  "actions": [],
+  "bytes": 9986,
+  "class": "app",
+  "verbs": [
+   "add_friend",
+   "change_rname",
+   "confirm_friend",
+   "discord_achievement",
+   "facebook_achievement",
+   "getFriends",
+   "getUserGames",
+   "instagram_achievement",
+   "remove_friend",
+   "toggle_feedback_ban",
+   "twitter_achievement",
+   "update_profile_settings",
+   "verify_twitch_follow",
+   "youtube_achievement"
+  ]
+ },
+ "ig-igv2-js-en-wishlist.js": {
+  "actions": [
+   "A2:removeFromWishlist"
+  ],
+  "bytes": 3604,
+  "class": "app",
+  "verbs": [
+   "update_wishlist_display"
+  ]
+ },
+ "ig-igv2-js-en.js": {
+  "actions": [
+   "A1:register"
+  ],
+  "bytes": 363734,
+  "class": "app",
+  "verbs": [
+   "cartAdd",
+   "cartMoveToWishlist",
+   "cartUpdateQuantity",
+   "passkey_enroll_options",
+   "passkey_enroll_verify",
+   "passkey_login",
+   "passkey_options",
+   "prelogin",
+   "registerFromFacebook",
+   "registerFromGoogle",
+   "remove-cookie-neon",
+   "report",
+   "set-cookie-neon",
+   "user_report"
+  ]
+ },
+ "obh8___service_worker_66u0_sw.js": {
+  "actions": [],
+  "bytes": 20897,
+  "class": "gproxy",
+  "verbs": []
+ },
+ "obh8_gtm.js": {
+  "actions": [
+   "A1:gcl_setup"
+  ],
+  "bytes": 630514,
+  "class": "gproxy",
+  "verbs": []
+ },
+ "obh8_loader_id-empty.js": {
+  "actions": [
+   "A1:gcl_setup"
+  ],
+  "bytes": 630514,
+  "class": "gproxy",
+  "verbs": []
+ },
+ "themes_igv2_js_jquery-3.6.3.min.js": {
+  "actions": [],
+  "bytes": 89947,
+  "class": "lib",
+  "verbs": []
+ },
+ "themes_igv2_js_jquery.easing.1.4.2.min.js": {
+  "actions": [],
+  "bytes": 2301,
+  "class": "lib",
+  "verbs": []
+ },
+ "themes_igv2_js_marked.min.js": {
+  "actions": [],
+  "bytes": 39810,
+  "class": "lib",
+  "verbs": []
+ },
+ "themes_igv2_js_maximize-select2-height.min.js": {
+  "actions": [],
+  "bytes": 750,
+  "class": "lib",
+  "verbs": []
+ },
+ "themes_igv2_js_moment.min.js": {
+  "actions": [],
+  "bytes": 58134,
+  "class": "lib",
+  "verbs": []
+ },
+ "themes_igv2_js_rollbar.js": {
+  "actions": [],
+  "bytes": 7437,
+  "class": "lib",
+  "verbs": []
+ },
+ "themes_igv2_js_select2.min.js": {
+  "actions": [],
+  "bytes": 71847,
+  "class": "lib",
+  "verbs": []
+ },
+ "themes_igv2_js_vue.js": {
+  "actions": [],
+  "bytes": 434871,
+  "class": "lib",
+  "verbs": []
+ },
+ "themes_igv2_js_vue.min.js": {
+  "actions": [],
+  "bytes": 107679,
+  "class": "lib",
+  "verbs": []
+ },
+ "themes_igv2_modules_tutorials_js_tabs.js": {
+  "actions": [],
+  "bytes": 633,
+  "class": "app",
+  "verbs": []
+ },
+ "tools_twitch-js-2.0.0.b42.js": {
+  "actions": [],
+  "bytes": 106048,
+  "class": "lib",
+  "verbs": []
+ }
+}

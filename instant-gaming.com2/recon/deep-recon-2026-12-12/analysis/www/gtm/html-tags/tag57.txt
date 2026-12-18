@@ -1,0 +1,14 @@
+[
+ "template",
+ "<script type=\"text/gtmscript\">try{fbq(\"track\",\"Search\",{search_string:",
+ [
+  "escape",
+  [
+   "macro",
+   39
+  ],
+  8,
+  16
+ ],
+ "})}catch(a){console.log(\"GTM err: \"+a)};</script>"
+]

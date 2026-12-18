@@ -1,0 +1,11 @@
+verb	host	route	body_keys
+addReaction	www.instant-gaming.com	/en/blog/{token}/reactions/	reaction
+addReaction	www.instant-gaming.com	/en/blog/{token}/reactions/	reaction,usid
+addReaction	www.instant-gaming.com	/en/blog/{token}/reactions/	reaction[],usid
+changeemail	www.instant-gaming.com	/en/settings/	newemail,newemail2,oldpassword,usid
+changeemail	www.instant-gaming.com	/en/settings/	newemail,newemail2,oldpassword[],usid
+changeemail	www.instant-gaming.com	/en/settings/	newemail,newemail2,usid
+deleteBillingAddress	www.instant-gaming.com	/en/settings/	address_id,usid
+downloadPartnerInvoice	www.instant-gaming.com	/en/partnership/	
+saveBillingAddress	www.instant-gaming.com	/en/settings/	current_address[address],current_address[country_code],current_address[fullname],current_address[id],current_address[is_certified],current_address[is_first_registration],usid
+selectBillingAddress	www.instant-gaming.com	/en/settings/	address_id,usid

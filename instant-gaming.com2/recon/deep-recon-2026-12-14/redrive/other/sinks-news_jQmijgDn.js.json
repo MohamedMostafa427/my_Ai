@@ -1,0 +1,21 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/jQmijgDn.js",
+ "label": "news:jQmijgDn.js",
+ "size": 993,
+ "cats": {
+  "redirect_sink": [
+   {
+    "off": 861,
+    "match": "redirectTo",
+    "ctx": "1)})}function x(e=null,t=null){e===null&&(e=f.query.q),t===null&&(t=f.query.page),d.push({query:{q:e,page:t}})}function S(e){i({path:u({name:`search`}),query:{q:e,page:1}})}return{redirectToSearch:S,isSearchLoading:v,isSearchBarOpen:p,hits:h,nbPages:g,page:_,doSearch:b,pushQuery:x,searchQuery:m}}export{l as t};"
+   }
+  ],
+  "cspt_gadget": [
+   {
+    "off": 534,
+    "match": ".content",
+    "ctx": "v.value=!0,m.value!==e&&(m.value=e);let r=`articles/search?query=${encodeURIComponent(e)}&page=${t}`;return await a(l(r),`$jupFcJbHCf`).then(e=>{if(n!==y)return;let t=e.data.value?.content??{};for(;h.length>0;)h.pop();for(let e of t.hits??[])h.push(e);g.value=t.nbPages??0,_.value=(t.page??0)+1}).finally(()=>{n===y&&(v.value=!1)})}function x(e=null,t=null){e===null&&"
+   }
+  ]
+ }
+}

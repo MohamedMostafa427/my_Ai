@@ -1,0 +1,32 @@
+# Endpoints / paths extracted from com.instantgaming.android.news (news.apk v1.1.4 / vc 1206)
+# LOCAL-FILE ANALYSIS ONLY. No request was sent to any of these.
+
+# ---- IG backend endpoints ----
+https://news.instant-gaming.com/                 base_url_website / host_service_api (WebView root)
+https://news.instant-gaming.com/api/articles/latest   [ALREADY-MAPPED] news articles feed (task says news backend already refuted)
+https://auth.instant-gaming.com/                 host_service_auth_api (login/auth WebView host)
+https://auth.instant-gaming.com/lost-password/   carve-out path in WebView host-trust map (a/p.java c())
+https://www.instant-gaming.com/en/privacy-policy/   consent_link_url
+https://gaming-cdn.com/images/news/articles/{id}/cover/470x282/{seoName}-{coverFilename}.jpg   article cover CDN
+
+# ---- WebView download-trigger query-param shapes (a/p.java h()) ----
+# A trusted-host https URL containing ANY of these is treated as a file download, not a page load:
+?order=download
+?export_data=1
+?i=true
+<url ending in>.pdf
+
+# ---- JS bridge surface (Model/Web/JSBridge.java, registered as "IGABridge") ----
+# Reachable only from pages on the 3 allowlisted hosts (incl. auth.staging.instant-gaming.com).
+IGABridge.sendMessage(json)  -> JSUserData dispatch:
+  NATIVE_SHARE        : native share intent (title,url from page)
+  CONSENT             : toggle FirebaseAnalytics collection (analytics=true/false)
+  USER_DATA           : stores page-supplied user_id / usid / lang into app content manager
+  ASK_REVIEW          : in-app review prompt
+  LOGIN_GOOGLE        : triggers native Google login, redirect_url chosen by the page
+  LOGIN_FACEBOOK      : triggers native Facebook login, redirect_url chosen by the page
+  TWO_FA_ACTIVATION   : triggers FB/Google 2FA flow
+
+# ---- third-party OAuth paths (NOT IG; from WebView URL policy) ----
+discord.com/api/oauth2/authorize , discord.com/oauth2/authorize , discord.com/login
+appleid.apple.com ... authorize

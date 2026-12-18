@@ -1,0 +1,87 @@
+--- sib-0803-other/www-api-banner-partner-loader.js (beautified)
++++ live-2026-12-12/api_banner_partner_loader.js (beautified)
+@@ -2,64 +2,64 @@
+     'use strict';
+     const bannerData = {
+         "fr": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "Tous vos jeux vid\u00e9os, moins cher",
+             "cta_content": "D\u00e9couvrir",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/fr\/?utm_source=dynamic_banner&utm_campaign=0TOUS+"
++            "destination_url": "https:\/\/www.instant-gaming.com\/fr\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         },
+         "en": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "All your Video Games, cheaper",
+             "cta_content": "Discover",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/en\/?utm_source=dynamic_banner&utm_campaign=0ALL+Y"
++            "destination_url": "https:\/\/www.instant-gaming.com\/en\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         },
+         "es": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "Todos tus videojuegos m\u00e1s baratos",
+             "cta_content": "Desc\u00fabrelos",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/es\/?utm_source=dynamic_banner&utm_campaign=0TODOS"
++            "destination_url": "https:\/\/www.instant-gaming.com\/es\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         },
+         "it": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "Tutti i tuoi videogiochi, scontati",
+             "cta_content": "Scoprili",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/it\/?utm_source=dynamic_banner&utm_campaign=0TUTTI"
++            "destination_url": "https:\/\/www.instant-gaming.com\/it\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         },
+         "de": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "All deine Games, g\u00fcnstiger",
+             "cta_content": "Jetzt entdecken",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/de\/?utm_source=dynamic_banner&utm_campaign=0ALL+D"
++            "destination_url": "https:\/\/www.instant-gaming.com\/de\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         },
+         "pt": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "Todos os teus videojogos, mais baratos.",
+             "cta_content": "Descobrir",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/pt\/?utm_source=dynamic_banner&utm_campaign=0TODOS"
++            "destination_url": "https:\/\/www.instant-gaming.com\/pt\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         },
+         "br": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "Todos os seus jogos, mais baratos.",
+             "cta_content": "Descobrir",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/br\/?utm_source=dynamic_banner&utm_campaign=0TODOS"
++            "destination_url": "https:\/\/www.instant-gaming.com\/br\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         },
+         "da": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "All your Video Games, cheaper",
+             "cta_content": "Discover",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/da\/?utm_source=dynamic_banner&utm_campaign=0ALL+Y"
++            "destination_url": "https:\/\/www.instant-gaming.com\/da\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         },
+         "nl": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "All your Video Games, cheaper",
+             "cta_content": "Discover",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/nl\/?utm_source=dynamic_banner&utm_campaign=0ALL+Y"
++            "destination_url": "https:\/\/www.instant-gaming.com\/nl\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         },
+         "pl": {
+-            "image": "themes\/igv2\/images\/banner\/default.jpg?v=1",
++            "image": "images\/bp\/36\/36-en.jpg?v=1796307416",
+             "content": "Wszystkie Twoje gry wideo, taniej",
+             "cta_content": "Sprawd\u017a oferty!",
+-            "destination_url": "https:\/\/www.instant-gaming.com\/pl\/?utm_source=dynamic_banner&utm_campaign=0WSZYS"
++            "destination_url": "https:\/\/www.instant-gaming.com\/pl\/?utm_source=dynamic_banner&utm_campaign=20153WARHA"
+         }
+     };
+     const config = {

@@ -1,0 +1,47 @@
+# wayback id_ fetch: https://web.archive.org/web/20210308201334id_/https://www.instant-gaming.com/min/ig-igv1-js-toptrending.js?v=1615225023
+# final: https://web.archive.org/web/20210308201334id_/https://www.instant-gaming.com/min/ig-igv1-js-toptrending.js?v=1615225023
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:07:38 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Content-Length: 31641
+Connection: close
+x-archive-orig-date: Mon, 08 Mar 2021 20:13:35 GMT
+x-archive-orig-content-length: 31641
+x-archive-orig-connection: keep-alive
+x-archive-orig-expires: Mon, 08 Mar 2021 20:43:34 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-cache-control: max-age=2678400
+content-encoding: gzip
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Mon, 08 Mar 2021 17:36:41 GMT
+x-archive-orig-etag: "pub1615225001;gz"
+x-archive-orig-cf-cache-status: MISS
+x-archive-orig-accept-ranges: bytes
+x-archive-orig-cf-request-id: 08b5124f120000930afb024000000001
+x-archive-orig-expect-ct: max-age=604800, report-uri="https://report-uri.cloudflare.com/cdn-cgi/beacon/expect-ct"
+x-archive-orig-server: cloudflare
+x-archive-orig-cf-ray: 62ceb991b89d930a-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Mon, 08 Mar 2021 20:13:34 GMT
+link: <https://www.instant-gaming.com/min/ig-igv1-js-toptrending.js?v=1615225023>; rel="original", <https://web.archive.org/web/timemap/link/https://www.instant-gaming.com/min/ig-igv1-js-toptrending.js?v=1615225023>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.instant-gaming.com/min/ig-igv1-js-toptrending.js?v=1615225023>; rel="timegate", <https://web.archive.org/web/20210308201334/https://www.instant-gaming.com/min/ig-igv1-js-toptrending.js?v=1615225023>; rel="first memento"; datetime="Mon, 08 Mar 2021 20:13:34 GMT", <https://web.archive.org/web/20210308201334/https://www.instant-gaming.com/min/ig-igv1-js-toptrending.js?v=1615225023>; rel="memento"; datetime="Mon, 08 Mar 2021 20:13:34 GMT", <https://web.archive.org/web/20210308201334/https://www.instant-gaming.com/min/ig-igv1-js-toptrending.js?v=1615225023>; rel="last memento"; datetime="Mon, 08 Mar 2021 20:13:34 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: spn2-20210308213326/spn2-20210308195837-wwwb-spn11.us.archive.org-8000.warc.gz
+server-timing: captures_list;dur=0.659415, exclusion.robots;dur=0.083880, exclusion.robots.policy;dur=0.068990, esindex;dur=0.009317, cdx.remote;dur=10.618568, LoadShardBlock;dur=231.191677, PetaboxLoader3.datanode;dur=85.055737, Locations.resolve;dur=146.116775, load_resource;dur=161.950695
+x-app-server: wwwb-app218-dc8
+x-ts: 200
+x-tr: 453
+server-timing: TR;dur=0,Tw;dur=854,Tc;dur=3
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

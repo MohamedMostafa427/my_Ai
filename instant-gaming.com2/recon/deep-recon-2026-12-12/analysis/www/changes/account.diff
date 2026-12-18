@@ -1,0 +1,105 @@
+--- com2-1210/ig-igv2-js-en-account.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-account.js (beautified)
+@@ -2541,14 +2541,7 @@
+                         level: 5
+                     }
+                 },
+-                algoliaConfig: {
+-                    type: 'address',
+-                    language: window.langCurrent,
+-                    aroundLatLngViaIP: false
+-                },
+-                error: '',
+-                throttleTimeout: null,
+-                throttledValue: ''
++                error: ''
+             }
+         },
+         watch: {
+@@ -2567,18 +2560,6 @@
+                             updateTotalPrice();
+                         }
+                     }
+-                    this.setAlgoliaConfiguration();
+-                }
+-            }, 'nav.current' (newValue, oldValue) {
+-                if (newValue != oldValue && newValue == this.sections.modal_form.name && window.placesAutocomplete) {
+-                    this.initAlgoliaPlaces();
+-                }
+-            }, 'throttledValue' (newValue, oldValue) {
+-                if (newValue != oldValue) {
+-                    this.current_address.address = newValue;
+-                }
+-                if (oldValue.length >= 3 && newValue.length < 3 && window.placesAutocomplete) {
+-                    window.placesAutocomplete.close();
+                 }
+             }
+         },
+@@ -2673,7 +2654,7 @@
+                     animationDuration: 0,
+                     'afterClose': function() {
+                         self.nav.current = self.sections.home.name;
+-                        self.resetData(['modal', 'error', 'throttleTimeout', 'throttledValue']);
++                        self.resetData(['modal', 'error']);
+                     },
+                     'afterShow': function() {
+                         document.getElementsByClassName('fancybox-overlay')[0].addEventListener("mousedown", function(event) {
+@@ -2714,13 +2695,12 @@
+                 this.showModal();
+             }, newBillingAddress() {
+                 this.form_mode = this.form_options.new;
+-                this.resetData(['current_address', 'throttledValue']);
++                this.resetData('current_address');
+                 this.selectDefaultCountry();
+                 this.goTo(this.sections.modal_form.name);
+             }, editAddress(addressObject) {
+                 this.form_mode = this.form_options.edit;
+                 this.current_address = this.hydrateObject(addressObject);
+-                this.throttledValue = addressObject.billing_address;
+                 this.goTo(this.sections.modal_form.name);
+             }, hydrateObject(object) {
+                 return {
+@@ -2841,43 +2821,6 @@
+                     this.prev();
+                 }
+                 this.resetData('modal');
+-            }, initAlgoliaPlaces() {}, setThrottleHandlers() {
+-                $(this.$refs.throttler).on('focusout', function() {
+-                    if (window.placesAutocomplete) {
+-                        window.placesAutocomplete.close();
+-                    }
+-                });
+-                $(this.$refs.throttler).on('keypress', function(e) {
+-                    if (e.which === 13 && window.placesAutocomplete && $('.ap-suggestion').length > 0) {
+-                        $('.ap-suggestion').first().click();
+-                    }
+-                });
+-            }, setAlgoliaConfiguration() {
+-                const self = this;
+-                if (window.placesAutocomplete) {
+-                    if (this.current_address.country_code) {
+-                        if (['ES-CA', 'ES-CE', 'ES-ML'].includes(this.current_address.country_code)) {
+-                            this.algoliaConfig.countries = ['es'];
+-                        } else if (['GP', 'GF', 'MQ', 'RE', 'YT'].includes(this.current_address.country_code)) {
+-                            this.algoliaConfig.countries = ['fr'];
+-                        } else if (['PT-AZ', 'PT-MD'].includes(this.current_address.country_code)) {
+-                            this.algoliaConfig.countries = ['pt'];
+-                        } else {
+-                            this.algoliaConfig.countries = [this.current_address.country_code.toLowerCase()];
+-                        }
+-                    }
+-                    window.placesAutocomplete.configure(this.algoliaConfig);
+-                    window.placesAutocomplete.on('change', function resultSelected(e) {
+-                        if (!e.suggestion.name) {
+-                            return false;
+-                        }
+-                        let choosenAddress = e.suggestion.name + (', ' + e.suggestion.postcode || '') + (', ' + e.suggestion.city || '');
+-                        self.throttledValue = choosenAddress;
+-                        self.current_address.address = choosenAddress;
+-                    });
+-                }
+-            }, throttle() {
+-                return false;
+             }, selectDefaultCountry() {
+                 this.current_address.country_code = this.ue_countries.includes(window.currentCountry) ? '' : window.currentCountry;
+             }

@@ -1,0 +1,359 @@
+--- sib-0803/www-account.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-account.js (beautified)
+@@ -19,9 +19,7 @@
+     function showFeedbackMessage(selector, timeout = 5000) {
+         selector.removeClass('hidden').show();
+         setTimeout(function() {
+-            selector.slideUp(function() {
+-                selector.addClass('hidden');
+-            });
++            selector.addClass('hidden');
+         }, timeout);
+     }
+     display();
+@@ -384,23 +382,53 @@
+             baseClass: 'fancybox-popin',
+             animationDuration: 0,
+             touch: false,
+-            autoFocus: false
++            autoFocus: false,
++            hash: false
+         });
+         return false;
+     });
+     $('#submit-dissociate').on('click', function() {
++        $('#dissociate-account-form').submit();
++        return false;
++    });
++    $('#dissociate-account-form').on('submit', function() {
++        const $form = $(this);
++        const $submit = $('#submit-dissociate');
++        const $warning = $('#message-dissociate-pass-warning');
+         const newPassword1 = $('#dissociate-new-password1').val();
+         const newPassword2 = $('#dissociate-new-password2').val();
++        $warning.hide();
+         if ('' === newPassword1 || '' === newPassword2 || newPassword1.length < MIN_PASSWORD_LENGTH || newPassword2.length < MIN_PASSWORD_LENGTH) {
+-            alert(window.dissociateError1);
++            $warning.text(window.dissociateError1).show();
+             return false;
+         }
+         if (newPassword1 !== newPassword2) {
+-            alert(window.dissociateError2);
++            $warning.text(window.dissociateError2).show();
+             return false;
+         }
+-        $('#dissociate-account-form').submit();
+-        $.fancybox.close();
++        if ($submit.prop('disabled')) {
++            return false;
++        }
++        $submit.prop('disabled', true);
++        $.ajax({
++            url: $form.attr('action'),
++            method: 'POST',
++            dataType: 'JSON',
++            data: $form.serialize()
++        }).done(function(response) {
++            if (response.success) {
++                window.location.reload();
++                return;
++            }
++            $.fancybox.close();
++            $submit.prop('disabled', false);
++            window.igPopin.show(response.alert);
++        }).fail(function() {
++            $submit.prop('disabled', false);
++            window.igPopin.showWarning({
++                message: window.globalLangs._ERROR_OCCURRED_
++            });
++        });
+         return false;
+     });
+     initPasswordValidation('#ig-chgpass-pass2');
+@@ -2513,14 +2541,7 @@
+                         level: 5
+                     }
+                 },
+-                algoliaConfig: {
+-                    type: 'address',
+-                    language: window.langCurrent,
+-                    aroundLatLngViaIP: false
+-                },
+-                error: '',
+-                throttleTimeout: null,
+-                throttledValue: ''
++                error: ''
+             }
+         },
+         watch: {
+@@ -2539,18 +2560,6 @@
+                             updateTotalPrice();
+                         }
+                     }
+-                    this.setAlgoliaConfiguration();
+-                }
+-            }, 'nav.current' (newValue, oldValue) {
+-                if (newValue != oldValue && newValue == this.sections.modal_form.name && window.placesAutocomplete) {
+-                    this.initAlgoliaPlaces();
+-                }
+-            }, 'throttledValue' (newValue, oldValue) {
+-                if (newValue != oldValue) {
+-                    this.current_address.address = newValue;
+-                }
+-                if (oldValue.length >= 3 && newValue.length < 3 && window.placesAutocomplete) {
+-                    window.placesAutocomplete.close();
+                 }
+             }
+         },
+@@ -2639,12 +2648,13 @@
+                 const self = this;
+                 jQuery.fancybox.open({
+                     src: '#billing_addresses_modal',
++                    baseClass: 'popin-billing-address',
+                     touch: false,
+                     autoFocus: false,
+                     animationDuration: 0,
+                     'afterClose': function() {
+                         self.nav.current = self.sections.home.name;
+-                        self.resetData(['modal', 'error', 'throttleTimeout', 'throttledValue']);
++                        self.resetData(['modal', 'error']);
+                     },
+                     'afterShow': function() {
+                         document.getElementsByClassName('fancybox-overlay')[0].addEventListener("mousedown", function(event) {
+@@ -2685,13 +2695,12 @@
+                 this.showModal();
+             }, newBillingAddress() {
+                 this.form_mode = this.form_options.new;
+-                this.resetData(['current_address', 'throttledValue']);
++                this.resetData('current_address');
+                 this.selectDefaultCountry();
+                 this.goTo(this.sections.modal_form.name);
+             }, editAddress(addressObject) {
+                 this.form_mode = this.form_options.edit;
+                 this.current_address = this.hydrateObject(addressObject);
+-                this.throttledValue = addressObject.billing_address;
+                 this.goTo(this.sections.modal_form.name);
+             }, hydrateObject(object) {
+                 return {
+@@ -2812,43 +2821,6 @@
+                     this.prev();
+                 }
+                 this.resetData('modal');
+-            }, initAlgoliaPlaces() {}, setThrottleHandlers() {
+-                $(this.$refs.throttler).on('focusout', function() {
+-                    if (window.placesAutocomplete) {
+-                        window.placesAutocomplete.close();
+-                    }
+-                });
+-                $(this.$refs.throttler).on('keypress', function(e) {
+-                    if (e.which === 13 && window.placesAutocomplete && $('.ap-suggestion').length > 0) {
+-                        $('.ap-suggestion').first().click();
+-                    }
+-                });
+-            }, setAlgoliaConfiguration() {
+-                const self = this;
+-                if (window.placesAutocomplete) {
+-                    if (this.current_address.country_code) {
+-                        if (['ES-CA', 'ES-CE', 'ES-ML'].includes(this.current_address.country_code)) {
+-                            this.algoliaConfig.countries = ['es'];
+-                        } else if (['GP', 'GF', 'MQ', 'RE', 'YT'].includes(this.current_address.country_code)) {
+-                            this.algoliaConfig.countries = ['fr'];
+-                        } else if (['PT-AZ', 'PT-MD'].includes(this.current_address.country_code)) {
+-                            this.algoliaConfig.countries = ['pt'];
+-                        } else {
+-                            this.algoliaConfig.countries = [this.current_address.country_code.toLowerCase()];
+-                        }
+-                    }
+-                    window.placesAutocomplete.configure(this.algoliaConfig);
+-                    window.placesAutocomplete.on('change', function resultSelected(e) {
+-                        if (!e.suggestion.name) {
+-                            return false;
+-                        }
+-                        let choosenAddress = e.suggestion.name + (', ' + e.suggestion.postcode || '') + (', ' + e.suggestion.city || '');
+-                        self.throttledValue = choosenAddress;
+-                        self.current_address.address = choosenAddress;
+-                    });
+-                }
+-            }, throttle() {
+-                return false;
+             }, selectDefaultCountry() {
+                 this.current_address.country_code = this.ue_countries.includes(window.currentCountry) ? '' : window.currentCountry;
+             }
+@@ -2874,7 +2846,7 @@
+             return {
+                 password: '',
+                 tfa_token: '',
+-                qrcode_url: '',
++                otpauth_uri: '',
+                 tfa_code: '',
+                 step: 'password',
+                 error: false,
+@@ -2888,9 +2860,21 @@
+         },
+         watch: {
+             'tfa_code' (value) {
+-                if (value.length >= 6) {
++                if (value.length < 6) {
++                    return;
++                }
++                if ('confirm-disable' === this.step) {
++                    this.confirmDisableTfaCode();
++                } else {
+                     this.confirmTfaCode();
+                 }
++            }, 'step' (value) {
++                if ('configure' !== value || !this.otpauth_uri) {
++                    return;
++                }
++                this.$nextTick(() => {
++                    this.renderQrcode();
++                });
+             }
+         },
+         methods: {
+@@ -2911,30 +2895,30 @@
+                     }
+                 });
+                 $('#two-factor-auth-password').focus();
+-            }, validatePassword(accessToken = null) {
++            }, validatePassword(accessToken = null, appleSource = null) {
+                 $.ajax({
+                     url: window.accountHref,
+                     type: 'POST',
+                     data: {
+                         process: 'validate_password',
+                         password: this.password,
+-                        is_enabled: this.isEnabled,
+                         third_part_app: this.thirdPartApp,
+                         usid: this.getUsid(),
+-                        access_token: accessToken
++                        access_token: accessToken,
++                        apple_source: appleSource
+                     },
+                     dataType: 'JSON'
+                 }).done((data) => {
+                     if (data.success) {
+                         if (data.action === 'enable') {
+                             this.tfa_token = data.tfa_token;
+-                            this.qrcode_url = data.qrcode_url;
++                            this.otpauth_uri = data.otpauth_uri;
+                             this.error = false;
+                             this.goTo('configure');
+                         } else if ('disable' === data.action) {
+-                            this.resetData();
+-                            this.isEnabled = false;
+-                            this.goTo('succeed');
++                            this.tfa_code = '';
++                            this.error = false;
++                            this.goTo('confirm-disable');
+                         }
+                         if (this.thirdPartApp) {
+                             this.showModal();
+@@ -2961,7 +2945,6 @@
+                     type: 'POST',
+                     data: {
+                         process: 'confirm_tfa_code',
+-                        tfa_token: this.tfa_token,
+                         tfa_code: this.tfa_code,
+                         usid: this.getUsid()
+                     },
+@@ -2975,17 +2958,55 @@
+                         this.error = true;
+                     }
+                 });
++            }, confirmDisableTfaCode() {
++                $.ajax({
++                    url: window.accountHref,
++                    type: 'POST',
++                    data: {
++                        process: 'confirm_disable_tfa_code',
++                        tfa_code: this.tfa_code,
++                        usid: this.getUsid()
++                    },
++                    dataType: 'JSON'
++                }).done((data) => {
++                    if (data.success) {
++                        this.isEnabled = false;
++                        this.goTo('succeed');
++                    } else if (data.rate_limited) {
++                        window.igPopin.showWarning({
++                            message: data.error_message
++                        });
++                    } else {
++                        this.error = true;
++                    }
++                });
+             }, goTo(target) {
+-                if ('configure' === target) {
++                if (['configure', 'confirm-disable'].includes(target)) {
+                     this.tfa_code = '';
+                 }
+                 this.error = false;
+                 this.step = target;
++            }, renderQrcode() {
++                const container = this.$refs.qrcode;
++                if (!container) {
++                    return;
++                }
++                container.innerHTML = '';
++                new QRCode(container, {
++                    text: this.otpauth_uri,
++                    width: 150,
++                    height: 150,
++                    colorDark: '#272727',
++                    colorLight: '#ffffff',
++                    correctLevel: QRCode.CorrectLevel.M,
++                    quietZone: 0,
++                    drawer: 'canvas'
++                });
+             }, resetData() {
+                 this.step = 'password';
+                 this.password = '';
+                 this.tfa_code = '';
+-                this.qrcode_url = '';
++                this.otpauth_uri = '';
+                 this.error = false;
+             }, copyToken() {
+                 this.copyPaste(this.tfa_token);
+@@ -3060,7 +3081,7 @@
+                 AppleID.auth.signIn();
+                 return false;
+             }, loginWithDiscord() {
+-                window.location = '/user/connect/discord?flash=0&fresh=1&context=register&redirect=' + window.discordRedirect;
++                window.location = '/user/connect/discord?flash=0&fresh=1&context=register&redirect_to=' + window.discordRedirect;
+                 return false;
+             }, checkMobileAppVersion() {
+                 const uagMajorVersion = navigator.userAgent ? parseInt(navigator.userAgent.match(/(\d+)(\.\d+)+/)[1]) : 0;
+@@ -3098,7 +3119,7 @@
+                 }
+                 document.addEventListener('AppleIDSignInOnSuccess', (response) => {
+                     if (response && response.detail) {
+-                        this.validatePassword(response.detail.authorization.code);
++                        this.validatePassword(response.detail.authorization.code, 'web');
+                     }
+                 });
+             }
+@@ -3156,9 +3177,20 @@
+                     if (!optionsResponse || !optionsResponse.success) {
+                         throw new Error('Could not get registration options');
+                     }
+-                    const credential = await navigator.credentials.create({
+-                        publicKey: window.PublicKeyCredential.parseCreationOptionsFromJSON(optionsResponse.options)
+-                    });
++                    let credential;
++                    try {
++                        credential = await navigator.credentials.create({
++                            publicKey: window.PublicKeyCredential.parseCreationOptionsFromJSON(optionsResponse.options)
++                        });
++                    } catch (error) {
++                        if (error && error.name === 'InvalidStateError') {
++                            window.igPopin.showWarning({
++                                message: this.lang.alreadyRegistered
++                            });
++                            return;
++                        }
++                        throw error;
++                    }
+                     if (!credential) {
+                         return;
+                     }

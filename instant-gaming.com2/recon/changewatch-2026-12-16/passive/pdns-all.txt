@@ -1,0 +1,62 @@
+# Passive DNS aggregators — 2026-12-16 delta pass
+
+## hackertarget hostsearch — instant-gaming.com
+ads.instant-gaming.com
+api.instant-gaming.com
+auth.instant-gaming.com
+clutch.instant-gaming.com
+consent-api.instant-gaming.com
+email.instant-gaming.com
+email.email.instant-gaming.com
+fps.instant-gaming.com
+ig-httpd.ig.ig-prod.instant-gaming.com
+email.n.instant-gaming.com
+o1.n3.instant-gaming.com
+news.instant-gaming.com
+o1.news.instant-gaming.com
+search.instant-gaming.com
+staging.instant-gaming.com
+staging-news.instant-gaming.com
+consent-api.staging.instant-gaming.com
+email.test-email.instant-gaming.com
+tk.instant-gaming.com
+www.instant-gaming.com
+
+## hackertarget hostsearch — igstaff.com
+metabase.igstaff.com
+node.igstaff.com
+node-staging.igstaff.com
+staging.igstaff.com
+cftest.staging.igstaff.com
+
+## hackertarget hostsearch — ig.team
+ig.team
+gitlab.ig.team
+gitlab-registry.ig.team
+node.ig.team
+
+## hackertarget hostsearch — gaming-cdn.com
+www.gaming-cdn.com
+
+## hackertarget hostsearch — fb-analytics.com
+fb-analytics.com
+www.fb-analytics.com
+
+## rapiddns subdomain — instant-gaming.com
+www.instant-gaming.com
+news.instant-gaming.com
+etcwmg.instant-gaming.com
+o1.n3.instant-gaming.com
+ig-httpd.ig.ig-prod.instant-gaming.com
+servers.instant-gaming.com
+n.instant-gaming.com
+s3.instant-gaming.com
+s1.instant-gaming.com
+s2.instant-gaming.com
+
+## urlscan.io search domain:instant-gaming.com
+email.n.instant-gaming.com
+www.instant-gaming.com
+auth.instant-gaming.com
+instant-gaming.com
+news.instant-gaming.com

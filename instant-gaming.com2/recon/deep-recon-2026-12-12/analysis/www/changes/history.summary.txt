@@ -1,0 +1,7 @@
+# ig-igv2-js-en-history.js vs sib-0803/www-history.js [primary]
+# lines added 7 removed 1; security-keyword lines: +0 -0
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
+
+## REMOVED (security-keyword lines)

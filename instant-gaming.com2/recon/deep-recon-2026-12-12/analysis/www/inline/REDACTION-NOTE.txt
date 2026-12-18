@@ -1,0 +1,1 @@
+note: user handles/avatar ids redacted post-extraction (sha-named file content differs from page bytes)

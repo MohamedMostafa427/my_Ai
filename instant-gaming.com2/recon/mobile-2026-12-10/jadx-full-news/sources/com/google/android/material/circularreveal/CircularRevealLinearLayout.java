@@ -1,0 +1,87 @@
+package com.google.android.material.circularreveal;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.drawable.Drawable;
+import android.util.AttributeSet;
+import android.widget.LinearLayout;
+
+/* JADX INFO: compiled from: r8-map-id-e1c6f55ac485730347bd0a50f39895075f4465f320570ac22570ffed2288e77f */
+/* JADX INFO: loaded from: classes.dex */
+public class CircularRevealLinearLayout extends LinearLayout implements c {
+    private final b helper;
+
+    public CircularRevealLinearLayout(Context context) {
+        this(context, null);
+    }
+
+    @Override // com.google.android.material.circularreveal.b.a
+    public void actualDraw(Canvas canvas) {
+        super.draw(canvas);
+    }
+
+    @Override // com.google.android.material.circularreveal.b.a
+    public boolean actualIsOpaque() {
+        return super.isOpaque();
+    }
+
+    @Override // com.google.android.material.circularreveal.c
+    public void buildCircularRevealCache() {
+        this.helper.a();
+    }
+
+    @Override // com.google.android.material.circularreveal.c
+    public void destroyCircularRevealCache() {
+        this.helper.b();
+    }
+
+    @Override // android.view.View
+    public void draw(Canvas canvas) {
+        b bVar = this.helper;
+        if (bVar != null) {
+            bVar.c(canvas);
+        } else {
+            super.draw(canvas);
+        }
+    }
+
+    public Drawable getCircularRevealOverlayDrawable() {
+        return this.helper.e();
+    }
+
+    @Override // com.google.android.material.circularreveal.c
+    public int getCircularRevealScrimColor() {
+        return this.helper.f();
+    }
+
+    @Override // com.google.android.material.circularreveal.c
+    public c.e getRevealInfo() {
+        return this.helper.h();
+    }
+
+    @Override // android.view.View
+    public boolean isOpaque() {
+        b bVar = this.helper;
+        return bVar != null ? bVar.j() : super.isOpaque();
+    }
+
+    @Override // com.google.android.material.circularreveal.c
+    public void setCircularRevealOverlayDrawable(Drawable drawable) {
+        this.helper.k(drawable);
+    }
+
+    @Override // com.google.android.material.circularreveal.c
+    public void setCircularRevealScrimColor(int i10) {
+        this.helper.l(i10);
+    }
+
+    @Override // com.google.android.material.circularreveal.c
+    public void setRevealInfo(c.e eVar) {
+        this.helper.m(eVar);
+    }
+
+    public CircularRevealLinearLayout(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+        this.helper = new b(this);
+    }
+}

@@ -1,0 +1,15 @@
+# ig-igv2-js-en.js vs com2-1210/ig-igv2-js-en.js [primary]
+# lines added 48 removed 11; security-keyword lines: +4 -4
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++6799: }, callback, trackingExtra).then(() => {
++6812: }, callback);
++6904: }, callback);
++6915: }, _doCartAjax(postData, callback, trackingExtra = {}) {
+
+## REMOVED (security-keyword lines)
+-6799: }, callback, 'eeProductAdded', trackingExtra).then(() => {
+-6812: }, callback, quantity > 0 ? 'eeProductAdded' : 'eeProductRemoved');
+-6904: }, callback, 'eeProductRemoved');
+-6915: }, _doCartAjax(postData, callback, trackingEventName, trackingExtra = {}) {

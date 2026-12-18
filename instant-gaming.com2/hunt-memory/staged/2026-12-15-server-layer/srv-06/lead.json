@@ -1,0 +1,16 @@
+{"id":"srv-06","class":"client-IP trust (X-Forwarded-For / X-Real-IP)","endpoint":"GET www.instant-gaming.com /en/settings/ (authed as D)",
+"evidence":"scope.md (PHPSESSID CF-client-IP-bound); journal #27 (auto revoked when presented from foreign IP); CF appends (does not replace) client XFF",
+"capability":"any client; impact needs a separate stolen session or a per-IP limit to bypass",
+"hypothesis":"app derives client IP from leftmost client-supplied XFF (or X-Real-IP passed through nginx), so a spoofed value is treated as an IP change (kills session) or can be set to the victim's IP",
+"variable":"add X-Forwarded-For: 198.51.100.<n> (then X-Real-IP)",
+"expected_signal":"authed 200 flips to login redirect / auto cleared when only the header changes",
+"rank":{"impact":"L","exploitability":"M","evidence":"L"},
+"staged_dir":"hunt-memory/staged/2026-12-15-server-layer/srv-06/","confirm_req":"requests.http#X1",
+"ladder":[
+ {"rung":0,"req":"requests.http#X0","oracle":"200 authed baseline","stop_if":"not 200 -> re-login first"},
+ {"rung":1,"req":"requests.http#X1","oracle":"opaqueredirect/302 or Set-Cookie auto Max-Age=0","stop_if":"200 alive -> try X1b once"},
+ {"rung":1.5,"req":"requests.http#X1b","oracle":"same with X-Real-IP","stop_if":"200 alive -> REFUTED"},
+ {"rung":2,"req":"requests.http#X2","oracle":"header-less re-check: session killed or alive","stop_if":"record -> STOP"}],
+"on_block":{"likely_control":"nginx real_ip from CF ranges / app uses CF-Connecting-IP","next_experiment":"True-Client-IP once, then abandon"},
+"unfired_preconditions":["D logged in in window C"],
+"floor_notes":"May log D out (throwaway; operator re-login). 198.51.100.0/24 = TEST-NET-2, belongs to nobody."}

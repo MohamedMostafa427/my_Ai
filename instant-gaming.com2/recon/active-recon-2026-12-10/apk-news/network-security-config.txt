@@ -1,0 +1,17 @@
+# network_security_config analysis — com.instantgaming.android.news (news.apk v1.1.4 / vc 1206)
+# LOCAL-FILE ANALYSIS ONLY.
+
+RESULT: No custom network security config present.
+  - AndroidManifest <application> has NO android:networkSecurityConfig attribute.
+  - No res/xml/network_security_config.xml exists in the APK (res/xml/ holds only data_extraction_rules,
+    provider_paths, news_app_widget_info, splits0, and two material-component xmls).
+
+Cleartext:
+  - android:usesCleartextTraffic="false"  (manifest) => cleartext HTTP blocked app-wide.
+  - targetSdk=36 (default-deny cleartext anyway). minSdk=27.
+
+<domain> backend entries: N/A (no NSC file). Real backend hosts are instead in strings.xml / code
+  (see hosts.txt): news.instant-gaming.com, auth.instant-gaming.com, auth.staging.instant-gaming.com.
+
+Certificate pinning: none declared via NSC (no <pin-set>). (Any pinning would be code-level, e.g. OkHttp
+  CertificatePinner — not observed in a quick pass; not in scope of this NSC step.)

@@ -1,0 +1,18 @@
+package b6;
+
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+
+/* JADX INFO: compiled from: r8-map-id-77eeec36c51623496f03e31b2911a7230b7c895a75907ab14cee8adc2b4a3c83 */
+/* JADX INFO: loaded from: classes.dex */
+final class q extends BroadcastReceiver {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    final /* synthetic */ r f6159a;
+
+    @Override // android.content.BroadcastReceiver
+    public final void onReceive(Context context, Intent intent) {
+        this.f6159a.a(context, intent);
+    }
+}

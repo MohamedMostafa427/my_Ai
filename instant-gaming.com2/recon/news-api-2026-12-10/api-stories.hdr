@@ -1,0 +1,20 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 12:48:39 GMT
+content-type: application/json
+server: cloudflare
+x-ig-cacheable: 0
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate, no-cache, private
+pragma: no-cache
+x-frame-options: SAMEORIGIN
+x-robots-tag: noindex
+x-content-type-options: nosniff
+vary: Accept-Encoding
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+set-cookie: ig_location=en; expires=Sat, 09 Jan 2027 12:48:39 GMT; Max-Age=2592000; path=/; secure; HttpOnly; SameSite=Lax
+set-cookie: PHPSESSID=12efebfca1466a18586195924dbf800c; path=/; HttpOnly
+set-cookie: ig_pid=97eda64f6377b3af; path=/
+set-cookie: __cf_bm=ZERcySbn6vBQmM2fpdddBrtsguU6M9c2Xrv_AT5TZNQ-1796906919.7264137-1.0.1.1-.o5EBlcZHujybBRj_31Gc8ZNVD2Q1YbmiGD9ZJkblq.We0C11S.EPIQJer7FfIoNjoJP7wn_W51iDSzMijQ53N3fXBgPSKx6SWvp6DOh25_Tksovf1g3sLkrtbve9NIB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Thu, 10 Dec 2026 13:18:39 GMT
+cf-ray: a67c5d784c44e219-MRS
+

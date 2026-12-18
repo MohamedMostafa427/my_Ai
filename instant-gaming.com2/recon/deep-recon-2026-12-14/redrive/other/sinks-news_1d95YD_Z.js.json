@@ -1,0 +1,116 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/1d95YD_Z.js",
+ "label": "news:1d95YD_Z.js",
+ "size": 16964,
+ "cats": {
+  "exec_eval": [
+   {
+    "off": 11440,
+    "match": "setTimeout(()=>{l(``",
+    "ctx": "r(`click`,w),!p.value&&f.value&&f.value.addEventListener(`keypress`,E),C())}function g(){c.value&&=!1}function v(e){if(m!==null&&(clearTimeout(m),m=null),d.value===``){p.value&&(m=setTimeout(()=>{l(``,1)},250));return}c.value=!0,p.value?m=setTimeout(()=>{l(e,1)},250):u(e)}function y(e){d.value=e.target.value,v(e.target.value)}function b(){d.value=``,v(``),C()}function C(){f.val"
+   }
+  ],
+  "redirect_sink": [
+   {
+    "off": 10990,
+    "match": ".assign(",
+    "ctx": ":(_(),t(h,{key:1},[r(m,{onToggleShowCategoriesPanel:n[2]||=e=>f()}),r(g)],64))]))]),_:1},8,[`name`])])]),o(d)?(_(),t(`div`,Ee)):E(``,!0)],64)}}},Oe=[`value`,`aria-label`],ke=Object.assign({name:`SearchBar`},{__name:`SearchBar`,setup(e){let r=A(),{t:s}=P(),{isSearchBarOpen:c,pushQuery:l,redirectToSearch:u,searchQuery:d}=K(),f=n(null),p=i(()=>r.name.includes(`search`)"
+   },
+   {
+    "off": 11097,
+    "match": "redirectTo",
+    "ctx": "d)?(_(),t(`div`,Ee)):E(``,!0)],64)}}},Oe=[`value`,`aria-label`],ke=Object.assign({name:`SearchBar`},{__name:`SearchBar`,setup(e){let r=A(),{t:s}=P(),{isSearchBarOpen:c,pushQuery:l,redirectToSearch:u,searchQuery:d}=K(),f=n(null),p=i(()=>r.name.includes(`search`)),m=null;r.query.q&&h();function h(){c.value||(c.value=!0,document.addEventListener(`click`,w),!p.value&&f.va"
+   },
+   {
+    "off": 13450,
+    "match": "window.location",
+    "ctx": "nner`,setup(e){let{t:s}=P(),{lang:c}=N(),{region:l}=Ae(),{postMessageToAppHandler:d}=L(),f=F(),p=n(window.mustShowCookiesConsent||!1),m=n(!1),h={analytics:!1,marketing:!1},g=i(()=>window.location.host.match(/^(news|www)\\.instant-gaming\\.com$/)?`https://consent-api.instant-gaming.com`:`https://consent-api.staging.instant-gaming.com`),v=i(()=>p.value);function y(){p.value=!0"
+   }
+  ],
+  "postmessage": [
+   {
+    "off": 13328,
+    "match": "postMessage",
+    "ctx": "marketing`},We={class:`title-small`},Ge={class:`readable`},Ke={class:`readable`},qe={class:`actions`},Je={__name:`CookieBanner`,setup(e){let{t:s}=P(),{lang:c}=N(),{region:l}=Ae(),{postMessageToAppHandler:d}=L(),f=F(),p=n(window.mustShowCookiesConsent||!1),m=n(!1),h={analytics:!1,marketing:!1},g=i(()=>window.location.host.match(/^(news|www)\\.instant-gaming\\.com$/)?`http"
+   }
+  ],
+  "token_url": [
+   {
+    "off": 7116,
+    "match": "new URL(",
+    "ctx": "class:`item closable`,href:`${o(u)()}discord`,target:`_blank`},[n[8]||=a(`div`,{class:`icon-discord icon-xs`},null,-1),a(`span`,null,b(o(f)(`_NEWS_DISCORD_`)),1)],8,fe)],64)}}};``+new URL(`apple.Dn3YCnaR.svg`,import.meta.url).href,``+new URL(`android.C15tQvlh.svg`,import.meta.url).href;var me={class:`footer`},he={key:0,class:`apps`},ge={class:`icons`},_e=[`href`,`ti"
+   },
+   {
+    "off": 7170,
+    "match": "new URL(",
+    "ctx": "_blank`},[n[8]||=a(`div`,{class:`icon-discord icon-xs`},null,-1),a(`span`,null,b(o(f)(`_NEWS_DISCORD_`)),1)],8,fe)],64)}}};``+new URL(`apple.Dn3YCnaR.svg`,import.meta.url).href,``+new URL(`android.C15tQvlh.svg`,import.meta.url).href;var me={class:`footer`},he={key:0,class:`apps`},ge={class:`icons`},_e=[`href`,`title`],ve=[`href`],ye={class:`links closable`},be={clas"
+   },
+   {
+    "off": 7925,
+    "match": "new URL(",
+    "ctx": "iv`,me,[o(m)?E(``,!0):(_(),t(`div`,he,[...n[0]||=[a(`a`,{href:`https://apps.apple.com/us/app/instant-gaming-news/id6471596011`,title:`iPhone App`,target:`_blank`},[a(`img`,{src:``+new URL(`apple.Dn3YCnaR.svg`,import.meta.url).href,loading:`lazy`,alt:`iPhone App`,height:`48px`,width:`120px`})],-1),a(`a`,{href:`https://play.google.com/store/apps/details?id=com.instant"
+   },
+   {
+    "off": 8188,
+    "match": "new URL(",
+    "ctx": "height:`48px`,width:`120px`})],-1),a(`a`,{href:`https://play.google.com/store/apps/details?id=com.instantgaming.android.news`,title:`Android App`,target:`_blank`},[a(`img`,{src:``+new URL(`android.C15tQvlh.svg`,import.meta.url).href,loading:`lazy`,alt:`Android App`,height:`45px`,width:`120px`})],-1)]])),a(`div`,ge,[(_(!0),t(h,null,f(Object.keys(o(g)),e=>(_(),t(`a`,{"
+   },
+   {
+    "off": 14094,
+    "match": "URLSearchParams",
+    "ctx": ":`denied`}),d({type:`consent`,data:{marketing:h.marketing?`true`:`false`,analytics:h.analytics?`true`:`false`}}),fetch(g.value,{method:`POST`,mode:`cors`,cache:`no-cache`,body:new URLSearchParams({lang:c.value||`en`,country:l.value||`XX`,value:JSON.stringify(h),version:1})})}return window.askCookiesConsent=function(){y()},window.igSetCookiesConsent=function(e){if(e!==`gran"
+   }
+  ],
+  "discord": [
+   {
+    "off": 6973,
+    "match": "discord",
+    "ctx": "=upcoming`,target:`_blank`},[n[7]||=a(`div`,{class:`icon-calendar icon-xs`},null,-1),a(`span`,null,b(o(f)(`_NEWS_UPCOMING_`)),1)],8,de),a(`a`,{class:`item closable`,href:`${o(u)()}discord`,target:`_blank`},[n[8]||=a(`div`,{class:`icon-discord icon-xs`},null,-1),a(`span`,null,b(o(f)(`_NEWS_DISCORD_`)),1)],8,fe)],64)}}};``+new URL(`apple.Dn3YCnaR.svg`,import.meta.url"
+   },
+   {
+    "off": 7028,
+    "match": "discord",
+    "ctx": "n-calendar icon-xs`},null,-1),a(`span`,null,b(o(f)(`_NEWS_UPCOMING_`)),1)],8,de),a(`a`,{class:`item closable`,href:`${o(u)()}discord`,target:`_blank`},[n[8]||=a(`div`,{class:`icon-discord icon-xs`},null,-1),a(`span`,null,b(o(f)(`_NEWS_DISCORD_`)),1)],8,fe)],64)}}};``+new URL(`apple.Dn3YCnaR.svg`,import.meta.url).href,``+new URL(`android.C15tQvlh.svg`,import.meta.ur"
+   },
+   {
+    "off": 7083,
+    "match": "DISCORD",
+    "ctx": "WS_UPCOMING_`)),1)],8,de),a(`a`,{class:`item closable`,href:`${o(u)()}discord`,target:`_blank`},[n[8]||=a(`div`,{class:`icon-discord icon-xs`},null,-1),a(`span`,null,b(o(f)(`_NEWS_DISCORD_`)),1)],8,fe)],64)}}};``+new URL(`apple.Dn3YCnaR.svg`,import.meta.url).href,``+new URL(`android.C15tQvlh.svg`,import.meta.url).href;var me={class:`footer`},he={key:0,class:`apps`}"
+   }
+  ],
+  "cspt_gadget": [
+   {
+    "off": 12682,
+    "match": ".content",
+    "ctx": "e=>g()},` + `,512),[[D,o(c)]]),n[4]||=a(`div`,{class:`icon-search-input`},null,-1)],2))}});function Ae(){let e=ee(`region`,()=>document.querySelector(`meta[property=user-region]`)?.content);function t(t){e.value=t}return{region:e,setRegion:t}}var je={key:0,class:`cookies-container`,id:`cookies-banner`},Me={key:0,class:`cookies`},Ne={class:`title-cookie`},Pe={class:`"
+   }
+  ],
+  "url_scheme": [
+   {
+    "off": 7116,
+    "match": "new URL(",
+    "ctx": "class:`item closable`,href:`${o(u)()}discord`,target:`_blank`},[n[8]||=a(`div`,{class:`icon-discord icon-xs`},null,-1),a(`span`,null,b(o(f)(`_NEWS_DISCORD_`)),1)],8,fe)],64)}}};``+new URL(`apple.Dn3YCnaR.svg`,import.meta.url).href,``+new URL(`android.C15tQvlh.svg`,import.meta.url).href;var me={class:`footer`},he={key:0,class:`apps`},ge={class:`icons`},_e=[`href`,`ti"
+   },
+   {
+    "off": 7170,
+    "match": "new URL(",
+    "ctx": "_blank`},[n[8]||=a(`div`,{class:`icon-discord icon-xs`},null,-1),a(`span`,null,b(o(f)(`_NEWS_DISCORD_`)),1)],8,fe)],64)}}};``+new URL(`apple.Dn3YCnaR.svg`,import.meta.url).href,``+new URL(`android.C15tQvlh.svg`,import.meta.url).href;var me={class:`footer`},he={key:0,class:`apps`},ge={class:`icons`},_e=[`href`,`title`],ve=[`href`],ye={class:`links closable`},be={clas"
+   },
+   {
+    "off": 7925,
+    "match": "new URL(",
+    "ctx": "iv`,me,[o(m)?E(``,!0):(_(),t(`div`,he,[...n[0]||=[a(`a`,{href:`https://apps.apple.com/us/app/instant-gaming-news/id6471596011`,title:`iPhone App`,target:`_blank`},[a(`img`,{src:``+new URL(`apple.Dn3YCnaR.svg`,import.meta.url).href,loading:`lazy`,alt:`iPhone App`,height:`48px`,width:`120px`})],-1),a(`a`,{href:`https://play.google.com/store/apps/details?id=com.instant"
+   },
+   {
+    "off": 8188,
+    "match": "new URL(",
+    "ctx": "height:`48px`,width:`120px`})],-1),a(`a`,{href:`https://play.google.com/store/apps/details?id=com.instantgaming.android.news`,title:`Android App`,target:`_blank`},[a(`img`,{src:``+new URL(`android.C15tQvlh.svg`,import.meta.url).href,loading:`lazy`,alt:`Android App`,height:`45px`,width:`120px`})],-1)]])),a(`div`,ge,[(_(!0),t(h,null,f(Object.keys(o(g)),e=>(_(),t(`a`,{"
+   },
+   {
+    "off": 13944,
+    "match": "data:",
+    "ctx": "window.dataLayer.push({event:`ig_cookies_consent`,consentMarketingCookies:h.marketing?`granted`:`denied`,consentAnalyticsCookies:h.analytics?`granted`:`denied`}),d({type:`consent`,data:{marketing:h.marketing?`true`:`false`,analytics:h.analytics?`true`:`false`}}),fetch(g.value,{method:`POST`,mode:`cors`,cache:`no-cache`,body:new URLSearchParams({lang:c.value||`en`"
+   }
+  ]
+ }
+}

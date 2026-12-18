@@ -1,0 +1,1 @@
+if ("noModule" in HTMLScriptElement.prototype) document.currentScript.parentElement.hidden = true;

@@ -1,0 +1,136 @@
+--- sib-0803/www-historyDetails.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-historyDetails.js (beautified)
+@@ -538,6 +538,7 @@
+     data() {
+         return {
+             langs: window.langDefines,
++            discordChannelUrlPrefix: window.discordChannelUrlPrefix,
+             canSeeCode: true,
+             revealTimeout: null,
+             revealData: null,
+@@ -555,7 +556,11 @@
+             if (!this.order.code || !this.order.code.text) {
+                 return null;
+             }
+-            return this.order.code.text.replace(/#/g, '<br />');
++            let textCode = this.order.code.text;
++            if ('Nintendo eShop' === this.order.type) {
++                textCode = textCode.replace(/([A-Z0-9]{3})-(?=[A-Z0-9]{3})/g, '$1');
++            }
++            return textCode.replace(/#/g, '<br />');
+         }, isInstantGamingType() {
+             return this.order.type === window.INSTANT_GAMING_TYPE;
+         }, redeemCodeLink() {
+@@ -570,7 +575,7 @@
+             }
+             return this.order.redeem_url;
+         }, canDisplayImageCode() {
+-            return this.isRevealed && this.order.code.image;
++            return this.isRevealed && !!this.order.code && !!this.order.code.image;
+         }, imageCodeLink() {
+             if (!this.canDisplayImageCode) {
+                 return null;
+@@ -584,12 +589,14 @@
+             const keylessActivationEndpoint = '/activate/';
+             return orderUrl + keylessActivationEndpoint;
+         }, oneClickActivationLink() {
+-            if (!this.order.one_click_activation_base_url || !('text' in this.order.code)) {
++            if (!this.order.one_click_activation_base_url || !this.order.code || !('text' in this.order.code)) {
+                 return null;
+             }
+             return this.order.one_click_activation_base_url.replace('%s', this.order.code.text);
+         }, canDisplayDeliveryCountdown() {
+             return null !== this.order.delivery_hour_countdown && this.order.delivery_hour_countdown <= 48;
++        }, isDiscordChannelExternal() {
++            return this.order.discord_channel_url ? .startsWith(this.discordChannelUrlPrefix);
+         }
+     },
+     methods: {
+@@ -695,6 +702,15 @@
+             }
+         },
+         watch: {
++            canSubmitFeedback: {
++                immediate: true,
++                handler: function(isVisible) {
++                    if (!isVisible) {
++                        return;
++                    }
++                    this.$nextTick(this.initRaty);
++                }
++            },
+             'order.status': function() {
+                 this.trackConversion();
+                 if (!this.order.is_final_state) {
+@@ -781,6 +797,8 @@
+                         return this.langs['_MY_ORDERS_DETAILS_HEADER_TITLE_THANKS_PURCHASE_'];
+                     case this.ORDER_STATUSES.PENDING_REFUND:
+                         return this.langs['_MY_ORDERS_DETAILS_HEADER_TITLE_PENDING_REFUND_'];
++                    case this.ORDER_STATUSES.WAITING_STOCK:
++                        return this.langs['_MY_ORDERS_DETAILS_HEADER_TITLE_WAITING_RESTOCK_'];
+                     default:
+                         return null;
+                 }
+@@ -788,6 +806,8 @@
+                 return null !== this.lastUploadedSupportDocDate && this.lastUploadedSupportDocDate > this.order.unix_date;
+             }, orderWithPackOrders() {
+                 return [this.order, ...this.order.pack_orders];
++            }, canSubmitFeedback() {
++                return null !== this.firstDeliveredOrder && !this.firstDeliveredOrder.has_feedback && !this.comment.isSubmitted;
+             }, firstDeliveredOrder() {
+                 for (let order of this.orderWithPackOrders) {
+                     if ([this.ORDER_STATUSES.DELIVERED, this.ORDER_STATUSES.REPLACED, ].includes(order.status)) {
+@@ -798,7 +818,19 @@
+             }
+         },
+         methods: {
+-            checkForUpdate() {
++            initRaty() {
++                if (!this.$refs.stars) {
++                    return;
++                }
++                $(this.$refs.stars).raty({
++                    score: 5,
++                    path: window.raty.path,
++                    target: '.evaluation',
++                    targetKeep: true,
++                    hints: window.raty.hints,
++                    scoreName: 'rank'
++                });
++            }, checkForUpdate() {
+                 this.updateInterval.iterationCount = 0;
+                 const canRetry = this.order.can_retry && this.ORDER_STATUSES.REFUSED === this.order.status && (null === this.order.status_update_expiration || this.order.status_update_expiration > (Date.now() / 1000))
+                 if (this.order.is_final_state && !canRetry) {
+@@ -964,7 +996,8 @@
+                                             },
+                                             'products': Object.values(ga_products)
+                                         },
+-                                        'items': Object.values(ga4_products)
++                                        'items': Object.values(ga4_products),
++                                        'totalCurrencyMinorUnitsValue': Math.round(parseFloat(self.order.order_price) * 100)
+                                     }
+                                 });
+                             }
+@@ -999,20 +1032,13 @@
+         mounted() {
+             this.trackConversion();
+             this.checkForUpdate();
+-            $(this.$refs.stars).raty({
+-                score: 5,
+-                path: window.raty.path,
+-                target: '.evaluation',
+-                targetKeep: true,
+-                hints: window.raty.hints,
+-                scoreName: 'rank'
+-            });
+         }
+     });
+     $('.product-activation-link').on('click', function(e) {
+         e.preventDefault();
++        const url = new URL($(e.target).attr('href'), window.location.origin);
+         $.fancybox.open({
+-            src: $(e.target).attr('href') + '?modal=true',
++            src: url.pathname + '?modal=true',
+             type: 'ajax',
+             animationDuration: 0,
+             touch: false,

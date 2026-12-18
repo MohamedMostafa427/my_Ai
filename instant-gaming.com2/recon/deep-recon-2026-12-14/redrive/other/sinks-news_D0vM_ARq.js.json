@@ -1,0 +1,33 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/D0vM_ARq.js",
+ "label": "news:D0vM_ARq.js",
+ "size": 378,
+ "cats": {
+  "exec_html_sink": [
+   {
+    "off": 107,
+    "match": "innerHTML",
+    "ctx": "import{B as e,Pt as t,_t as n,lt as r}from\"./Bz8yU5al.js\";import{j as i,t as a}from\"./DXb2zgSG.js\";var o=[`innerHTML`],s={__name:`privacy`,async setup(s){let c,l,{getAPIUrl:u}=a(),{data:d}=([c,l]=n(()=>i(u(`privacy`),`$cu0aV3ZbDu`)),c=await c,l(),c);return(n,i)=>(r(),e(`div`,{class:`terms-and-pr"
+   },
+   {
+    "off": 312,
+    "match": "innerHTML",
+    "ctx": "ivacy`,async setup(s){let c,l,{getAPIUrl:u}=a(),{data:d}=([c,l]=n(()=>i(u(`privacy`),`$cu0aV3ZbDu`)),c=await c,l(),c);return(n,i)=>(r(),e(`div`,{class:`terms-and-privacy readable`,innerHTML:t(d).content.privacy},null,8,o))}};export{s as default};"
+   }
+  ],
+  "cspt_gadget": [
+   {
+    "off": 326,
+    "match": ".content",
+    "ctx": "etup(s){let c,l,{getAPIUrl:u}=a(),{data:d}=([c,l]=n(()=>i(u(`privacy`),`$cu0aV3ZbDu`)),c=await c,l(),c);return(n,i)=>(r(),e(`div`,{class:`terms-and-privacy readable`,innerHTML:t(d).content.privacy},null,8,o))}};export{s as default};"
+   }
+  ],
+  "url_scheme": [
+   {
+    "off": 181,
+    "match": "data:",
+    "ctx": "mport{B as e,Pt as t,_t as n,lt as r}from\"./Bz8yU5al.js\";import{j as i,t as a}from\"./DXb2zgSG.js\";var o=[`innerHTML`],s={__name:`privacy`,async setup(s){let c,l,{getAPIUrl:u}=a(),{data:d}=([c,l]=n(()=>i(u(`privacy`),`$cu0aV3ZbDu`)),c=await c,l(),c);return(n,i)=>(r(),e(`div`,{class:`terms-and-privacy readable`,innerHTML:t(d).content.privacy},null,8,o))}};export{s "
+   }
+  ]
+ }
+}

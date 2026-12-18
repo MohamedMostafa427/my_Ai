@@ -1,0 +1,30 @@
+# Engagement: instant-gaming.com2
+
+**Target:** instant-gaming.com2
+**Started (UTC):** 2026-12-09
+**Platform:** [TBD — HackerOne / Bugcrowd / Intigriti / Immunefi / self-hosted / private]
+**Program URL:** [paste the program page URL]
+
+This is one bug-bounty engagement, run operator-in-the-loop under the bb-system brain.
+First actions: fill `scope.md` (authorization boundary), then `fingerprint.md`
+(`## Retrieval tags`), then verify scope into `execution/profiles/live.json` and set
+`confirmed:true`. The floor denies all active actions until you do.
+
+## System brain
+> Hybrid layout: this folder has its own editable brain + methodology spine + floor.
+> `methodology/cards/` and `knowledge/raw/` are SYMLINKS into `/home/turb0/bb-system/` (shared,
+> read-only) — write `## Live results` to `hunt-memory/` + MEMORY.md, never onto the
+> shared symlinked cards.
+
+@./SYSTEM-PROMPT.md
+
+## Engagement-specific rules
+- Controlled accounts only; attacker + victim both operator-owned.
+- Burp (or equivalent) proxy on for ALL authenticated traffic — no blind traffic.
+- Stop on first third-party PII: capture one redacted record, then stop.
+- Honest severity — the validator's oracle sets it, never the finder.
+
+## Useful in-session commands
+- `/scope <asset>` · `/recon` · `/stage <hyp>` · `/triage` · `/validate` · `/report` · `/remember`
+- `/hunt <target>` — active-hunt dispatcher (distinct from the terminal `hunt` scaffolder)
+- Skills (112, global) auto-surface by topic; the arsenal (`~/.claude/arsenal/`) fires on fingerprint match (see methodology/ARSENAL-BRIDGE.md).

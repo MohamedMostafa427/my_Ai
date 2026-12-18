@@ -1,0 +1,22 @@
+# partnership bundle — the SOLE code change in the 2026-12-16 www redeploy (?v=04f86024 -> ?v=3516b901)
+# Proof of single-edit: reversing the substitution below on the live bundle reproduces the exact
+# baseline sha256[:16]=7d05f434d64f1561 (verified in-page). tfa_secret now referenced NOWHERE in live bundle.
+# Location: Vue.component('partner-interface',...).computed.canTransferMoney  (partner payment-transfer gate)
+
+- BASELINE (04f86024 and earlier, incl. sibling-era):
+  canTransferMoney(){return null!==this.$root.partner.tfa_secret||window.hasTransferMoneyPermission;}
+
++ LIVE (3516b901, 2026-12-16):
+  canTransferMoney(){return this.$root.partner.is_tfa_enabled||window.hasTransferMoneyPermission;}
+
+Byte delta: "null!==this.$root.partner.tfa_secret" (36) -> "this.$root.partner.is_tfa_enabled" (33) = -3 bytes
+= the entire -3 whole-file delta (197064 -> 197061). No other change exists in the bundle.
+
+Interpretation: defensive client-side refactor. The client no longer reads the raw partner TOTP
+secret (tfa_secret) to gate the money-transfer modal; it now reads a boolean flag is_tfa_enabled.
+Strongly implies the server-side partner bootstrap (window.partner) stopped shipping the raw tfa_secret.
+- No net-new attack surface (no new verb/endpoint/param/sink; .html(=2 unchanged, no innerHTML/eval/@js:).
+- Client-side gate only; server enforces the transfer. Not a finding on its own.
+- Residual (near-nil EV, B-gated): confirm current prod window.partner no longer exposes tfa_secret to the
+  logged-in partner. If the OLD build leaked it, that was self-exposure of own TOTP seed (Low/Info) and is
+  now remediated-upstream (un-demonstrable on current prod). Add as one authed-partner bootstrap check.

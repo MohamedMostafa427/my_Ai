@@ -1,0 +1,30 @@
+{
+  "id": "partner-invoice-bola-01",
+  "class": "access-control",
+  "endpoint": "GET www.instant-gaming.com /en/partnership/?process=downloadPartnerInvoice&paymentId={id}&v={ts}",
+  "evidence": "recon/changewatch-2026-12-16/live/ig-igv2-js-en-partnership-3516b901.js (downloadInvoiceUrl sink); recon/authed-crawl-2026-12-15/out-20261215T144634Z-b/bodies/html/..._partnership_.e8e6de0a7ed5.html L4967 (B partnerPayments 32900/32262, user_id 29394237); recon/authed-crawl-2026-12-15/out-20261215T142630Z/requests.tsv L97 (200 for 32900 inside A's non-partner session, uid 33296479 Visitor)",
+  "capability": "any logged-in www user session (no partner role, no usid/CSRF needed for the GET)",
+  "hypothesis": "downloadPartnerInvoice dispatches with no role gate and/or no payment.user_id==session.user_id check; paymentId is a global sequential financial-document id, so a non-owner can download another account's/partner's invoice PDF (financial PII).",
+  "variable": "rung1: requesting identity (B->A) holding paymentId constant; rung3: paymentId (32900->32901) holding identity constant",
+  "expected_signal": "200 + content-type application/pdf for an invoice the requester does not own",
+  "rank": {"impact": "H", "exploitability": "H", "evidence": "H"},
+  "owner_key": "paymentId (query string) — global incrementing invoice id",
+  "csrf_usid": "GET requires NO usid/CSRF token (confirmed in JS sink + captured L97). Cross-account/cross-origin fire is unobstructed by CSRF.",
+  "staged_dir": "hunt-memory/staged/2026-12-16-access-control/partner-invoice-bola/",
+  "confirm_req": "confirm.http",
+  "ladder": [
+    {"rung": 0, "req": "baseline.http", "oracle": "B (owner) gets 200 + application/pdf for 32900", "stop_if": "owner baseline fails to return a PDF -> wrong auth/session, fix before proceeding"},
+    {"rung": 1, "req": "confirm.http", "oracle": "A (non-partner) gets 200 + application/pdf == baseline for B's 32900 => missing role+object check (BFLA/BOLA)", "stop_if": "403/302-enrollment/200-html/404 => gate present, go to on_block"},
+    {"rung": 2, "req": "rung-2.http", "oracle": "D (throwaway) gets 200 + application/pdf for B's 32900 (removes any A-residual-context doubt)", "stop_if": "role gate shown absent -> stop"},
+    {"rung": 3, "req": "rung-3.http", "oracle": "B gets 200 + application/pdf for 32901 (foreign id) => cross-partner financial-PII read", "stop_if": "FIRE ONE FOREIGN ID ONLY; stop on first foreign 200 with header-only redacted proof; 404/403 => do not walk range, log+stop"}
+  ],
+  "on_block": {
+    "likely_control": "server role check (isPartner/partner.status==ACTIVE) on dispatcher, or per-object payment.user_id==session.user_id",
+    "next_experiment": "if rung1 blocks, rung3 tests object-level directly as B; if rung3 blocks but rung1 passed, BFLA stands at rung-1 ceiling; one paymentId format variant (032900/string) only if type-confusion plausible"
+  },
+  "unfired_preconditions": [
+    "cross-PARTNER enumeration beyond one id (floor: one foreign object, no sweep)",
+    "no second controlled partner account exists -> cannot prove victim ownership of 32901 directly; impact inferred from 200+pdf on a non-B id"
+  ],
+  "floor_notes": "operator_fires:true (hunter staged only). Controlled accounts A/B/D. GET, no state change / no money movement / no destructive action. Rung 3 = one foreign object, header-only redacted existence proof, then STOP. No-exfil honoured. Benign."
+}

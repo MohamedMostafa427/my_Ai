@@ -1,0 +1,7 @@
+pair	auth_bytes	auth_sha256_16	www_bytes	www_sha256_16	bytes	auth_only_strings	www_only_strings	auth_only_idents	auth_only_stmts
+main	259022	c8be9cd333cef197	365063	91f655b25f6a68c9	differs	0	449	0	0
+register	6290	b944259c132b5923	6290	b944259c132b5923	identical	0	0	0	0
+user_profile	9986	743160c8322c349b	9986	743160c8322c349b	identical	0	0	0	0
+jquery	89947	a6f3f0faea4b3d48	89947	a6f3f0faea4b3d48	identical	0	0	0	0
+vue.min	107679	3c1d4b0c549e8de9	107679	3c1d4b0c549e8de9	identical	0	0	0	0
+obh8	630746	945c6181ff9064f1	630514	265b7a5bbda18510	differs	79	77	0	1075

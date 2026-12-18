@@ -1,0 +1,5 @@
+{
+ "href": "https://news.instant-gaming.com/en",
+ "api_login_with_redirectTo": "https://news.instant-gaming.com/en/api/authentication/login?redirectTo=b%3AaHR0cHM6Ly9uZXdzLmluc3RhbnQtZ2FtaW5nLmNvbS9lbg%3D%3D",
+ "create_account_url": "https://auth.instant-gaming.com/en/create-an-account/?redirect=b%3AaHR0cHM6Ly9uZXdzLmluc3RhbnQtZ2FtaW5nLmNvbS9lbi9hcGkvYXV0aGVudGljYXRpb24vbG9naW4%2FcmVkaXJlY3RUbz1iJTNBYUhSMGNITTZMeTl1WlhkekxtbHVjM1JoYm5RdFoyRnRhVzVuTG1OdmJTOWxiZyUzRCUzRA%3D%3D&external_login=1"
+}

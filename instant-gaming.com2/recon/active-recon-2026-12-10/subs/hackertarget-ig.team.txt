@@ -1,0 +1,4 @@
+ig.team,89.149.243.151
+gitlab.ig.team,193.19.211.29
+gitlab-registry.ig.team,193.19.211.29
+node.ig.team,104.26.9.213

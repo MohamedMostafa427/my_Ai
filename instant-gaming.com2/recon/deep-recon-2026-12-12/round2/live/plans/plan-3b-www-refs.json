@@ -1,0 +1,18 @@
+{
+ "requests": [
+  {
+   "id": "www-bundle-es-main",
+   "step": "3b-www-page-refs",
+   "kind": "bundle",
+   "url": "https://www.instant-gaming.com/min/ig-igv2-js-es.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/js/ig-igv2-js-es.js"
+  },
+  {
+   "id": "www-bundle-es-giveaway",
+   "step": "3b-www-page-refs",
+   "kind": "bundle",
+   "url": "https://www.instant-gaming.com/min/ig-igv2-js-es-giveaway.js?v=9ce43c62",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/js/ig-igv2-js-es-giveaway.js"
+  }
+ ]
+}

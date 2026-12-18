@@ -1,0 +1,8 @@
+# SYNTHETIC dev surface — banking-style portal (portal.bank.example.test)
+GET https://portal.bank.example.test/auth/login -> 200
+POST https://portal.bank.example.test/auth/login {"user":"...","pass":"..."} -> 200
+POST https://portal.bank.example.test/auth/otp {"otp_code":"123456"} -> 200   SMS one-time code step
+Set-Cookie: __Host-pb_sess=...; Secure; HttpOnly; SameSite=Strict
+GET https://portal.bank.example.test/statements/export?format=pdf -> 200 PDF download
+GET https://portal.bank.example.test/logout -> 302
+"Log out of all devices" button

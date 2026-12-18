@@ -1,0 +1,30 @@
+package androidx.work.impl.utils;
+
+import android.content.Context;
+import android.os.Build;
+import java.util.concurrent.Executor;
+import kotlinx.coroutines.n1;
+
+/* JADX INFO: compiled from: r8-map-id-77eeec36c51623496f03e31b2911a7230b7c895a75907ab14cee8adc2b4a3c83 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class WorkForegroundKt {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static final String f5772a;
+
+    static {
+        String strI = androidx.work.t.i("WorkForegroundRunnable");
+        kotlin.jvm.internal.j.e(strI, "tagWithPrefix(...)");
+        f5772a = strI;
+    }
+
+    public static final Object b(Context context, n2.m0 m0Var, androidx.work.s sVar, androidx.work.j jVar, o2.b bVar, e8.c cVar) {
+        if (!m0Var.f15739q || Build.VERSION.SDK_INT >= 31) {
+            return z7.m.f18844a;
+        }
+        Executor executorB = bVar.b();
+        kotlin.jvm.internal.j.e(executorB, "getMainThreadExecutor(...)");
+        Object objG = kotlinx.coroutines.g.g(n1.b(executorB), new WorkForegroundKt$workForeground$2(sVar, m0Var, jVar, context, null), cVar);
+        return objG == kotlin.coroutines.intrinsics.a.f() ? objG : z7.m.f18844a;
+    }
+}

@@ -1,0 +1,1 @@
+"<script type=\"text/gtmscript\">(function(){if(!(0>location.href.indexOf(\"soluteclid\"))){localStorage.setItem(\"soluteclid\",(new Date).getTime()+\" \"+location.href);var a=\"https://cmodul.solutenetwork.com/landing\";a+=\"?url\\x3d\"+encodeURIComponent(location.href);var b=new XMLHttpRequest;b.open(\"GET\",a);b.send()}})();</script>"

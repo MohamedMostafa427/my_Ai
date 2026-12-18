@@ -1,0 +1,4 @@
+[
+ "template",
+ "(function(){try{return window.location.pathname.split(\"/\")[1]}catch(a){return!1}})();"
+]

@@ -1,0 +1,37 @@
+ts	source	domain	http_code	bytes	file	note
+2026-12-14T13:59:35Z	crtsh	instant-gaming.com	200	86184	crtsh-instant-gaming.com.json	
+2026-12-14T13:59:43Z	crtsh	igstaff.com	200	96531	crtsh-igstaff.com.json	
+2026-12-14T13:59:52Z	crtsh	ig.team	502	150	crtsh-ig.team.json	
+2026-12-14T14:00:00Z	crtsh	gaming-cdn.com	502	150	crtsh-gaming-cdn.com.json	
+2026-12-14T14:00:07Z	crtsh	fb-analytics.com	200	114201	crtsh-fb-analytics.com.json	
+2026-12-14T14:00:13Z	certspotter	instant-gaming.com	200	44127	certspotter-instant-gaming.com-p1.json	page=1
+2026-12-14T14:00:15Z	certspotter	instant-gaming.com	200	7891	certspotter-instant-gaming.com-p2.json	page=2
+2026-12-14T14:00:18Z	certspotter	instant-gaming.com	200	3	certspotter-instant-gaming.com-p3.json	page=3
+2026-12-14T14:00:22Z	certspotter	igstaff.com	200	21448	certspotter-igstaff.com-p1.json	page=1
+2026-12-14T14:00:24Z	certspotter	igstaff.com	200	3	certspotter-igstaff.com-p2.json	page=2
+2026-12-14T14:00:27Z	certspotter	ig.team	200	4330	certspotter-ig.team-p1.json	page=1
+2026-12-14T14:00:30Z	certspotter	ig.team	200	3	certspotter-ig.team-p2.json	page=2
+2026-12-14T14:00:33Z	certspotter	gaming-cdn.com	200	13033	certspotter-gaming-cdn.com-p1.json	page=1
+2026-12-14T14:00:35Z	certspotter	gaming-cdn.com	200	3	certspotter-gaming-cdn.com-p2.json	page=2
+2026-12-14T14:00:38Z	certspotter	fb-analytics.com	200	2268	certspotter-fb-analytics.com-p1.json	page=1
+2026-12-14T14:00:41Z	certspotter	fb-analytics.com	429	253	certspotter-fb-analytics.com-p2.json	page=2
+2026-12-14T14:00:43Z	hackertarget	instant-gaming.com	200	824	hackertarget-instant-gaming.com.txt	
+2026-12-14T14:00:46Z	hackertarget	igstaff.com	200	171	hackertarget-igstaff.com.txt	
+2026-12-14T14:00:49Z	hackertarget	ig.team	200	116	hackertarget-ig.team.txt	
+2026-12-14T14:00:51Z	hackertarget	gaming-cdn.com	200	32	hackertarget-gaming-cdn.com.txt	
+2026-12-14T14:00:54Z	hackertarget	fb-analytics.com	200	35	hackertarget-fb-analytics.com.txt	
+2026-12-14T14:01:40Z	rapiddns	instant-gaming.com	200	97149	rapiddns-instant-gaming.com.html	
+2026-12-14T14:01:43Z	rapiddns	igstaff.com	200	53969	rapiddns-igstaff.com.html	
+2026-12-14T14:01:47Z	rapiddns	ig.team	200	71803	rapiddns-ig.team.html	
+2026-12-14T14:01:51Z	rapiddns	gaming-cdn.com	200	69848	rapiddns-gaming-cdn.com.html	
+2026-12-14T14:01:55Z	rapiddns	fb-analytics.com	200	45427	rapiddns-fb-analytics.com.html	
+2026-12-14T14:01:59Z	urlscan	instant-gaming.com	200	101432	urlscan-instant-gaming.com.json	
+2026-12-14T14:02:03Z	urlscan	igstaff.com	200	102	urlscan-igstaff.com.json	
+2026-12-14T14:02:08Z	urlscan	ig.team	200	102	urlscan-ig.team.json	
+2026-12-14T14:02:17Z	urlscan	gaming-cdn.com	200	125180	urlscan-gaming-cdn.com.json	
+2026-12-14T14:02:20Z	urlscan	fb-analytics.com	200	1944	urlscan-fb-analytics.com.json	
+2026-12-14T14:02:23Z	otx	instant-gaming.com	403	37	otx-instant-gaming.com.json	
+2026-12-14T14:02:25Z	otx	igstaff.com	403	37	otx-igstaff.com.json	
+2026-12-14T14:02:27Z	otx	ig.team	403	37	otx-ig.team.json	
+2026-12-14T14:02:30Z	otx	gaming-cdn.com	403	37	otx-gaming-cdn.com.json	
+2026-12-14T14:02:32Z	otx	fb-analytics.com	403	37	otx-fb-analytics.com.json	

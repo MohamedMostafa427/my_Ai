@@ -1,0 +1,52 @@
+# wayback id_ fetch: https://web.archive.org/web/20261001182741id_/https://news.instant-gaming.com/de
+# final: https://web.archive.org/web/20261001182741id_/https://news.instant-gaming.com/de
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:26:17 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Thu, 01 Oct 2026 18:27:42 GMT
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: close
+x-archive-orig-server: cloudflare
+x-archive-orig-x-ig-cacheable: 0
+x-archive-orig-expires: Thu, 19 Nov 1981 08:52:00 GMT
+x-archive-orig-cache-control: no-store, no-cache, must-revalidate
+x-archive-orig-pragma: no-cache
+x-archive-orig-x-frame-options: SAMEORIGIN
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-cf-cache-status: DYNAMIC
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-alt-svc: h3=":443"; ma=86400
+content-encoding: gzip
+x-archive-orig-cf-ray: a43d85dae886a6ca-SEA
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Thu, 01 Oct 2026 18:27:41 GMT
+link: <https://news.instant-gaming.com/de>; rel="original", <https://web.archive.org/web/timemap/link/https://news.instant-gaming.com/de>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://news.instant-gaming.com/de>; rel="timegate", <https://web.archive.org/web/20230524025308/https://news.instant-gaming.com/de>; rel="first memento"; datetime="Wed, 24 May 2023 02:53:08 GMT", <https://web.archive.org/web/20260830234303/https://news.instant-gaming.com/de>; rel="prev memento"; datetime="Sun, 30 Aug 2026 23:43:03 GMT", <https://web.archive.org/web/20261001182741/https://news.instant-gaming.com/de>; rel="memento"; datetime="Thu, 01 Oct 2026 18:27:41 GMT", <https://web.archive.org/web/20261027170605/https://news.instant-gaming.com/de>; rel="next memento"; datetime="Tue, 27 Oct 2026 17:06:05 GMT", <https://web.archive.org/web/20261204005814/https://news.instant-gaming.com/de>; rel="last memento"; datetime="Fri, 04 Dec 2026 00:58:14 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: SPNOUTLINKS-20261001172040174-00010-zeno-k8s-spn-outlinks-43/SPNOUTLINKS-20261001180612556-00013-zeno-k8s-spn-outlinks-crawl.warc.gz
+server-timing: captures_list;dur=0.406844, exclusion.robots;dur=0.039082, exclusion.robots.policy;dur=0.029022, esindex;dur=0.009138, cdx.remote;dur=5.524403, LoadShardBlock;dur=480.578238, Locations.resolve;dur=435.936571, PetaboxLoader3.datanode;dur=141.560408, load_resource;dur=248.676460
+x-app-server: wwwb-app220-dc8
+x-ts: 200
+x-tr: 760
+server-timing: TR;dur=0,Tw;dur=1291,Tc;dur=1
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

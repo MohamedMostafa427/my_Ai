@@ -1,0 +1,47 @@
+# wayback id_ fetch: https://web.archive.org/web/20260605110636id_/https://news.instant-gaming.com/_nuxt/BCmpruWX.js
+# final: https://web.archive.org/web/20260605110636id_/https://news.instant-gaming.com/_nuxt/BCmpruWX.js
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:37:22 GMT
+Content-Type: text/javascript
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Fri, 05 Jun 2026 11:06:36 GMT
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: close
+x-archive-orig-server: cloudflare
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Wed, 03 Jun 2026 08:36:07 GMT
+x-archive-orig-cf-cache-status: HIT
+x-archive-orig-cache-control: public, max-age=604800
+x-archive-orig-expires: Fri, 12 Jun 2026 11:06:36 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-age: 193
+x-archive-orig-etag: W/"65355519f8bc0-br"
+content-encoding: gzip
+x-archive-orig-cf-ray: a06eb5790a787678-SEA
+x-archive-orig-alt-svc: h3=":443"; ma=86400
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Fri, 05 Jun 2026 11:06:36 GMT
+link: <https://news.instant-gaming.com/_nuxt/BCmpruWX.js>; rel="original", <https://web.archive.org/web/timemap/link/https://news.instant-gaming.com/_nuxt/BCmpruWX.js>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://news.instant-gaming.com/_nuxt/BCmpruWX.js>; rel="timegate", <https://web.archive.org/web/20260605110545/https://news.instant-gaming.com/_nuxt/BCmpruWX.js>; rel="first memento"; datetime="Fri, 05 Jun 2026 11:05:45 GMT", <https://web.archive.org/web/20260605110545/https://news.instant-gaming.com/_nuxt/BCmpruWX.js>; rel="prev memento"; datetime="Fri, 05 Jun 2026 11:05:45 GMT", <https://web.archive.org/web/20260605110636/https://news.instant-gaming.com/_nuxt/BCmpruWX.js>; rel="memento"; datetime="Fri, 05 Jun 2026 11:06:36 GMT", <https://web.archive.org/web/20260605110636/https://news.instant-gaming.com/_nuxt/BCmpruWX.js>; rel="last memento"; datetime="Fri, 05 Jun 2026 11:06:36 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: SPNOUTLINKS-20260605103419107-00019-zeno-k8s-spn-outlinks-155/SPNOUTLINKS-20260605103459878-00020-zeno-k8s-spn-outlinks-crawl.warc.gz
+server-timing: captures_list;dur=0.468048, exclusion.robots;dur=0.087287, exclusion.robots.policy;dur=0.077730, esindex;dur=0.007039, cdx.remote;dur=4.204643, LoadShardBlock;dur=99.992448, PetaboxLoader3.datanode;dur=92.639094, Locations.resolve;dur=368.471520, load_resource;dur=392.243948
+x-app-server: wwwb-app218-dc8
+x-ts: 200
+x-tr: 513
+server-timing: TR;dur=0,Tw;dur=909,Tc;dur=1
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

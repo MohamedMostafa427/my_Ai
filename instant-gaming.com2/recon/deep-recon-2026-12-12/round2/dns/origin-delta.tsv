@@ -1,0 +1,114 @@
+host	prior_status	prior_cname	prior_a	prior_class	now_chain	now_a_1.1.1.1	now_a_8.8.8.8	now_class	delta
+01net.instant-gaming.com	NOERROR				01net.instant-gaming.com				STILL-NO-A
+_dmarc.instant-gaming.com					_dmarc.instant-gaming.com				NOT-IN-PRIOR
+admin.igstaff.com	NXDOMAIN				admin.igstaff.com				STILL-NO-A
+ads.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	ads.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+airflow-old.ig.team	NXDOMAIN				airflow-old.ig.team				STILL-NO-A
+airflow.ig.team	NXDOMAIN				airflow.ig.team				STILL-NO-A
+airflow.igstaff.com	NXDOMAIN				airflow.igstaff.com				STILL-NO-A
+airflow2.ig.team	NXDOMAIN				airflow2.ig.team				STILL-NO-A
+api.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	api.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+auth.fb-analytics.com					auth.fb-analytics.com				NOT-IN-PRIOR
+auth.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	auth.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+auth.staging.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	auth.staging.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+bastien-26032024.instant-gaming.com	NOERROR				bastien-26032024.instant-gaming.com				STILL-NO-A
+bastien-network-tmp.instant-gaming.com					bastien-network-tmp.instant-gaming.com				NOT-IN-PRIOR
+battleroyal.igstaff.com	NXDOMAIN				battleroyal.igstaff.com				STILL-NO-A
+cc.ig.team	NXDOMAIN				cc.ig.team				STILL-NO-A
+cc.igstaff.com	NXDOMAIN				cc.igstaff.com				STILL-NO-A
+cftest.staging.igstaff.com	NOERROR		172.67.74.124,104.26.6.4,104.26.7.4	CF	cftest.staging.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	SAME
+clutch.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	clutch.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+consent-api.instant-gaming.com	NOERROR	ghs.googlehosted.com	192.178.203.121	VENDOR:Google custom-domain front (ghs.googlehosted.com)	consent-api.instant-gaming.com > ghs.googlehosted.com	192.178.204.121	192.178.204.121	VENDOR:Google custom-domain front (ghs.googlehosted.com)	IPS-CHANGED-SAME-CLASS
+consent-api.staging.instant-gaming.com	NOERROR	ghs.googlehosted.com	192.178.202.121	VENDOR:Google custom-domain front (ghs.googlehosted.com)	consent-api.staging.instant-gaming.com > ghs.googlehosted.com	192.178.203.121	192.178.204.121	VENDOR:Google custom-domain front (ghs.googlehosted.com)	IPS-CHANGED-SAME-CLASS
+dev-8266-show-sales-previous-days.staging.igstaff.com					dev-8266-show-sales-previous-days.staging.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	NOT-IN-PRIOR(resolves)
+divi-25032024.instant-gaming.com	NOERROR				divi-25032024.instant-gaming.com				STILL-NO-A
+divi-network-tmp.instant-gaming.com	NOERROR				divi-network-tmp.instant-gaming.com				STILL-NO-A
+divi.instant-gaming.com					divi.instant-gaming.com				NOT-IN-PRIOR
+dmarc.instant-gaming.com	NOERROR				dmarc.instant-gaming.com				STILL-NO-A
+email.email.instant-gaming.com	NOERROR	mailgun.org	34.102.239.211	VENDOR:Mailgun	email.email.instant-gaming.com > mailgun.org	34.102.239.211	34.110.180.34	VENDOR:Mailgun	IPS-CHANGED-SAME-CLASS
+email.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	email.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+email.n.instant-gaming.com	NOERROR	mailgun.org	34.110.180.34	VENDOR:Mailgun	email.n.instant-gaming.com > mailgun.org	34.102.239.211	34.110.180.34	VENDOR:Mailgun	IPS-CHANGED-SAME-CLASS
+email.news.instant-gaming.com	NOERROR	mailgun.org	34.110.180.34	VENDOR:Mailgun	email.news.instant-gaming.com > mailgun.org	34.102.239.211	34.110.180.34	VENDOR:Mailgun	IPS-CHANGED-SAME-CLASS
+email.test-email.instant-gaming.com	NOERROR	mailgun.org	34.110.180.34	VENDOR:Mailgun	email.test-email.instant-gaming.com > mailgun.org	34.102.239.211	34.110.180.34	VENDOR:Mailgun	IPS-CHANGED-SAME-CLASS
+emailing.instant-gaming.com	NOERROR				emailing.instant-gaming.com				STILL-NO-A
+etcwmg.instant-gaming.com	NOERROR				etcwmg.instant-gaming.com				STILL-NO-A
+fb-analytics.com					fb-analytics.com	104.21.90.200,172.67.161.19	104.21.90.200,172.67.161.19	CF	NOT-IN-PRIOR(resolves)
+footest.instant-gaming.com					footest.instant-gaming.com				NOT-IN-PRIOR
+fps.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	fps.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+gaming-cdn.com					gaming-cdn.com	104.18.14.72,104.18.15.72	104.18.14.72,104.18.15.72	CF	NOT-IN-PRIOR(resolves)
+gitlab-registry.ig.team	NOERROR	gitlab.ig.team	193.19.211.29	IG	gitlab-registry.ig.team > gitlab.ig.team	193.19.211.29	193.19.211.29	IG	SAME
+gitlab.ig.team	NOERROR		193.19.211.29	IG	gitlab.ig.team	193.19.211.29	193.19.211.29	IG	SAME
+gitlab.igstaff.com					gitlab.igstaff.com	193.19.211.29	193.19.211.29	IG	NOT-IN-PRIOR(resolves)
+ig-httpd.ig.ig-prod.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	ig-httpd.ig.ig-prod.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+ig.team					ig.team	89.149.243.151	89.149.243.151	IG	NOT-IN-PRIOR(resolves)
+igstaff.com					igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	NOT-IN-PRIOR(resolves)
+img.fb-analytics.com					img.fb-analytics.com	104.21.90.200,172.67.161.19	104.21.90.200,172.67.161.19	CF	NOT-IN-PRIOR(resolves)
+instant-gaming.com					instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	NOT-IN-PRIOR(resolves)
+int.igstaff.com	NXDOMAIN				int.igstaff.com				STILL-NO-A
+local.instant-gaming.com	NOERROR				local.instant-gaming.com				STILL-NO-A
+m.igstaff.com	NXDOMAIN				m.igstaff.com				STILL-NO-A
+metabase-old.ig.team	NXDOMAIN				metabase-old.ig.team				STILL-NO-A
+metabase.ig.team	NXDOMAIN				metabase.ig.team				STILL-NO-A
+metabase.igstaff.com	NOERROR		104.26.7.4,104.26.6.4,172.67.74.124	CF	metabase.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	SAME
+metabase2.ig.team	NXDOMAIN				metabase2.ig.team				STILL-NO-A
+metabase23.ig.team	NXDOMAIN				metabase23.ig.team				STILL-NO-A
+mlflow.igstaff.com	NXDOMAIN				mlflow.igstaff.com				STILL-NO-A
+mm41q-nope-8813.igstaff.com					mm41q-nope-8813.igstaff.com				NOT-IN-PRIOR
+n.instant-gaming.com	NOERROR				n.instant-gaming.com				STILL-NO-A
+n2.instant-gaming.com	NOERROR				n2.instant-gaming.com				STILL-NO-A
+n3.instant-gaming.com	NOERROR				n3.instant-gaming.com				STILL-NO-A
+n8n.ig.team	NXDOMAIN				n8n.ig.team				STILL-NO-A
+n8n.igstaff.com	NXDOMAIN				n8n.igstaff.com				STILL-NO-A
+news.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	news.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+node-staging.ig.team	NXDOMAIN				node-staging.ig.team				STILL-NO-A
+node-staging.igstaff.com	NOERROR		172.67.74.124,104.26.7.4,104.26.6.4	CF	node-staging.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	SAME
+node-staging.staging.igstaff.com					node-staging.staging.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	NOT-IN-PRIOR(resolves)
+node.ig.team	NOERROR		172.67.72.167,104.26.9.213,104.26.8.213	CF	node.ig.team	104.26.8.213,104.26.9.213,172.67.72.167	104.26.8.213,104.26.9.213,172.67.72.167	CF	SAME
+node.igstaff.com	NOERROR		104.26.6.4,172.67.74.124,104.26.7.4	CF	node.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	SAME
+o1.n3.instant-gaming.com	NOERROR		167.89.51.161	VENDOR:SendGrid	o1.n3.instant-gaming.com	167.89.51.161	167.89.51.161	VENDOR:SendGrid	SAME
+o1.news.instant-gaming.com	NOERROR		167.89.51.161	VENDOR:SendGrid	o1.news.instant-gaming.com	167.89.51.161	167.89.51.161	VENDOR:SendGrid	SAME
+prod.ig.team	NXDOMAIN				prod.ig.team				STILL-NO-A
+prometheus.prod.ig.team	NXDOMAIN				prometheus.prod.ig.team				STILL-NO-A
+prometheus.staging.ig.team	NXDOMAIN				prometheus.staging.ig.team				STILL-NO-A
+prometheus.staging.igstaff.com					prometheus.staging.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	NOT-IN-PRIOR(resolves)
+qq91zz-control.staging.gaming-cdn.com					qq91zz-control.staging.gaming-cdn.com	104.18.14.72,104.18.15.72	104.18.14.72,104.18.15.72	CF	NOT-IN-PRIOR(resolves)
+qqzz-nope-8821.staging.igstaff.com					qqzz-nope-8821.staging.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	NOT-IN-PRIOR(resolves)
+rancher.ig.team	NXDOMAIN				rancher.ig.team				STILL-NO-A
+rancher2.ig.team	NXDOMAIN				rancher2.ig.team				STILL-NO-A
+rancher2.igstaff.com	NXDOMAIN				rancher2.igstaff.com				STILL-NO-A
+s1.gaming-cdn.com	NXDOMAIN				s1.gaming-cdn.com				STILL-NO-A
+s1.instant-gaming.com	NOERROR				s1.instant-gaming.com				STILL-NO-A
+s1.local.gaming-cdn.com					s1.local.gaming-cdn.com				NOT-IN-PRIOR
+s2.gaming-cdn.com	NXDOMAIN				s2.gaming-cdn.com				STILL-NO-A
+s2.instant-gaming.com	NOERROR				s2.instant-gaming.com				STILL-NO-A
+s3.gaming-cdn.com	NXDOMAIN				s3.gaming-cdn.com				STILL-NO-A
+s3.instant-gaming.com	NOERROR				s3.instant-gaming.com				STILL-NO-A
+search.instant-gaming.com	NOERROR		104.18.5.124,104.18.4.124	CF	search.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+server.instant-gaming.com	NOERROR				server.instant-gaming.com				STILL-NO-A
+servers.instant-gaming.com	NOERROR				servers.instant-gaming.com				STILL-NO-A
+staart.igstaff.com	NXDOMAIN				staart.igstaff.com				STILL-NO-A
+staging-news.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	staging-news.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+staging.fb-analytics.com	NOERROR		172.67.161.19,104.21.90.200	CF	staging.fb-analytics.com	104.21.90.200,172.67.161.19	104.21.90.200,172.67.161.19	CF	SAME
+staging.gaming-cdn.com	NOERROR				staging.gaming-cdn.com				STILL-NO-A
+staging.ig.team	NXDOMAIN				staging.ig.team				STILL-NO-A
+staging.igstaff.com	NOERROR		104.26.6.4,172.67.74.124,104.26.7.4	CF	staging.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	SAME
+staging.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	staging.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+staging.news.instant-gaming.com	NOERROR				staging.news.instant-gaming.com				STILL-NO-A
+test-email.instant-gaming.com					test-email.instant-gaming.com				NOT-IN-PRIOR
+tk.instant-gaming.com	NOERROR	tk-instant-gaming-com.wizaly.net	15.188.0.5,15.224.97.64	VENDOR:Wizaly	tk.instant-gaming.com > tk-instant-gaming-com.wizaly.net	15.188.0.5,15.188.148.84	15.188.0.5,15.188.148.84	VENDOR:Wizaly	IPS-CHANGED-SAME-CLASS
+track.instant-gaming.com	NOERROR				track.instant-gaming.com				STILL-NO-A
+ufo.instant-gaming.com	NOERROR				ufo.instant-gaming.com				STILL-NO-A
+whw.igstaff.com	NXDOMAIN				whw.igstaff.com				STILL-NO-A
+wildcard.staging.gaming-cdn.com	NOERROR		104.18.15.72,104.18.14.72	CF	wildcard.staging.gaming-cdn.com	104.18.14.72,104.18.15.72	104.18.14.72,104.18.15.72	CF	SAME
+wildcard.staging.ig.team	NXDOMAIN				wildcard.staging.ig.team				STILL-NO-A
+wildcard.staging.instant-gaming.com	NOERROR		104.18.4.124,104.18.5.124	CF	wildcard.staging.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+ww45.igstaff.com	NXDOMAIN				ww45.igstaff.com				STILL-NO-A
+www.fb-analytics.com	NOERROR		104.21.90.200,172.67.161.19	CF	www.fb-analytics.com	104.21.90.200,172.67.161.19	104.21.90.200,172.67.161.19	CF	SAME
+www.gaming-cdn.com	NOERROR		104.18.15.72,104.18.14.72	CF	www.gaming-cdn.com	104.18.14.72,104.18.15.72	104.18.14.72,104.18.15.72	CF	SAME
+www.ig.team	NXDOMAIN				www.ig.team				STILL-NO-A
+www.igstaff.com	NXDOMAIN				www.igstaff.com				STILL-NO-A
+www.instant-gaming.com	NOERROR		104.18.5.124,104.18.4.124	CF	www.instant-gaming.com	104.18.4.124,104.18.5.124	104.18.4.124,104.18.5.124	CF	SAME
+zq7v3x-nope.fb-analytics.com					zq7v3x-nope.fb-analytics.com				NOT-IN-PRIOR
+zq7v3x-nope.staging.fb-analytics.com					zq7v3x-nope.staging.fb-analytics.com				NOT-IN-PRIOR
+zq7v3x-nope.staging.gaming-cdn.com					zq7v3x-nope.staging.gaming-cdn.com	104.18.14.72,104.18.15.72	104.18.14.72,104.18.15.72	CF	NOT-IN-PRIOR(resolves)
+zq7x9-control.staging.igstaff.com					zq7x9-control.staging.igstaff.com	104.26.6.4,104.26.7.4,172.67.74.124	104.26.6.4,104.26.7.4,172.67.74.124	CF	NOT-IN-PRIOR(resolves)

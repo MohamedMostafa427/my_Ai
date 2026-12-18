@@ -1,0 +1,742 @@
+{
+ "_doc": "Detection spec for tools/testplan.py detect_features() (v2). One entry per FEATURE-PLAYBOOKS feature id. Signal kinds and default weights: route (whole path-segment sequence, '*' = any one segment) 0.5 · weak_route 0.2 · param (query/form/JSON key, whole name) 0.35 · qparam (URL query only, for short names) 0.35 · cookie (regex on cookie NAME from Set-Cookie/Cookie) 0.6 · header (regex on a header line) 0.5 · body (regex on any line) 0.5 · text (whole-phrase, case-insensitive) 0.3. Optional per-feature 'weights' overrides kind weights. 'exclude' regexes veto any signal found on a matching line (recorded as excluded). 'min_signals' = independent observed signals needed before the feature can leave the low band (independent = max(distinct lines, distinct signal kinds)). 'infer_from' gives a low-confidence inferred feature when a listed feature is detected and no observed signal exists. Does not change FEATURE-PLAYBOOKS.md, which stays the human-readable Recognize source.",
+ "_bands": {
+  "high": 0.75,
+  "medium": 0.5,
+  "low": 0.2,
+  "cap_below_min_signals": 0.45
+ },
+ "features": {
+  "register": {
+   "min_signals": 1,
+   "routes": [
+    "register",
+    "signup",
+    "sign-up",
+    "sign_up",
+    "create-account",
+    "users/sign_up",
+    "accounts/register",
+    "accounts/signup"
+   ],
+   "weak_routes": [
+    "join"
+   ],
+   "params": [
+    "password_confirmation",
+    "confirm_password",
+    "password2"
+   ],
+   "text": [
+    "sign up",
+    "create account",
+    "create an account",
+    "register now"
+   ],
+   "exclude": [
+    "newsletter",
+    "invite"
+   ]
+  },
+  "login": {
+   "min_signals": 1,
+   "routes": [
+    "login",
+    "signin",
+    "sign-in",
+    "sign_in",
+    "wp-login.php",
+    "auth/login",
+    "users/sign_in",
+    "session",
+    "sessions",
+    "auth/token",
+    "oauth/token"
+   ],
+   "params": [
+    "password",
+    "passwd",
+    "pass",
+    "grant_type"
+   ],
+   "text": [
+    "log in",
+    "sign in",
+    "remember me"
+   ],
+   "exclude": [
+    "log in with",
+    "sign in with",
+    "continue with",
+    "log in as user",
+    "reset",
+    "forgot"
+   ]
+  },
+  "password-reset": {
+   "min_signals": 1,
+   "routes": [
+    "forgot-password",
+    "forgot_password",
+    "reset-password",
+    "reset_password",
+    "resetpassword",
+    "password/reset",
+    "password/forgot",
+    "reset.php",
+    "password-reset",
+    "lostpassword",
+    "forgot"
+   ],
+   "params": [
+    "reset_token",
+    "new_password",
+    "password_reset_token"
+   ],
+   "text": [
+    "forgot password",
+    "reset password",
+    "reset your password",
+    "password reset"
+   ]
+  },
+  "email-change": {
+   "min_signals": 1,
+   "routes": [
+    "settings/email",
+    "account/email",
+    "user/email",
+    "change-email",
+    "email/change",
+    "profile/email"
+   ],
+   "params": [
+    "new_email",
+    "newemail",
+    "pending_email"
+   ],
+   "text": [
+    "change email",
+    "update email",
+    "change your email"
+   ]
+  },
+  "mfa": {
+   "min_signals": 1,
+   "routes": [
+    "mfa",
+    "2fa",
+    "two-factor",
+    "otp",
+    "totp",
+    "verify-otp",
+    "webauthn"
+   ],
+   "params": [
+    "otp",
+    "otp_code",
+    "totp",
+    "mfa_code",
+    "totp_code",
+    "otp_token"
+   ],
+   "text": [
+    "one-time code",
+    "authenticator app",
+    "two-factor",
+    "2fa",
+    "verification code",
+    "one time password",
+    "otp"
+   ]
+  },
+  "session": {
+   "min_signals": 1,
+   "cookies": [
+    "sess",
+    "^sid$",
+    "_sid$",
+    "^sid_",
+    "jsessionid",
+    "logged_in",
+    "^auth_token$",
+    "^remember_"
+   ],
+   "header": [
+    "authorization:\\s*bearer\\s"
+   ],
+   "routes": [
+    "logout",
+    "log-out",
+    "signout",
+    "sign-out",
+    "sign_out"
+   ],
+   "text": [
+    "log out",
+    "sign out",
+    "remember me",
+    "log out of all devices",
+    "active sessions"
+   ],
+   "infer_from": [
+    {
+     "feature": "login",
+     "conf": 0.35
+    }
+   ]
+  },
+  "sso-oauth": {
+   "min_signals": 1,
+   "routes": [
+    "oauth/authorize",
+    "oauth2/authorize",
+    "authorize",
+    "auth/callback",
+    "oauth/callback",
+    "oauth2/callback",
+    "login/oauth",
+    "connect/authorize"
+   ],
+   "params": [
+    "response_type",
+    "client_id",
+    "redirect_uri",
+    "code_challenge"
+   ],
+   "text": [
+    "log in with google",
+    "log in with github",
+    "log in with microsoft",
+    "sign in with google",
+    "sign in with apple",
+    "continue with google",
+    "log in with",
+    "sign in with"
+   ]
+  },
+  "saml": {
+   "min_signals": 1,
+   "routes": [
+    "saml",
+    "saml/acs",
+    "sso/saml",
+    "shibboleth.sso",
+    "saml2"
+   ],
+   "params": [
+    "samlresponse",
+    "samlrequest",
+    "relaystate"
+   ],
+   "text": [
+    "saml"
+   ]
+  },
+  "profile": {
+   "min_signals": 2,
+   "routes": [
+    "profile",
+    "settings/profile",
+    "account/profile",
+    "u/*",
+    "users/*/edit",
+    "user/profile",
+    "me/profile",
+    "profile/edit"
+   ],
+   "params": [
+    "bio",
+    "bio_raw",
+    "display_name",
+    "first_name",
+    "last_name",
+    "avatar_url"
+   ],
+   "text": [
+    "edit profile",
+    "your profile",
+    "update profile"
+   ]
+  },
+  "account-delete": {
+   "min_signals": 1,
+   "routes": [
+    "account/delete",
+    "delete-account",
+    "account/close",
+    "close-account",
+    "settings/account/close",
+    "deactivate",
+    "account/deactivate"
+   ],
+   "text": [
+    "delete account",
+    "close account",
+    "deactivate account",
+    "delete my account",
+    "deleteaccount",
+    "deleteuser",
+    "closeaccount"
+   ]
+  },
+  "orgs": {
+   "min_signals": 2,
+   "routes": [
+    "orgs",
+    "org",
+    "organizations",
+    "organisation",
+    "teams",
+    "team",
+    "workspaces",
+    "workspace",
+    "tenants"
+   ],
+   "params": [
+    "org_id",
+    "tenant_id",
+    "workspace_id",
+    "team_id",
+    "organization_id"
+   ],
+   "text": [
+    "invite member",
+    "switch workspace",
+    "switch organization",
+    "switch team"
+   ],
+   "body": [
+    "\\brole\\b[^\\n]{0,20}\\b(member|admin|owner|viewer)\\b[^\\n]{0,8}/(member|admin|owner|viewer)"
+   ]
+  },
+  "roles": {
+   "min_signals": 2,
+   "routes": [
+    "roles",
+    "permissions",
+    "settings/members",
+    "team/roles",
+    "members/*/role"
+   ],
+   "params": [
+    "role",
+    "role_id",
+    "permissions"
+   ],
+   "body": [
+    "\\brole\\b[^\\n]{0,20}\\b(member|admin|owner|viewer)\\b[^\\n]{0,8}/(member|admin|owner|viewer)"
+   ],
+   "text": [
+    "permissions matrix",
+    "change role"
+   ]
+  },
+  "invites": {
+   "min_signals": 1,
+   "routes": [
+    "invites",
+    "invite",
+    "invitations",
+    "members/invite",
+    "accept-invite",
+    "invite/*"
+   ],
+   "params": [
+    "invite",
+    "invite_token",
+    "invitation_token"
+   ],
+   "text": [
+    "invite member",
+    "invite by email",
+    "add collaborator",
+    "invite your team"
+   ],
+   "exclude": [
+    "/blog/",
+    "/news/",
+    "invite-only"
+   ]
+  },
+  "api-keys": {
+   "min_signals": 1,
+   "routes": [
+    "api-keys",
+    "apikeys",
+    "api_keys",
+    "personal-access-tokens",
+    "settings/tokens",
+    "service-accounts",
+    "pat"
+   ],
+   "weak_routes": [
+    "tokens",
+    "keys"
+   ],
+   "body": [
+    "\\b(sk_live_|sk_test_|pat_[a-z0-9]|ghp_)"
+   ],
+   "text": [
+    "personal access token",
+    "api key",
+    "api keys",
+    "service account"
+   ]
+  },
+  "impersonation": {
+   "min_signals": 1,
+   "routes": [
+    "impersonate",
+    "*/impersonate",
+    "login-as",
+    "loginas",
+    "switch-user",
+    "view-as",
+    "assume"
+   ],
+   "text": [
+    "log in as user",
+    "impersonate",
+    "view as user",
+    "switch user",
+    "login as user"
+   ]
+  },
+  "checkout": {
+   "min_signals": 1,
+   "routes": [
+    "checkout",
+    "cart",
+    "basket",
+    "payment",
+    "payments",
+    "pay",
+    "cart/add"
+   ],
+   "params": [
+    "productid",
+    "product_id",
+    "quantity",
+    "qty",
+    "subtotal"
+   ],
+   "exclude": [
+    "/blog/"
+   ]
+  },
+  "coupons": {
+   "min_signals": 1,
+   "routes": [
+    "apply-coupon",
+    "redeem",
+    "coupon",
+    "coupons",
+    "promo",
+    "gift-card",
+    "voucher",
+    "use-code"
+   ],
+   "params": [
+    "coupon",
+    "coupon_code",
+    "promo_code",
+    "voucher",
+    "gift_card",
+    "referral_code"
+   ],
+   "text": [
+    "promo code",
+    "coupon code",
+    "gift card",
+    "discount code"
+   ]
+  },
+  "subscription-billing": {
+   "min_signals": 2,
+   "routes": [
+    "billing",
+    "subscription",
+    "subscriptions",
+    "subscribe",
+    "upgrade",
+    "downgrade",
+    "seats",
+    "plans"
+   ],
+   "params": [
+    "plan",
+    "plan_id",
+    "seats",
+    "price_id",
+    "subscription_id"
+   ],
+   "text": [
+    "manage subscription",
+    "upgrade plan",
+    "change plan",
+    "seats"
+   ],
+   "exclude": [
+    "pricing",
+    "newsletter",
+    "sales@"
+   ]
+  },
+  "file-upload": {
+   "min_signals": 1,
+   "routes": [
+    "upload",
+    "uploads",
+    "avatar",
+    "attachments",
+    "attachment",
+    "files",
+    "async-upload.php"
+   ],
+   "body": [
+    "multipart/form-data",
+    "\\bfilename=\"?[^\\s\"]+\\.[a-z0-9]{2,4}",
+    "<input[^>]+type=.?file"
+   ],
+   "text": [
+    "upload file",
+    "attach file",
+    "profile picture"
+   ]
+  },
+  "comments-richtext": {
+   "min_signals": 2,
+   "routes": [
+    "comments",
+    "comment",
+    "replies",
+    "reviews",
+    "messages"
+   ],
+   "weak_routes": [
+    "posts"
+   ],
+   "params": [
+    "comment",
+    "content",
+    "raw",
+    "body_html",
+    "message"
+   ],
+   "text": [
+    "markdown",
+    "wysiwyg",
+    "rich text",
+    "rich comment",
+    "dangerouslysetinnerhtml",
+    "v-html",
+    "live preview"
+   ],
+   "weights": {
+    "text": 0.4
+   }
+  },
+  "search": {
+   "min_signals": 2,
+   "routes": [
+    "search",
+    "find"
+   ],
+   "qparams": [
+    "q",
+    "s",
+    "query",
+    "keyword",
+    "search",
+    "term"
+   ],
+   "text": [
+    "search box",
+    "autocomplete",
+    "search results",
+    "typeahead"
+   ]
+  },
+  "notifications": {
+   "min_signals": 1,
+   "routes": [
+    "notifications",
+    "notification-settings",
+    "settings/notifications",
+    "notification_preferences"
+   ],
+   "text": [
+    "bell feed",
+    "notification preferences",
+    "notification settings",
+    "email notifications"
+   ]
+  },
+  "webhooks": {
+   "min_signals": 1,
+   "routes": [
+    "webhooks",
+    "webhook",
+    "hooks",
+    "settings/webhooks",
+    "integrations/webhooks"
+   ],
+   "params": [
+    "webhook_url",
+    "callback_url",
+    "endpoint_url",
+    "events"
+   ],
+   "text": [
+    "add webhook",
+    "send test event",
+    "test delivery",
+    "test connection",
+    "webhook url"
+   ],
+   "exclude": [
+    "/docs/",
+    "documentation"
+   ]
+  },
+  "url-fetch": {
+   "min_signals": 1,
+   "routes": [
+    "link-preview",
+    "unfurl",
+    "preview-url",
+    "fetch-url",
+    "import-url",
+    "oembed",
+    "screenshot",
+    "url-preview"
+   ],
+   "params": [
+    "image_url",
+    "feed_url",
+    "source_url",
+    "import_url",
+    "fetch_url"
+   ],
+   "text": [
+    "link preview",
+    "import from url",
+    "add image by url",
+    "unfurl",
+    "fetch from url"
+   ]
+  },
+  "export-import": {
+   "min_signals": 2,
+   "routes": [
+    "export",
+    "exports",
+    "import",
+    "imports",
+    "download",
+    "reports",
+    "report",
+    "invoices"
+   ],
+   "params": [
+    "format",
+    "fmt"
+   ],
+   "text": [
+    "export to csv",
+    "download report",
+    "csv export",
+    "bulk import",
+    "pdf download",
+    "upload csv"
+   ],
+   "exclude": [
+    "/blog/",
+    "/news/"
+   ]
+  },
+  "graphql": {
+   "min_signals": 1,
+   "routes": [
+    "graphql",
+    "graphiql",
+    "gql",
+    "api/graphql"
+   ],
+   "params": [
+    "operationname"
+   ],
+   "body": [
+    "\"query\"\\s*:\\s*\"\\s*(query|mutation|subscription|\\{)",
+    "__typename",
+    "__schema"
+   ]
+  },
+  "rest-api": {
+   "min_signals": 2,
+   "routes": [
+    "wp-json"
+   ],
+   "body": [
+    "(?:^|\\s)(GET|POST|PUT|PATCH|DELETE)\\s+\\S*/(api/)?v\\d+/",
+    "(?:^|\\s)(PUT|PATCH|DELETE)\\s+\\S+/(\\{[^}]+\\}|\\d+)(\\.json)?(\\s|$|\\?)",
+    "(?:^|\\s)(GET|POST)\\s+\\S+/[a-z_-]+/(\\{[^}]+\\}|\\d+)(\\s|$|\\?)"
+   ],
+   "weights": {
+    "body": 0.35
+   }
+  },
+  "admin": {
+   "min_signals": 1,
+   "routes": [
+    "admin",
+    "wp-admin",
+    "administrator",
+    "_admin",
+    "backoffice",
+    "staff",
+    "admin/*"
+   ],
+   "body": [
+    "https?://(admin|staff|backoffice)\\."
+   ],
+   "text": [
+    "staff console",
+    "support console",
+    "admin panel",
+    "admin console"
+   ],
+   "exclude": [
+    "careers",
+    "job post",
+    "\\brole\\b"
+   ]
+  },
+  "feature-flags": {
+   "min_signals": 2,
+   "routes": [
+    "feature-flags",
+    "flags",
+    "entitlements"
+   ],
+   "params": [
+    "ispro",
+    "is_pro",
+    "tier",
+    "entitlements",
+    "feature_flags",
+    "features",
+    "plan"
+   ],
+   "text": [
+    "upgrade to pro",
+    "pro badge",
+    "upgrade to unlock",
+    "paywall",
+    "upsell",
+    "locked"
+   ]
+  }
+ }
+}

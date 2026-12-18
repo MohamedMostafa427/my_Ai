@@ -1,0 +1,12 @@
+{"id":"srv-07","class":"password-reset host poisoning (X-Forwarded-Host)","endpoint":"POST www.instant-gaming.com /en/lost-password/ (reset request; exact shape from ig-igv2-js-en-lostpassword.js)",
+"evidence":"sibling notes.md:3473-3475 (XFH tested only on the reset PAGE render, never on the emailed link); nginx hop may pass client XFH to PHP",
+"capability":"attacker submits a reset for the victim's email with a forged header; victim clicks link (UI:R)",
+"hypothesis":"mailer builds the reset link from HTTP_X_FORWARDED_HOST / HTTP_HOST instead of a configured base URL",
+"variable":"one added header X-Forwarded-Host: rst<N>.igqa.invalid",
+"expected_signal":"reset email in D's mail.tm inbox links to rst<N>.igqa.invalid",
+"rank":{"impact":"H","exploitability":"L","evidence":"L"},
+"staged_dir":"hunt-memory/staged/2026-12-15-server-layer/srv-07/","confirm_req":"requests.http#R1",
+"ladder":[{"rung":1,"req":"requests.http#R1","oracle":"link host in received mail == rst<N>.igqa.invalid","stop_if":"one email received either way -> STOP"}],
+"on_block":{"likely_control":"configured base URL / reCAPTCHA token single-use","next_experiment":"if srv-01 C1 attributes a different host header, repeat R1 once with that header instead"},
+"unfired_preconditions":["OPERATOR solves reCAPTCHA (Claude never solves it)","target email = D's mail.tm address only"],
+"floor_notes":"Only controlled mailbox D; .invalid TLD so no third party can ever receive the token; token left to expire unused."}

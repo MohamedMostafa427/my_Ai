@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>You are invited to the Clutch closed beta · Clutch</title>
+<link rel="stylesheet" href="/pages/assets/page.css">
+<script src="/pages/assets/invite.js" defer></script>
+</head>
+<body>
+<main id="invite" data-valid="This invitation is valid." data-invalid="This invitation is not valid." data-bound="It is reserved for a specific email address." data-error="Try again in a few minutes.">
+<div class="brand"><span></span>Clutch</div>
+<h1>You are invited to the Clutch closed beta</h1>
+<p>Install Clutch, then create your account in the app with this invitation code.</p>
+<form id="invite-form">
+<label for="code">Invitation code</label>
+<input id="code" name="code" autocomplete="off" spellcheck="false" maxlength="40" required>
+<button type="submit">Check the invitation</button>
+</form>
+<div class="status" id="invite-status"></div>
+<div class="actions"><button type="button" id="download" class="hidden">Download Clutch for Windows</button></div>
+</main>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6863340684f83cc',t:'MTc5NzAxMDA0OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6863340684f83cc',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

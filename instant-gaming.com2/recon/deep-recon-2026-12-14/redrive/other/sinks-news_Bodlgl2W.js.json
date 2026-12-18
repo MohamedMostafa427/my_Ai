@@ -1,0 +1,65 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/Bodlgl2W.js",
+ "label": "news:Bodlgl2W.js",
+ "size": 1502,
+ "cats": {
+  "redirect_sink": [
+   {
+    "off": 749,
+    "match": "redirectTo",
+    "ctx": "hod:`POST`}),l(t(`authentication/logout`),{credentials:`include`})}function s(e){return`b:`+btoa(e)}async function f(){let t=new URL(e(`authentication/login`));t.searchParams.set(`redirectTo`,s(window.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toString()))}&external_login=1`)}async function p(){o().then(()"
+   },
+   {
+    "off": 763,
+    "match": "window.location",
+    "ctx": "(t(`authentication/logout`),{credentials:`include`})}function s(e){return`b:`+btoa(e)}async function f(){let t=new URL(e(`authentication/login`));t.searchParams.set(`redirectTo`,s(window.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toString()))}&external_login=1`)}async function p(){o().then(()=>{a(),window.locat"
+   },
+   {
+    "off": 786,
+    "match": "window.location",
+    "ctx": "ut`),{credentials:`include`})}function s(e){return`b:`+btoa(e)}async function f(){let t=new URL(e(`authentication/login`));t.searchParams.set(`redirectTo`,s(window.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toString()))}&external_login=1`)}async function p(){o().then(()=>{a(),window.location.reload()})}return{l"
+   },
+   {
+    "off": 842,
+    "match": "redirect",
+    "ctx": "toa(e)}async function f(){let t=new URL(e(`authentication/login`));t.searchParams.set(`redirectTo`,s(window.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toString()))}&external_login=1`)}async function p(){o().then(()=>{a(),window.location.reload()})}return{login:f,logout:p}}var h={class:`modal`},g={__name:"
+   },
+   {
+    "off": 946,
+    "match": "window.location",
+    "ctx": "dow.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toString()))}&external_login=1`)}async function p(){o().then(()=>{a(),window.location.reload()})}return{login:f,logout:p}}var h={class:`modal`},g={__name:`UtilsModal`,emits:[`close`],setup(r,{expose:c,emit:l}){let u=l,d=t(!1),f=t();async function p(e=null){return e"
+   }
+  ],
+  "sso_flow": [
+   {
+    "off": 705,
+    "match": "authentication/login",
+    "ctx": "turn await l(e(`authentication/logout`),{method:`POST`}),l(t(`authentication/logout`),{credentials:`include`})}function s(e){return`b:`+btoa(e)}async function f(){let t=new URL(e(`authentication/login`));t.searchParams.set(`redirectTo`,s(window.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toString()))}&external_login="
+   },
+   {
+    "off": 890,
+    "match": "external_login",
+    "ctx": "ntication/login`));t.searchParams.set(`redirectTo`,s(window.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toString()))}&external_login=1`)}async function p(){o().then(()=>{a(),window.location.reload()})}return{login:f,logout:p}}var h={class:`modal`},g={__name:`UtilsModal`,emits:[`close`],setup(r,{expose:c,emit:l}"
+   }
+  ],
+  "token_url": [
+   {
+    "off": 694,
+    "match": "new URL(",
+    "ctx": "tion o(){return await l(e(`authentication/logout`),{method:`POST`}),l(t(`authentication/logout`),{credentials:`include`})}function s(e){return`b:`+btoa(e)}async function f(){let t=new URL(e(`authentication/login`));t.searchParams.set(`redirectTo`,s(window.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toStri"
+   },
+   {
+    "off": 731,
+    "match": "searchParams.set",
+    "ctx": "tion/logout`),{method:`POST`}),l(t(`authentication/logout`),{credentials:`include`})}function s(e){return`b:`+btoa(e)}async function f(){let t=new URL(e(`authentication/login`));t.searchParams.set(`redirectTo`,s(window.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toString()))}&external_login=1`)}async function p()"
+   }
+  ],
+  "url_scheme": [
+   {
+    "off": 694,
+    "match": "new URL(",
+    "ctx": "tion o(){return await l(e(`authentication/logout`),{method:`POST`}),l(t(`authentication/logout`),{credentials:`include`})}function s(e){return`b:`+btoa(e)}async function f(){let t=new URL(e(`authentication/login`));t.searchParams.set(`redirectTo`,s(window.location.href)),window.location.replace(`${r()}${n.value.createAccount}?redirect=${encodeURIComponent(s(t.toStri"
+   }
+  ]
+ }
+}

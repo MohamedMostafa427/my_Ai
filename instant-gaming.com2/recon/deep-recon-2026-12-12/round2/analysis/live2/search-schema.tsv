@@ -1,0 +1,43 @@
+field	in_api_doc(n/60)	api_types	in_ssr_pages	ssr_types	in_typedFields	flag
+avail_date	60	int	en_discover_developers_bloober-team,en_search	int	Y	
+badges	60	list	en_discover_developers_bloober-team,en_search	list		
+can_display_video_preview	60	int	en_discover_developers_bloober-team,en_search	int		
+cat_ids	60	list[int]	en_discover_developers_bloober-team,en_search	list[int]	Y	
+category	0		en_discover_developers_bloober-team,en_search	list[int]		
+country_blacklist	0		en_search	list[str]	Y	internal/business?
+country_whitelist	60	list[str]	en_discover_developers_bloober-team,en_search	list[str]	Y	internal/business?
+currency_prices	60	dict	en_discover_developers_bloober-team,en_search	dict		
+default_retail	0		en_discover_developers_bloober-team,en_search	NoneType,str		
+default_retail_currency	0		en_discover_developers_bloober-team,en_search	str		
+discount	60	int	en_discover_developers_bloober-team,en_search	int	Y	
+discounts	9	list	en_discover_developers_bloober-team,en_search	dict,list		
+early_access_date	57	NoneType	en_discover_developers_bloober-team,en_search	NoneType,int		
+fullname	60	str	en_discover_developers_bloober-team,en_search	str	Y	
+has_stock	60	int	en_discover_developers_bloober-team,en_search	int	Y	internal/business?
+is_dlc	60	int	en_discover_developers_bloober-team,en_search	int	Y	internal/business?
+is_free_to_play	60	int	en_discover_developers_bloober-team,en_search	int	Y	internal/business?
+is_prepaid	60	int	en_discover_developers_bloober-team,en_search	int	Y	internal/business?
+is_vat_exempt	60	int	en_discover_developers_bloober-team,en_search	int		internal/business?
+name	60	str	en_discover_developers_bloober-team,en_search	str	Y	
+objectID	0		en_discover_developers_bloober-team,en_search	str		
+platform	60	str	en_discover_developers_bloober-team,en_search	str	Y	
+platform_ids	0		en_discover_developers_bloober-team,en_search	str		
+platform_names	0		en_discover_developers_bloober-team,en_search	list[str]		
+platforms	60	list[int]	en_discover_developers_bloober-team,en_search	list[str]	Y	
+preorder	60	int	en_discover_developers_bloober-team,en_search	int	Y	
+price	51	float,int	en_discover_developers_bloober-team,en_search	float,str	Y	
+price_converted	0		en_discover_developers_bloober-team,en_search	str		
+price_eur	0		en_discover_developers_bloober-team,en_search	str		
+price_formatted	0		en_discover_developers_bloober-team,en_search	str		
+prod_id	60	int	en_discover_developers_bloober-team,en_search	int	Y	
+region	60	str	en_discover_developers_bloober-team,en_search	str	Y	
+region_fulltext	0		en_discover_developers_bloober-team,en_search	str		
+retail	60	NoneType,str	en_discover_developers_bloober-team,en_search	NoneType,str		
+retail_currency	60	str	en_discover_developers_bloober-team,en_search	str		
+retail_prices	0		en_discover_developers_bloober-team,en_search	dict,list		
+reviews_avg	60	int	en_discover_developers_bloober-team,en_search	int	Y	
+seo_name	60	str	en_discover_developers_bloober-team,en_search	str		
+similar_prod_id	60	str	en_discover_developers_bloober-team,en_search	str		
+type	60	str	en_discover_developers_bloober-team,en_search	str	Y	
+updated_at	60	int	en_discover_developers_bloober-team,en_search	int		
+video_preview_updated_at	60	NoneType,int	en_discover_developers_bloober-team,en_search	NoneType,int		

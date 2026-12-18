@@ -1,0 +1,25 @@
+# www-api-banner-partner-loader.js  new=/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/www/js/api_banner_partner_loader.js
+# prior=/home/turb0/Targets/instant-gaming.com/recon/live-collect/corpus-2026-08-03/other/www-api-banner-partner-loader.js
+# string-literal set diff: + added in live, - removed vs prior
++ https:\/\/www.instant-gaming.com\/br\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ https:\/\/www.instant-gaming.com\/da\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ https:\/\/www.instant-gaming.com\/de\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ https:\/\/www.instant-gaming.com\/en\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ https:\/\/www.instant-gaming.com\/es\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ https:\/\/www.instant-gaming.com\/fr\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ https:\/\/www.instant-gaming.com\/it\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ https:\/\/www.instant-gaming.com\/nl\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ https:\/\/www.instant-gaming.com\/pl\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ https:\/\/www.instant-gaming.com\/pt\/?utm_source=dynamic_banner&utm_campaign=20153WARHA
++ images\/bp\/36\/36-en.jpg?v=1796307416
+- https:\/\/www.instant-gaming.com\/br\/?utm_source=dynamic_banner&utm_campaign=0TODOS
+- https:\/\/www.instant-gaming.com\/da\/?utm_source=dynamic_banner&utm_campaign=0ALL+Y
+- https:\/\/www.instant-gaming.com\/de\/?utm_source=dynamic_banner&utm_campaign=0ALL+D
+- https:\/\/www.instant-gaming.com\/en\/?utm_source=dynamic_banner&utm_campaign=0ALL+Y
+- https:\/\/www.instant-gaming.com\/es\/?utm_source=dynamic_banner&utm_campaign=0TODOS
+- https:\/\/www.instant-gaming.com\/fr\/?utm_source=dynamic_banner&utm_campaign=0TOUS+
+- https:\/\/www.instant-gaming.com\/it\/?utm_source=dynamic_banner&utm_campaign=0TUTTI
+- https:\/\/www.instant-gaming.com\/nl\/?utm_source=dynamic_banner&utm_campaign=0ALL+Y
+- https:\/\/www.instant-gaming.com\/pl\/?utm_source=dynamic_banner&utm_campaign=0WSZYS
+- https:\/\/www.instant-gaming.com\/pt\/?utm_source=dynamic_banner&utm_campaign=0TODOS
+- themes\/igv2\/images\/banner\/default.jpg?v=1

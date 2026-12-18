@@ -1,0 +1,44 @@
+# wayback id_ fetch: https://web.archive.org/web/20250926194054id_/https://servers.instant-gaming.com/assets/AssetManifest.json
+# final: https://web.archive.org/web/20250926194054id_/https://servers.instant-gaming.com/assets/AssetManifest.json
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:25:37 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: keep-alive
+x-archive-orig-date: Fri, 26 Sep 2025 19:40:55 GMT
+x-archive-orig-last-modified: Wed, 17 Sep 2025 15:29:33 GMT
+content-encoding: gzip
+x-archive-orig-x-amz-server-side-encryption: AES256
+x-archive-orig-server: AmazonS3
+x-archive-orig-etag: W/"96698a7048144eed95e3b4eee139c316"
+x-archive-orig-vary: accept-encoding
+x-archive-orig-x-cache: Miss from cloudfront
+x-archive-orig-via: 1.1 91d64e3146c8df0b14190aeddd0a2e66.cloudfront.net (CloudFront)
+x-archive-orig-x-amz-cf-pop: SFO53-P7
+x-archive-orig-x-amz-cf-id: q3v0lCXtbAT9mrApX3-7obI0qDU33_PST6IXtxZubfgDbSyvqxq5fg==
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Fri, 26 Sep 2025 19:40:54 GMT
+link: <https://servers.instant-gaming.com/assets/AssetManifest.json>; rel="original", <https://web.archive.org/web/timemap/link/https://servers.instant-gaming.com/assets/AssetManifest.json>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://servers.instant-gaming.com/assets/AssetManifest.json>; rel="timegate", <https://web.archive.org/web/20250408164820/https://servers.instant-gaming.com/assets/AssetManifest.json>; rel="first memento"; datetime="Tue, 08 Apr 2025 16:48:20 GMT", <https://web.archive.org/web/20250812164540/https://servers.instant-gaming.com/assets/AssetManifest.json>; rel="prev memento"; datetime="Tue, 12 Aug 2025 16:45:40 GMT", <https://web.archive.org/web/20250926194054/https://servers.instant-gaming.com/assets/AssetManifest.json>; rel="memento"; datetime="Fri, 26 Sep 2025 19:40:54 GMT", <https://web.archive.org/web/20250926194054/https://servers.instant-gaming.com/assets/AssetManifest.json>; rel="last memento"; datetime="Fri, 26 Sep 2025 19:40:54 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: spn2-20250926211644/spn2-20250926192900-wwwb-spn24.us.archive.org-8000.warc.gz
+server-timing: captures_list;dur=2.717512, exclusion.robots;dur=0.043128, exclusion.robots.policy;dur=0.034611, esindex;dur=0.007409, cdx.remote;dur=17.838024, LoadShardBlock;dur=1104.021277, PetaboxLoader3.datanode;dur=154.618445, Locations.resolve;dur=452.833216, load_resource;dur=451.697003
+x-app-server: wwwb-app253-dc8
+x-ts: 200
+x-tr: 1608
+server-timing: TR;dur=0,Tw;dur=838,Tc;dur=13
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

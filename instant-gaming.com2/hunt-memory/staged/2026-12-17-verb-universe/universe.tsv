@@ -1,0 +1,154 @@
+item	source	classification	disposition_ref
+activate_newsletter	baseline-125	low/no-impact or floor (session-scoped, self-only)	desk
+addObject	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+addReaction	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+addToWishlist	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+add_friend	baseline-125	EXCLUDED (friend lane)	task
+affiliate	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+archive	baseline-125	UNTESTED-reachable (supportThread action2)	sibling RULED-OUT:919 inference-only
+cancel_preorder	baseline-125	parked-operator-declined (money/refund)	payment-flow-lane memory; LEADS.md L3
+cartAdd	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+cartMoveToWishlist	baseline-125	low/no-impact or floor (session-scoped, self-only)	desk
+cartUpdateQuantity	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+change_rname	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+changeemail	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+changepass	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+checkReply	baseline-125	tested-refuted	sibling notes 977-995; com2 support-attachment RESULTS
+check_rname	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+chooseProduct	baseline-125	unreachable (giveaway winner only)	giveaway.js:563
+close	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+confirm_disable_tfa_code	baseline-125	partly tested; UNTESTED variable: 2FA-ON tfa_code omission	notes.md:108; sibling notes 3780-3790
+confirm_friend	baseline-125	EXCLUDED (friend lane)	task
+confirm_tfa_code	baseline-125	partly tested; UNTESTED variable: 2FA-ON tfa_code omission	notes.md:108; sibling notes 3780-3790
+connect	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+contact	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+currentPlayersStats	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+delete	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+deleteBillingAddress	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+deleteCard	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+deletePaypalAgreement	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+delete_account	baseline-125	low/no-impact or floor (session-scoped, self-only)	desk
+delete_feedback_admin	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+delete_review_admin	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+discord_achievement	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+dissociateUserFromAccount	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+download	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+downloadGeneratedClicksFiltered	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+downloadPartnerInvoice	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+edit_user_data	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+facebook_achievement	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+fetch	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+fetchMoreSales	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+fetchUpcomingProducts	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+followIg	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+followPartner	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+getFriends	baseline-125	EXCLUDED (friend lane)	task
+getLinkedAccounts	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+getLinks	dormant-archive	UNTESTED-reachable (dormant, Low)	journal operator-gated
+getNextBestGames	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+getNextPage	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+getReplies	baseline-125	tested-refuted	sibling notes 977-995; com2 support-attachment RESULTS
+getUserGames	baseline-125	UNTESTED-reachable (hide_games privacy)	memory deep-recon-js: staged-unfired
+get_refunds	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+get_social_links	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+get_user_data	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+get_wallet	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+instagram_achievement	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+instagram_follow	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+loadFeedbacks	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+login	baseline-125	partly tested; UNTESTED variable: 2FA-ON tfa_code omission	notes.md:108; sibling notes 3780-3790
+loginAcp	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+logout	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+lostpassword	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+newpassword	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+order_mat	baseline-125	UNTESTED-reachable (Low)	sibling P3-a staged-unfired; com2 journal L85 dismissal only
+pagbrasil_card_authorize	baseline-125	parked-operator-declined (money/refund)	payment-flow-lane memory; LEADS.md L3
+pagbrasil_oauth_token	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+partialUpdateObject	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+participate	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+partnerPayment	baseline-125	parked-operator-declined (money/refund)	payment-flow-lane memory; LEADS.md L3
+partner_register	baseline-125	conflicting record (12-13 'sibling-tested/defended' vs 12-15 'still open operator-gated') -> dropped	journal 12-13; memory authed-crawl-setup
+passkey_delete	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+passkey_enroll_options	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+passkey_enroll_verify	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+passkey_login	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+passkey_options	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+passkey_register_options	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+passkey_register_verify	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+pay	baseline-125	parked-operator-declined (money/refund)	payment-flow-lane memory; LEADS.md L3
+post	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+prelogin	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+product	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+productFeedback	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+rateThread	baseline-125	tested-by-inference (same typed lookup as sendReply/getReplies)	sibling notes:991
+refuse_friend	baseline-125	EXCLUDED (friend lane)	task
+register	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+registerFromFacebook	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+registerFromGoogle	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+removeFromWishlist	baseline-125	low/no-impact or floor (session-scoped, self-only)	desk
+remove_friend	baseline-125	EXCLUDED (friend lane)	task
+report	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+resend_tfa_code	baseline-125	low/no-impact or floor (session-scoped, self-only)	desk
+review_load_more	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+review_vote	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+revolut_saved_card_state	baseline-125	parked-operator-declined (money/refund)	payment-flow-lane memory; LEADS.md L3
+saveBillingAddress	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+save_mobile_token	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+selectBillingAddress	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+selected	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+sendReply	baseline-125	tested-refuted	sibling notes 977-995; com2 support-attachment RESULTS
+setTimeParamToGetGeneratedClicksFiltered	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+setTimeParamToGetGeneratedVisitsFiltered	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+setTimeParamToGetLastSalesFiltered	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+submit_review	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+subscribeProductEmail	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+support	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+supportThread	baseline-125	tested-refuted	sibling notes 977-995; com2 support-attachment RESULTS
+suscribeToWeeklyNewsletter	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+switch	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+switchPartner	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+tiktok_follow	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+toggle_feedback_ban	baseline-125	UNTESTED-reachable	never fired in com2 or sibling (AUDIT.md CONF-05 #9; sibling state-model status unfired)
+transfer_money	baseline-125	parked-operator-declined (money/refund)	payment-flow-lane memory; LEADS.md L3
+tw_follow	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+twitch_follow	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+twitter_achievement	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+unsubscribeProductEmail	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+updateObject	baseline-125	public-read/noise/self-only (no security-relevant untested variable)	desk
+update_avatar	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+update_communication_settings	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+update_did	baseline-125	low/no-impact or floor (session-scoped, self-only)	desk
+update_news_settings	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+update_nickname	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+update_profile_settings	baseline-125	tested(refuted: key allowlist) + UNTESTED variable: path-user target	notes.md misconfig pass; sibling ledger H3 staged-unfired
+update_social_links	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+update_status	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+update_wishlist_display	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+update_wishlist_settings	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+user_report	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+validate_fb_sharing	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+validate_password	baseline-125	partly tested; UNTESTED variable: 2FA-ON tfa_code omission	notes.md:108; sibling notes 3780-3790
+validate_tw_sharing	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+verify_discord_follow	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+verify_extbrowser	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+verify_fb_like	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+verify_giftcard	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+verify_partner_fb_like	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+verify_twitch_follow	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+verify_twitch_partner	baseline-125	UNTESTED-reachable (dormant, SSRF-shape)	sibling runsheet-deep-hunt P1-a staged-unfired
+verify_youtube_follow	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+verify_youtube_partner	baseline-125	UNTESTED-reachable (dormant, SSRF-shape)	sibling runsheet-deep-hunt P1-a staged-unfired
+verify_yt_subscribe	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+youtube_achievement	baseline-125	tested/refuted/dup (see notes)	journal/notes/memory/sibling
+youtube_follow	dormant-archive	public-read/noise/self-only (no security-relevant untested variable)	desk
+GET /en/settings/?delete_data=1	non-verb-endpoint	UNTESTED-reachable (state-changing GET, no usid)	LEADS.md skip-list; sibling S10 O19 'must not be probed'
+GET /en/settings/?export_data=1	non-verb-endpoint	tested/excluded	see notes
+GET /en/?currency=	non-verb-endpoint	tested/excluded	see notes
+news /<lang>/api/articles/{id}/comments(+votes,report)	non-verb-endpoint	tested/excluded	see notes
+news /<lang>/api/authentication/login?sso_token=	non-verb-endpoint	tested/excluded	see notes
+news /<lang>/api/authentication/logout	non-verb-endpoint	tested/excluded	see notes
+news /<lang>/api/init	non-verb-endpoint	tested/excluded	see notes
+www /en/blog/{slug}/comments/[{id}][/votes]	non-verb-endpoint	tested/excluded	see notes
+www POST /en/discord/me	non-verb-endpoint	tested/excluded	see notes
+www POST /api/download-tokens	non-verb-endpoint	tested/excluded	see notes
+www /uag/?process=save_mobile_token (JSON)	non-verb-endpoint	tested/excluded	see notes

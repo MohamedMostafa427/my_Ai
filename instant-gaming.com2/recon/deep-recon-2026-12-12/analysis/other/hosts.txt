@@ -1,0 +1,74 @@
+host	class	status	categories	files(:lines)
+auth.fb-analytics.com	estate	known(prior-hosts: sib notes:3325 NXDOMAIN, no wildcard) - computed target of loadFbAnalytics on auth host	app	beautified/auth_ig-igv2-js-en.js:7585-7608 (computed)
+auth.instant-gaming.com	estate	known(prior-hosts)	app	inline/auth_en_showLoginBox_08_fd8d267bec49.json:1 inline/auth_en_showLoginBox_11_50b6ae0feb77.js:2,3,4,5 inline/auth_en_showLoginBox_13_e7767d2a031c.js:4
+auth.local.instant-gaming.com	estate	known(prior-hosts: sib notes) - not resolvable (passive)	app	beautified/news_DXb2zgSG.js:2202 (getAuthDomain, env=dev)
+auth.staging.fb-analytics.com	estate	computed-only (auth.staging -> loadFbAnalytics); class covered by sib notes:3325 + WONTFIX 11923774; not resolved (no DNS this stage)	app	beautified/auth_ig-igv2-js-en.js:7585-7608 (computed)
+auth.staging.instant-gaming.com	estate	known(prior-hosts) - 401 IG-ACP incl. static assets (probed 2026-12-12)	app	beautified/news_DXb2zgSG.js:2202 (env=staging)
+consent-api.instant-gaming.com	estate	known(prior-hosts)	app	beautified/auth_ig-igv2-js-en.js:6676 beautified/news_1d95YD_Z.js:841
+consent-api.staging.instant-gaming.com	estate	known(prior-hosts)	app	beautified/auth_ig-igv2-js-en.js:6678 beautified/news_1d95YD_Z.js:841
+gaming-cdn.com	estate	known(prior-hosts)	app,framework	beautified/news_Bz8yU5al.js:4864 inline/auth_en_showLoginBox_04_e3251621e801.js:27 inline/news_en_09_91a76daa23c7.js:357,378,399,420
+instant-gaming.com	estate	known(prior-hosts)	app	inline/auth_en_showLoginBox_08_fd8d267bec49.json:1
+local.instant-gaming.com	estate	known(prior-hosts: sib notes; subs) - NXNAME (passive)	app	beautified/news_DXb2zgSG.js:2194 (getInstantGamingDomain, env=dev)
+news.instant-gaming.com	estate	known(prior-hosts)	app	beautified/news_1d95YD_Z.js:525 inline/auth_en_showLoginBox_12_d14300404a22.js:5
+s1.local.gaming-cdn.com	estate	known(prior-hosts: com2-1210 DXb2zgSG, sib DwFkB2aN)	app	beautified/news_DXb2zgSG.js:2198 (getCDNDomain, env=dev)
+search.instant-gaming.com	estate	known(prior-hosts)	app	inline/auth_en_showLoginBox_09_c1283c6a2c18.js:5
+staging.instant-gaming.com	estate	known(prior-hosts) - 401 IG-ACP (12-10)	app	beautified/news_DXb2zgSG.js:2194 (env=staging)
+tk.instant-gaming.com	estate	known(prior-hosts)	app,vendor-wizaly	beautified/tk_tag_50326_1.js:1508 inline/auth_en_showLoginBox_03_015fd2c62bc9.js:11
+www.instant-gaming.com	estate	known(prior-hosts)	app	inline/auth_en_showLoginBox_04_e3251621e801.js:26
+{computed}:*.fb-analytics.com	estate	computed-template	app	beautified/auth_ig-igv2-js-en.js:7598
+embed.reddit.com	third-party	NET-NEW(third-party script origin, news article chunk)	app	beautified/news_DeRZWLsq.js:1235
+accounts.google.com	third-party	known(prior-js-rescan)	app	beautified/auth_ig-igv2-js-en.js:7520
+ad.doubleclick.net	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:13304,13313
+ade.googlesyndication.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:13315
+adservice.google.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:5691
+analytics.tiktok.com	third-party	known(notes)	vendor-gtm	beautified/auth_obh8_id-empty.js:1379
+api.whatsapp.com	third-party	known(prior-js-rescan)	app	beautified/auth_ig-igv2-js-en.js:2475
+appleid.cdn-apple.com	third-party	known(prior-js-rescan)	app	beautified/auth_ig-igv2-js-en.js:7528
+apps.apple.com	third-party	known(prior-js-rescan)	app	beautified/news_1d95YD_Z.js:496
+bam.nr-data.net	third-party	known(notes)	app	inline/auth_en_showLoginBox_00_f5f6e824e6b3.js:3,565,566 inline/auth_en_showLoginBox_15_e0585f254f66.js:3,10 inline/news_en_00_e737837c56ec.js:3,565,566 inline/news_en_07_cbccdb25e9b9.js:3,10
+bat.bing.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:4255,6324
+bzrcdn.openai.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:2590,6189
+cc.bingj.com	third-party	known(prior-js-rescan)	vendor-wizaly	beautified/tk_tag_50326_1.js:298
+cct.google	third-party	known(notes)	vendor-gtm	beautified/auth_obh8_id-empty.js:5695
+cmodul.solutenetwork.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:1342,1351
+connect.facebook.net	third-party	known(prior-js-rescan)	app,vendor-gtm	beautified/auth_ig-igv2-js-en.js:7551 beautified/auth_obh8_id-empty.js:489
+connect.pagead2.googlesyndication.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:18881
+github.com	third-party	known(prior-js-rescan)	app	inline/auth_en_showLoginBox_00_f5f6e824e6b3.js:443 inline/news_en_00_e737837c56ec.js:443
+google.com	third-party	known(notes)	vendor-gtm	beautified/auth_obh8_id-empty.js:13308
+googleads.g.doubleclick.net	third-party	known(notes)	vendor-gtm	beautified/auth_obh8_id-empty.js:13306
+img.youtube.com	third-party	known(prior-js-rescan)	app,framework	beautified/auth_ig-igv2-js-en.js:3099,3104 beautified/news_B0BJBb9y.js:975,981 beautified/news_Bz8yU5al.js:4867
+instagram.com	third-party	not-in-prior(third-party social/JSON-LD link; no script load)	app	inline/news_en_09_91a76daa23c7.js:156
+itunes.apple.com	third-party	known(prior-js-rescan)	app	beautified/auth_ig-igv2-js-en.js:7655
+js-agent.newrelic.com	third-party	known(notes)	app	inline/auth_en_showLoginBox_00_f5f6e824e6b3.js:938 inline/news_en_00_e737837c56ec.js:938
+m.youtube.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:28188
+momentjs.com	third-party	known(prior-js-rescan)	app	beautified/auth_ig-igv2-js-en.js:787,965,968,971
+nuxt.com	third-party	known(prior-js-rescan)	framework	beautified/news_Bz8yU5al.js:59
+pagead2.googlesyndication.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:13177,13298,13300,13304
+platform.twitter.com	third-party	known(prior-js-rescan)	app	beautified/news_DeRZWLsq.js:1225
+platform.x.com	third-party	known(prior-js-rescan)	app	beautified/news_DeRZWLsq.js:1229
+play.google.com	third-party	known(prior-js-rescan)	app	beautified/news_1d95YD_Z.js:506
+static.ads-twitter.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:1687,3554,6045,6268
+tagassistant.google.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:5685
+translate.googleusercontent.com	third-party	known(prior-js-rescan)	vendor-wizaly	beautified/tk_tag_50326_1.js:298
+twitch.com	third-party	not-in-prior(third-party social/JSON-LD link; no script load)	app	inline/news_en_09_91a76daa23c7.js:157
+twitch.tv	third-party	known(notes)	app	inline/auth_en_showLoginBox_08_fd8d267bec49.json:1
+twitter.com	third-party	known(prior-js-rescan)	app	beautified/auth_ig-igv2-js-en.js:2467
+veinteractive.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:34526
+vuejs.org	third-party	known(prior-js-rescan)	framework	beautified/news_Bz8yU5al.js:1298
+webcache.googleusercontent.com	third-party	known(prior-js-rescan)	vendor-wizaly	beautified/tk_tag_50326_1.js:298
+widget.trustpilot.com	third-party	known(prior-js-rescan)	app	beautified/auth_ig-igv2-js-en.js:3142
+www.facebook.com	third-party	known(prior-js-rescan)	app	inline/auth_en_showLoginBox_08_fd8d267bec49.json:1 inline/news_en_09_91a76daa23c7.js:154
+www.google.com	third-party	known(prior-js-rescan)	app,vendor-gtm	beautified/auth_ig-igv2-js-en.js:7302 beautified/auth_obh8_id-empty.js:13175,13298,13300,13304
+www.googleadservices.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:13176,13298,13300,13304
+www.googletagmanager.com	third-party	known(prior-js-rescan)	app,framework,vendor-gtm	beautified/auth_obh8_id-empty.js:1361,5682,5687,14707 beautified/news_Bz8yU5al.js:4896 inline/news_en_03_5fce61afdc07.js:17
+www.instagram.com	third-party	www-stage-also	app	inline/auth_en_showLoginBox_08_fd8d267bec49.json:1
+www.redditstatic.com	third-party	www-stage-also	vendor-gtm	beautified/auth_obh8_id-empty.js:3472,6194
+www.trustpilot.com	third-party	not-in-prior(third-party social/JSON-LD link; no script load)	app	inline/auth_en_showLoginBox_08_fd8d267bec49.json:1
+www.youtube-nocookie.com	third-party	known(prior-js-rescan)	app,vendor-gtm	beautified/auth_ig-igv2-js-en.js:3050 beautified/auth_obh8_id-empty.js:30579
+www.youtube.com	third-party	known(prior-js-rescan)	app,vendor-gtm	beautified/auth_obh8_id-empty.js:28188,30579 inline/auth_en_showLoginBox_08_fd8d267bec49.json:1
+x.com	third-party	known(notes)	app	inline/auth_en_showLoginBox_08_fd8d267bec49.json:1 inline/news_en_09_91a76daa23c7.js:155
+youtube.com	third-party	not-in-prior(third-party social/JSON-LD link; no script load)	app	inline/news_en_09_91a76daa23c7.js:158
+{computed}:*.fls.doubleclick.net	third-party	computed-template	vendor-gtm	beautified/auth_obh8_id-empty.js:13317
+schema.org	ns/schema	known(prior-js-rescan)	app	beautified/news_DeRZWLsq.js:1091,1113,1119,1125 inline/auth_en_showLoginBox_08_fd8d267bec49.json:1
+www.w3.org	ns/schema	known(prior-js-rescan)	app,framework	beautified/news_B0BJBb9y.js:994 beautified/news_DSxfzGzR.js:50,51,384
+custom.transaction	not-a-host	vendor-internal(NR agent string)	app	inline/auth_en_showLoginBox_00_f5f6e824e6b3.js:1438 inline/news_en_00_e737837c56ec.js:1438

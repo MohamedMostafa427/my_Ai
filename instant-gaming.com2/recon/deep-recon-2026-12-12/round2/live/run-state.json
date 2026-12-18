@@ -1,0 +1,555 @@
+{
+ "blocked": [
+  {
+   "cf_ray": "a68f21d5489318a5-MRS",
+   "host": "www.instant-gaming.com",
+   "reason": "cf-mitigated: challenge",
+   "status": 403,
+   "url": "https://www.instant-gaming.com/en/user/gamer-10288f3/"
+  }
+ ],
+ "burp_checks": [
+  "2026-12-12T19:25:17.191Z",
+  "2026-12-12T19:27:22.377Z",
+  "2026-12-12T19:28:08.184Z",
+  "2026-12-12T19:28:16.250Z"
+ ],
+ "consec_fail": {
+  "auth.instant-gaming.com": 0,
+  "consent-api.instant-gaming.com": 0,
+  "consent-api.staging.instant-gaming.com": 0,
+  "email.email.instant-gaming.com": 0,
+  "news.instant-gaming.com": 0,
+  "search.instant-gaming.com": 0,
+  "www.instant-gaming.com": 0
+ },
+ "counts": {
+  "auth.instant-gaming.com": 33,
+  "consent-api.instant-gaming.com": 1,
+  "consent-api.staging.instant-gaming.com": 1,
+  "email.email.instant-gaming.com": 1,
+  "news.instant-gaming.com": 1,
+  "search.instant-gaming.com": 1,
+  "www.instant-gaming.com": 11
+ },
+ "done": {
+  "auth-bundle-account": {
+   "bytes": 0,
+   "cf_ray": "a68f1d38188512a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-account.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:17.191Z"
+  },
+  "auth-bundle-blogArticle": {
+   "bytes": 0,
+   "cf_ray": "a68f1d4bf8f312a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-blogArticle.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:20.537Z"
+  },
+  "auth-bundle-cartPage": {
+   "bytes": 0,
+   "cf_ray": "a68f1d5fc97a12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-cartPage.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:23.709Z"
+  },
+  "auth-bundle-category": {
+   "bytes": 0,
+   "cf_ray": "a68f1d73ec1012a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-category.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:26.925Z"
+  },
+  "auth-bundle-contact": {
+   "bytes": 0,
+   "cf_ray": "a68f1d87cdc012a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-contact.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:30.108Z"
+  },
+  "auth-bundle-discordBot": {
+   "bytes": 0,
+   "cf_ray": "a68f1d9baf7d12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-discordBot.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:33.284Z"
+  },
+  "auth-bundle-discordConnect": {
+   "bytes": 0,
+   "cf_ray": "a68f1dafa81d12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-discordConnect.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:36.482Z"
+  },
+  "auth-bundle-feedback": {
+   "bytes": 0,
+   "cf_ray": "a68f1dc3886e12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-feedback.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:39.676Z"
+  },
+  "auth-bundle-giftCard": {
+   "bytes": 0,
+   "cf_ray": "a68f1dd75fdc12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-giftCard.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:42.845Z"
+  },
+  "auth-bundle-giveaway": {
+   "bytes": 0,
+   "cf_ray": "a68f1deb2f4612a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-giveaway.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:46.007Z"
+  },
+  "auth-bundle-history": {
+   "bytes": 0,
+   "cf_ray": "a68f1dff1ef212a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-history.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:49.191Z"
+  },
+  "auth-bundle-historyDetails": {
+   "bytes": 0,
+   "cf_ray": "a68f1e12fe7312a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-historyDetails.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:52.373Z"
+  },
+  "auth-bundle-lostpassword": {
+   "bytes": 0,
+   "cf_ray": "a68f1e26df0b12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-lostpassword.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:55.564Z"
+  },
+  "auth-bundle-partnership": {
+   "bytes": 0,
+   "cf_ray": "a68f1e3ace3212a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-partnership.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:25:58.750Z"
+  },
+  "auth-bundle-payment": {
+   "bytes": 0,
+   "cf_ray": "a68f1e4e8e9112a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-payment.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:01.913Z"
+  },
+  "auth-bundle-product": {
+   "bytes": 0,
+   "cf_ray": "a68f1e626e2b12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-product.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:05.081Z"
+  },
+  "auth-bundle-recap": {
+   "bytes": 0,
+   "cf_ray": "a68f1e764dde12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-recap.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:08.276Z"
+  },
+  "auth-bundle-redeem": {
+   "bytes": 0,
+   "cf_ray": "a68f1e8a2df112a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-redeem.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:11.451Z"
+  },
+  "auth-bundle-register": {
+   "bytes": 6290,
+   "cf_ray": "a68f1e9e8cd012a0-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-register.js",
+   "sha256": "b944259c132b59239b286b8594cdfe9adde50391d1339b3d6b98923d58f57bd1",
+   "status": 200,
+   "ts": "2026-12-12T19:26:14.707Z"
+  },
+  "auth-bundle-reviewPage": {
+   "bytes": 0,
+   "cf_ray": "a68f1eb27c9a12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-reviewPage.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:17.894Z"
+  },
+  "auth-bundle-search": {
+   "bytes": 0,
+   "cf_ray": "a68f1ec68c4212a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-search.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:21.105Z"
+  },
+  "auth-bundle-security": {
+   "bytes": 0,
+   "cf_ray": "a68f1f661f7e12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-security.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:46.640Z"
+  },
+  "auth-bundle-subHome": {
+   "bytes": 0,
+   "cf_ray": "a68f1eda7dc112a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-subHome.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:24.290Z"
+  },
+  "auth-bundle-supportThread": {
+   "bytes": 0,
+   "cf_ray": "a68f1eee5fe312a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-supportThread.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:27.477Z"
+  },
+  "auth-bundle-topsales": {
+   "bytes": 0,
+   "cf_ray": "a68f1f024ab012a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-topsales.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:30.668Z"
+  },
+  "auth-bundle-upcoming_games": {
+   "bytes": 0,
+   "cf_ray": "a68f1f163ea412a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-upcoming_games.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:33.863Z"
+  },
+  "auth-bundle-userFriends": {
+   "bytes": 0,
+   "cf_ray": "a68f1f2a3fa812a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-userFriends.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:37.067Z"
+  },
+  "auth-bundle-user_profile": {
+   "bytes": 9986,
+   "cf_ray": "a68f1f3e0faf12a0-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/ig-igv2-js-en-user_profile.js",
+   "sha256": "743160c8322c349b6b9c431f7eaaf32af158a19640c7e73754890bda5ef3bb45",
+   "status": 200,
+   "ts": "2026-12-12T19:26:40.235Z"
+  },
+  "auth-bundle-wishlist": {
+   "bytes": 0,
+   "cf_ray": "a68f1f52188b12a0-MRS",
+   "location": "",
+   "note": "ABSENT (/min/ 0-1 B answer)",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/js/_absent/ig-igv2-js-en-wishlist.js.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:26:43.446Z"
+  },
+  "auth-page-create-an-account-news-sso": {
+   "bytes": 0,
+   "cf_ray": "a68f1f8e681312a0-MRS",
+   "location": "https://auth.instant-gaming.com/en/?showLoginBox=true&redirect=b%3AaHR0cHM6Ly9uZXdzLmluc3RhbnQtZ2FtaW5nLmNvbS9lbi9hcGkvYXV0aGVudGljYXRpb24vbG9naW4%2FcmVkaXJlY3RUbz1iJTNBYUhSMGNITTZMeTl1WlhkekxtbHVjM1JoYm5RdFoyRnRhVzVuTG1OdmJTOWxiZyUzRCUzRA%3D%3D",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/pages/_non200/en_create-an-account_news-external-login.html.302.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 302,
+   "ts": "2026-12-12T19:26:53.095Z"
+  },
+  "auth-page-lost-password": {
+   "bytes": 36040,
+   "cf_ray": "a68f1fa24ed012a0-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/pages/_non200/en_lost-password.html.404.body",
+   "sha256": "bf04c7b46e8fd57ac90bc0d3842192c8e3b247593b1fa5585043fa468be9e488",
+   "status": 404,
+   "ts": "2026-12-12T19:26:56.262Z"
+  },
+  "auth-page-register": {
+   "bytes": 0,
+   "cf_ray": "a68f1fb63d7b12a0-MRS",
+   "location": "https://auth.instant-gaming.com/en/?showLoginBox=true",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/pages/_non200/en_register.html.302.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 302,
+   "ts": "2026-12-12T19:26:59.449Z"
+  },
+  "auth-page-sign-in-apple": {
+   "bytes": 36041,
+   "cf_ray": "a68f1f7a1fc512a0-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/auth/pages/_non200/en_sign-in_apple.html.404.body",
+   "sha256": "409ed0821bc1fe307cedb2cdda0f53b4ee5b243441b2d55494d55e14a7cf4654",
+   "status": 404,
+   "ts": "2026-12-12T19:26:49.840Z"
+  },
+  "dangling-consent-api.instant-gaming.com": {
+   "bytes": 0,
+   "cf_ray": "-",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/dangling/consent-api.instant-gaming.com_root.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:28:29.480Z"
+  },
+  "dangling-consent-api.staging.instant-gaming.com": {
+   "bytes": 0,
+   "cf_ray": "-",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/dangling/consent-api.staging.instant-gaming.com_root.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 200,
+   "ts": "2026-12-12T19:28:32.944Z"
+  },
+  "dangling-email.email.instant-gaming.com": {
+   "bytes": 19,
+   "cf_ray": "-",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/dangling/_non200/email.email.instant-gaming.com_root.body.404.body",
+   "sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+   "status": 404,
+   "ts": "2026-12-12T19:28:36.446Z"
+  },
+  "discord-connect-bot-firsthop": {
+   "bytes": 0,
+   "cf_ray": "a68f21c1685118a5-MRS",
+   "location": "https://www.instant-gaming.com/en/?showLoginBox=true&afterLogin=1&redirect=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL3VzZXIvY29ubmVjdC9kaXNjb3JkP2NvbnRleHQ9ZGlzY29yZF9ib3QmcmVkaXJlY3RfdG89aHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL2Rpc2NvcmQvYm90L2NhbGxiYWNrLyZmbGFzaD0w",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/discord/_non200/user_connect_discord_context-discord_bot.body.302.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 302,
+   "ts": "2026-12-12T19:28:23.167Z"
+  },
+  "legacy-ig-igv1-js-contest.js": {
+   "skipped": "lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)"
+  },
+  "legacy-ig-igv1-js-lostpassword.js": {
+   "skipped": "lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)"
+  },
+  "legacy-ig-igv1-js-payment.js": {
+   "skipped": "lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)"
+  },
+  "legacy-ig-igv1-js-user_profile.js": {
+   "skipped": "lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)"
+  },
+  "legacy-ig-igv2-js-landing_pages.js": {
+   "skipped": "lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)"
+  },
+  "legacy-ig-js-payment.js": {
+   "skipped": "lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)"
+  },
+  "news-article-23533": {
+   "bytes": 117010,
+   "cf_ray": "a68f21973d5750f2-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/news/pages/en_articles_23533-rayman-legends-review.html",
+   "sha256": "42972d05aa8dfd6da92c09cfd4f38b598bebc595630f945578797499d7b2afb6",
+   "status": 200,
+   "ts": "2026-12-12T19:28:16.251Z"
+  },
+  "profile-A-gamer-10288f3": {
+   "bytes": 5233,
+   "cf_ray": "a68f21d5489318a5-MRS",
+   "location": "",
+   "note": "STOP-RULE: cf-mitigated: challenge",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/profiles/_non200/en_user_gamer-10288f3_A.html.403.body",
+   "sha256": "55c842b6c1118339a7181e9844f9a32e0fbe537c4b490ec915ca13cdf27a2cf5",
+   "status": 403,
+   "ts": "2026-12-12T19:28:26.348Z"
+  },
+  "profile-B-gamer-32b736d": {
+   "skipped": "lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)"
+  },
+  "search-baseline-elden": {
+   "bytes": 69819,
+   "cf_ray": "a68f21ad3f9d1221-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/search/search_products_q-elden.json",
+   "sha256": "bb1da0dc73a06f33a1c14665c51901ba0a8a1f297157672637019d78962d32cb",
+   "status": 200,
+   "ts": "2026-12-12T19:28:19.706Z"
+  },
+  "www-blog-article-23421": {
+   "bytes": 339033,
+   "cf_ray": "a68f20706cc7e28d-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_blog_23421-the-best-disney-games.html",
+   "sha256": "3b3f8ebe8bf6f3370dfdad904c85ebdc0325b43cdd5a58f74d0281f8f6510bd5",
+   "status": 200,
+   "ts": "2026-12-12T19:27:29.252Z"
+  },
+  "www-bundle-es-giveaway": {
+   "bytes": 14520,
+   "cf_ray": "a68f2178fd7c18a5-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/js/ig-igv2-js-es-giveaway.js",
+   "sha256": "b1027ae7a0a43fffac8a061597b5aa4f547cc6565f75a80984334f4ece010c90",
+   "status": 200,
+   "ts": "2026-12-12T19:28:11.578Z"
+  },
+  "www-bundle-es-main": {
+   "bytes": 367355,
+   "cf_ray": "a68f21646cf818a5-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/js/ig-igv2-js-es.js",
+   "sha256": "657a0ac9de44642ac711bc20f6d7d48e6c48bebec1c3302042db19f4304e1df0",
+   "status": 200,
+   "ts": "2026-12-12T19:28:08.184Z"
+  },
+  "www-developers-bloober-team": {
+   "bytes": 323248,
+   "cf_ray": "a68f2084ed38e28d-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_discover_developers_bloober-team.html",
+   "sha256": "3cb49f38ee40c2f65de216baa46f8c0187f5ef726f1919db856dc832447f845f",
+   "status": 200,
+   "ts": "2026-12-12T19:27:32.528Z"
+  },
+  "www-giftcard-18152": {
+   "bytes": 340870,
+   "cf_ray": "a68f205b78dee28d-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_product_18152-instant-gaming-gift-card-5_GIFTCARD.html",
+   "sha256": "590ef941dff35ebcfaaf543c237f63e7787b2e4846d8ec31bd5099467e29369c",
+   "status": 200,
+   "ts": "2026-12-12T19:27:25.900Z"
+  },
+  "www-giveaway-streamer-ANALISTABITS": {
+   "bytes": 403489,
+   "cf_ray": "a68f20999a3de28d-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/es_giveaway_ANALISTABITS.html",
+   "sha256": "a1878a3a35f3e9fc61d46747ecace88310cc0558eecb26dcd62067a46c43682c",
+   "status": 200,
+   "ts": "2026-12-12T19:27:35.850Z"
+  },
+  "www-preorder-22994": {
+   "bytes": 406997,
+   "cf_ray": "a68f2046795fe28d-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_product_22994-fable-premium-edition_PREORDER.html",
+   "sha256": "7a91678b770c7993eadb9391d3cfa6c400c39994e9d2b35a20a59af0444217a2",
+   "status": 200,
+   "ts": "2026-12-12T19:27:22.378Z"
+  },
+  "www-promo-black-friday": {
+   "bytes": 0,
+   "cf_ray": "a68f20c29aade28d-MRS",
+   "location": "https://www.instant-gaming.com/en/",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/_non200/en_black-friday.html.302.body",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": 302,
+   "ts": "2026-12-12T19:27:42.396Z"
+  },
+  "www-tutorial-steam": {
+   "bytes": 313641,
+   "cf_ray": "a68f20ae2f04e28d-MRS",
+   "location": "",
+   "note": "",
+   "saved": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/www/pages/en_tutorial-steam.html",
+   "sha256": "800b480331ceb210dd92f2f8d1d699d49dcad6984b845b074b2d19eeafd2e1c2",
+   "status": 200,
+   "ts": "2026-12-12T19:27:39.123Z"
+  }
+ },
+ "last_end": 1797103717.2060862,
+ "stopped": {
+  "auth.instant-gaming.com": "cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)",
+  "news.instant-gaming.com": "cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)",
+  "search.instant-gaming.com": "cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)",
+  "www.instant-gaming.com": "cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)"
+ }
+}

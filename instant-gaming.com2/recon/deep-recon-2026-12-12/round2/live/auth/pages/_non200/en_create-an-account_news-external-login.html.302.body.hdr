@@ -1,0 +1,24 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 302 
+date: Sat, 12 Dec 2026 19:26:53 GMT
+content-type: text/html; charset=UTF-8
+location: https://auth.instant-gaming.com/en/?showLoginBox=true&redirect=b%3AaHR0cHM6Ly9uZXdzLmluc3RhbnQtZ2FtaW5nLmNvbS9lbi9hcGkvYXV0aGVudGljYXRpb24vbG9naW4%2FcmVkaXJlY3RUbz1iJTNBYUhSMGNITTZMeTl1WlhkekxtbHVjM1JoYm5RdFoyRnRhVzVuTG1OdmJTOWxiZyUzRCUzRA%3D%3D
+server: cloudflare
+x-ig-cacheable: 0
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+vary: Accept-Encoding
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+set-cookie: ig_tz=Africa%2FCairo; expires=Sun, 12 Dec 2027 19:26:53 GMT; Max-Age=31536000; path=/; secure; HttpOnly; SameSite=Lax
+set-cookie: ig_location=en; expires=Mon, 11 Jan 2027 19:26:53 GMT; Max-Age=2592000; path=/; secure; HttpOnly; SameSite=Lax
+set-cookie: PHPSESSID=327ec075ce794c5fe40fdccd2f6df97e; path=/; secure; HttpOnly
+set-cookie: ig_pid=e78bd1a85fe53b44; path=/
+set-cookie: __cf_bm=gX91HZbKEbBcPK6qqrNBoDQzAyabDtjMvZxO20uHyL8-1797103613.1892147-1.0.1.1-6TQnEkpz3kutrnAilTmNi0cPt9QuMjUnq5Ss3zlAGM1Xotba22ZW9nl7.sTg_7niA_f9cDrW3ggosfqur.tf9cfbxufvhXZD7hB1oHz5fIFsalNUy5N.BGKhh9HSkLmS; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Sat, 12 Dec 2026 19:56:53 GMT
+cf-ray: a68f1f8e681312a0-MRS
+

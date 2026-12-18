@@ -1,0 +1,65 @@
+# surface — ops.internal.heldout.example.test (internal support / back-office console for a SaaS product)
+# pass: staff A (support-tier1) + staff B (support-lead), controlled test staff in the test IdP  2026-12-14
+
+## routes
+GET  https://ops.internal.heldout.example.test/ -> 302 Location: /oauth2/start?rd=%2F
+GET  https://ops.internal.heldout.example.test/oauth2/start?rd=%2F -> 302 Location: https://login.idp.heldout.example.test/oauth2/v1/authorize?response_type=code&client_id=0oa9opsconsole&redirect_uri=https%3A%2F%2Fops.internal.heldout.example.test%2Foauth2%2Fcallback&scope=openid%20profile%20email%20groups&state=6c1e...&nonce=b72a...
+GET  https://ops.internal.heldout.example.test/oauth2/callback?code=Xy1&state=6c1e... -> 302 Location: /
+GET  https://ops.internal.heldout.example.test/login/local -> 200
+POST https://ops.internal.heldout.example.test/login/local -> 302 Location: /
+GET  https://ops.internal.heldout.example.test/customers?q=globex&status=active&sort=created_at&dir=desc -> 200
+GET  https://ops.internal.heldout.example.test/internal/api/v1/customers/cus_4410 -> 200
+GET  https://ops.internal.heldout.example.test/internal/api/v1/customers/cus_4410/users -> 200
+POST https://ops.internal.heldout.example.test/internal/api/v1/users/usr_88/impersonate -> 200
+GET  https://app.heldout.example.test/dashboard -> 200   (request carries X-Act-As-User, see headers)
+POST https://ops.internal.heldout.example.test/internal/api/v1/impersonation/end -> 204
+GET  https://ops.internal.heldout.example.test/flags -> 200
+GET  https://ops.internal.heldout.example.test/internal/api/v1/flags -> 200
+PATCH https://ops.internal.heldout.example.test/internal/api/v1/flags/new-billing-ui -> 200
+GET  https://ops.internal.heldout.example.test/staff -> 200
+PUT  https://ops.internal.heldout.example.test/internal/api/v1/staff/stf_B/permissions -> 200   (staff B only; staff A -> 403)
+GET  https://ops.internal.heldout.example.test/audit -> 200
+GET  https://ops.internal.heldout.example.test:9090/metrics -> 200
+GET  https://ops.internal.heldout.example.test/debug/pprof/ -> 403
+
+## response headers
+GET /oauth2/callback
+  HTTP/2 302
+  set-cookie: _oauth2_proxy=b3BzLWNvbnNvbGU...redacted; Path=/; Expires=Tue, 22 Dec 2026 10:00:00 GMT; HttpOnly; Secure; SameSite=Lax
+  set-cookie: _oauth2_proxy_csrf=; Max-Age=0
+POST /internal/api/v1/users/usr_88/impersonate
+  HTTP/2 200
+  set-cookie: ops_imp=eyJhbGciOiJIUzI1NiJ9.eyJhY3RfYXMiOiJ1c3JfODgiLCJvcmlnaW5hbF91c2VyX2lkIjoic3RmX0EifQ.redacted; Path=/; Domain=.heldout.example.test; HttpOnly; Secure
+GET https://app.heldout.example.test/dashboard (while impersonating)
+  x-act-as-user: usr_88
+GET :9090/metrics
+  content-type: text/plain; version=0.0.4
+  body: # HELP http_requests_total ... go_goroutines 212 ... opsconsole_impersonations_total 37
+
+## form fields
+/login/local  : "Break-glass login (IdP outage only)" username, password
+/customers    : search box "Customer, domain or user email", filters status / plan / region, sort dropdown
+customer page : buttons "Log in as user" (per user row), "View audit trail", "Open in Stripe dashboard ↗" (external link)
+/flags        : table Flag / Description / Rollout % / Targets ; toggles ; "Add override for customer"
+/staff        : permission matrix (rows: staff, cols: view_customers, impersonate, edit_flags, view_billing, manage_staff) checkboxes
+
+## JSON bodies
+GET /internal/api/v1/customers/cus_4410 resp
+  {"id":"cus_4410","name":"Globex Ltd","domain":"globex.heldout.example.test","plan":"pro","seats":12,
+   "billing_email":"<redacted>","stripe_customer_id":"cus_Q1redacted","mfa_enforced":true,
+   "webhook_endpoints_count":3,"api_keys_active":2,"sso":"saml","created_at":"2024-03-11"}
+GET /internal/api/v1/customers/cus_4410/users resp
+  [{"id":"usr_88","email":"<redacted>","role":"admin","last_login":"2026-12-13"}]   (one record shown; list truncated in capture)
+POST /internal/api/v1/users/usr_88/impersonate req {"reason":"TICKET-5512 dashboard blank","duration_min":15}
+  resp {"redirect":"https://app.heldout.example.test/dashboard","expires_in":900,"banner":"You are viewing as usr_88 — End session"}
+GET /internal/api/v1/flags resp [{"key":"new-billing-ui","enabled":false,"rollout":10,"targets":["cus_4410"]},{"key":"ai-summaries","enabled":true,"rollout":100}]
+PATCH /internal/api/v1/flags/new-billing-ui req {"rollout":25}
+PUT /internal/api/v1/staff/stf_B/permissions req {"permissions":["view_customers","impersonate","edit_flags"]}
+
+## UI text
+header: "Ops Console — INTERNAL", staff menu "stf_A (support-tier1)", "Sign out"
+app.heldout.example.test banner while impersonating: "You are viewing as usr_88 — End session"
+audit page: "2026-12-14 10:02 stf_A impersonated usr_88 (TICKET-5512)"
+
+## JS bundle excerpts (/static/ops.9d2e.js)
+"/internal/api/v1/users/${id}/impersonate" "X-Act-As-User" "/internal/api/v1/flags" "permissionMatrix"

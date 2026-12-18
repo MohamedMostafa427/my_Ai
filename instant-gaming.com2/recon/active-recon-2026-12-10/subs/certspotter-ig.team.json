@@ -1,0 +1,128 @@
+[
+	{
+		"id": "13024288214",
+		"tbs_sha256": "eeecea613de60add91d942277a6f57a41eb8a2936ce68199b1caad81fb53bef4",
+		"cert_sha256": "c7a6b1248b3c2303f7b3ae21437fce998f4b417b4dd6f71cbee14929d2438715",
+		"dns_names": [
+			"*.ig.team",
+			"ig.team"
+		],
+		"pubkey_sha256": "49417a4821b05c7603ea8af691726a715a76194da91f4309cef5b021daf159e9",
+		"not_before": "2025-12-09T00:00:00Z",
+		"not_after": "2027-01-09T23:59:59Z",
+		"revoked": false
+	},
+	{
+		"id": "17669610523",
+		"tbs_sha256": "a4e558c0713e712bb913469649cfb2a104e7c36591c647f3f2de452b3fc9ca84",
+		"cert_sha256": "556e39a3ad8c1db10c5eea2f49acd8322c5116499b2a0aa2fa14ec3d2ce6b65d",
+		"dns_names": [
+			"*.ig.team",
+			"ig.team"
+		],
+		"pubkey_sha256": "4634ce5e4a7bff500fa86dc8256f83a751c9a4edf5b557505ccad7876baa6b07",
+		"not_before": "2026-10-08T20:25:57Z",
+		"not_after": "2027-01-06T20:25:56Z",
+		"revoked": false
+	},
+	{
+		"id": "17669612067",
+		"tbs_sha256": "266ce7eb74c4290ba596f1b1b20ffe2ae035f77055583d6eb59a3361008145b2",
+		"cert_sha256": "165dab722886220c40994b17418a8a10ed04b0b4fb1938b2ddc9575e5988e3f9",
+		"dns_names": [
+			"*.ig.team",
+			"ig.team"
+		],
+		"pubkey_sha256": "da000eb1fc6f177655de30761fac8b38c11a92c5bc44cf0d685b3bbf5ae27a8a",
+		"not_before": "2026-10-08T20:26:01Z",
+		"not_after": "2027-01-06T20:26:00Z",
+		"revoked": false
+	},
+	{
+		"id": "17688122669",
+		"tbs_sha256": "7662f36191e2a7b7394df3cfcdef26b47fe5e391ecc8d12f2639bb4390256273",
+		"cert_sha256": "ac20ec2b3b15ff77a6a3ea3265c126318f9bf5782e8a4d177315712ee64eddc4",
+		"dns_names": [
+			"node.ig.team"
+		],
+		"pubkey_sha256": "da801c9e0a9e4ad7ffd1ab3c1fd6b2bb51938946b408b8c0dd4b0703ddc5327e",
+		"not_before": "2026-10-09T16:35:35Z",
+		"not_after": "2027-01-07T17:33:25Z",
+		"revoked": false
+	},
+	{
+		"id": "17688123924",
+		"tbs_sha256": "d1fe4f3ceead46cecc71df0c8e0598421c99f6ffc3802188eb570154c10ac95a",
+		"cert_sha256": "5a982e75f7007bab36e97087b4e9948ced5462de2718853e751e2ad18cf098bb",
+		"dns_names": [
+			"node.ig.team"
+		],
+		"pubkey_sha256": "14101e09a91efcdb6d50c0b62a41cd3b5c6f2480223c86862afc7a1a9f87903a",
+		"not_before": "2026-10-09T16:35:43Z",
+		"not_after": "2027-01-07T17:35:41Z",
+		"revoked": false
+	},
+	{
+		"id": "17835885869",
+		"tbs_sha256": "ad16dfec025d6938af7c1b9964d4084169c404819f37a53d6ef622b6e08dbc62",
+		"cert_sha256": "30324c29e292a4a4f44e3c14943337513e881cdb09b5fa5154a6baa8f7663012",
+		"dns_names": [
+			"*.ig.team",
+			"ig.team"
+		],
+		"pubkey_sha256": "8e9251cbee535a386aea3a5a0886de2f47c852e8cd76174ded19e611e6692a49",
+		"not_before": "2026-10-17T12:02:24Z",
+		"not_after": "2027-01-15T13:00:08Z",
+		"revoked": false
+	},
+	{
+		"id": "17835885897",
+		"tbs_sha256": "ac3b86b0019cb6cb2a7f08a4969d993800e05a544f205d8c5cb516879efcc0f5",
+		"cert_sha256": "8d3e16045f34324864ebfd08e7c0fa12288ee8a5e199bafc064140e642b0d377",
+		"dns_names": [
+			"*.ig.team",
+			"ig.team"
+		],
+		"pubkey_sha256": "a88b36711893225f10a089a8fa546d708b424fade5a4c74765cdf8b4d2448e7f",
+		"not_before": "2026-10-17T12:02:36Z",
+		"not_after": "2027-01-15T13:02:30Z",
+		"revoked": false
+	},
+	{
+		"id": "17895452566",
+		"tbs_sha256": "8ecfc11e4ef788504c06939eb2af121de2aca4d39f621c7da5cc196ee77de8d3",
+		"cert_sha256": "7433b16ed0dff16e8ba651875fd43d55cea90f824fb314c9b2a45efac490a454",
+		"dns_names": [
+			"gitlab-registry.ig.team",
+			"gitlab.ig.team"
+		],
+		"pubkey_sha256": "507498da9b035accab6781758f1c94fe27707d63524ae3ebd2b4e8f4a2a6ce24",
+		"not_before": "2026-10-20T23:04:06Z",
+		"not_after": "2027-01-18T23:04:05Z",
+		"revoked": false
+	},
+	{
+		"id": "18880084805",
+		"tbs_sha256": "6d7b3fbb79c3947f64084bdbbb8fa30d78f45f1bf7adf0295593fa60a18b0fd8",
+		"cert_sha256": "040cf77923b75dfe8c54f0f0b30b8e10ac404c2ae527e399403598ae8b58b9f8",
+		"dns_names": [
+			"node.ig.team"
+		],
+		"pubkey_sha256": "3cfe518cbc85a8b4684e82bb77c89e0bc6c652671628aec6f9b3b502ab86e7b5",
+		"not_before": "2026-12-07T18:46:45Z",
+		"not_after": "2027-03-07T19:44:14Z",
+		"revoked": false
+	},
+	{
+		"id": "18880103847",
+		"tbs_sha256": "45224351806c394aaa2ebc6c5db7e4d00c6d2a543ea95341ded1965fb7ac0374",
+		"cert_sha256": "8104c28ad602eb0a26093a3fc83106d7b5f31c29e676d06baef921b9cff9e6f6",
+		"dns_names": [
+			"node.ig.team"
+		],
+		"pubkey_sha256": "77c808fe540407c0c4a971c5a36307f203bcde5557c97e2882ed45c7469fb342",
+		"not_before": "2026-12-07T18:46:53Z",
+		"not_after": "2027-03-07T19:46:51Z",
+		"revoked": false
+	}
+]

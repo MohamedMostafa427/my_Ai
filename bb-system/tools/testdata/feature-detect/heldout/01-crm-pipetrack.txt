@@ -1,0 +1,89 @@
+# surface — app.pipetrack.heldout.example.test (B2B sales CRM)
+# pass: logged-out crawl + role A (workspace owner, controlled)  2026-12-14
+
+## routes
+GET  https://app.pipetrack.heldout.example.test/ -> 302 Location: /signin
+GET  https://app.pipetrack.heldout.example.test/signin -> 200
+POST https://app.pipetrack.heldout.example.test/api/v1/auth/session -> 200
+POST https://app.pipetrack.heldout.example.test/api/v1/auth/session/verify -> 200
+GET  https://app.pipetrack.heldout.example.test/forgot -> 200
+POST https://app.pipetrack.heldout.example.test/api/v1/auth/forgot -> 202
+GET  https://app.pipetrack.heldout.example.test/reset?token=8f2c0d6a1e -> 200
+POST https://app.pipetrack.heldout.example.test/api/v1/auth/reset -> 204
+GET  https://app.pipetrack.heldout.example.test/w/acme-sales/deals -> 200
+GET  https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/deals?stage=proposal&owner=me&sort=-amount&page=1&limit=50 -> 200
+GET  https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/deals/5521 -> 200
+GET  https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/search?q=globex -> 200
+GET  https://app.pipetrack.heldout.example.test/w/acme-sales/products -> 200
+GET  https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/products -> 200
+PATCH https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/contacts/c_8812 -> 200
+GET  https://app.pipetrack.heldout.example.test/w/acme-sales/contacts/import -> 200
+POST https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/contacts/import -> 202
+POST https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/exports -> 202
+GET  https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/exports/7781/download?format=csv -> 302
+GET  https://app.pipetrack.heldout.example.test/w/acme-sales/settings/members -> 200
+POST https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/invitations -> 201
+PATCH https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/members/u_204/role -> 200
+GET  https://app.pipetrack.heldout.example.test/w/acme-sales/settings/integrations -> 200
+POST https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/hooks -> 201
+POST https://app.pipetrack.heldout.example.test/api/v1/workspaces/acme-sales/hooks/wh_19/ping -> 200
+GET  https://app.pipetrack.heldout.example.test/api/v1/notifications?unread=1 -> 200
+GET  https://app.pipetrack.heldout.example.test/settings/profile -> 200
+PATCH https://app.pipetrack.heldout.example.test/api/v1/me -> 200
+
+## response headers (POST /api/v1/auth/session/verify)
+HTTP/2 200
+content-type: application/json; charset=utf-8
+set-cookie: pt_sid=s%3A9b1f...redacted; Path=/; HttpOnly; Secure; SameSite=Lax
+x-request-id: 4be2c1d0-77aa-4f0e-9a8e-1c2f3d4e5f60
+
+## form fields
+/signin            : email, password, [checkbox] keep_me_signed_in
+/forgot            : email
+/reset             : token (hidden), password, password_confirm
+/settings/profile  : display_name, job_title, timezone, locale
+
+## JSON bodies
+POST /api/v1/auth/session  req {"email":"opA@mail.heldout.example.test","password":"<redacted>"}
+                           resp {"next":"otp","challenge_id":"ch_2f9a","methods":["totp"]}
+POST /api/v1/auth/session/verify req {"challenge_id":"ch_2f9a","otp_code":"<6 digits>"}
+GET  /api/v1/workspaces/acme-sales/deals/5521 resp
+  {"id":5521,"title":"Globex renewal FY27","stage":"proposal","amount":48000,"currency":"USD",
+   "discount_pct":12,"close_date":"2027-01-31","owner":{"id":"u_101","name":"Op A"},
+   "line_items":[{"product_id":"p_77","name":"Analytics Pro — annual subscription","qty":4,"list_price":12000,"interval":"year"}]}
+GET  /api/v1/workspaces/acme-sales/products resp
+  [{"id":"p_77","sku":"AN-PRO-12","name":"Analytics Pro — annual subscription","list_price":12000,"tier":"pro"},
+   {"id":"p_78","sku":"ONB-1","name":"Onboarding package","list_price":3500}]
+PATCH /api/v1/workspaces/acme-sales/contacts/c_8812 req {"email":"j.doe@globex.heldout.example.test","title":"VP Procurement"}
+POST /api/v1/workspaces/acme-sales/contacts/import
+  content-type: multipart/form-data; boundary=----pt7781
+  ------pt7781
+  Content-Disposition: form-data; name="file"; filename="contacts.csv"
+  Content-Type: text/csv
+  resp {"import_id":"imp_331","status":"queued","rows_detected":412}
+POST /api/v1/workspaces/acme-sales/exports req {"entity":"deals","format":"csv","filter":{"stage":"won"}}
+                                            resp {"export_id":7781,"status":"processing"}
+GET  /api/v1/workspaces/acme-sales/exports/7781/download?format=csv -> Location: https://files.pipetrack.heldout.example.test/exp/7781.csv?sig=...
+POST /api/v1/workspaces/acme-sales/invitations req {"email":"opB@mail.heldout.example.test","role":"member"}
+                                                resp {"id":"inv_55","expires_at":"2026-12-21T00:00:00Z","status":"pending"}
+PATCH /api/v1/workspaces/acme-sales/members/u_204/role req {"role":"admin"}
+GET  /w/acme-sales/settings/members (XHR) resp
+  {"members":[{"id":"u_101","name":"Op A","role":"owner"},{"id":"u_204","name":"Op B","role":"member"}]}
+POST /api/v1/workspaces/acme-sales/hooks req {"url":"https://hooks.opA.heldout.example.test/in","events":["deal.won","contact.created"],"secret":"<generated>","active":true}
+POST /api/v1/workspaces/acme-sales/hooks/wh_19/ping resp {"delivered":true,"status_code":200,"duration_ms":182}
+GET  /api/v1/notifications?unread=1 resp {"items":[{"type":"deal.assigned","text":"Op B assigned you Globex renewal FY27","read":false}],"unread":1}
+PATCH /api/v1/me req {"display_name":"Op A","job_title":"AE","timezone":"Europe/London"}
+
+## UI text (role A)
+top-left workspace switcher: "acme-sales ▾" -> [acme-sales] [acme-emea] [+ New workspace]
+members page: "Invite people"  role dropdown: Owner / Admin / Member / Read-only
+integrations page: "Outgoing events" -> "Add endpoint", "Send ping"
+deals list header buttons: "Export", "Filter", "Sort by amount"
+contacts page: "Import contacts (CSV)"
+bell icon with badge "1"
+products page: "Product catalog — used on deal line items" (no Buy / Cart controls)
+
+## JS bundle excerpts (/static/app.3c9e1f.js)
+"/api/v1/auth/session" "/api/v1/auth/session/verify" "otp_code" "challenge_id"
+"Enter the 6-digit code from your authenticator app"
+"workspaceSlug" "/api/v1/workspaces/${slug}/hooks"

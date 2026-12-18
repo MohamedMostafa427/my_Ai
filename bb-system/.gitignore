@@ -1,0 +1,10 @@
+# Controlled-identity mailbox stores (tools/mailtm.py) — these hold throwaway-mailbox
+# credentials + bearer tokens. NEVER commit. See methodology/CONTROLLED-IDENTITY.md.
+# The safe move is still to set MAILTM_STORE to the (separately git-ignored) engagement
+# dir; this backstop catches the CWD-relative default landing in the tree.
+.mailtm-identities.json
+.mailtm-identities.json.tmp
+*mailtm-identities.json
+identities.json
+identities.json.tmp
+*.identities.json

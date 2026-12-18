@@ -1,0 +1,15 @@
+registrable_domain	resolver	NS_rcode	ns_set	ede	used_by
+cloudflare.com	1.1.1.1	NOERROR	ns3.cloudflare.com,ns4.cloudflare.com,ns5.cloudflare.com,ns6.cloudflare.com,ns7.cloudflare.com		bob.ns.cloudflare.com,gail.ns.cloudflare.com
+cloudflare.com	8.8.8.8	NOERROR	ns3.cloudflare.com,ns4.cloudflare.com,ns5.cloudflare.com,ns6.cloudflare.com,ns7.cloudflare.com		bob.ns.cloudflare.com,gail.ns.cloudflare.com
+google.com	1.1.1.1	NOERROR	ns1.google.com,ns2.google.com,ns3.google.com,ns4.google.com		alt1.aspmx.l.google.com,alt2.aspmx.l.google.com,aspmx.l.google.com
+google.com	8.8.8.8	NOERROR	ns1.google.com,ns2.google.com,ns3.google.com,ns4.google.com		alt1.aspmx.l.google.com,alt2.aspmx.l.google.com,aspmx.l.google.com
+googlehosted.com	1.1.1.1	NOERROR	ns1.google.com,ns2.google.com,ns3.google.com,ns4.google.com		ghs.googlehosted.com
+googlehosted.com	8.8.8.8	NOERROR	ns1.google.com,ns2.google.com,ns3.google.com,ns4.google.com		ghs.googlehosted.com
+googlemail.com	1.1.1.1	NOERROR	ns1.google.com,ns2.google.com,ns3.google.com,ns4.google.com		aspmx2.googlemail.com,aspmx3.googlemail.com
+googlemail.com	8.8.8.8	NOERROR	ns1.google.com,ns2.google.com,ns3.google.com,ns4.google.com		aspmx2.googlemail.com,aspmx3.googlemail.com
+mailgun.org	1.1.1.1	NOERROR	ns-133.awsdns-16.com,ns-1482.awsdns-57.org,ns-1614.awsdns-09.co.uk,ns-586.awsdns-09.net		mailgun.org,mxa.mailgun.org,mxb.mailgun.org
+mailgun.org	8.8.8.8	NOERROR	ns-133.awsdns-16.com,ns-1482.awsdns-57.org,ns-1614.awsdns-09.co.uk,ns-586.awsdns-09.net		mailgun.org,mxa.mailgun.org,mxb.mailgun.org
+sparkpostmail.com	1.1.1.1	NOERROR	ns-1361.awsdns-42.org,ns-1855.awsdns-39.co.uk,ns-304.awsdns-38.com,ns-775.awsdns-32.net		rx1.sparkpostmail.com,rx2.sparkpostmail.com,rx3.sparkpostmail.com
+sparkpostmail.com	8.8.8.8	NOERROR	ns-1361.awsdns-42.org,ns-1855.awsdns-39.co.uk,ns-304.awsdns-38.com,ns-775.awsdns-32.net		rx1.sparkpostmail.com,rx2.sparkpostmail.com,rx3.sparkpostmail.com
+wizaly.net	1.1.1.1	NOERROR	ns-1466.awsdns-55.org,ns-2012.awsdns-59.co.uk,ns-488.awsdns-61.com,ns-611.awsdns-12.net		tk-instant-gaming-com.wizaly.net
+wizaly.net	8.8.8.8	NOERROR	ns-1466.awsdns-55.org,ns-2012.awsdns-59.co.uk,ns-488.awsdns-61.com,ns-611.awsdns-12.net		tk-instant-gaming-com.wizaly.net

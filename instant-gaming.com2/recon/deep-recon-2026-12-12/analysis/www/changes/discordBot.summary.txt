@@ -1,0 +1,11 @@
+# ig-igv2-js-en-discordBot.js vs sib-0803/www-discordBot.js [primary]
+# lines added 8 removed 6; security-keyword lines: +2 -2
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++4587: this.openPopup(sprintf('%s/user/connect/discord?context=discord_bot&redirect_to=%s/%s/discord/bot/callback/&flash=0%s', window.URLS.WEB, window.URLS.WEB, window.user.lang, isFresh ? '&fresh=1' : ''));
++4596: this.openPopup(sprintf('%s/user/connect/discord?context=discord_bot_guild&guild_id=%s', window.URLS.WEB, encodeURIComponent(guild.id)));
+
+## REMOVED (security-keyword lines)
+-4585: this.openPopup(sprintf('%s/user/connect/discord?context=discord_bot&redirect=%s/%s/discord/bot/callback/&flash=0%s', window.URLS.WEB, window.URLS.WEB, window.user.lang, isFresh ? '&fresh=1' : ''));
+-4594: this.openPopup(sprintf('https://discord.com/oauth2/authorize?scope=bot+applications.commands&disable_guild_select=true&response_type=code&redirect_uri=%s&permissions=311654075392&client_id=%s&guild_id=%s', encodeURI(sprintf('%s/user/connect/discord?context=discord_bot_guild', window.URLS.WEB, window

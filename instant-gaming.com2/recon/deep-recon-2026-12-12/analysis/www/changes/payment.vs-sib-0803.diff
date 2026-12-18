@@ -1,0 +1,975 @@
+--- sib-0803/www-payment.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-payment.js (beautified)
+@@ -1288,6 +1288,42 @@
+     }
+ });;
+ const PAGBRASIL_CARDHOLDER_MAX_LENGTH = 30;
++const PAGBRASIL_DECLINE_FIELDS = {
++    '07': {
++        key: 'cardnumber',
++        selector: '#pagbrasil_cardnumber',
++        lang: 'cardNumberInvalid'
++    },
++    '10': {
++        key: 'expiration',
++        selector: '#pagbrasil_expiration',
++        lang: 'cardExpired'
++    },
++    '15': {
++        key: 'cvv',
++        selector: '#pagbrasil_cvv',
++        lang: 'cardCvvInvalid'
++    },
++    '19': {
++        key: 'expiration',
++        selector: '#pagbrasil_expiration',
++        lang: 'cardExpiryInvalid'
++    },
++};
++const PAGBRASIL_DECLINE_REASONS = {
++    '01': 'bank',
++    '02': 'bank',
++    '03': 'bank',
++    '05': 'bank',
++    '12': 'bank',
++    '04': 'retry',
++    '13': 'retry',
++    '09': 'limit',
++    '11': 'notAllowed',
++    '14': 'notAllowed',
++    '16': 'notAllowed',
++    '17': 'installments',
++};
+ Vue.component('pagbrasil-card', {
+     name: 'pagBrasilCard',
+     delimiters: ['%%', '%%'],
+@@ -1326,31 +1362,84 @@
+     },
+     methods: {
+         validateTaxId(value) {
+-            const d = value.replace(/\D/g, '');
+-            if (d.length === 11) {
+-                if (/^(\d)\1{10}$/.test(d)) return false;
+-                const calcCpf = (len) => {
+-                    let sum = 0;
+-                    for (let i = 0; i < len; i++) sum += parseInt(d[i]) * (len + 1 - i);
+-                    const rem = (sum * 10) % 11;
+-                    return rem >= 10 ? 0 : rem;
+-                };
+-                return calcCpf(9) === parseInt(d[9]) && calcCpf(10) === parseInt(d[10]);
+-            }
+-            if (d.length === 14) {
+-                if (/^(\d)\1{13}$/.test(d)) return false;
+-                const calcCnpj = (len) => {
+-                    const weights = [6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2];
+-                    let sum = 0;
+-                    for (let i = 0; i < len; i++) sum += parseInt(d[i]) * weights[weights.length - len + i];
+-                    const rem = sum % 11;
+-                    return rem < 2 ? 0 : 11 - rem;
+-                };
+-                return calcCnpj(12) === parseInt(d[12]) && calcCnpj(13) === parseInt(d[13]);
+-            }
+-            return false;
++            return this.isCpfValid(value) || this.isCnpjValid(value);
++        }, isCpfValid(value) {
++            const cpf = String(value || '').replace(/[^0-9]/g, '');
++            if (cpf.length !== 11 || new Set(cpf).size === 1) {
++                return false;
++            }
++            let sum = 0;
++            for (let i = 0; i < 9; i++) {
++                sum += parseInt(cpf[i]) * (10 - i);
++            }
++            if (parseInt(cpf[9]) !== ((10 * sum) % 11) % 10) {
++                return false;
++            }
++            sum = 0;
++            for (let i = 0; i < 10; i++) {
++                sum += parseInt(cpf[i]) * (11 - i);
++            }
++            return parseInt(cpf[10]) === ((10 * sum) % 11) % 10;
++        }, isCnpjValid(value) {
++            const cnpj = this.normalizeTaxIdValue(value);
++            if (cnpj.length !== 14 || new Set(cnpj).size === 1) {
++                return false;
++            }
++            let j = 5;
++            let k = 6;
++            let sum1 = 0;
++            let sum2 = 0;
++            for (let i = 0; i < 13; i++) {
++                if (j === 1) {
++                    j = 9;
++                }
++                if (k === 1) {
++                    k = 9;
++                }
++                const a = cnpj.charCodeAt(i) - 48;
++                sum2 += a * k;
++                if (i < 12) {
++                    sum1 += a * j;
++                }
++                j--;
++                k--;
++            }
++            const digit1 = sum1 % 11 < 2 ? 0 : 11 - (sum1 % 11);
++            const digit2 = sum2 % 11 < 2 ? 0 : 11 - (sum2 % 11);
++            return parseInt(cnpj[12]) === digit1 && parseInt(cnpj[13]) === digit2;
++        }, normalizeTaxIdValue(value) {
++            return String(value || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+         }, normalizedTaxId() {
+-            return $('input[name=pagbrasil_cpf]').val().replace(/\D/g, '');
++            return this.normalizeTaxIdValue($('input[name=pagbrasil_cpf]').val());
++        }, get3DSDiagnostic() {
++            if (typeof $PB === 'undefined' || typeof $PB.getAuth3DS !== 'function') {
++                return null;
++            }
++            const auth = $PB.getAuth3DS();
++            if (!auth) {
++                return null;
++            }
++            return {
++                type: auth.type || null,
++                method: auth.method || null,
++                eci: auth.eci || null,
++                version: auth.version || null,
++                xid: auth.xid || null,
++                reference_id: auth.reference_id || null,
++                return_code: auth.returnCode || null,
++                return_message: auth.returnMessage || null,
++            };
++        }, logPaymentError(message, details, level) {
++            if (typeof Rollbar === 'undefined') {
++                return;
++            }
++            const method = (level === 'warning') ? 'warning' : 'error';
++            Rollbar[method](new Error('Cannot pay with PagBrasil: ' + message), {
++                order_id: this.order.order_id,
++                installments: this.selected_installments,
++                auth_3ds: this.get3DSDiagnostic(),
++                details: details || {},
++            });
+         }, resetFieldErrors() {
+             this.errors = {
+                 cardnumber: null,
+@@ -1432,6 +1521,12 @@
+             }
+             if (!this.validateTaxId($('input[name=pagbrasil_cpf]').val())) {
+                 this.setFieldError('cpf', $('input[name=pagbrasil_cpf]'), window.paymentLangs.invalidCpf);
++                return false;
++            }
++            if (!this.isSdkLoaded() || !this.is_mpi_ready) {
++                window.igPopin.showWarning({
++                    message: window.paymentLangs.genericError
++                });
+                 return false;
+             }
+             this.is_loading = true;
+@@ -1454,6 +1549,9 @@
+                     if (data.error ? .title) {
+                         options.title = data.error.title;
+                     }
++                    this.logPaymentError('order creation refused by IG', {
++                        error: data.error,
++                    });
+                     $.fancybox.close();
+                     window.igPopin.showWarning(options);
+                     this.is_loading = false;
+@@ -1466,7 +1564,12 @@
+                     return;
+                 }
+                 this.startPagBrasilAuth(data.order);
+-            }).fail(() => {
++            }).fail((xhr, errorType) => {
++                this.logPaymentError('order creation request failed', {
++                    status: xhr.status,
++                    response: xhr.responseText,
++                    error_type: errorType,
++                });
+                 $.fancybox.close();
+                 window.igPopin.showWarning({
+                     message: window.paymentLangs.genericError
+@@ -1511,6 +1614,7 @@
+             $PB.setCard({
+                 cc_save: 0,
+                 cc_auth: 1,
++                cc_installments: orderData.cc_installments,
+                 cc_holder: document.querySelector('input[PB_cc_holder]').value.trim(),
+                 cc_number: document.querySelector('input[PB_cc_number]').value.replace(/\s/g, ''),
+                 cc_expiration: document.querySelector('input[PB_cc_expiration]').value.replace(/\s/g, ''),
+@@ -1519,18 +1623,48 @@
+             this.populate3DSFields(orderData);
+             this.three_ds_timeout = setTimeout(() => {
+                 if (this.is_loading) {
+-                    $.fancybox.close();
+-                    this.markFieldError($('#pagbrasil_cardnumber'));
+-                    this.is_loading = false;
+-                }
+-            }, 60000);
++                    this.onCardOrderError('3DS did not resolve within 10 minutes', {
++                        is_mpi_ready: this.is_mpi_ready !== null,
++                    });
++                }
++            }, 600000);
+             this.is_mpi_ready.then(() => {
+                 this.submitCardOrder(orderData);
+             });
+-        }, onCardOrderError() {
++        }, resolveDeclineOutcome(errorCode) {
++            const code = String(errorCode ? ? '').padStart(2, '0');
++            const field = PAGBRASIL_DECLINE_FIELDS[code];
++            if (field) {
++                return {
++                    level: 'warning',
++                    field: field
++                };
++            }
++            const reason = PAGBRASIL_DECLINE_REASONS[code];
++            if (!reason) {
++                return {
++                    level: 'error',
++                    userMessage: window.paymentLangs.genericError
++                };
++            }
++            return {
++                level: 'warning',
++                userMessage: window.paymentLangs.cardDeclined[reason]
++            };
++        }, onCardOrderError(message, details, options) {
++            const settings = options || {};
++            this.logPaymentError(message, details, settings.level);
+             clearTimeout(this.three_ds_timeout);
+             $.fancybox.close();
+-            this.markFieldError($('#pagbrasil_cardnumber'));
++            if (settings.field) {
++                this.setFieldError(settings.field.key, $(settings.field.selector), window.paymentLangs[settings.field.lang]);
++            } else if (settings.userMessage) {
++                window.igPopin.showWarning({
++                    message: settings.userMessage
++                });
++            } else {
++                this.markFieldError($('#pagbrasil_cardnumber'));
++            }
+             this.is_loading = false;
+         }, submitCardOrder(orderData) {
+             setTimeout(() => {
+@@ -1544,7 +1678,9 @@
+                     dataType: 'JSON',
+                 }).done((tokenData) => {
+                     if (!tokenData.success || !tokenData.access_token) {
+-                        this.onCardOrderError();
++                        this.onCardOrderError('OAuth token missing', {
++                            response: tokenData,
++                        });
+                         return;
+                     }
+                     $PB.setOAuthToken(tokenData.access_token);
+@@ -1554,21 +1690,44 @@
+                             if (ret.order_status === 'PA') {
+                                 const auth = $PB.getAuth3DS();
+                                 if (!auth) {
+-                                    this.onCardOrderError();
++                                    this.onCardOrderError('3DS authentication data missing', {
++                                        order_status: ret.order_status,
++                                    });
+                                     return;
+                                 }
+                                 this.notifyServerCardAuthorized(auth.eci, auth.version, ret.cc_brand);
+                             } else {
+-                                this.onCardOrderError();
++                                this.onCardOrderError('order not authorized', {
++                                    order_status: ret.order_status,
++                                    error_code: ret.error_code,
++                                    error_code_brand: ret.error_code_brand,
++                                    add_order_return: ret,
++                                }, this.resolveDeclineOutcome(ret.error_code));
+                             }
+-                        }, () => {
+-                            this.onCardOrderError();
++                        }, (sdkError) => {
++                            if (sdkError === null) {
++                                this.onCardOrderError('3DS authentication refused', {}, {
++                                    level: 'warning',
++                                    userMessage: window.paymentLangs.card3dsFailed,
++                                });
++                                return;
++                            }
++                            this.onCardOrderError('doAddOrder rejected', {
++                                sdk_error: sdkError,
++                            });
+                         });
+                     } catch (e) {
+-                        this.onCardOrderError();
+-                    }
+-                }).fail(() => {
+-                    this.onCardOrderError();
++                        this.onCardOrderError('doAddOrder threw', {
++                            exception: e ? .msg || e ? .message || String(e),
++                            code: e ? .cod ? ? e ? .code ? ? null,
++                        });
++                    }
++                }).fail((xhr, errorType) => {
++                    this.onCardOrderError('OAuth token request failed', {
++                        status: xhr.status,
++                        response: xhr.responseText,
++                        error_type: errorType,
++                    });
+                 });
+             }, 0);
+         }, populate3DSFields(orderData) {
+@@ -1617,6 +1776,9 @@
+                     if (data.error ? .title) {
+                         options.title = data.error.title;
+                     }
++                    this.logPaymentError('card authorized but IG refused the capture', {
++                        error: data.error,
++                    });
+                     $.fancybox.close();
+                     window.igPopin.showWarning(options);
+                     this.is_loading = false;
+@@ -1625,15 +1787,26 @@
+                 this.is_pending_capture = true;
+                 this.is_loading = false;
+                 window.location.href = this.order.order_history_url;
+-            }).fail(() => {
++            }).fail((xhr, errorType) => {
++                this.logPaymentError('card authorized but IG notification failed', {
++                    status: xhr.status,
++                    response: xhr.responseText,
++                    error_type: errorType,
++                });
+                 $.fancybox.close();
+                 window.igPopin.showWarning({
+                     message: window.paymentLangs.genericError
+                 });
+                 this.is_loading = false;
+             });
++        }, isSdkLoaded() {
++            return typeof $PB !== 'undefined';
+         }, bootstrapMpi() {
+             if (this.is_mpi_ready) {
++                return;
++            }
++            if (!this.isSdkLoaded()) {
++                this.logPaymentError('SDK not loaded', {}, 'warning');
+                 return;
+             }
+             this.is_mpi_ready = new Promise((resolve) => {
+@@ -1680,90 +1853,362 @@
+     MOUNTED: 'mounted',
+     SUBMITTING: 'submitting',
+ });
++const REVOLUT_SAVED_CARD_STATUS = Object.freeze({
++    IDLE: 'idle',
++    CHARGING: 'charging',
++    DONE: 'done',
++});
++const REVOLUT_CARD_MODE = Object.freeze({
++    SAVED: 'saved',
++    FRESH: 'fresh',
++});
++const REVOLUT_SAVED_CARD_STATE_INTERVAL = 1000;
++const REVOLUT_SAVED_CARD_STATE_MAX_ATTEMPTS = 30;
++const REVOLUT_SAVED_CARD_CHALLENGE_STATE_INTERVAL = 3000;
++const REVOLUT_SAVED_CARD_CHALLENGE_STATE_MAX_ATTEMPTS = 200;
+ Vue.component('revolut-card', {
+     name: 'revolutCard',
+     delimiters: ['%%', '%%'],
++    mixins: [Mixins.usid],
++    props: ['userCards'],
+     data() {
+         return {
+-            revolutCardStatus: REVOLUT_CARD_STATUS.IDLE,
+-            isRevolutCardValid: false,
+-            mountedTotalPrice: null,
+-            refreshTimeout: null,
++            mode: this.userCards && this.userCards.length > 0 ? REVOLUT_CARD_MODE.SAVED : REVOLUT_CARD_MODE.FRESH,
++            lastTotalPrice: null,
++            card: {
++                status: REVOLUT_CARD_STATUS.IDLE,
++                isValid: false,
++                shouldSave: false,
++                isFormOpen: !(this.userCards && this.userCards.length > 0),
++                mountedTotalPrice: null,
++                refreshTimeout: null,
++            },
++            savedCard: {
++                status: REVOLUT_SAVED_CARD_STATUS.IDLE,
++                list: (this.userCards ? ? []).slice(),
++                selectedToken: null,
++                chargeXhr: null,
++                guardId: 0,
++                orderId: null,
++                fallbackUrl: null,
++                stateAttempts: 0,
++                stateTimeout: null,
++                isChallengeOpen: false,
++            },
+         }
+     },
+     computed: {
+-        isRevolutCardPayDisabled() {
+-            return REVOLUT_CARD_STATUS.MOUNTED !== this.revolutCardStatus || !this.isRevolutCardValid;
++        isSavedCardMode() {
++            return REVOLUT_CARD_MODE.SAVED === this.mode;
++        }, isFreshCardMode() {
++            return REVOLUT_CARD_MODE.FRESH === this.mode;
++        }, isCardFormOpen() {
++            return this.card.isFormOpen || 0 === this.savedCard.list.length;
++        }, isCardPayDisabled() {
++            return REVOLUT_CARD_STATUS.MOUNTED !== this.card.status || !this.card.isValid;
++        }, isSavedCardPayDisabled() {
++            return REVOLUT_SAVED_CARD_STATUS.IDLE !== this.savedCard.status || !this.savedCard.selectedToken;
+         },
+     },
+     methods: {
+         refresh(shouldDisplay, totalPrice) {
+-            clearTimeout(this.refreshTimeout);
+-            if (REVOLUT_CARD_STATUS.SUBMITTING === this.revolutCardStatus) {
++            this.lastTotalPrice = Number(totalPrice).toFixed(2);
++            if (REVOLUT_SAVED_CARD_STATUS.IDLE !== this.savedCard.status) {
+                 return;
+             }
+-            if (!shouldDisplay) {
+-                if (REVOLUT_CARD_STATUS.IDLE !== this.revolutCardStatus) {
+-                    this.resetRevolutCard();
+-                }
++            clearTimeout(this.card.refreshTimeout);
++            if (REVOLUT_CARD_STATUS.SUBMITTING === this.card.status) {
+                 return;
+             }
+-            this.refreshTimeout = setTimeout(() => {
+-                if (REVOLUT_CARD_STATUS.SUBMITTING === this.revolutCardStatus) {
++            if (!shouldDisplay || !this.isCardFormOpen) {
++                if (REVOLUT_CARD_STATUS.IDLE !== this.card.status) {
++                    this.resetCard();
++                }
++                return;
++            }
++            this.card.refreshTimeout = setTimeout(() => {
++                if (REVOLUT_CARD_STATUS.SUBMITTING === this.card.status) {
+                     return;
+                 }
+-                if (REVOLUT_CARD_STATUS.IDLE === this.revolutCardStatus || totalPrice !== this.mountedTotalPrice) {
+-                    this.mountRevolutCard(totalPrice);
++                if (REVOLUT_CARD_STATUS.IDLE === this.card.status || this.lastTotalPrice !== this.card.mountedTotalPrice) {
++                    this.mountCard(this.lastTotalPrice);
+                 }
+             }, 500);
+         }, onPayClicked() {
+-            if (REVOLUT_CARD_STATUS.MOUNTING === this.revolutCardStatus || REVOLUT_CARD_STATUS.SUBMITTING === this.revolutCardStatus) {
++            if (REVOLUT_CARD_STATUS.MOUNTING === this.card.status || REVOLUT_CARD_STATUS.SUBMITTING === this.card.status) {
+                 return;
+             }
+-            if (REVOLUT_CARD_STATUS.MOUNTED !== this.revolutCardStatus) {
+-                this.mountRevolutCard(this.mountedTotalPrice);
++            if (REVOLUT_CARD_STATUS.MOUNTED !== this.card.status) {
++                this.mountCard(this.lastTotalPrice);
+                 return;
+             }
+-            this.revolutCardStatus = REVOLUT_CARD_STATUS.SUBMITTING;
+-            this.submitRevolutCard();
+-        }, mountRevolutCard(totalPrice) {
+-            this.revolutCardStatus = REVOLUT_CARD_STATUS.MOUNTING;
+-            this.isRevolutCardValid = false;
+-            this.mountedTotalPrice = totalPrice;
+-            window.mountRevolutCardField({
++            this.card.status = REVOLUT_CARD_STATUS.SUBMITTING;
++            this.submitCard();
++        }, mountCard(totalPrice) {
++            this.card.status = REVOLUT_CARD_STATUS.MOUNTING;
++            this.card.isValid = false;
++            this.card.mountedTotalPrice = totalPrice;
++            window.mountRevolutCardField(totalPrice, {
+                 onMounted: () => {
+-                    this.revolutCardStatus = REVOLUT_CARD_STATUS.MOUNTED;
++                    this.card.status = REVOLUT_CARD_STATUS.MOUNTED;
+                 },
+                 onValidation: (isValid) => {
+-                    this.isRevolutCardValid = isValid;
++                    this.card.isValid = isValid;
+                 },
+                 onDecline: () => {
+-                    if (REVOLUT_CARD_STATUS.SUBMITTING === this.revolutCardStatus) {
+-                        this.mountRevolutCard(this.mountedTotalPrice);
++                    if (REVOLUT_CARD_STATUS.SUBMITTING === this.card.status) {
++                        this.mountCard(this.card.mountedTotalPrice);
+                     } else {
+-                        this.resetRevolutCard();
++                        this.resetCard();
+                     }
+                 },
+                 onError: () => {
+-                    this.resetRevolutCard();
++                    const wasSubmitting = REVOLUT_CARD_STATUS.SUBMITTING === this.card.status;
++                    const lastMountedTotalPrice = this.card.mountedTotalPrice;
++                    this.resetCard();
++                    if (wasSubmitting) {
++                        this.mountCard(lastMountedTotalPrice);
++                    }
++                },
++                onUnavailable: () => {
++                    this.resetCard();
++                    this.$emit('unavailable');
++                },
++                onFocus: () => {
++                    this.selectNewCard();
+                 },
+             });
+-        }, submitRevolutCard() {
+-            const submitted = window.submitRevolutCardField(() => {
+-                this.resetRevolutCard();
++        }, submitCard() {
++            const submitted = window.submitRevolutCardField({
++                onTimeout: () => {
++                    this.resetCard();
++                },
++                onFailure: () => {
++                    this.card.status = REVOLUT_CARD_STATUS.MOUNTED;
++                },
++                onExpired: (amount) => {
++                    if (amount) {
++                        this.lastTotalPrice = Number(amount).toFixed(2);
++                    }
++                    this.mountCard(this.lastTotalPrice);
++                },
++            }, this.card.shouldSave);
++            if (!submitted) {
++                this.card.status = REVOLUT_CARD_STATUS.MOUNTED;
++            }
++        }, resetCard() {
++            window.destroyRevolutCardField();
++            this.card.status = REVOLUT_CARD_STATUS.IDLE;
++            this.card.isValid = false;
++            this.card.mountedTotalPrice = null;
++        }, useAnotherCard() {
++            if (REVOLUT_SAVED_CARD_STATUS.IDLE !== this.savedCard.status) {
++                return;
++            }
++            this.card.isFormOpen = true;
++            this.selectNewCard();
++            if (REVOLUT_CARD_STATUS.IDLE === this.card.status) {
++                this.mountCard(this.lastTotalPrice);
++            }
++        }, selectNewCard() {
++            if (REVOLUT_SAVED_CARD_STATUS.IDLE !== this.savedCard.status) {
++                return;
++            }
++            this.mode = REVOLUT_CARD_MODE.FRESH;
++            this.savedCard.selectedToken = null;
++        }, useSavedCard() {
++            if (REVOLUT_CARD_STATUS.SUBMITTING === this.card.status) {
++                this.savedCard.selectedToken = null;
++                return;
++            }
++            this.mode = REVOLUT_CARD_MODE.SAVED;
++        }, deleteSavedCard(userCard) {
++            window.igConfirmPopin.show({
++                iconName: 'warning',
++                message: window.paymentLangs._PAYMENT_CARDS_CONFIRM_DELETION_,
++                cancelMessage: window.paymentLangs._PAYMENT_CARDS_CANCEL_DELETION_,
++                onConfirm: () => {
++                    const showError = () => {
++                        window.igPopin.showWarning({
++                            title: window.paymentLangs._PAYMENT_TITLE_ERROR_,
++                            message: window.paymentLangs._PAYMENT_ERROR_MESSAGE_INTERNAL_
++                        });
++                    };
++                    $.ajax({
++                        type: 'POST',
++                        url: window.accountHref,
++                        data: {
++                            process: 'deleteCard',
++                            user_card: userCard.token,
++                            type: userCard.type,
++                            usid: this.getUsid()
++                        },
++                        dataType: 'JSON',
++                        success: (data) => {
++                            if (!data || !data.success) {
++                                showError();
++                                return;
++                            }
++                            this.savedCard.list = this.savedCard.list.filter((card) => card.token !== userCard.token);
++                            if (this.savedCard.selectedToken === userCard.token) {
++                                this.savedCard.selectedToken = null;
++                            }
++                            if (0 === this.savedCard.list.length) {
++                                this.useAnotherCard();
++                            }
++                        },
++                        error: showError
++                    });
++                }
+             });
+-            if (!submitted) {
+-                this.revolutCardStatus = REVOLUT_CARD_STATUS.MOUNTED;
+-            }
+-        }, resetRevolutCard() {
+-            window.destroyRevolutCardField();
+-            this.revolutCardStatus = REVOLUT_CARD_STATUS.IDLE;
+-            this.isRevolutCardValid = false;
+-            this.mountedTotalPrice = null;
++        }, collectBrowserEnvironment() {
++            return {
++                type: 'browser',
++                time_zone_utc_offset: new Date().getTimezoneOffset(),
++                color_depth: screen.colorDepth,
++                screen_width: screen.width,
++                screen_height: screen.height,
++                java_enabled: (function() {
++                    try {
++                        return navigator.javaEnabled();
++                    } catch (e) {
++                        return false;
++                    }
++                })(),
++                challenge_window_width: 500,
++                browser_url: window.location.href
++            };
++        }, onSavedCardPay() {
++            if (REVOLUT_SAVED_CARD_STATUS.IDLE !== this.savedCard.status) {
++                return;
++            }
++            if (!this.savedCard.selectedToken) {
++                window.igPopin.showWarning({
++                    message: window.missingCreditCard
++                });
++                return;
++            }
++            this.savedCard.status = REVOLUT_SAVED_CARD_STATUS.CHARGING;
++            window.openRevolutCardProcessingPopin();
++            this.savedCard.guardId++;
++            this.savedCard.stateAttempts = 0;
++            this.savedCard.orderId = null;
++            this.savedCard.fallbackUrl = null;
++            this.savedCard.isChallengeOpen = false;
++            const guardId = this.savedCard.guardId;
++            const data = $('#buy-card-form').serializeArray().concat([{
++                name: 'environment',
++                value: JSON.stringify(this.collectBrowserEnvironment())
++            }, {
++                name: 'is_ajax_response',
++                value: 1
++            }]);
++            this.sendSavedCardRequest(data, guardId, () => {
++                this.leaveForHistory();
++            });
++        }, sendSavedCardRequest(data, guardId, onFailure) {
++            this.savedCard.chargeXhr = $.ajax({
++                type: 'POST',
++                url: window.location.href,
++                data: data,
++                dataType: 'JSON'
++            });
++            this.savedCard.chargeXhr.always(() => {
++                this.savedCard.chargeXhr = null;
++            });
++            this.savedCard.chargeXhr.then((response) => {
++                if (guardId !== this.savedCard.guardId) {
++                    return;
++                }
++                this.onSavedCardChargeResponse(response);
++            }, (jqXHR, textStatus) => {
++                if ('abort' === textStatus || guardId !== this.savedCard.guardId) {
++                    return;
++                }
++                onFailure();
++            });
++        }, onSavedCardChargeResponse(response) {
++            if (!response.success && this.savedCard.orderId && !response.error) {
++                this.leaveForHistory();
++                return;
++            }
++            if (!response.success) {
++                this.savedCard.status = REVOLUT_SAVED_CARD_STATUS.IDLE;
++                this.closeSavedCardPopins();
++                if (response.redirection && response.redirection !== 'undefined') {
++                    window.location.href = response.redirection;
++                    return;
++                }
++                window.igPopin.showWarning({
++                    title: (response.error && response.error.title) || window.paymentLangs._PAYMENT_TITLE_ERROR_,
++                    message: (response.error && response.error.description) || window.paymentLangs._PAYMENT_ERROR_MESSAGE_INTERNAL_
++                });
++                return;
++            }
++            if (response.pending || response.action) {
++                this.savedCard.orderId = response.order_id;
++                this.savedCard.fallbackUrl = response.redirect_url;
++                if (response.action && !this.savedCard.isChallengeOpen) {
++                    this.openSavedCardChallenge(response.action.url);
++                }
++                this.scheduleSavedCardStateCheck();
++                return;
++            }
++            this.savedCard.status = REVOLUT_SAVED_CARD_STATUS.DONE;
++            window.location.href = response.redirect_url;
++        }, openSavedCardChallenge(url) {
++            this.savedCard.isChallengeOpen = true;
++            this.savedCard.stateAttempts = 0;
++            window.openRevolutCardChallengePopin(url, () => {
++                this.cancelSavedCardCharge();
++            });
++        }, closeSavedCardPopins() {
++            this.savedCard.isChallengeOpen = false;
++            window.closeRevolutCardChallengePopin();
++            window.closeRevolutCardProcessingPopin();
++        }, scheduleSavedCardStateCheck() {
++            const maxAttempts = this.savedCard.isChallengeOpen ? REVOLUT_SAVED_CARD_CHALLENGE_STATE_MAX_ATTEMPTS : REVOLUT_SAVED_CARD_STATE_MAX_ATTEMPTS;
++            if (this.savedCard.stateAttempts >= maxAttempts) {
++                this.leaveForHistory();
++                return;
++            }
++            const guardId = this.savedCard.guardId;
++            this.savedCard.stateTimeout = setTimeout(() => {
++                if (guardId !== this.savedCard.guardId) {
++                    return;
++                }
++                this.savedCard.stateAttempts++;
++                this.fetchSavedCardState(guardId);
++            }, this.savedCard.isChallengeOpen ? REVOLUT_SAVED_CARD_CHALLENGE_STATE_INTERVAL : REVOLUT_SAVED_CARD_STATE_INTERVAL);
++        }, leaveForHistory() {
++            this.savedCard.status = REVOLUT_SAVED_CARD_STATUS.DONE;
++            window.location.href = this.savedCard.fallbackUrl || window.historyListingUrl;
++        }, fetchSavedCardState(guardId) {
++            const data = {
++                process: 'revolut_saved_card_state',
++                order_id: this.savedCard.orderId,
++                usid: this.getUsid()
++            };
++            this.sendSavedCardRequest(data, guardId, () => {
++                this.scheduleSavedCardStateCheck();
++            });
++        }, cancelSavedCardCharge() {
++            clearTimeout(this.savedCard.stateTimeout);
++            if (REVOLUT_SAVED_CARD_STATUS.IDLE === this.savedCard.status) {
++                return;
++            }
++            this.savedCard.guardId++;
++            if (this.savedCard.chargeXhr) {
++                this.savedCard.chargeXhr.abort();
++                this.savedCard.chargeXhr = null;
++            }
++            this.savedCard.status = REVOLUT_SAVED_CARD_STATUS.IDLE;
++            this.closeSavedCardPopins();
+         },
+     },
+     destroyed() {
+-        clearTimeout(this.refreshTimeout);
++        clearTimeout(this.card.refreshTimeout);
++        this.cancelSavedCardCharge();
+         window.destroyRevolutCardField();
+     },
+ });;
+@@ -1771,7 +2216,7 @@
+     name: 'paymentMethods',
+     delimiters: ['%%', '%%'],
+     mixins: [Mixins.resettable, Mixins.usid],
+-    props: ['productPrice', 'vatAmount', 'ewalletAmount', 'realEwalletAmount', 'isUsingEwallet', 'isUsingEwalletOnly', 'paymentMethods', 'currency', 'currencies', 'isEuroCurrency', 'paymentMethodsNames'],
++    props: ['productPrice', 'vatAmount', 'ewalletAmount', 'realEwalletAmount', 'isUsingEwallet', 'isUsingEwalletOnly', 'paymentMethods', 'currency', 'currencies', 'isEuroCurrency', 'paymentMethodsNames', 'revolutUserCards', 'paymentMethodGroups'],
+     data() {
+         return {
+             subtotal: null,
+@@ -1803,6 +2248,13 @@
+             }
+             if (newValue) {
+                 EventBus.$on('pagbrasil:installment_fee_changed', this.onPagBrasilInstallmentFeeChanged);
++                this.$nextTick(() => {
++                    if (!this.$refs.pagbrasilCard) {
++                        return;
++                    }
++                    this.initPagBrasilCardForm();
++                    this.$refs.pagbrasilCard.bootstrapMpi();
++                });
+             } else {
+                 EventBus.$off('pagbrasil:installment_fee_changed', this.onPagBrasilInstallmentFeeChanged);
+             }
+@@ -1821,12 +2273,6 @@
+                 if (this.canDisplayHipayCreditCardTemplate) {
+                     this.$nextTick(() => {
+                         this.initHipayPaymentForm();
+-                    });
+-                }
+-                if (this.canDisplayPagBrasilCardTemplate) {
+-                    this.$nextTick(() => {
+-                        this.initPagBrasilCardForm();
+-                        this.$refs.pagbrasilCard.bootstrapMpi();
+                     });
+                 }
+                 if (window.dataLayer) {
+@@ -1860,6 +2306,11 @@
+     computed: {
+         currentMethod() {
+             return this.currentMethodType && this.currentMethodType in this.paymentMethods ? this.paymentMethods[this.currentMethodType] : null;
++        }, currentGroupKey() {
++            const groupKey = Object.keys(this.paymentMethodGroups).find((key) => {
++                return this.paymentMethodGroups[key].includes(this.currentMethodType);
++            });
++            return groupKey || null;
+         }, currentFees() {
+             if (this.currentMethod) {
+                 let base = this.computeFees(this.currentMethod.payment_platform_method);
+@@ -1935,7 +2386,7 @@
+                     delete paymentMethods['CARD'];
+                 }
+                 if (Object.keys(paymentMethods).length > 0) {
+-                    this.currentMethodType = paymentMethods[0].payment_platform_method.type;
++                    this.currentMethodType = Object.values(paymentMethods)[0].payment_platform_method.type;
+                 }
+             }
+             if ('APPLE_PAY' in paymentMethods && (this.shouldHideApplePay || ('Hipay' === paymentMethods['APPLE_PAY'].payment_platform_method.payment_platform.name && this.shouldHideApplePayForHipay))) {
+@@ -1989,7 +2440,7 @@
+                 if (this.isUsingEwallet) {
+                     amount -= this.realEwalletAmount;
+                 }
+-                feeValue = parseFloat((amount + this.vatAmount) * (paymentMethod.fee_value / 100)).toFixed(2);
++                feeValue = computePercentOfAmount(amount + this.vatAmount, parseFloat(paymentMethod.fee_value), 5);
+             } else {
+                 if (parseInt(this.currencies[this.currency].native) !== 0) {
+                     feeValue = parseFloat(paymentMethod.fee_value * this.currencies[this.currency].tx).toFixed(2);
+@@ -2008,6 +2459,13 @@
+                 return null;
+             }
+             return this.paymentMethods[methodType];
++        }, isGroupSelected(groupKey) {
++            return groupKey === this.currentGroupKey;
++        }, selectGroup(groupKey) {
++            if (this.isGroupSelected(groupKey)) {
++                return;
++            }
++            this.currentMethodType = this.paymentMethodGroups[groupKey][0];
+         }, onUpdateTotalPrice({
+             totalPrice
+         }) {
+@@ -2241,14 +2699,16 @@
+         }
+         return true;
+     });
++    $igMainContainer.on('input', '.payment-promocode input', function() {
++        $('.payment-promocode a').toggleClass('button-disabled', '' === $(this).val().trim());
++    });
+     $igMainContainer.on('click', '.payment-promocode a', function() {
+         let url = new URL(window.location.href),
+             promoCode = $('.payment-promocode input').val();
+-        if (!url.searchParams.has('promocode')) {
+-            url.searchParams.append('promocode', promoCode);
+-        } else if ('' === url.searchParams.get('promocode')) {
+-            url.searchParams.set('promocode', promoCode);
+-        }
++        if ('' === promoCode.trim()) {
++            return false;
++        }
++        url.searchParams.set('promocode', promoCode);
+         window.location = url.href;
+         return false;
+     });
+@@ -2277,6 +2737,7 @@
+     $igMainContainer.on('click', ".hipay_submit", function() {
+         let $button = $(this);
+         $button.prop('disabled', true);
++        $('#hipay_errors').hide();
+         if ($('#hipay_payment_form input[name=use_user_card]').val() == 1) {
+             if ($('input[name="user_card"]:checked').length === 0) {
+                 $button.prop('disabled', false);
+@@ -2329,6 +2790,11 @@
+                     scrollTop: $form.offset().top - 200
+                 }, 500);
+             }
++            return false;
++        }
++        if (!window.ig_hipay || typeof window.ig_hipay.tokenize !== 'function') {
++            $('#hipay_errors').text(window.hipayNotLoadedText).show();
++            $button.prop('disabled', false);
+             return false;
+         }
+         let expiry_date = $('#hipay_expirydate').val().split('/');
+@@ -2451,10 +2917,14 @@
+                 currencies: window.currencies,
+                 isEuroCurrency: window.isEuroCurrency,
+                 paymentMethodsNames: window.paymentMethodsNames,
++                revolutUserCards: window.revolutUserCards ? ? [],
++                paymentMethodGroups: window.paymentMethodGroups,
+                 productPriceSubjectToVat: window.productPriceSubjectToVat,
+                 isMounted: false,
+                 isCartValid: window.isCartValid,
+-                isPaymentValid: true
++                isPaymentValid: true,
++                isBillingAddressComplete: true,
++                isApplePayAvailable: true
+             }
+         },
+         watch: {
+@@ -2473,7 +2943,7 @@
+         },
+         methods: {
+             computeVatAmount() {
+-                this.vatAmount = parseFloat(this.productPriceSubjectToVat) > 0 && parseFloat(this.vatRate) > 0 ? parseFloat((parseFloat(this.productPriceSubjectToVat) * (parseFloat(this.vatRate) / 100)).toFixed(2)) : 0;
++                this.vatAmount = parseFloat(this.productPriceSubjectToVat) > 0 && parseFloat(this.vatRate) > 0 ? computePercentOfAmount(parseFloat(this.productPriceSubjectToVat), parseFloat(this.vatRate), 3) : 0;
+             }, pay() {
+                 if (!this.canProcessPayment) {
+                     return false;
+@@ -2505,12 +2975,19 @@
+             EventBus.$on('payment_is_valid_set', (value) => {
+                 this.isPaymentValid = !!value;
+             });
++            EventBus.$on('apple_pay_available_set', (value) => {
++                this.isApplePayAvailable = !!value;
++            });
+             this.computeVatAmount();
+         },
+         mounted() {
+             this.isMounted = true;
++            this.isBillingAddressComplete = !isBillingAddressIncomplete();
+             updateTotalPrice();
+         }
++    });
++    $(document).on('input change', '.address-form.raw input, .address-form.raw select', function() {
++        window.payment_app.isBillingAddressComplete = !isBillingAddressIncomplete();
+     });
+     $('.billing-address-container .address-form.raw select').change(function() {
+         const $this = $(this),
+@@ -2527,8 +3004,20 @@
+     $('#payment_country_code').trigger('change');
+ });
+ 
++function computePercentOfAmount(amount, percent, percentScale) {
++    const amountCents = Math.round(amount * 100);
++    const factor = Math.trunc(Math.round(percent * 1e6) / Math.pow(10, 8 - percentScale));
++    let product = amountCents * factor;
++    if (percentScale > 3) {
++        product = Math.trunc(product / Math.pow(10, percentScale - 3));
++    } else {
++        product *= Math.pow(10, 3 - percentScale);
++    }
++    return Math.sign(product) * Math.floor((Math.abs(product) + 500) / 1000) / 100;
++}
++
+ function updateTotalPrice() {
+-    if (window.isBlacklistedIpAddress) {
++    if (window.isPaymentUnavailable) {
+         return;
+     }
+     Vue.nextTick(() => {
+@@ -2649,6 +3138,11 @@
+     document.body.appendChild(script);
+ }
+ 
++function isBillingAddressIncomplete() {
++    const $billingAddressRaw = $('.address-form.raw');
++    return $billingAddressRaw.length > 0 && (!$billingAddressRaw.find('select[name="country_code"]').val() || !$billingAddressRaw.find('input[name="fullname"]').val() || !$billingAddressRaw.find('input[name="address"]').val());
++}
++
+ function validateSubmit(isSubmittingForm = true, isLoaderDisplayed = true) {
+     if (!window.user.isAuthenticated) {
+         return false;
+@@ -2695,8 +3189,7 @@
+     }
+     let $billingAddressAlert = $('#billing-address-error');
+     $billingAddressAlert.fadeOut('fast');
+-    const $billingAddressRaw = $('.address-form.raw');
+-    if ($billingAddressRaw.length > 0 && (!$billingAddressRaw.find('select[name="country_code"]').val() || !$billingAddressRaw.find('input[name="fullname"]').val() || !$billingAddressRaw.find('input[name="address"]').val())) {
++    if (isBillingAddressIncomplete()) {
+         $billingAddressAlert.css('display', 'flex');
+         window.scrollTo({
+             top: document.querySelectorAll('.address-form.raw')[0].offsetTop - 100,

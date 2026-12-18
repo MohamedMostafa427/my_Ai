@@ -1,0 +1,191 @@
+{
+ "confirmed_complete": [
+  "Archive JS verb census COMPLETE & EXHAUSTIVE: all 68 unique content-hashes across 77 .js files (5 families) scanned with 8 dispatch-extraction patterns (process:/action:/action2: key, dot-assign, bare/ternary assign, ?/&-querystring, hidden-input name+value, .x=== compare) plus case-literal and action_* sub-action safety nets. 64 distinct verbs / 459 hits. 106 residual switch-case literals all resolve to generic library/UI/type tokens (moment.js units, keyboard keys, Select2/DOM) — 0 unclassified dispatch residue.",
+  "12-12 round-2 '21 dormant' claim independently RE-DERIVED and CONFIRMED COMPLETE for the JS corpus: the 17 net-new JS dispatch verbs match round-2 verbs-dormant.tsv exactly. Round-2's '20 net-new dispatch values' = these 17 JS verbs + 3 census-URL action2 values (outside the JS corpus). No additional JS dispatch verb exists despite exhaustive re-extraction — the claim was accurate, not incomplete.",
+  "All 17 net-new dormant verbs verified ABSENT from the current live www JS (45 bundles, 12-12 live copies) by precise quoted-literal grep; live_referenced=no for every one (the lone apparent hit, twitch_follow, was a substring of the live verb verify_twitch_follow).",
+  "min-odd/ and tk-debug/ families contain NO scannable JS — every capture was a Wayback soft-404 placeholder (3I42H3S6/63IMMQZV) or NO-200 per the source FAILURES.tsv; correctly nothing to census.",
+  "No net-new IG endpoint in JS string literals beyond the 12-12 census endpoints-archive-netnew.tsv: 161 distinct URL/path literals all map to known static theme assets, i18n route slugs, or vendor API paths (Algolia /1/indexes/.../keys & /facets/, Twitch /follows/channels/); consent-api.staging.instant-gaming.com is already a known subdomain.",
+  "servers-flutter FastSpring SBL RSA private key (1 PEM block in main.dart.js) + Chatwoot identity-HMAC key (core-config.json) CONFIRMED PRESENT by field-name/pattern existence (no bytes derived); already filed at findings/flutter-vendor-secrets-2026-12-13 — report-only, vendor-owned (xRealm/PocketHost), never to be used.",
+  "Client-exec sinks (1753 hits) are all library/framework-level and present identically in live bundles: exec-grade Function((51, jQuery template compiler one-per-bundle), eval(6, payment-bundle legacy win.JSON?parse:eval JSON fallback), insertAdjacentHTML(4, payment vendor), v-html(2, igv2 landing_pages Vue v-html=message) — none are dormant-specific injectable sinks."
+ ],
+ "gaps": [
+  "This pass is RECON-ONLY with Burp down and zero IG traffic, so whether the server dispatcher STILL accepts these dormant process values on www today is UNVERIFIED. Each merits one operator-fired live probe in a future pass; highest value: getLinks (profile privacy leak), the verify_youtube_follow/verify_yt_subscribe/verify_fb_like/verify_partner_fb_like oauth-token-audience verbs (server calls FB/YouTube API with a CLIENT-supplied token), and check_rname (availability oracle, check-twin of live change_rname).",
+  "3 dormant action2 values (newsletter_unsubscribe, weekly_promotions_unsubscribe, abandoned_cart_unsubscribe) + the legacy GET-router actions (redirect_product/category/search/wishlist) live in the URL/CDX census, NOT the JS corpus, so they are outside A4 scope; they are already catalogued in 12-12 round-2 endpoints-archive-netnew.tsv + verbs-dormant.tsv. newsletter_unsubscribe (email+uSid, no session, 302) remains the most interesting unverified unauth email-link action.",
+  "main.dart.js (8.7MB compiled Dart) was NOT verb-scanned — it is a different app (xRealm white-label, no process/action jQuery convention) and was scanned for URLs/secrets only; its API surface (instantgaming.coreapi.xrealm.cloud, FastSpring, Firebase) is vendor-owned and out of scope per the 12-12 flutter-app.json.",
+  "One igv2 contest capture (2024-04) is a 7.6KB stub (raw-fallback, likely a truncated Wayback capture); the fuller 2022-06 contest bundle covers the same giveaway verbs, so no verb was lost, but that specific 2024 snapshot is partial.",
+  "No live re-pull of archive .js was needed (the 12-12 corpus was complete on disk), so this pass did not exercise the permitted web.archive.org re-fetch path."
+ ],
+ "counts": {
+  "js_files_total": 77,
+  "js_unique_hashes": 68,
+  "js_beautified": 66,
+  "js_raw_fallback": 1,
+  "js_skipped_dart_urls_secrets_only": 1,
+  "verbs_distinct": 64,
+  "verb_hits": 459,
+  "dormant_total_js_corpus": 22,
+  "net_new_vs_known_111plus87": 17,
+  "known_but_dormant": 5,
+  "vendor_css_false_positives": 6,
+  "endpoints_distinct": 161,
+  "sink_hits": 1753,
+  "subactions_distinct": 14,
+  "net_new_vs_1212_baseline": 0
+ },
+ "net_new": [
+  {
+   "item": "getLinks",
+   "kind": "verb",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-user_profile_v=1647886891@20220322064803.js.beaut.js",
+   "ceiling": "profile privacy leak (social links / Origin ID / Discord handle of any public profile) — Low-Med if dispatcher live",
+   "note": "process=getLinks&usid POST to /{lang}/user/{handle}/ fired on load; ~line 3927. Dormant-not-in-known-set (absent from prior-verbs-111 and live-87), live_ref=no. Already in 12-12 round-2 verbs-dormant.tsv (lead A2-06); this pass independently CONFIRMS, not net-new vs the 12-12 baseline."
+  },
+  {
+   "item": "check_rname",
+   "kind": "verb",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-user_profile_v=1647886891@20220322064803.js.beaut.js",
+   "ceiling": "referral-handle availability oracle (T-0010 shape) — Low (handles public via /igr/{handle})",
+   "note": "form.serialize()+'&process=check_rname' POST to $('.ig-logged-link-credits').href; ~line 4197. check-twin of LIVE change_rname. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "verify_youtube_follow",
+   "kind": "verb",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "oauth-token-audience: server calls YouTube API with client-supplied access_token (youtube.readonly) — unproven",
+   "note": "process,access_token,channel_id,target,usid; ~line 4908. live_ref=no. Also in 2018 ig-js-contest + 2024 igv2-contest. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "verify_yt_subscribe",
+   "kind": "verb",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-user_profile_v=1647886891@20220322064803.js.beaut.js",
+   "ceiling": "oauth-token-audience (achievement path) — unproven",
+   "note": "process,access_token,channel_id,usid to /user/me; ~line 4460. live analogue youtube_achievement. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "verify_fb_like",
+   "kind": "verb",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "oauth-token-audience: client-supplied fbtoken — unproven",
+   "note": "process,fbid,fbtoken,usid (giveaway/profile); ~lines 4616/5291 + user_profile 4240. 4 files/5 hits. live_ref=no. live analogue facebook_achievement. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "verify_partner_fb_like",
+   "kind": "verb",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "oauth-token-audience: client-supplied fbtoken — unproven",
+   "note": "process,fbtoken,usid; ~line 5327. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "tw_follow",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "giveaway-integrity (follow credited) — class ALREADY FILED #11956894",
+   "note": "per-network predecessor of live followIg/followPartner; data=action_follow_ig_tw; ~line 4718. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "twitch_follow",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "giveaway-integrity — class filed #11956894",
+   "note": "giveaway follow; ~lines 4749/4798. live_ref=no (live has only the longer verify_twitch_follow). Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "tiktok_follow",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "giveaway-integrity — class filed #11956894",
+   "note": "process = isForTiktok ? 'tiktok_follow' : 'instagram_follow' (bare ternary assign); ~line 4669. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "instagram_follow",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "giveaway-integrity — class filed #11956894",
+   "note": "ternary twin of tiktok_follow; ~line 4669. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "youtube_follow",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "giveaway-integrity — class filed #11956894",
+   "note": "data=action_follow_ig_yt|action_follow_partner_yt; ~line 4876. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "verify_discord_follow",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "giveaway-integrity — class filed #11956894",
+   "note": "process,usid; ~line 4825. live analogue discord_achievement. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "verify_extbrowser",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "giveaway-integrity (checks IG browser extension install, 5s poll x36) — low",
+   "note": "chrome ext lbnoedlobifdhbpjkcfhcbdcjhampmne; ~line 5005. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "validate_fb_sharing",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "giveaway-integrity (share credited w/o proof) — class filed #11956894",
+   "note": "data=action_share_fb; ~line 5168. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "validate_tw_sharing",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js",
+   "ceiling": "giveaway-integrity (share credited w/o proof) — class filed #11956894",
+   "note": "data=action_share_tw; ~line 5192. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "getNextPage",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-toptrending_v=1615225023@20210308201334.js.beaut.js",
+   "ceiling": "none (top-trending pagination) — benign",
+   "note": "action=getNextPage,page,usid -> html; ~line 3923. live analogue getNextBestGames. live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  },
+  {
+   "item": "suscribeToWeeklyNewsletter",
+   "kind": "verb",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/min-ig-igv1-js__ig-igv1-js-home_v=1647886891@20220322010215.js.beaut.js",
+   "ceiling": "low (newsletter opt-in, settings{weekly_promotions:1})",
+   "note": "process,settings,usid on home; ~line 3982 (note the typo 'suscribe'). live_ref=no. Already in 12-12 round-2; CONFIRMS."
+  }
+ ],
+ "raw_persisted": [
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/MANIFEST.md",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/verbs-dormant-2026-12-14.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/verbs-distinct-2026-12-14.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/verbs-raw-2026-12-14.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/subactions-raw.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/case-literals-raw.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/endpoints-raw.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/sinks-raw.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/secrets-raw.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/known-union.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/netnew-vs-known.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/dormant-vs-live.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/beautify-manifest.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/js-hashes.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/beautified/"
+ ],
+ "summary": "TASK A4 — exhaustive dormant-verb/endpoint census of the archive JS corpus, desk-only, zero IG traffic (Burp down). Scanned all 77 .js files (68 unique content-hashes) across min-ig-igv1-js (2018-22), min-ig-js (2015-18), min-ig-igv2-absent, news-nuxt-builds, and servers-flutter, via js-beautify + an 8-pattern verb extractor with case-literal and action_* sub-action safety nets. Result: 64 distinct verbs / 459 hits; 22 are DORMANT (absent from current live www) after dropping 6 vendor/CSS false-positives — 17 net-new vs the known surface (prior-verbs-111 UNION live-87) and 5 known-but-dormant (verify_youtube_partner, verify_twitch_partner [SSRF-shape], close, contact, update_did). All 17 net-new verified live_referenced=no against the 12-12 live www bundles. KEY HONEST FRAMING: this pass found ZERO genuinely net-new surface vs the 12-12 baseline — it is an independent RE-DERIVATION that CONFIRMS the 12-12 round-2 'dormant' analysis was complete (the 17 JS verbs match verbs-dormant.tsv exactly; round-2's '20 net-new' = these 17 + 3 census-URL action2 values that live outside the JS corpus). The census's forward value is the confirmed completeness + a clean persisted inventory + a triage: the highest-value dormant leads needing one operator-fired live probe are getLinks (profile privacy leak), the verify_youtube_follow/verify_yt_subscribe/verify_fb_like/verify_partner_fb_like oauth-token-audience verbs, and check_rname (change_rname twin). Endpoints: 161 literals, none net-new beyond the 12-12 census (all static assets / i18n slugs / Algolia+Twitch vendor paths; consent-api.staging already known). Sinks: 1753 hits, all library/framework-level, present identically in live. servers-flutter FastSpring RSA + Chatwoot HMAC keys confirmed present (no bytes derived) — already filed at findings/flutter-vendor-secrets-2026-12-13, report-only/vendor-owned. min-odd/ and tk-debug/ hold no scannable JS (Wayback placeholders/NO-200). Full inventory + raw streams under recon/deep-recon-2026-12-14/archive-js/."
+}

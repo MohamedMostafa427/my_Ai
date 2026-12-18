@@ -1,0 +1,48 @@
+## direct SOA/NS at delegated DNSimple NS 2026-12-13T03:54:32Z
+-- SOA @ ns1.dnsimple.com
+; <<>> DiG 9.18.39-0ubuntu0.24.04.3-Ubuntu <<>> +norecurse SOA instant-gaming.gg @ns1.dnsimple.com
+;; ->>HEADER<<- opcode: QUERY, status: REFUSED, id: 27590
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+;instant-gaming.gg.		IN	SOA
+-- SOA @ ns2.dnsimple-edge.net
+; <<>> DiG 9.18.39-0ubuntu0.24.04.3-Ubuntu <<>> +norecurse SOA instant-gaming.gg @ns2.dnsimple-edge.net
+;; ->>HEADER<<- opcode: QUERY, status: REFUSED, id: 28931
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+;instant-gaming.gg.		IN	SOA
+-- SOA @ ns3.dnsimple.com
+; <<>> DiG 9.18.39-0ubuntu0.24.04.3-Ubuntu <<>> +norecurse SOA instant-gaming.gg @ns3.dnsimple.com
+;; ->>HEADER<<- opcode: QUERY, status: REFUSED, id: 39431
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+;instant-gaming.gg.		IN	SOA
+-- SOA @ ns4.dnsimple-edge.org
+; <<>> DiG 9.18.39-0ubuntu0.24.04.3-Ubuntu <<>> +norecurse SOA instant-gaming.gg @ns4.dnsimple-edge.org
+;; ->>HEADER<<- opcode: QUERY, status: REFUSED, id: 55699
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+;instant-gaming.gg.		IN	SOA
+## public resolver status
+-- A @ 1.1.1.1
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 7463
+; EDE: 22 (No Reachable Authority): (at delegation instant-gaming.gg.)
+; EDE: 23 (Network Error): (199.247.152.53:53 returned REFUSED for instant-gaming.gg A)
+-- NS @ 1.1.1.1
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 64428
+; EDE: 22 (No Reachable Authority): (at delegation instant-gaming.gg.)
+; EDE: 23 (Network Error): ([2620:111:8004::53]:53 returned REFUSED for instant-gaming.gg NS)
+-- A @ 8.8.8.8
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 43979
+; EDE: 23 (Network Error): ([199.247.155.53] rcode=REFUSED for instant-gaming.gg/a)
+; EDE: 23 (Network Error): ([199.247.153.53] rcode=REFUSED for instant-gaming.gg/a)
+; EDE: 23 (Network Error): ([199.247.152.53] rcode=REFUSED for instant-gaming.gg/a)
+; EDE: 23 (Network Error): ([199.247.154.53] rcode=REFUSED for instant-gaming.gg/a)
+; EDE: 22 (No Reachable Authority): (At delegation instant-gaming.gg for instant-gaming.gg/a)
+-- NS @ 8.8.8.8
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 28991
+; EDE: 23 (Network Error): ([199.247.152.53] rcode=REFUSED for instant-gaming.gg/ns)
+; EDE: 23 (Network Error): ([199.247.155.53] rcode=REFUSED for instant-gaming.gg/ns)
+; EDE: 23 (Network Error): ([199.247.154.53] rcode=REFUSED for instant-gaming.gg/ns)
+; EDE: 23 (Network Error): ([199.247.153.53] rcode=REFUSED for instant-gaming.gg/ns)
+; EDE: 22 (No Reachable Authority): (At delegation instant-gaming.gg for instant-gaming.gg/ns)

@@ -1,0 +1,7 @@
+# api_banner_partner_loader.js vs sib-0803-other/www-api-banner-partner-loader.js [primary]
+# lines added 20 removed 20; security-keyword lines: +0 -0
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
+
+## REMOVED (security-keyword lines)

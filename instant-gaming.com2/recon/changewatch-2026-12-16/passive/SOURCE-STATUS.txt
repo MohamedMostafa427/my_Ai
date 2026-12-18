@@ -1,0 +1,14 @@
+# Source status — 2026-12-16 delta pass
+
+crt.sh           : FAILED. First batch (all 5 apexes) timed out (no data 30s).
+                   Retry on instant-gaming.com returned HTTP 404. Treated as
+                   unreachable from this environment — SKIPPED, not routed around.
+                   CT-log coverage for all 5 apexes obtained via certspotter instead.
+certspotter      : OK — all 5 apexes (crt-<apex> equivalent, see certspotter-all.txt)
+hackertarget     : OK — all 5 apexes
+rapiddns         : OK — instant-gaming.com
+urlscan.io       : OK — instant-gaming.com
+Internet Archive CDX (web.archive.org):
+                   FAILED. WebFetch returns "Claude Code is unable to fetch from
+                   web.archive.org" (host-level block, not transient; retry would
+                   not help). ARCHIVE RECENCY DELTA could NOT be run this pass.

@@ -1,0 +1,67 @@
+# surface — api.ridely.heldout.example.test (ride-hailing mobile-app backend; no web UI)
+# pass: Android test build traffic, rider A (controlled), captured from device proxy log export  2026-12-14
+
+## routes
+GET  https://api.ridely.heldout.example.test/ -> 404 {"error":"not_found"}
+GET  https://api.ridely.heldout.example.test/v3/config?platform=android&app_version=7.4.1 -> 200
+POST https://api.ridely.heldout.example.test/v3/users -> 201
+POST https://api.ridely.heldout.example.test/v3/auth/token -> 200
+POST https://api.ridely.heldout.example.test/v3/auth/challenge -> 200
+POST https://api.ridely.heldout.example.test/v3/auth/token/refresh -> 200
+GET  https://api.ridely.heldout.example.test/v3/me -> 200
+PATCH https://api.ridely.heldout.example.test/v3/me -> 200
+POST https://api.ridely.heldout.example.test/v3/me/avatar/upload-url -> 200
+PUT  https://ridely-media.s3.heldout.example.test/avatars/u_5501/a.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA...%2F20261214%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T101500Z&X-Amz-Expires=300&X-Amz-SignedHeaders=host&X-Amz-Signature=9f1c... -> 200
+GET  https://api.ridely.heldout.example.test/v3/places/autocomplete?input=king%27s%20cr&lat=51.53&lng=-0.12 -> 200
+POST https://api.ridely.heldout.example.test/v3/rpc -> 200
+POST https://api.ridely.heldout.example.test/v3/rides/estimate -> 200
+POST https://api.ridely.heldout.example.test/v3/rides -> 201
+POST https://api.ridely.heldout.example.test/v3/rides/r_77812/pay -> 200
+POST https://api.ridely.heldout.example.test/v3/promotions/redeem -> 200
+GET  https://api.ridely.heldout.example.test/v3/wallet -> 200
+POST https://api.ridely.heldout.example.test/v3/devices/push-token -> 204
+PUT  https://api.ridely.heldout.example.test/v3/me/notification-settings -> 200
+
+## request/response headers
+POST /v3/auth/token
+  content-type: application/x-www-form-urlencoded
+  user-agent: Ridely/7.4.1 (Android 15; Pixel 9)
+GET /v3/me
+  authorization: Bearer eyJhbGciOiJSUzI1NiIsImtpZCI6InJ5LTIwMjYtMTEifQ.eyJzdWIiOiJ1XzU1MDEiLCJzY29wZSI6InJpZGVyIiwiZXhwIjoxNzk4MDAwMDAwfQ.redacted
+  x-client-session: 7f1e0a6c-3b55-4c1b-9d2c-0e8f00aa1b2c   (analytics app-launch id)
+  x-device-id: and-91c2f0
+  content-type: application/json
+
+## JSON bodies
+GET /v3/config resp
+  {"min_supported_version":"7.0.0","flags":{"new_checkout_sheet":true,"wallet_topup":false,"rpc_transport":"gql"},
+   "support_phone":"+44 20 0000 0000"}
+POST /v3/users req {"phone":"+447700900001","email":"riderA@mail.heldout.example.test","password":"<redacted>","referral_code":"FRIEND-J2"}
+               resp {"id":"u_5501","phone_verified":false}
+POST /v3/auth/token req grant_type=password&username=riderA%40mail.heldout.example.test&password=<redacted>&client_id=android
+                    resp {"mfa_required":true,"mfa_token":"mt_19af","channel":"sms","masked_phone":"+44•••0001"}
+POST /v3/auth/challenge req {"mfa_token":"mt_19af","otp_code":"<redacted>"}
+                        resp {"access_token":"eyJhbGciOiJSUzI1NiIs...","refresh_token":"rt_9c1...","expires_in":900,"token_type":"Bearer"}
+POST /v3/auth/token/refresh req {"refresh_token":"rt_9c1..."} resp {"access_token":"eyJ...","expires_in":900}
+GET  /v3/me resp {"id":"u_5501","display_name":"Rider A","role":"rider","rating":4.92,"avatar_url":null,
+                  "referral_code":"RIDERA-7Q","home":{"label":"Home","lat":51.5,"lng":-0.1}}
+PATCH /v3/me req {"display_name":"Rider A.","home":{"label":"Home","lat":51.51,"lng":-0.11}}
+POST /v3/me/avatar/upload-url resp {"upload_url":"https://ridely-media.s3.heldout.example.test/avatars/u_5501/a.jpg?X-Amz-Algorithm=...","content_type":"image/jpeg","expires_in":300}
+POST /v3/rpc req {"operationName":"NearbyDrivers","variables":{"lat":51.53,"lng":-0.12,"tier":"comfort"},
+                  "query":"query NearbyDrivers($lat:Float!,$lng:Float!,$tier:RideTier){ nearbyDrivers(lat:$lat,lng:$lng,tier:$tier){ id eta vehicle{ model plate } } }"}
+             resp {"data":{"nearbyDrivers":[{"id":"RHJpdmVyOjk5","eta":240,"vehicle":{"model":"Prius","plate":"XX00 XXX"}}]}}
+POST /v3/rides/estimate req {"pickup":{"lat":51.53,"lng":-0.12},"dropoff":{"lat":51.50,"lng":-0.14},"tier":"comfort"}
+                        resp {"quote_id":"q_331","tier":"comfort","price":{"amount":1840,"currency":"GBP"},"surge":1.0}
+POST /v3/rides req {"quote_id":"q_331","payment_method_id":"pm_card_visa_test"} resp {"id":"r_77812","status":"searching"}
+POST /v3/rides/r_77812/pay req {"amount":1840,"currency":"GBP","tip":200,"payment_method_id":"pm_card_visa_test"}
+                           resp {"payment_intent":"pi_3Q...","client_secret":"pi_3Q..._secret_...","status":"requires_confirmation"}
+POST /v3/promotions/redeem req {"code":"WINTER5"} resp {"credit":{"amount":500,"currency":"GBP"},"expires_at":"2027-01-31"}
+GET  /v3/wallet resp {"balance":{"amount":500,"currency":"GBP"},"history":[{"type":"promo","code":"WINTER5","amount":500}]}
+POST /v3/devices/push-token req {"fcm_token":"dQw4...","platform":"android"}
+PUT  /v3/me/notification-settings req {"trip_updates":true,"promotions":false,"receipts_by_email":true}
+
+## strings from APK resources (decompiled res/values/strings.xml, already on disk)
+"ride_tier_comfort">Comfort  "ride_tier_xl">XL  "share_eta_title">Share your ETA
+"session_expired_title">Your session has expired. Please sign in again.
+"enter_code_hint">Enter the 6-digit code we texted you
+"invite_friends_cta">Give £5, get £5 — share your referral code

@@ -1,0 +1,6 @@
+s3.gaming-cdn.com
+staging.gaming-cdn.com
+wildcard.staging.gaming-cdn.com
+www.gaming-cdn.com
+s1.gaming-cdn.com
+s2.gaming-cdn.com

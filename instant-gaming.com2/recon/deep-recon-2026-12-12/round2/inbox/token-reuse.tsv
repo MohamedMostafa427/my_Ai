@@ -1,0 +1,116 @@
+token_id	shape	charset_classes	role	mails	n_mails	accounts	same_account_reuse	cross_account	embeds
+k01	[b64url:218]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k02	[hex:6]	[a-z0-9]	Return-Path VERP hash #2 | X-Mailgun-Sid decoded element [2] | mailgun payload d (sending-domain id)	A1,A2,A3,B1,B2	5	A-attacker,B-victim	Y	Y	
+k03	[d:10]	[0-9]	mailgun payload e (epoch)	A1	1	A-attacker	N	N	epoch value = received +0 s | epoch-ts(decimal,raw)
+k04	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k05	[d:14]	[0-9]	Message-ID timestamp part | mailgun payload i (Message-ID) timestamp part	A1	1	A-attacker	N	N	datetime (14-digit Y-M-D h:m:s) = received +0 s
+k06	[hex:16]	[a-z0-9]	Message-ID random part | mailgun payload i (Message-ID) random part	A1	1	A-attacker	N	N	
+k07	[email]	[a-z0-9.@]	mailgun payload r (recipient address)	A1,A2,A3	3	A-attacker	Y	N	
+k08	[b64url:340]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib) | uid(plain,b64url+zlib)
+k09	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k10	[alnum:32]	[a-zA-Z0-9]	activation path token (inside mailgun l=)	A1	1	A-attacker	N	N	
+k11	[b64url:227]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k12	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k13	[b64url:226]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k14	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k15	[b64url:235]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k16	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k17	[b64url:248]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k18	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k19	[b64url:230]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k20	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k21	[b64url:236]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k22	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k23	[b64url:275]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k24	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k25	[b64url:267]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k26	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k27	[b64url:242]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k28	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k29	[b64url:215]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k30	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k31	[b64url:224]	[a-zA-Z0-9_-]	mailgun /c/ click path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k32	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k33	[b64url:186]	[a-zA-Z0-9_-]	mailgun /o/ open path token	A1	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k34	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A1	1	A-attacker	N	N	
+k35	[hex:6]	[a-z0-9]	Return-Path VERP hash #1	A1,A2,A3	3	A-attacker	Y	N	
+k36	[alnum:67]	[a-zA-Z0-9=]	X-Mailgun-Sid header value	A1,A2,A3	3	A-attacker	Y	N	email(plain,b64) | email(plain,b64url)
+k37	[hex:5]	[a-z0-9]	X-Mailgun-Sid decoded element [0]	A1,A2,A3	3	A-attacker	Y	N	
+k38	[alnum:32]	[a-zA-Z0-9]	password-reset path token	A2	1	A-attacker	N	N	
+k39	[d:10]	[0-9]	password-reset trailing number (epoch)	A2	1	A-attacker	N	N	epoch value = received -1 s | epoch-ts(decimal,raw)
+k40	[b64url:190]	[a-zA-Z0-9_-]	mailgun /o/ open path token	A2	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k41	[d:10]	[0-9]	mailgun payload e (epoch)	A2	1	A-attacker	N	N	epoch value = received +0 s | epoch-ts(decimal,raw)
+k42	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A2	1	A-attacker	N	N	
+k43	[d:14]	[0-9]	Message-ID timestamp part | mailgun payload i (Message-ID) timestamp part	A2	1	A-attacker	N	N	datetime (14-digit Y-M-D h:m:s) = received +0 s
+k44	[hex:16]	[a-z0-9]	Message-ID random part | mailgun payload i (Message-ID) random part	A2	1	A-attacker	N	N	
+k45	[hex:32]	[a-z0-9]	verify-device path token	A3	1	A-attacker	N	N	
+k46	[b64url:191]	[a-zA-Z0-9_-]	mailgun /o/ open path token	A3	1	A-attacker	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k47	[d:10]	[0-9]	mailgun payload e (epoch)	A3	1	A-attacker	N	N	epoch value = received +0 s | epoch-ts(decimal,raw)
+k48	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	A3	1	A-attacker	N	N	
+k49	[d:14]	[0-9]	Message-ID timestamp part | mailgun payload i (Message-ID) timestamp part	A3	1	A-attacker	N	N	datetime (14-digit Y-M-D h:m:s) = received +0 s
+k50	[hex:16]	[a-z0-9]	Message-ID random part | mailgun payload i (Message-ID) random part	A3	1	A-attacker	N	N	
+k51	[b64url:219]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k52	[d:10]	[0-9]	mailgun payload e (epoch)	B1	1	B-victim	N	N	epoch value = received +0 s | epoch-ts(decimal,raw)
+k53	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k54	[d:14]	[0-9]	Message-ID timestamp part | mailgun payload i (Message-ID) timestamp part	B1	1	B-victim	N	N	datetime (14-digit Y-M-D h:m:s) = received +0 s
+k55	[hex:16]	[a-z0-9]	Message-ID random part | mailgun payload i (Message-ID) random part	B1	1	B-victim	N	N	
+k56	[email]	[a-z0-9.@]	mailgun payload r (recipient address)	B1,B2	2	B-victim	Y	N	
+k57	[b64url:343]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib) | uid(plain,b64url+zlib)
+k58	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k59	[alnum:32]	[a-zA-Z0-9]	activation path token (inside mailgun l=)	B1	1	B-victim	N	N	
+k60	[b64url:228]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k61	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k62	[b64url:228]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k63	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k64	[b64url:236]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k65	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k66	[b64url:250]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k67	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k68	[b64url:232]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k69	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k70	[b64url:239]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k71	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k72	[b64url:280]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k73	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k74	[b64url:270]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k75	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k76	[b64url:243]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k77	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k78	[b64url:216]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k79	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k80	[b64url:226]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k81	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k82	[b64url:187]	[a-zA-Z0-9_-]	mailgun /o/ open path token	B1	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k83	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B1	1	B-victim	N	N	
+k84	[hex:6]	[a-z0-9]	Return-Path VERP hash #1	B1,B2	2	B-victim	Y	N	
+k85	[alnum:67]	[a-zA-Z0-9=]	X-Mailgun-Sid header value	B1,B2	2	B-victim	Y	N	email(plain,b64) | email(plain,b64url)
+k86	[hex:5]	[a-z0-9]	X-Mailgun-Sid decoded element [0]	B1,B2	2	B-victim	Y	N	
+k87	[b64url:224]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k88	[d:10]	[0-9]	mailgun payload e (epoch)	B2	1	B-victim	N	N	epoch value = received +0 s | epoch-ts(decimal,raw)
+k89	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k90	[d:14]	[0-9]	Message-ID timestamp part | mailgun payload i (Message-ID) timestamp part	B2	1	B-victim	N	N	datetime (14-digit Y-M-D h:m:s) = received +0 s
+k91	[hex:16]	[a-z0-9]	Message-ID random part | mailgun payload i (Message-ID) random part	B2	1	B-victim	N	N	
+k92	[b64url:234]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k93	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k94	[b64url:234]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k95	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k96	[b64url:243]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k97	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k98	[b64url:255]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k99	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k100	[b64url:238]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k101	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k102	[b64url:244]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k103	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	epoch-ts(decimal,raw)
+k104	[b64url:287]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k105	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k106	[b64url:275]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k107	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k108	[b64url:250]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k109	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k110	[b64url:222]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k111	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k112	[b64url:231]	[a-zA-Z0-9_-]	mailgun /c/ click path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k113	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	
+k114	[b64url:191]	[a-zA-Z0-9_-]	mailgun /o/ open path token	B2	1	B-victim	N	N	email(plain,b64url+zlib) | epoch-ts(decimal,b64url+zlib)
+k115	[hex:32]	[a-z0-9]	mailgun payload h (per-link signature)	B2	1	B-victim	N	N	

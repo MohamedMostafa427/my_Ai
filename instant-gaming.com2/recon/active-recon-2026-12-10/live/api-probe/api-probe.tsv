@@ -1,0 +1,21 @@
+host	path	code	ctype	len	server	body_snip
+search.instant-gaming.com	/	404	application/json	24	cloudflare	{"message":"not found"}
+search.instant-gaming.com	/health	404	application/json	24	cloudflare	{"message":"not found"}
+search.instant-gaming.com	/status	404	application/json	24	cloudflare	{"message":"not found"}
+search.instant-gaming.com	/version	404	application/json	24	cloudflare	{"message":"not found"}
+search.instant-gaming.com	/_cluster/health	404	application/json	24	cloudflare	{"message":"not found"}
+search.instant-gaming.com	/1/indexes	404	application/json	24	cloudflare	{"message":"not found"}
+search.instant-gaming.com	/indexes	404	application/json	24	cloudflare	{"message":"not found"}
+search.instant-gaming.com	/robots.txt	404	application/json	24	cloudflare	{"message":"not found"}
+search.instant-gaming.com	/.well-known/security.txt	404	application/json	24	cloudflare	{"message":"not found"}
+search.instant-gaming.com	/api	404	application/json	24	cloudflare	{"message":"not found"}
+clutch.instant-gaming.com	/	404	application/json	100	cloudflare	{"error":{"code":"not_found","message":"Route not found.","request_id":"eaed35904f8152b87769c534"}}
+clutch.instant-gaming.com	/api/health	404	application/json	100	cloudflare	{"error":{"code":"not_found","message":"Route not found.","request_id":"0d3283dc116a90cb2d370b14"}}
+clutch.instant-gaming.com	/health	404	application/json	100	cloudflare	{"error":{"code":"not_found","message":"Route not found.","request_id":"70f5dbcfe0a1c7806e268d42"}}
+clutch.instant-gaming.com	/status	200	text/html	1953	cloudflare	<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-sc
+clutch.instant-gaming.com	/version	404	application/json	100	cloudflare	{"error":{"code":"not_found","message":"Route not found.","request_id":"3c25f07357e7bda88e523614"}}
+clutch.instant-gaming.com	/api	404	application/json	100	cloudflare	{"error":{"code":"not_found","message":"Route not found.","request_id":"17c9b8bc6714e6a7b7e41a3f"}}
+clutch.instant-gaming.com	/metrics	404	application/json	100	cloudflare	{"error":{"code":"not_found","message":"Route not found.","request_id":"78e28418010846cac81c148e"}}
+clutch.instant-gaming.com	/robots.txt	404	application/json	100	cloudflare	{"error":{"code":"not_found","message":"Route not found.","request_id":"db6948c1838165a63696da9a"}}
+clutch.instant-gaming.com	/.well-known/security.txt	404	application/json	100	cloudflare	{"error":{"code":"not_found","message":"Route not found.","request_id":"ad67319d3e89c09f62edcb26"}}
+clutch.instant-gaming.com	/api/v1	404	application/json	100	cloudflare	{"error":{"code":"not_found","message":"Route not found.","request_id":"6b33371a076d1ad1f41476ed"}}

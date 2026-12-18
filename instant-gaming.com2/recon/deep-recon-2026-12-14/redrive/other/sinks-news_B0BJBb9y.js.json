@@ -1,0 +1,36 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/B0BJBb9y.js",
+ "label": "news:B0BJBb9y.js",
+ "size": 23733,
+ "cats": {
+  "exec_html_sink": [
+   {
+    "off": 20653,
+    "match": "innerHTML",
+    "ctx": "oading`,`src`,`alt`],oe={class:`content-news`},se={class:`news-info`},ce={key:0,class:`tag-trending`},le={key:1,class:`tag-trending`},ue={class:`tag-time`},de={class:`title`},fe=[`innerHTML`],pe={key:0,class:`article-data`},$={key:0,class:`comments`},me={key:1,class:`reactions`},he={key:2,class:`videos`},ge={key:3,class:`pictures`},_e={key:0,class:`listing-separator "
+   },
+   {
+    "off": 22899,
+    "match": "innerHTML",
+    "ctx": "lass:`icon-news icon-xs`},null,-1),r(`span`,{class:`type`},` Story `,-1)]])):p(``,!0),r(`span`,ue,u(a(b)(a(A).published_at)),1)]),r(`div`,de,u(a(A).title),1),r(`div`,{class:`text`,innerHTML:a(A).text_preview},null,8,fe),a(A).comment_count||a(A).reaction_count||a(L)||a(A).image_count?(l(),e(`div`,pe,[a(A).comment_count?(l(),e(`div`,$,[i[2]||=r(`div`,{class:`icon-comme"
+   }
+  ],
+  "cspt_gadget": [
+   {
+    "off": 21356,
+    "match": "highlight",
+    "ctx": ":E,getMediaOriginalSize:D}=m(),{t:O}=h(),{isDesktop:k}=y(),{article:A,canDisplayVideo:j,canShowSeparator:M}=i(_),N=n(()=>j.value&&A.value.video_filename!==null),P=n(()=>A.value.is_highlighted&&(A.value.is_breaking_news||k.value)),F=n(()=>A.value.is_breaking_news||A.value.is_story_type?T.HIGHLIGHT:T.LISTING),I=A.value.video_count+A.value.embed_video_count,L=n(()=>I>1)"
+   },
+   {
+    "off": 21793,
+    "match": "highlight",
+    "ctx": "ng!==void 0),z=n(()=>A.value.is_review_type);return(n,i)=>{let m=v;return l(),e(c,null,[r(`article`,null,[t(m,{to:a(C)(a(A)),class:d([`item`,{\"breaking-news\":a(A).is_breaking_news,highlighted:a(P),\"video-news\":a(A).video_filename,\"video-ready\":a(A).canPlayVideo,review:a(z)}])},{default:f(()=>[a(R)?(l(),o(Q,{key:0,rating:a(A).rating},null,8,[`rating`])):p(``,!0),a(N)?"
+   },
+   {
+    "off": 22914,
+    "match": "text_preview",
+    "ctx": " icon-xs`},null,-1),r(`span`,{class:`type`},` Story `,-1)]])):p(``,!0),r(`span`,ue,u(a(b)(a(A).published_at)),1)]),r(`div`,de,u(a(A).title),1),r(`div`,{class:`text`,innerHTML:a(A).text_preview},null,8,fe),a(A).comment_count||a(A).reaction_count||a(L)||a(A).image_count?(l(),e(`div`,pe,[a(A).comment_count?(l(),e(`div`,$,[i[2]||=r(`div`,{class:`icon-comment icon-xs`},null,"
+   }
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "confirmed_complete": [
+  "news comment-TEXT sink (innerHTML:linkify(comment.content)) DECISIVELY REFUTED client-side: linkify.a() applies full HTML-escape s() (&<>\"') to the whole string BEFORE the URL regex, the regex requires a leading scheme:// with a char-class excluding raw quotes/brackets, and href=\"${e}\" interpolates the pre-escaped token. No attribute breakout, no javascript:. Evidence: sinks-news_DeRZWLsq.js.json + REDERIVE-A6.md S1.",
+  "NO cross-origin window.addEventListener('message') receiver exists in EITHER news or auth. All postMessage hits are outbound (YouTube iframe pause to '*', native IGABridge app bridge) or same-origin (news BroadcastChannel cookie-sync via CookieStore). obh8 message listener = Google GTM vendor code. => no postMessage DOM-XSS surface.",
+  "NO real string-eval sink in the news or auth first-party bundles: every exec_eval hit (Bz8yU5al x17, auth x8) is a framework false-positive (ES6 class ctor, setTimeout closures, callbackFunction). The only eval() is the external Wizaly tk tag @js: engine = already FILED f13100531 (re-confirmed present/unchanged).",
+  "news sends NO Content-Security-Policy (confirmed from 12-12 pages/en.html.hdr: only x-frame-options:SAMEORIGIN + x-content-type-options:nosniff) => any news HTML/exec sink that fires is unmitigated.",
+  "Unauth redirect paths (auth /en/, news create-an-account + authentication/login consume, www) remain DECISIVELY refuted: off-origin is coerced/stripped (f07-parity, proven live 12-10). Only the AUTHED-session residuals are kept open.",
+  "cdn + igstaff corpora carry no re-derivable content: fb-analytics eck.min.js = 404 absent; igstaff root/px/metabase = 401/400 gated. Recorded as blocked, not analyzable from these copies."
+ ],
+ "counts": {
+  "news_nuxt_chunks_reparsed": 23,
+  "news_chunks_new_since_12-10_audit": 13,
+  "auth_bundles_reparsed": 1,
+  "vendor_bundles_noted": 3,
+  "client_exec_html_sinks_cataloged": 8,
+  "redirect_sinks_cataloged": 7,
+  "postmessage_receivers_crossorigin": 0,
+  "real_eval_sinks_firstparty": 0,
+  "net_new_leads_ranked": 8,
+  "raw_files_persisted": 27,
+  "target_requests_made": 0
+ },
+ "gaps": [
+  "ZERO target traffic this pass (Burp down per task) — every net_new item is DESK-derived from static 12-12 JS and needs an operator-gated live fire to confirm/refute. None is a finding.",
+  "Server-side nickname output-encoding in the NEWS comment render context (sinks S2/S3) is NOT observable from static JS or from the prior www-only tests — requires a live authed comment post with a controlled account (state-change, operator-gated).",
+  "Whether the article-search endpoint populates a listing card's text_preview with a reflected/highlighted query snippet (sink S4) needs a live ?query= probe against news (operator-gated).",
+  "discord_channel_url / article html_content / review html_summary are author-role fields (news_admin/news_translations) — not reachable by an external attacker without that role; could not be exercised on disk.",
+  "auth obh8 addEventListener('message') is Google GTM (K27NW62) vendor code — not deeply audited (third-party, out of IG control).",
+  "cdn (fb-analytics 404) and igstaff (401/400 gated) copies hold no content to re-derive; any analysis there is blocked until a live/authenticated fetch is authorized."
+ ],
+ "net_new": [
+  {
+   "item": "news comment-author nickname rendered via raw innerHTML (innerHTML:h(T).user.nickname and innerHTML:'@'+h(T).replied_user_nickname) with NO client-side escape and NO CSP on news",
+   "kind": "sink",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_DeRZWLsq.js.json",
+   "note": "TOP client-side-exec lead. User-controlled (any registered account's nickname). Depends solely on server nickname sanitization, tested only in the www output context (2026-12-09 single payload <b>x</b>->x; sqli-pass '->&#039; on www). News output context + tag-strip-bypass variants UNTESTED. Precondition: attacker posts a comment (state-change) -> operator-gated. If news API returns raw/weakly-stripped nickname -> stored XSS to every reader. The 2026-12-10 'news client-XSS = clean negative' verdict predates this chunk (DeRZWLsq first harvested 12-12) and did not enumerate this sink.",
+   "ceiling": "stored XSS on news reaching all comment readers (no CSP); authed-state precondition"
+  },
+  {
+   "item": "2FA-gated login response may carry sso_token in its body while the 2FA gate is enforced CLIENT-SIDE only (if('two-factor auth'===response.redirect) displayTwoFactorField())",
+   "kind": "sink",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-auth_ig-igv2-js-en.js.json",
+   "note": "TOP cross-app SSO lead (M1). Every mint branch (Google/Facebook/Apple/email) routes to displayTwoFactorField() on the 'two-factor auth' redirect flag and does NOT call handleSuccessfullLogin there. Whether the server already returns sso_token in that 2FA-gated body is server-side -> if yes, a raw client redeems it = 2FA bypass. Operator-gated (needs a 2FA-enrolled controlled account + proxy).",
+   "ceiling": "2FA bypass -> full authed session via cross-app sso_token"
+  },
+  {
+   "item": "DiscordChannel component sets href:r.url unconditionally; isDiscordChannelUrl (startsWith 'https://discord.com/channels/') gates only target/rel, NOT the href",
+   "kind": "sink",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_DeRZWLsq.js.json",
+   "note": "Validator-bypass gadget. Vue does not sanitize :href, so discord_channel_url='javascript:...' renders a clickable <a href=javascript:> (click-exec), unmitigated (no CSP). Source content.discord_channel_url is author-role-gated (same ceiling as article body), but the scheme-validator that exists is applied to the wrong attribute. Not enumerated by the 12-10 clean-negative.",
+   "ceiling": "click-triggered DOM XSS on news (author-role precondition, no CSP)"
+  },
+  {
+   "item": "auth handleSuccessfullLogin: new URL(window.after_signup_url) + searchParams.set('sso_token',...) -> window.location, with NO host check on after_signup_url",
+   "kind": "sink",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-auth_ig-igv2-js-en.js.json",
+   "note": "f07 residual, kept open. after_signup_url is sourced from $('.ig-show-loginbox').attr('href') (server-rendered DOM), not a client ?redirect= param (0x raw-param read). Residual: IF the server ever renders an off-origin .ig-show-loginbox href, a valid sso_token is appended and the browser navigates off-origin -> token leak via URL+Referer -> ATO. Refuted unauth, authed residual gated -> NOT re-closed.",
+   "ceiling": "cross-app sso_token leak -> ATO (requires server-side off-origin href reflection)"
+  },
+  {
+   "item": "OAuth mint accepts a raw Google access_token (scope 'openid profile email', not id_token) as {process:registerFromGoogle,access_token,...}; audience (aud==IG client_id) verification unproven",
+   "kind": "endpoint",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-auth_ig-igv2-js-en.js.json",
+   "note": "M2/M3 cross-app SSO lead. If IG does not verify the Google token was minted for IG's client_id, a token obtained for another Google OAuth app could register/login as the victim (f39 root cause on a full-session sink). Operator-gated (needs real Google/FB OAuth tokens + controlled identities).",
+   "ceiling": "cross-app token-confusion account takeover at registration/login"
+  },
+  {
+   "item": "news authed SSO consume GET authentication/login?redirectTo=b:base64(...) + A-token-in-B bearer test",
+   "kind": "endpoint",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_Bodlgl2W.js.json",
+   "note": "Consume endpoint bounces invalid tokens unauth (decisively refuted). Valid-token behavior, single-use/replay, TTL, and A-token-redeemed-in-B-browser (the ATO test) require a live A sso_token -> operator-gated. redirectTo value is self-referential (b:base64(window.location.href)), not an attacker param.",
+   "ceiling": "cross-user session mint / bearer-vs-bound ATO if token not session-bound"
+  },
+  {
+   "item": "article listing-card text_preview rendered via raw innerHTML (innerHTML:a(A).text_preview in B0BJBb9y) while sibling title uses escaped toDisplayString",
+   "kind": "sink",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_B0BJBb9y.js.json",
+   "note": "Reflected-XSS probe. If the article-search endpoint ever populates a card's text_preview with an Algolia-style highlighted/reflected query snippet, a crafted ?query= could reflect HTML into this innerHTML sink. The 12-10 search pass proved no SQLi/SSTI and 'query not reflected in JSON' but did not test HTML-context highlight reflection into this specific sink. Operator-gated live query.",
+   "ceiling": "reflected XSS on news search/listing (no CSP) if highlight reflects query HTML"
+  },
+  {
+   "item": "/user/connect/discord?context=register&guest=1&redirect_to=<data-redirect> OAuth-connect redirect handler (auth host)",
+   "kind": "route",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-auth_ig-igv2-js-en.js.json",
+   "note": "Low lead. window.location='/user/connect/discord?...&redirect_to='+encodeURIComponent(data-redirect) is same-origin; redirect_to is server-handled by an HWIOAuth-style connect route. f07 proved the auth-host redirect/redirectTo allowlist coerces/strips off-origin, but this specific OAuth-connect redirect_to was not fired post-connect (authed). Operator-gated.",
+   "ceiling": "open redirect / post-connect token leak if connect redirect_to lacks the allowlist"
+  }
+ ],
+ "raw_persisted": [
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/REDERIVE-A6.md",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-SUMMARY.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-auth_ig-igv2-js-en.js.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_DeRZWLsq.js.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_Bodlgl2W.js.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_B0BJBb9y.js.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_DXb2zgSG.js.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_BkUBPHdH.js.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-news_Bz8yU5al.js.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/other/sinks-tk_tag_50326_1.js.json",
+  "/tmp/claude-1000/s/216586581354/scratchpad/sink_extract.py",
+  "/tmp/claude-1000/s/216586581354/scratchpad/show.py"
+ ],
+ "summary": "Independent desk re-derivation of the news/auth/tk/cdn/igstaff corpora (12-12 LIVE copies, ZERO target traffic). Re-parsed all 23 news Nuxt chunks (BFS-closed) and the 259KB auth login/SSO bundle, cataloging every client-exec/HTML-injection sink, redirect sink, postMessage receiver, SSO mint/consume shape, token-in-URL path, the DiscordChannel :href, and CSPT gadgets. Headline: the 2026-12-10 'news client-XSS = clean negative' verdict rested on an INCOMPLETE 10-chunk bundle — the article/comment/Discord renderer DeRZWLsq.js is one of 13 chunks first harvested 12-12 and was never audited against that conclusion. Re-deriving it surfaces three under-dispositioned, no-CSP content innerHTML sinks the clean-negative did not enumerate: comment-author nickname (user-controlled, top lead), listing-card text_preview (reflected-XSS probe), and the DiscordChannel href which Vue renders unsanitized while the isDiscordChannelUrl validator is mistakenly applied only to target/rel. On the cross-app SSO side the auth bundle confirms the client-side-only 2FA gate (M1 sso_token-leak lead), the raw-Google-access_token mint (M2/M3 audience-confusion), and the after_signup_url no-host-check sink (f07 R1). I independently RE-REFUTED the comment-TEXT sink (escape-then-linkify is solid) and confirmed no cross-origin postMessage receiver and no first-party eval sink in either app. Prior unauth redirect/SSO refutations are decisive and dropped; the authed-residual variants are kept open as operator-gated — not re-closed. 8 ranked net-new untested shapes returned; all are desk-derived leads (Burp down, nothing fired), none a finding. 27 raw artifacts persisted to the output dir."
+}

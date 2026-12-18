@@ -1,0 +1,26 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 200 
+link: </themes/assets/store/store.css?v=9ce43c62>; as=style; rel=preload, </themes/assets/store/barlow-regular.woff2>; as=font; crossorigin; rel=preload; type=font/woff2, </themes/assets/store/barlow-medium.woff2>; as=font; crossorigin; rel=preload; type=font/woff2
+date: Sat, 12 Dec 2026 16:12:21 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+x-ig-cacheable: 0
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+x-frame-options: SAMEORIGIN
+link: </themes/assets/store/store.css?v=9ce43c62>; rel=preload; as=style, </themes/assets/store/barlow-regular.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin, </themes/assets/store/barlow-medium.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+vary: Accept-Encoding
+set-cookie: ig_tz=Africa%2FCairo; expires=Sun, 12 Dec 2027 16:12:21 GMT; Max-Age=31536000; path=/; secure; HttpOnly; SameSite=Lax
+set-cookie: ig_location=en; expires=Mon, 11 Jan 2027 16:12:21 GMT; Max-Age=2592000; path=/; secure; HttpOnly; SameSite=Lax
+set-cookie: PHPSESSID=4c91519dd84b3cb317acf265caddc51c; path=/; secure; HttpOnly
+set-cookie: ig_pid=df618f1e2f3fd3eb; path=/
+set-cookie: __cf_bm=2EGRWA42xvguO4sU3iiZSQYxK.7yzECiKPk4EhGmPzw-1797091940.9856975-1.0.1.1-Pk0mclH7cheqyMScOgOGtuU1jsMGj8LRykr6mHf.AHPIpWGaAXDL9EpiDNop24FunC_hyAOE7BfbaiuwVl6wqPc9enCiS08igbsGHp3A9JQmQtweSE1t1yYvYeNXpyyO; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Sat, 12 Dec 2026 16:42:21 GMT
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+cf-ray: a68e02972ed5e232-MRS
+server-timing: earlyhints
+

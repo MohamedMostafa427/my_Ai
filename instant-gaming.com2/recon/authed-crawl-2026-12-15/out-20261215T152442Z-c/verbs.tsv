@@ -1,0 +1,6 @@
+verb	host	route	body_keys
+changepass	www.instant-gaming.com	/en/settings/	oldpassword,password,password2,usid
+login	www.instant-gaming.com	/en/	email,g-recaptcha-response,password,usid
+logout	www.instant-gaming.com	/en/	usid
+passkey_options	www.instant-gaming.com	/en/	usid
+prelogin	www.instant-gaming.com	/en/	usid

@@ -1,0 +1,17 @@
+# main  new=/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/www/js/ig-igv2-js-en.js
+# prior=/home/turb0/Targets/instant-gaming.com2/recon/js-2026-12-10/www/ig-igv2-js-en.js
+# string-literal set diff: + added in live, - removed vs prior
++ );banner.style.removeProperty(
++ );banner.style.setProperty(
++ );});});banner.addEventListener(
++ ,(y*100)+
++ ,function(){cancelAnimationFrame(frame);banner.classList.remove(
++ ,isPastTopMarker());});});headerHeightCallback=function(){const $burgerMenu=$loginContainer.find(
++ --pointer-x
++ .recap-banner-top
++ is-hovered
++ loading
++ pointermove
++ totalCurrencyMinorUnitsValue
++ touch
+- ,$(window).scrollTop()>$nav.height());});});headerHeightCallback=function(){const $burgerMenu=$loginContainer.find(

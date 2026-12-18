@@ -1,0 +1,138 @@
+family	query	http	rows	attempts	note	file
+ia-pageindex	http://web.archive.org/cdx/search/cdx?url=www.instant-gaming.com/*&showNumPages=true	200	420 pages	1	output=json variant returns [null..] row, plain variant used	ia-pageindex/numpages-www.txt
+ia-pageindex	http://web.archive.org/cdx/search/cdx?url=gaming-cdn.com&matchType=domain&showNumPages=true	200	901 pages	1		ia-pageindex/numpages-gcdn-domain.txt
+ia-pageindex	http://web.archive.org/cdx/search/cdx?url=gaming-cdn.com/*&showNumPages=true	200	694 pages	1		ia-pageindex/numpages-gcdn-prefix.txt
+ia-pageindex	http://web.archive.org/cdx/search/cdx?url=www.instant-gaming.com/*&showPagedIndex=true	0	0	1	ABORTED by client: param did not return the secondary index - server streamed full uncollapsed CDX (IncompleteRead after 95MB/478s); not retried	
+ia-pageindex	http://web.archive.org/cdx/search/cdx?url=www.instant-gaming.com/*&showPagedIndex=true&page=0	200	2355 raw lines	1	returns page-0 CDX lines (=1 block, ~3k captures) -> www paging is ~1 block/page	ia-pageindex/pagedindex-www-p0.txt
+cc-index	https://index.commoncrawl.org/collinfo.json	0	0	3	RemoteDisconnected x3 (python) + 2 curl checks: TLS ok then Empty reply from server (UA-independent)	
+ia-www-pages	www page=7	200	1242	1		ia-www-pages/p007.json
+ia-www-pages	www page=21	200	3628	1		ia-www-pages/p021.json
+ia-retry	http://web.archive.org/cdx/search/cdx?url=www.instant-gaming.com/tools/*&output=json&fl=timestamp,original,statuscode,mimetype,length&collapse=urlkey&filter=!mimetype:image/.*	200	82	1		ia-retry/www-tools.json
+ia-www-pages	www page=35	200	3439	1		ia-www-pages/p035.json
+ia-retry	http://web.archive.org/cdx/search/cdx?url=ads.instant-gaming.com/*&output=json&fl=timestamp,original,statuscode,mimetype,length&collapse=urlkey&filter=!mimetype:image/.*	200	2	2		ia-retry/ads-host.json
+ia-retry	http://web.archive.org/cdx/search/cdx?url=consent-api.staging.instant-gaming.com/*&output=json&fl=timestamp,original,statuscode,mimetype,length&collapse=urlkey&filter=!mimetype:image/.*	200	1	2		ia-retry/consent-api-staging.json
+ia-www-pages	www page=49	200	3641	2		ia-www-pages/p049.json
+ia-retry	http://web.archive.org/cdx/search/cdx?url=www.instant-gaming.com/.well-known/*&output=json&fl=timestamp,original,statuscode,mimetype,length&collapse=urlkey&filter=!mimetype:image/.*	200	15	1		ia-retry/www-well-known.json
+ia-retry	http://web.archive.org/cdx/search/cdx?url=www.instant-gaming.com/admin*&output=json&fl=timestamp,original,statuscode,mimetype,length&collapse=urlkey&filter=!mimetype:image/.*	200	2	1		ia-retry/www-admin-prefix.json
+ia-www-pages	www page=63	200	4162	2		ia-www-pages/p063.json
+ia-www-pages	www page=77	200	3265	1		ia-www-pages/p077.json
+cc-index	https://index.commoncrawl.org/collinfo.json	0		3	RemoteDisconnected: Remote end closed connection without response	
+ia-www-pages	www page=91	200	3136	1		ia-www-pages/p091.json
+ia-www-pages	www page=105	200	2746	1		ia-www-pages/p105.json
+ia-www-pages	www page=119	200	5013	1		ia-www-pages/p119.json
+ia-www-pages	www page=133	200	3863	1		ia-www-pages/p133.json
+ia-www-pages	www page=147	200	3730	1		ia-www-pages/p147.json
+ia-www-pages	www page=161	200	5090	1		ia-www-pages/p161.json
+ia-www-pages	www page=175	200	3490	1		ia-www-pages/p175.json
+ia-retry	http://web.archive.org/cdx/search/cdx?url=s1.gaming-cdn.com/*&output=json&fl=timestamp,original,statuscode,mimetype,length&collapse=urlkey&filter=!mimetype:image/.*&filter=original:.*%5C.js.*	504	0	3	HTTPError 504	ia-retry/s1-gcdn-js.json.err
+ia-www-pages	www page=189	200	3345	1		ia-www-pages/p189.json
+ia-www-pages	www page=203	200	4468	1		ia-www-pages/p203.json
+ia-www-pages	www page=217	200	1048	1		ia-www-pages/p217.json
+ia-www-pages	www page=231	200	4139	1		ia-www-pages/p231.json
+ia-www-pages	www page=245	200	3644	1		ia-www-pages/p245.json
+ia-www-pages	www page=259	200	2426	1		ia-www-pages/p259.json
+ia-www-pages	www page=273	200	3541	1		ia-www-pages/p273.json
+ia-www-pages	www page=287	200	4335	1		ia-www-pages/p287.json
+ia-gcdn-pages	gcdn page=45	200	690	1		ia-gcdn-pages/p045.json
+ia-gcdn-pages	gcdn page=135	200	1872	1		ia-gcdn-pages/p135.json
+ia-gcdn-pages	gcdn page=225	200	1615	1		ia-gcdn-pages/p225.json
+ia-gcdn-pages	gcdn page=315	200	1000	1		ia-gcdn-pages/p315.json
+ia-gcdn-pages	gcdn page=405	200	1306	1		ia-gcdn-pages/p405.json
+ia-www-pages	www page=301	200	3876	2		ia-www-pages/p301.json
+ia-gcdn-pages	gcdn page=495	200	1218	1		ia-gcdn-pages/p495.json
+ia-www-pages	www page=315	200	3475	1		ia-www-pages/p315.json
+ia-gcdn-pages	gcdn page=585	200	2290	1		ia-gcdn-pages/p585.json
+ia-www-pages	www page=329	200	2138	1		ia-www-pages/p329.json
+ia-www-pages	www page=343	200	92	1		ia-www-pages/p343.json
+ia-gcdn-pages	gcdn page=675	200	4502	1		ia-gcdn-pages/p675.json
+ia-www-pages	www page=357	200	26	1		ia-www-pages/p357.json
+ia-gcdn-pages	gcdn page=765	200	895	1		ia-gcdn-pages/p765.json
+ia-www-pages	www page=371	200	4	1		ia-www-pages/p371.json
+ia-gcdn-pages	gcdn page=855	200	679	1		ia-gcdn-pages/p855.json
+ia-www-pages	www page=385	200	4	2		ia-www-pages/p385.json
+ia-www-pages	www page=399	200	8	1		ia-www-pages/p399.json
+ia-www-pages	www page=413	200	3720	1		ia-www-pages/p413.json
+ia-retry	http://web.archive.org/cdx/search/cdx?url=s3.gaming-cdn.com/*&output=json&fl=timestamp,original,statuscode,mimetype,length&collapse=urlkey&filter=!mimetype:image/.*&filter=original:.*%5C.js.*	504	0	3	HTTPError 504	ia-retry/s3-gcdn-js.json.err
+ia-www-pages	www page=419	200	4697	2		ia-www-pages/p419.json
+ia-gcdn-pages	gcdn page=0	200	739	2		ia-gcdn-pages/p000.json
+ia-gcdn-pages	gcdn page=15	200	1076	2		ia-gcdn-pages/p015.json
+ia-gcdn-pages	gcdn page=30	200	1002	1		ia-gcdn-pages/p030.json
+ia-gcdn-pages	gcdn page=650	200	744	1		ia-gcdn-pages/p650.json
+ia-gcdn-pages	gcdn page=665	200	4722	1		ia-gcdn-pages/p665.json
+ia-gcdn-pages	gcdn page=690	200	4461	1		ia-gcdn-pages/p690.json
+ia-gcdn-pages	gcdn page=693	200	3282	1		ia-gcdn-pages/p693.json
+ia-retry	http://web.archive.org/cdx/search/cdx?url=gaming-cdn.com&matchType=domain&output=json&fl=timestamp,original,statuscode,mimetype,length&collapse=urlkey&filter=!mimetype:image/.*&filter=original:.*%5C.js.*	504	0	3	HTTPError 504	ia-retry/gcdn-domain-js.json.err
+ia-gcdn-pages	gcdn page=697	200	890	1		ia-gcdn-pages/p697.json
+ia-gcdn-pages	gcdn page=720	200	562	2		ia-gcdn-pages/p720.json
+ia-gcdn-pages	gcdn page=900	200	115	1		ia-gcdn-pages/p900.json
+ia-www-pages	www page=14	200	3828	4		ia-www-pages/p014.json
+ia-www-pages	www page=64	200	2223	1		ia-www-pages/p064.json
+ia-www-pages	www page=106	200	3627	1		ia-www-pages/p106.json
+ia-www-pages	www page=108	200	2638	1		ia-www-pages/p108.json
+ia-retry	http://web.archive.org/cdx/search/cdx?url=instant-gaming.com&matchType=domain&output=json&fl=timestamp,original,statuscode,mimetype,length&collapse=urlkey&filter=!mimetype:image/.*&filter=mimetype:.*javascript.*	0	0	3	IncompleteRead: IncompleteRead(51701 bytes read)	ia-retry/ig-domain-js.json.err
+cc-index	https://index.commoncrawl.org/collinfo.json	0		3	RemoteDisconnected: Remote end closed connection without response	
+ia-www-pages	www page=110	200	3654	4		ia-www-pages/p110.json
+ia-www-pages	www page=123	200	5035	2		ia-www-pages/p123.json
+ia-www-pages	www page=165	200	4372	1		ia-www-pages/p165.json
+ia-www-pages	www page=206	200	5210	3		ia-www-pages/p206.json
+ia-www-pages	www page=210	200	4682	2		ia-www-pages/p210.json
+ia-www-pages	www page=227	503	0	4	HTTPError 503	
+ia-www-pages	www page=252	200	5138	4		ia-www-pages/p252.json
+ia-www-pages	www page=261	200	3833	1		ia-www-pages/p261.json
+ia-www-pages	www page=280	200	5260	1		ia-www-pages/p280.json
+ia-www-pages	www page=325	200	1	2		ia-www-pages/p325.json
+ia-pageindex	http://web.archive.org/cdx/search/cdx?url=instant-gaming.com&matchType=domain&showNumPages=true	200	435 pages	1		ia-pageindex/numpages-ig-domain.txt
+ia-igdomain-tail	igdom page=420	200	3112	2		ia-igdomain-tail/p420.json
+ia-igdomain-tail	igdom page=421	200	4637	2		ia-igdomain-tail/p421.json
+ia-www-pages	www page=336	200	4137	4		ia-www-pages/p336.json
+ia-www-pages	www page=408	200	3336	1		ia-www-pages/p408.json
+ia-igdomain-tail	igdom page=422	200	4852	2		ia-igdomain-tail/p422.json
+ia-www-pages	www page=416	200	5203	2		ia-www-pages/p416.json
+ia-igdomain-tail	igdom page=423	200	4095	2		ia-igdomain-tail/p423.json
+ia-igdomain-tail	igdom page=424	200	3393	1		ia-igdomain-tail/p424.json
+ia-igdomain-tail	igdom page=425	200	4446	2		ia-igdomain-tail/p425.json
+ia-igdomain-tail	igdom page=426	200	4821	3		ia-igdomain-tail/p426.json
+ia-igdomain-tail	igdom page=427	200	4949	1		ia-igdomain-tail/p427.json
+ia-igdomain-tail	igdom page=428	200	207	4		ia-igdomain-tail/p428.json
+ia-igdomain-tail	igdom page=429	200	710	1		ia-igdomain-tail/p429.json
+ia-igdomain-tail	igdom page=430	200	471	1		ia-igdomain-tail/p430.json
+ia-igdomain-tail	igdom page=431	200	176	1		ia-igdomain-tail/p431.json
+ia-www-pages	www page=109	503	0	4	HTTPError 503	
+ia-igdomain-tail	igdom page=432	200	750	1		ia-igdomain-tail/p432.json
+ia-igdomain-tail	igdom page=433	200	1006	1		ia-igdomain-tail/p433.json
+ia-igdomain-tail	igdom page=434	200	387	2		ia-igdomain-tail/p434.json
+ia-igdomain-tail	igdom page=419	200	4925	2		ia-igdomain-tail/p419.json
+ia-www-pages	www page=111	200	2876	3		ia-www-pages/p111.json
+ia-www-pages	www page=260	200	2378	1		ia-www-pages/p260.json
+ia-www-pages	www page=112	200	4124	3		ia-www-pages/p112.json
+ia-www-pages	www page=227	200	3809	3		ia-www-pages/p227.json
+ia-www-pages	www page=113	200	4068	1		ia-www-pages/p113.json
+ia-www-pages	www page=321	200	5292	1		ia-www-pages/p321.json
+ia-www-pages	www page=339	200	687	1		ia-www-pages/p339.json
+ia-www-pages	www page=125	200	4550	2		ia-www-pages/p125.json
+ia-www-pages	www page=126	200	4499	2		ia-www-pages/p126.json
+ia-www-pages	www page=341	200	40	2		ia-www-pages/p341.json
+ia-www-pages	www page=151	200	3531	1		ia-www-pages/p151.json
+ia-www-pages	www page=417	200	5351	1		ia-www-pages/p417.json
+ia-www-pages	www page=153	200	3542	1		ia-www-pages/p153.json
+ia-www-pages	www page=155	200	4140	1		ia-www-pages/p155.json
+ia-www-pages	www page=194	200	3333	1		ia-www-pages/p194.json
+ia-www-pages	www page=197	200	3400	3		ia-www-pages/p197.json
+ia-www-pages	www page=200	200	2402	1		ia-www-pages/p200.json
+ia-www-pages	www page=53	200	4717	1		ia-www-pages/p053.json
+ia-www-pages	www page=55	200	2944	1		ia-www-pages/p055.json
+ia-www-pages	www page=57	200	4420	1		ia-www-pages/p057.json
+ia-www-pages	www page=246	200	3210	1		ia-www-pages/p246.json
+ia-www-pages	www page=247	200	3829	1		ia-www-pages/p247.json
+ia-www-pages	www page=11	200	7620	3		ia-www-pages/p011.json
+ia-www-pages	www page=13	200	2388	1		ia-www-pages/p013.json
+ia-www-pages	www page=212	200	3770	1		ia-www-pages/p212.json
+ia-www-pages	www page=214	200	613	3		ia-www-pages/p214.json
+ia-www-pages	www page=418	200	5498	3		ia-www-pages/p418.json
+ia-www-pages	www page=338	200	5468	1		ia-www-pages/p338.json
+ia-www-pages	www page=323	200	5183	1		ia-www-pages/p323.json
+cc-index	https://index.commoncrawl.org/collinfo.json	0		3	RemoteDisconnected: Remote end closed connection without response	
+ia-www-pages	www page=109	200	4040	4		ia-www-pages/p109.json
+ia-www-pages	www page=6	200	4159	2		ia-www-pages/p006.json
+ia-www-pages	www page=283	200	7047	1		ia-www-pages/p283.json
+ia-www-pages	www page=256	200	4280	1		ia-www-pages/p256.json

@@ -1,0 +1,24 @@
+family	item	result	newest_200_original	skipped_detail
+min-ig-igv2-absent	ig-igv2-js-en-privacy	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-en-privacy.js?v=f4960a8d	20261122010642:placeholder(3I42H3S6)
+min-ig-igv2-absent	ig-igv2-js-*prod	NOT-ARCHIVED		
+min-ig-igv2-absent	ig-igv2-js-en-promo_page	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-en-promo_page.js?v=7719306c	20261128180804:placeholder(3I42H3S6)
+min-ig-igv2-absent	ig-igv2-js-en-terms	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-en-terms.js?v=f4960a8d	20261122010607:placeholder(3I42H3S6)
+min-ig-igv2-absent	ig-igv2-js-en-tutorials	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-en-tutorials.js?v=7719306c	20261128194551:placeholder(3I42H3S6)
+min-ig-igv2-absent	ig-igv2-js-*userLibrary	NOT-ARCHIVED		
+min-ig-igv2-absent	ig-igv2-js-en-blog	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-en-blog.js?v=5398167f	20260923073109:placeholder(3I42H3S6)
+min-ig-igv2-absent	ig-igv2-js-blog	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-blog.js?v=ef0f84cf	20260921030113:placeholder(3I42H3S6);20260316110733:placeholder(BAZRAV2X)
+min-ig-igv2-absent	ig-igv2-js-XX-blog	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-fr-blog.js?v=7719306c	20261129001919:placeholder(3I42H3S6)
+min-ig-igv2-absent	ig-igv2-js-en-dailyDeals	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-en-dailyDeals.js?v=f90e4410	20261202082229:placeholder(3I42H3S6)
+min-ig-igv2-absent	ig-igv2-js-dailyDeals	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-dailyDeals.js?v=ef0f84cf	20260921030130:placeholder(3I42H3S6)
+min-ig-igv2-absent	ig-igv2-js-XX-dailyDeals	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-pt-dailyDeals.js?v=e16a5791	20261209064725:placeholder(3I42H3S6)
+min-ig-igv2-absent	ig-igv2-js-en-landing_pages	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/ig-igv2-js-en-landing_pages.js?v=a97778a1	20261211074353:placeholder(3I42H3S6)
+min-odd	fba.js	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/fba.js	20261119201030:placeholder(3I42H3S6)
+min-odd	augur.js	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/augur.js	20180504011321:placeholder(63IMMQZV,0B);20180408035907:placeholder(3I42H3S6)
+min-odd	c.js	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/c.js	20230317090836:placeholder(3I42H3S6);20191120233939:placeholder(63IMMQZV)
+min-odd	appleid.js	ONLY-PLACEHOLDER-200	https://www.instant-gaming.com/min/appleid.js	20261016203242:placeholder(3I42H3S6)
+news-nuxt-builds	entry:Bs1v6gu1.js	NOT-ARCHIVED		
+news-nuxt-builds	entry:C6XHDjZf.js	NO-200		
+servers-flutter	flutter_bootstrap.js	NOT-ARCHIVED		
+servers-flutter	flutter_service_worker.js	NOT-ARCHIVED		
+servers-flutter	manifest.json	NOT-ARCHIVED		
+tk-debug	tk.instant-gaming.com/50326/_debug.js	NO-200		

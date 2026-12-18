@@ -1,0 +1,269 @@
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-account.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/account.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/account.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-blogArticle.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/blogArticle.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/blogArticle.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-cartPage.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/cartPage.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/cartPage.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-category.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/category.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/category.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-contact.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/contact.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/contact.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-discordBot.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/discordBot.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/discordBot.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-discordConnect.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/discordConnect.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/discordConnect.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-feedback.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/feedback.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/feedback.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-giftCard.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/giftCard.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/giftCard.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-giveaway.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/giveaway.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/giveaway.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-history.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/history.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/history.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-historyDetails.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/historyDetails.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/historyDetails.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-home.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/home.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/home.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-lostpassword.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/lostpassword.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/lostpassword.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-partnership.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/partnership.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/partnership.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-payment.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/payment.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/payment.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-product.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/product.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/product.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-recap.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/recap.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/recap.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-redeem.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/redeem.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/redeem.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-register.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/register.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/register.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-reviewPage.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/reviewPage.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/reviewPage.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-search.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/search.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/search.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-subHome.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/subHome.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/subHome.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-supportThread.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/supportThread.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/supportThread.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-topsales.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/topsales.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/topsales.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-upcoming_games.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/upcoming_games.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/upcoming_games.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-userFriends.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/userFriends.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/userFriends.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-user_profile.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/user_profile.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/user_profile.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en-wishlist.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/wishlist.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/wishlist.hdr"
+--next
+-x "http://127.0.0.1:8080"
+insecure
+compressed
+max-time = 30
+user-agent = ""
+url = "https://www.instant-gaming.com/min/ig-igv2-js-en.js?v=c60f23d9"
+output = "recon/deep-recon-2026-12-14/verify/js-drift/js/main.js"
+dump-header = "recon/deep-recon-2026-12-14/verify/js-drift/js/main.hdr"

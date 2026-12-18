@@ -1,0 +1,11 @@
+zone	resolver	soa_rcode	answering	soa_rr	ns_rcode	ns_set	ns_host_state	soa+cd	ede
+fb-analytics.com	1.1.1.1	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2422054557 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		
+fb-analytics.com	8.8.8.8	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2422054557 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		
+gaming-cdn.com	1.1.1.1	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2422336615 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		
+gaming-cdn.com	8.8.8.8	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2422336615 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		
+ig.team	1.1.1.1	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2422158526 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		
+ig.team	8.8.8.8	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2422158526 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		
+igstaff.com	1.1.1.1	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2421640067 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		
+igstaff.com	8.8.8.8	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2421640067 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		
+instant-gaming.com	1.1.1.1	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2422578646 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		
+instant-gaming.com	8.8.8.8	NOERROR	YES	bob.ns.cloudflare.com. dns.cloudflare.com. 2422578646 10000 2400 604800 1800	NOERROR	bob.ns.cloudflare.com,gail.ns.cloudflare.com	bob.ns.cloudflare.com=OK,gail.ns.cloudflare.com=OK		

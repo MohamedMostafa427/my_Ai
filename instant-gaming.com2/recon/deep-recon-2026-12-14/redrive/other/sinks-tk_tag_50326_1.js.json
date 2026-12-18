@@ -1,0 +1,55 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/tk/tag_50326_1.js",
+ "label": "tk:tag_50326_1.js",
+ "size": 32595,
+ "cats": {
+  "exec_eval": [
+   {
+    "off": 9393,
+    "match": "eval(",
+    "ctx": ".join(\":\"):\"\";switch(k){case\"cookie\":return r(e);case\"param\":return a(e);case\"ref\":return n.referrer();case\"location\":return n.loc[e];case\"window\":return s[e];case\"js\":return i?\"\":eval(e.replace(f(\"([^\\\\w$]|^)this(\\\\W|$)\",\"g\"),\"$1$$this$2\"));case\"dlv\":return i?\"\":n.DLN&&b(n.DLN)?n.DLN(e,w):(l=n.DLN&&eval(\"__esvdln=\"+n.DLN),l&&(l[e]||b(l)&&l(e,w)));case\"cv\":return"
+   },
+   {
+    "off": 9514,
+    "match": "eval(",
+    "ctx": "urn n.loc[e];case\"window\":return s[e];case\"js\":return i?\"\":eval(e.replace(f(\"([^\\\\w$]|^)this(\\\\W|$)\",\"g\"),\"$1$$this$2\"));case\"dlv\":return i?\"\":n.DLN&&b(n.DLN)?n.DLN(e,w):(l=n.DLN&&eval(\"__esvdln=\"+n.DLN),l&&(l[e]||b(l)&&l(e,w)));case\"cv\":return li(e);case\"on\":case\"one\":case\"bind\":return!0;case\"event\":y=e.split(\".\");switch(y[0]){case\"target\":o=$this.lastEventTarge"
+   },
+   {
+    "off": 27206,
+    "match": "eval(",
+    "ctx": "&(u=\"'\"+u.replace(/'/g,\"\\\\'\")+\"'\"):typeof u==\"object\"&&(i||(u=\"'[object]'\")),a++,u})),v)for(p=0;p<2;p++)b.forEach(function(n,t){return f=f.replace(\"$string\"+t,n)});l.push(v?i?i(k):eval(f):f)}return l.length==1?l[0]:l}return d};n.checkEventsStarted=n.checkEventsStarted||!1;var u=t.CHECKDLCHANGES,f=t.PAUSED,i=0,e=[];wiztrack.on(\"BeforeApplyQueue\",function(n){for(va"
+   }
+  ],
+  "redirect_sink": [
+   {
+    "off": 1841,
+    "match": "redirect",
+    "ctx": "n.indexOf(t)>=0||t.indexOf(n)>=0)}function it(t,i,r,u){try{if(s.fetch&&(i||n.USEFETCH&&!r&&!u))fetch(t,{method:\"GET\",mode:\"no-cors\",cache:\"no-cache\",credentials:i?\"omit\":\"include\",redirect:\"follow\",keepalive:!0})[\"catch\"](function(t){return n.err(new Error(\"fetch : \"+t))});else{var f=new Image;f.width=1;f.border=\"0\";f.onload=function(){ei(f)};f.src=t}}catch(e){r||n."
+   },
+   {
+    "off": 16567,
+    "match": "location.href",
+    "ctx": "ams:n,infos:fi}),u&&u.params&&(n=t(u.params)),vt(\"t/i\",n,f,1),i(\"FireInfos\",{tracker:c,uid:r.uid,ccid:r.sid,params:n,infos:fi}),fi={})}function ef(r){var l=p(),y=gt(n.doc.domain,s.location.href,n.referrer()),a=e(y[1],213),o,f,v,h;r=r&&r.text?r.text:r;u(r)||(o=n.doc.getElementsByTagName(\"title\"),o&&si(o[0])&&(r=o[0].text));r=r||n.doc.title;f=t(ri()).push(ui(!0)).push(\"act"
+   },
+   {
+    "off": 18171,
+    "match": "location.href",
+    "ctx": "c,uid:s.uid,params:u,sourceurl:f,linktype:r})}}function ri(n){var t=p(),i=g().toString(10);return{esvuid:!n&&t.uid,esvccid:!n&&t.sid,tsid:i}}function ui(t){var r=gt(n.doc.domain,s.location.href,n.referrer()),o=r[1],u=r[2],f=t?85:213,i=ct&&ct.timing;return{esvsite:bi,url:e(o,f),urlref:u&&e(u,f),uid:!t&&li(\"exuid\"),gt_ms:i&&i.domContentLoadedEventEnd&&i.navigationStart&&i."
+   }
+  ],
+  "postmessage": [
+   {
+    "off": 15085,
+    "match": ".origin",
+    "ctx": "referrer();if(!(s>=(f?2:1))){var l=s<1?1:0,u=t(ri(!0)).push(k(yt(\"^(utm|wiz)_(medium|source|campaign)\"),vi)).push({count:l,count_ok:f?1:0,esvsite:bi,esvref:h&&e(h,21),esvfrom:n.loc.origin}),a=t({count:f?l:0,count_ok:1}),o=i(\"BeforeFireConsent\",{tracker:c,uid:r.uid,ccid:r.sid,params:u});o&&o.params&&(u=t(o.params));vt(\"anonymize/t/cnst\",u,a,14);i(\"FireConsent\",{trac"
+   }
+  ],
+  "url_scheme": [
+   {
+    "off": 23202,
+    "match": ".protocol",
+    "ctx": "]^i[1]&i[2]);i=[rt+ut|0].concat(i);i[4]=i[4]+rt|0}for(t=0;t<8;t++)i[t]=i[t]+it[t]|0}for(t=0;t<8;t++)for(r=3;r+1;r--)d=i[t]>>r*8&255,g+=(d<16?0:\"\")+d.toString(16);return g};ft=n.loc.protocol;n.URL=ft+\"//tk.instant-gaming.com\";n.AID=\"50326\";n.SITE=\"\";n.TID=\"1\";n.V=\"5\";n.TV=\"15\";n.DLN=\"\";n.SHA=w(\"2\");n.GDPR=w(\"1\");n.USEFETCH=!1;try{et=ai(\"/tag_\"+n.AID+\"_\"+n.TID);et&&(ot"
+   }
+  ]
+ }
+}

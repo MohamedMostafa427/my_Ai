@@ -1,0 +1,632 @@
+file	line	kind	method	endpoint	data_keys/params	note	status	normalised	category
+beautified/api_banner_partner_loader.js	5	jsluice:stringLiteral		images/bp/36/36-en.jpg?v=1796307416	queryParams=v		NET-NEW	images/bp/{n}/{n}-en.jpg?v	app
+beautified/api_banner_partner_loader.js	8	string-literal		https://www.instant-gaming.com/fr/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	8	jsluice:stringLiteral		https://www.instant-gaming.com/fr/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_source,utm_campaign		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	14	string-literal		https://www.instant-gaming.com/en/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	14	jsluice:stringLiteral		https://www.instant-gaming.com/en/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_source,utm_campaign		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	20	string-literal		https://www.instant-gaming.com/es/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	20	jsluice:stringLiteral		https://www.instant-gaming.com/es/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_campaign,utm_source		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	26	string-literal		https://www.instant-gaming.com/it/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	26	jsluice:stringLiteral		https://www.instant-gaming.com/it/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_source,utm_campaign		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	32	string-literal		https://www.instant-gaming.com/de/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	32	jsluice:stringLiteral		https://www.instant-gaming.com/de/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_source,utm_campaign		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	38	string-literal		https://www.instant-gaming.com/pt/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	38	jsluice:stringLiteral		https://www.instant-gaming.com/pt/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_source,utm_campaign		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	44	string-literal		https://www.instant-gaming.com/br/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	44	jsluice:stringLiteral		https://www.instant-gaming.com/br/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_campaign,utm_source		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	50	string-literal		https://www.instant-gaming.com/da/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	50	jsluice:stringLiteral		https://www.instant-gaming.com/da/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_source,utm_campaign		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	56	string-literal		https://www.instant-gaming.com/nl/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	56	jsluice:stringLiteral		https://www.instant-gaming.com/nl/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_source,utm_campaign		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	62	string-literal		https://www.instant-gaming.com/pl/?utm_source=dynamic_banner&utm_campaign=20153WARHA			known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	62	jsluice:stringLiteral		https://www.instant-gaming.com/pl/?utm_source=dynamic_banner&utm_campaign=20153WARHA	queryParams=utm_campaign,utm_source		known	/{lang}/?utm_campaign&utm_source	app
+beautified/api_banner_partner_loader.js	66	string-literal		https://www.instant-gaming.com			known	/	app
+beautified/api_banner_partner_loader.js	66	jsluice:stringLiteral		https://www.instant-gaming.com			known	/	app
+beautified/api_banner_partner_loader.js	68	jsluice:stringLiteral		https://www.instant-gaming.com/api/banner/partner/style.css			known	/api/banner/partner/style.css	app
+beautified/api_banner_partner_loader.js	273	string-literal		https://www.instant-gaming.com			known	/	app
+beautified/api_banner_partner_loader.js	288	template-literal		`${this.config.domain}/themes/igv2/images/banner/default.jpg`			known	{x}/themes/igv{n}/images/banner/default.jpg	app
+beautified/ig-igv2-js-en-account.js	132	call:ajax	POST	window.location.href	process,field,value,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	167	call:ajax	POST	window.location.href	process,status,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	193	call:ajax	POST	window.location.href	process,settings,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	208	call:ajax	POST	window.location.href	process,usid,settings	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	221	call:ajax	POST	window.location.href	process,usid,name,isChecked	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	236	call:ajax	POST	window.location.href	process,settings,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	271	call:ajax	POST	window.location.href	process,user_card,type,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	293	call:ajax	POST	window.location.href	process,agreement_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	311	call:ajax	POST	window.location.href	<$this.serialize()>	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	330	call:ajax	POST	window.location.href	<$this.serialize()>	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	366	call:ajax	POST	window.location.href	process,setting,value,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-account.js	413	call:ajax	POST	$form.attr('action')	<$form.serialize()>	dataType	known	$form.attr('action')	app
+beautified/ig-igv2-js-en-account.js	2716	call:ajax	POST	window.accountHref	process,address_id,usid	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-account.js	2756	call:ajax	POST	window.accountHref	process,current_address,usid	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-account.js	2798	call:ajax	POST	window.accountHref	process,address_id,usid	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-account.js	2899	call:ajax	POST	window.accountHref	process,password,third_part_app,usid,access_token,apple_source	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-account.js	2943	call:ajax	POST	window.accountHref	process,tfa_code,usid	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-account.js	2962	call:ajax	POST	window.accountHref	process,tfa_code,usid	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-account.js	3084	string-literal		/user/connect/discord?flash=0&fresh=1&context=register&redirect_to=			known	/user/connect/discord?context&flash&fresh&redirect_to	app
+beautified/ig-igv2-js-en-account.js	3084	jsluice:locationAssignment	GET	/user/connect/discord?flash=0&fresh=1&context=register&redirect_to=EXPR	queryParams=flash,fresh,context,redirect_to		known	/user/connect/discord?context&flash&fresh&redirect_to	app
+beautified/ig-igv2-js-en-account.js	3084	jsluice:stringLiteral		/user/connect/discord?flash=0&fresh=1&context=register&redirect_to=	queryParams=flash,fresh,context,redirect_to		known	/user/connect/discord?context&flash&fresh&redirect_to	app
+beautified/ig-igv2-js-en-account.js	3110	jsluice:document.getElementById		appleid.js			known	appleid.js	app
+beautified/ig-igv2-js-en-account.js	3113	string-literal		https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js			known	https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/{n}/en_us/appleid.auth.js	app
+beautified/ig-igv2-js-en-account.js	3113	jsluice:locationAssignment	GET	https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js			known	https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/{n}/en_us/appleid.auth.js	app
+beautified/ig-igv2-js-en-account.js	3113	jsluice:stringLiteral		https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js			known	https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/{n}/en_us/appleid.auth.js	app
+beautified/ig-igv2-js-en-account.js	3168	call:ajax	POST	window.accountHref	process,usid	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-account.js	3197	call:ajax	POST	window.accountHref	process,usid,credential	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-account.js	3229	call:ajax	POST	window.accountHref	process,id,usid	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-blogArticle.js	162	call:ajax	POST	`${window.location.origin}${window.location.pathname}comments/${this.commentId}/votes`	vote,usid	dataType	known	{x}{x}comments/{x}/votes	app
+beautified/ig-igv2-js-en-blogArticle.js	292	call:ajax	DELETE	`${window.location.origin}${window.location.pathname}comments/${this.comment.id}`	isAdminDisable,usid	dataType	known	{x}{x}comments/{x}	app
+beautified/ig-igv2-js-en-blogArticle.js	313	call:ajax	PATCH	`${window.location.origin}${window.location.pathname}comments/${this.comment.id}/report`	isAdminDisable,usid	dataType	known	{x}{x}comments/{x}/report	app
+beautified/ig-igv2-js-en-blogArticle.js	315	template-literal		`${window.location.origin}${window.location.pathname}comments/${this.comment.id}/report`			known	{x}{x}comments/{x}/report	app
+beautified/ig-igv2-js-en-blogArticle.js	414	call:ajax	GET	`${window.location.origin}${window.location.pathname}comments/`		dataType	known	{x}{x}comments	app
+beautified/ig-igv2-js-en-blogArticle.js	425	call:ajax	POST	`${window.location.origin}${window.location.pathname}comments/`	...body,usid	dataType	known	{x}{x}comments	app
+beautified/ig-igv2-js-en-blogArticle.js	562	call:ajax	POST	`${window.location.origin}${window.location.pathname}reactions/`	usid,process,reaction	dataType	known	{x}{x}reactions	app
+beautified/ig-igv2-js-en-contact.js	157	call:ajax	GET	window.location.href	parent_article_id	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-contact.js	262	call:ajax	GET	window.location.href	article_id,parent_article_id	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-discordBot.js	1926	string-literal		/./			known	/.	app
+beautified/ig-igv2-js-en-discordBot.js	1929	string-literal		/./			known	/.	app
+beautified/ig-igv2-js-en-discordBot.js	4555	call:ajax	JSON	sprintf('/%s/discord/bot/me/', window.user.lang)	usid		known	sprintf('/{x}/discord/bot/me/', window.user.lang)	app
+beautified/ig-igv2-js-en-discordBot.js	4556	string-literal		/%s/discord/bot/me/			known	/{lang}/discord/bot/me	app
+beautified/ig-igv2-js-en-discordBot.js	4556	jsluice:sprintf		/%s/discord/bot/me/			known	/{lang}/discord/bot/me	app
+beautified/ig-igv2-js-en-discordBot.js	4587	sprintf-template		%s/user/connect/discord?context=discord_bot&redirect_to=%s/%s/discord/bot/callback/&flash=0%s			NET-NEW	{x}/user/connect/discord?context&flash&redirect_to	app
+beautified/ig-igv2-js-en-discordBot.js	4596	sprintf-template		%s/user/connect/discord?context=discord_bot_guild&guild_id=%s			NET-NEW	{x}/user/connect/discord?context&guild_id	app
+beautified/ig-igv2-js-en-discordBot.js	4617	call:ajax	JSON	sprintf('/%s/discord/bot/guilds/%s/', window.user.lang, guild.id)	usid		known	sprintf('/{x}/discord/bot/guilds/{x}/', window.user.lang, guild.id)	app
+beautified/ig-igv2-js-en-discordBot.js	4618	string-literal		/%s/discord/bot/guilds/%s/			known	/{lang}/discord/bot/guilds/{x}	app
+beautified/ig-igv2-js-en-discordBot.js	4618	jsluice:sprintf		/%s/discord/bot/guilds/%s/			known	/{lang}/discord/bot/guilds/{x}	app
+beautified/ig-igv2-js-en-discordBot.js	4684	jsluice:stringLiteral		/themes/igv2/modules/discordBot/images/header-1.png			known	/themes/igv{n}/modules/discordbot/images/header-{n}.png	app
+beautified/ig-igv2-js-en-discordBot.js	4688	jsluice:stringLiteral		/themes/igv2/modules/discordBot/images/header-2.png			known	/themes/igv{n}/modules/discordbot/images/header-{n}.png	app
+beautified/ig-igv2-js-en-discordBot.js	4692	jsluice:stringLiteral		/themes/igv2/modules/discordBot/images/header-3.png			known	/themes/igv{n}/modules/discordbot/images/header-{n}.png	app
+beautified/ig-igv2-js-en-discordBot.js	4696	jsluice:stringLiteral		/themes/igv2/modules/discordBot/images/header-4.png			known	/themes/igv{n}/modules/discordbot/images/header-{n}.png	app
+beautified/ig-igv2-js-en-discordConnect.js	1	jsluice:$.ajax	POST	EXPR/me	bodyParams=usid	application/x-www-form-urlencoded; charset=UTF-8	known	{x}/me	app
+beautified/ig-igv2-js-en-discordConnect.js	39	call:ajax	JSON	this.baseUrl + '/me'	usid		known	{x}/me	app
+beautified/ig-igv2-js-en-discordConnect.js	40	jsluice:stringLiteral		/me			known	/me	app
+beautified/ig-igv2-js-en-feedback.js	4	call:ajax	POST	window.location.href	action,start,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-feedback.js	40	call:ajax	POST	window.location.href	action,feedback_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-giveaway.js	378	call:ajax	POST	window.accountUrl	process,nickname,usid	dataType	known	window.accounturl	app
+beautified/ig-igv2-js-en-giveaway.js	395	call:ajax	POST	window.accountUrl		dataType,processData,contentType	known	window.accounturl	app
+beautified/ig-igv2-js-en-giveaway.js	470	call:ajax	POST	window.location.href	process,participationId,networkName,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-giveaway.js	536	call:ajax	POST	window.location.origin + window.location.pathname	process,usid	dataType	known	window.location.origin + window.location.pathname	app
+beautified/ig-igv2-js-en-giveaway.js	572	call:ajax	POST	window.location.href	process,productId,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-history.js	85	call:ajax	POST	window.location.origin + window.location.pathname + order.order_id + '/'	process,current_statuses,usid	dataType	known	window.location.origin + window.location.pathname + order.order_id + '	app
+beautified/ig-igv2-js-en-historyDetails.js	497	call:ajax	POST	window.location.href	process,refundReason,refundMethod,order_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-historyDetails.js	589	string-literal		/activate/			known	/activate	app
+beautified/ig-igv2-js-en-historyDetails.js	589	jsluice:stringLiteral		/activate/			known	/activate	app
+beautified/ig-igv2-js-en-historyDetails.js	608	jsluice:url.concat		?order=download_giftcard	queryParams=order		known	?order	app
+beautified/ig-igv2-js-en-historyDetails.js	621	string-literal		/reveal/			known	/reveal	app
+beautified/ig-igv2-js-en-historyDetails.js	621	jsluice:stringLiteral		/reveal/			known	/reveal	app
+beautified/ig-igv2-js-en-historyDetails.js	631	call:ajax	POST	orderUrl + revealOrderEndpoint	hash	dataType,async	known	orderurl + revealorderendpoint	app
+beautified/ig-igv2-js-en-historyDetails.js	854	call:ajax	POST	window.location.href	process,current_statuses,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-historyDetails.js	885	call:ajax	POST	$form.attr('action')	<$form.serialize()>	dataType	known	$form.attr('action')	app
+beautified/ig-igv2-js-en-historyDetails.js	939	call:ajax	POST	window.location.href	process,order_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-historyDetails.js	1041	jsluice:stringLiteral		?modal=true	queryParams=modal		known	?modal	app
+beautified/ig-igv2-js-en-home.js	4	call:ajax	POST	window.location.href	action,feedback_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-home.js	35	call:ajax	POST	window.location.href	action2,review_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-lostpassword.js	7	string-literal		https://www.google.com/recaptcha/api.js?onload=onRecaptchaCallbackLostPassword&render=explicit			known	https://www.google.com/recaptcha/api.js?onload&render	app
+beautified/ig-igv2-js-en-lostpassword.js	7	jsluice:$.getScript		https://www.google.com/recaptcha/api.js?onload=onRecaptchaCallbackLostPassword&render=explicit	queryParams=onload,render		known	https://www.google.com/recaptcha/api.js?onload&render	app
+beautified/ig-igv2-js-en-lostpassword.js	32	call:post	POST	$form.attr('action')	<$form.serialize()>	dataType	known	$form.attr('action')	app
+beautified/ig-igv2-js-en-partnership.js	152	call:ajax	POST	window.location.href	process,lastOrderId,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-partnership.js	279	call:ajax	POST	window.location.href	process,userId,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-partnership.js	304	jsluice:stringLiteral		?process=downloadGeneratedClicksFiltered&timeParam=	queryParams=process,timeParam		known	?process&timeparam	app
+beautified/ig-igv2-js-en-partnership.js	328	jsluice:stringLiteral		?process=downloadPartnerInvoice&paymentId=	queryParams=process,paymentId		known	?paymentid&process	app
+beautified/ig-igv2-js-en-partnership.js	334	jsluice:fileName.replace		.pdf			known	.pdf	app
+beautified/ig-igv2-js-en-partnership.js	366	call:ajax	POST	window.location.href	process,selectedTimeFilter,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-partnership.js	475	call:ajax	POST	window.location.href	process,form,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-partnership.js	7735	call:ajax	POST	$form.attr('action')	<$form.serialize()>	dataType	known	$form.attr('action')	app
+beautified/ig-igv2-js-en-partnership.js	7855	call:ajax	POST	$form.attr('action')	<$form.serialize() + "&process=change_rname">	dataType	known	$form.attr('action')	app
+beautified/ig-igv2-js-en-payment.js	654	string-literal		/errorCorrectLevel:			known	/errorcorrectlevel:	app
+beautified/ig-igv2-js-en-payment.js	654	jsluice:stringLiteral		/errorCorrectLevel:			known	/errorcorrectlevel:	app
+beautified/ig-igv2-js-en-payment.js	734	string-literal		http://www.w3.org/2000/svg			known	http://www.w{n}.org/{n}/svg	app
+beautified/ig-igv2-js-en-payment.js	748	string-literal		http://www.w3.org/2000/xmlns/			known	http://www.w{n}.org/{n}/xmlns	app
+beautified/ig-igv2-js-en-payment.js	748	string-literal		http://www.w3.org/1999/xlink			known	http://www.w{n}.org/{n}/xlink	app
+beautified/ig-igv2-js-en-payment.js	761	string-literal		http://www.w3.org/1999/xlink			known	http://www.w{n}.org/{n}/xlink	app
+beautified/ig-igv2-js-en-payment.js	1125	call:ajax	POST	window.location.href	<$('#buy-card-form').serialize()>	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-payment.js	1152	call:ajax	POST	window.historyListingUrl + this.order.orderId + '/'	process,current_statuses,usid	dataType	known	window.historylistingurl + this.order.orderid + '	app
+beautified/ig-igv2-js-en-payment.js	1219	call:ajax	POST	window.location.href	<$('#buy-card-form').serialize()>	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-payment.js	1259	call:ajax	POST	window.historyListingUrl + this.order.orderId + '/'	process,current_statuses,usid	dataType	known	window.historylistingurl + this.order.orderid + '	app
+beautified/ig-igv2-js-en-payment.js	1539	call:ajax	POST	window.location.href	<$('#buy-card-form').serialize()>	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-payment.js	1671	call:ajax	POST	window.location.href	process,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-payment.js	1759	call:ajax	POST	window.location.href	process,order_id,usid,eci,version,cc_brand	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-payment.js	2037	call:ajax	POST	window.accountHref	process,user_card,type,usid	dataType	known	window.accounthref	app
+beautified/ig-igv2-js-en-payment.js	2110	call:ajax	POST	window.location.href		dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-payment.js	2626	call:ajax	POST	window.location.href	process,agreement_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-payment.js	2882	call:ajax	POST	$(this).attr('href')	process,user_card,type,usid	dataType	known	$(this).attr('href')	app
+beautified/ig-igv2-js-en-payment.js	3137	string-literal		https://c.paypal.com/da/r/fb.js			known	https://c.paypal.com/da/r/fb.js	app
+beautified/ig-igv2-js-en-payment.js	3137	jsluice:locationAssignment	GET	https://c.paypal.com/da/r/fb.js			known	https://c.paypal.com/da/r/fb.js	app
+beautified/ig-igv2-js-en-payment.js	3137	jsluice:stringLiteral		https://c.paypal.com/da/r/fb.js			known	https://c.paypal.com/da/r/fb.js	app
+beautified/ig-igv2-js-en-product.js	530	call:ajax	POST	window.location.href	<$(this.$refs.form).serialize()>	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-product.js	617	call:ajax	POST	window.location.href	usid,action2,prod_id,note_global,review,review_goods,review_bads	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-product.js	771	call:ajax	POST	window.location.href	action2,review_id,vote,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-product.js	823	call:ajax	POST	window.location.href	action2,page,initialOffset,excludedReviewsIds	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-product.js	875	call:ajax	POST	window.location.href	action2,review_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-product.js	995	call:ajax	POST	<none>	action,action2,start,lang,prod_id	dataType	NET-NEW(shape)	<none>	app
+beautified/ig-igv2-js-en-product.js	1021	call:ajax	POST	window.location.href	action2,feedback_id,offset,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-product.js	1330	call:ajax	POST	$this.attr('action')	action2,isProductPreorder,usid		known	$this.attr('action')	app
+beautified/ig-igv2-js-en-product.js	1451	call:ajax	POST	window.location.href	action2,prod_id,usid,dataType		known	window.location.href	app
+beautified/ig-igv2-js-en-product.js	1467	call:ajax	POST	window.location.href	action2,prod_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-product.js	1530	jsluice:stringLiteral		?modal=true	queryParams=modal		known	?modal	app
+beautified/ig-igv2-js-en-recap.js	520	call:fetch	POST	this.share.endpoint	<new URLSearchParams({ usid: this.getUsid() ? ? '' …>	headers	NET-NEW	this.share.endpoint	app
+beautified/ig-igv2-js-en-register.js	107	call:ajax	POST	$form.attr('action')	<$form.serialize()>	dataType,headers	known	$form.attr('action')	app
+beautified/ig-igv2-js-en-reviewPage.js	168	call:ajax	POST	window.location.href	action2,page,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-reviewPage.js	241	call:ajax	POST	window.location.href	action2,review_id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-supportThread.js	72	string-literal		/images/			NET-NEW	/images	app
+beautified/ig-igv2-js-en-supportThread.js	72	jsluice:stringLiteral		/images/			NET-NEW	/images	app
+beautified/ig-igv2-js-en-supportThread.js	76	string-literal		/images/			NET-NEW	/images	app
+beautified/ig-igv2-js-en-supportThread.js	76	string-literal		/generated/			NET-NEW	/generated	app
+beautified/ig-igv2-js-en-supportThread.js	76	jsluice:stringLiteral		/generated/			NET-NEW	/generated	app
+beautified/ig-igv2-js-en-supportThread.js	1280	call:ajax	POST	Routing.generate('backoffice_markdown_media_upload.json')	file,handler	dataType,processData,contentType	NET-NEW	routing.generate('backoffice_markdown_media_upload.json')	app
+beautified/ig-igv2-js-en-supportThread.js	1282	symfony-route-name		Routing:backoffice_markdown_media_upload.json		Routing.generate('backoffice_markdown_media_upload.json'), data: formData, dataT	NET-NEW	routing:backoffice_markdown_media_upload.json	app
+beautified/ig-igv2-js-en-supportThread.js	1282	jsluice:Routing.generate		backoffice_markdown_media_upload.json			NET-NEW	backoffice_markdown_media_upload.json	app
+beautified/ig-igv2-js-en-supportThread.js	1757	call:ajax	POST	window.location.pathname	attachment,process,action2,post,type,thread_id,usid	processData,contentType,dataType	known	window.location.pathname	app
+beautified/ig-igv2-js-en-supportThread.js	1834	call:ajax	POST	window.location.pathname	attachment,process,action2,post,type,rating,thread_id,usid	processData,contentType,dataType	known	window.location.pathname	app
+beautified/ig-igv2-js-en-supportThread.js	1871	call:ajax	POST	window.location.pathname	process,action2,thread_id,usid	dataType	known	window.location.pathname	app
+beautified/ig-igv2-js-en-supportThread.js	1906	call:ajax	POST	window.location.pathname	process,action2,thread_id,last_message_date,usid	dataType	known	window.location.pathname	app
+beautified/ig-igv2-js-en-supportThread.js	1937	call:ajax	POST	window.location.pathname	process,action2,thread_id,last_message_date,usid	dataType	known	window.location.pathname	app
+beautified/ig-igv2-js-en-topsales.js	13	call:ajax	POST	window.location.href	action,page,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-upcoming_games.js	90	call:ajax	GET	window.location.href	action2,shouldFetchReleasedProducts,breakPoint	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-userFriends.js	4	call:ajax	POST	$this.attr('href')	process,friend,usid	dataType	NET-NEW(shape)	$this.attr('href')	app
+beautified/ig-igv2-js-en-userFriends.js	42	call:ajax	POST	$this.attr('href')	process,friend,usid	dataType	NET-NEW(shape)	$this.attr('href')	app
+beautified/ig-igv2-js-en-userFriends.js	78	call:ajax	POST	window.location.pathname	process,page,usid	dataType	NET-NEW(shape)	window.location.pathname	app
+beautified/ig-igv2-js-en-userFriends.js	105	call:ajax	POST	$this.attr('href')	process,page,usid	dataType	known	$this.attr('href')	app
+beautified/ig-igv2-js-en-userFriends.js	117	jsluice:$.ajax	POST	/EXPR/user/me	bodyParams=process,user_id,twitch_token,channel_id,usid	application/x-www-form-urlencoded; charset=UTF-8	known	/{lang}/user/me	app
+beautified/ig-igv2-js-en-userFriends.js	156	call:ajax	POST	window.location.href	process,usid,friend	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-userFriends.js	191	call:ajax	POST	window.location.href	process,setting,value,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-userFriends.js	222	call:ajax	POST	$('.ig-logged-link-credits').prop('href')	<$(this).closest('form').serialize() + "&process=ch…>	dataType	known	$('.ig-logged-link-credits').prop('href')	app
+beautified/ig-igv2-js-en-userFriends.js	243	string-literal		/tools/twitch_oauth_callback.php			known	/tools/twitch_oauth_callback.php	app
+beautified/ig-igv2-js-en-userFriends.js	243	jsluice:stringLiteral		/tools/twitch_oauth_callback.php			known	/tools/twitch_oauth_callback.php	app
+beautified/ig-igv2-js-en-userFriends.js	247	string-literal		https://id.twitch.tv/oauth2/authorize?			known	https://id.twitch.tv/oauth{n}/authorize	app
+beautified/ig-igv2-js-en-userFriends.js	247	jsluice:stringLiteral		https://id.twitch.tv/oauth2/authorize?			known	https://id.twitch.tv/oauth{n}/authorize	app
+beautified/ig-igv2-js-en-userFriends.js	263	jsluice:api.get		users/?login=EXPR	queryParams=login		known	users/?login	app
+beautified/ig-igv2-js-en-userFriends.js	264	jsluice:api.get		channels/followed?user_id=EXPR&broadcaster_id=EXPR	queryParams=user_id,broadcaster_id		known	channels/followed?broadcaster_id&user_id	app
+beautified/ig-igv2-js-en-userFriends.js	266	call:ajax	POST	'/' + window.user.lang + '/user/me'	process,user_id,twitch_token,channel_id,usid	dataType	known	/{lang}/user/me	app
+beautified/ig-igv2-js-en-userFriends.js	267	string-literal		/user/me			known	/user/me	app
+beautified/ig-igv2-js-en-userFriends.js	267	jsluice:stringLiteral		/user/me			known	/user/me	app
+beautified/ig-igv2-js-en-userFriends.js	288	string-literal		https://twitch.tv/			known	https://twitch.tv	app
+beautified/ig-igv2-js-en-userFriends.js	288	jsluice:window.open	GET	https://twitch.tv/EXPR			known	https://twitch.tv/{x}	app
+beautified/ig-igv2-js-en-userFriends.js	288	jsluice:window.open		https://twitch.tv/EXPR			known	https://twitch.tv/{x}	app
+beautified/ig-igv2-js-en-userFriends.js	288	jsluice:stringLiteral		https://twitch.tv/			known	https://twitch.tv	app
+beautified/ig-igv2-js-en-userFriends.js	302	string-literal		/tools/twitch-js-2.0.0.b42.js			known	/tools/twitch-js-{n}.{n}.{n}.b{n}.js	app
+beautified/ig-igv2-js-en-userFriends.js	302	jsluice:locationAssignment	GET	/tools/twitch-js-2.0.0.b42.js			known	/tools/twitch-js-{n}.{n}.{n}.b{n}.js	app
+beautified/ig-igv2-js-en-userFriends.js	302	jsluice:stringLiteral		/tools/twitch-js-2.0.0.b42.js			known	/tools/twitch-js-{n}.{n}.{n}.b{n}.js	app
+beautified/ig-igv2-js-en-userFriends.js	312	string-literal		https://www.instant-gaming.com/discord/			known	/discord	app
+beautified/ig-igv2-js-en-userFriends.js	312	jsluice:locationAssignment	GET	https://www.instant-gaming.com/discord/			known	/discord	app
+beautified/ig-igv2-js-en-userFriends.js	312	jsluice:stringLiteral		https://www.instant-gaming.com/discord/			known	/discord	app
+beautified/ig-igv2-js-en-userFriends.js	318	string-literal		https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/			known	https://addons.mozilla.org/en-us/firefox/addon/instant-gaming	app
+beautified/ig-igv2-js-en-userFriends.js	318	jsluice:window.open	GET	https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/			known	https://addons.mozilla.org/en-us/firefox/addon/instant-gaming	app
+beautified/ig-igv2-js-en-userFriends.js	318	jsluice:window.open		https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/			known	https://addons.mozilla.org/en-us/firefox/addon/instant-gaming	app
+beautified/ig-igv2-js-en-userFriends.js	320	string-literal		https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne			known	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne	app
+beautified/ig-igv2-js-en-userFriends.js	320	jsluice:window.open	GET	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne			known	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne	app
+beautified/ig-igv2-js-en-userFriends.js	320	jsluice:window.open		https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne			known	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne	app
+beautified/ig-igv2-js-en-userFriends.js	328	string-literal		https://news.instant-gaming.com/			known	https://news.instant-gaming.com	app
+beautified/ig-igv2-js-en-userFriends.js	328	jsluice:window.open	GET	https://news.instant-gaming.com/			known	https://news.instant-gaming.com	app
+beautified/ig-igv2-js-en-userFriends.js	328	jsluice:window.open		https://news.instant-gaming.com/			known	https://news.instant-gaming.com	app
+beautified/ig-igv2-js-en-userFriends.js	339	string-literal		https://www.facebook.com/			known	https://www.facebook.com	app
+beautified/ig-igv2-js-en-userFriends.js	339	jsluice:stringLiteral		https://www.facebook.com/			known	https://www.facebook.com	app
+beautified/ig-igv2-js-en-userFriends.js	343	string-literal		https://x.com/			known	https://x.com	app
+beautified/ig-igv2-js-en-userFriends.js	343	jsluice:stringLiteral		https://x.com/			known	https://x.com	app
+beautified/ig-igv2-js-en-userFriends.js	347	string-literal		https://www.youtube.com/			known	https://www.youtube.com	app
+beautified/ig-igv2-js-en-userFriends.js	347	jsluice:stringLiteral		https://www.youtube.com/			known	https://www.youtube.com	app
+beautified/ig-igv2-js-en-userFriends.js	351	string-literal		https://www.instagram.com/			known	https://www.instagram.com	app
+beautified/ig-igv2-js-en-userFriends.js	351	jsluice:stringLiteral		https://www.instagram.com/			known	https://www.instagram.com	app
+beautified/ig-igv2-js-en-userFriends.js	365	call:ajax	POST	window.location.href	usid,process	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-userFriends.js	394	call:ajax	POST	window.location.href	process,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-user_profile.js	24	call:ajax	POST	window.location.pathname	process,page,usid	dataType	NET-NEW(shape)	window.location.pathname	app
+beautified/ig-igv2-js-en-user_profile.js	51	call:ajax	POST	$this.attr('href')	process,page,usid	dataType	known	$this.attr('href')	app
+beautified/ig-igv2-js-en-user_profile.js	63	jsluice:$.ajax	POST	/EXPR/user/me	bodyParams=process,user_id,twitch_token,channel_id,usid	application/x-www-form-urlencoded; charset=UTF-8	known	/{lang}/user/me	app
+beautified/ig-igv2-js-en-user_profile.js	102	call:ajax	POST	window.location.href	process,usid,friend	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-user_profile.js	137	call:ajax	POST	window.location.href	process,setting,value,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-user_profile.js	168	call:ajax	POST	$('.ig-logged-link-credits').prop('href')	<$(this).closest('form').serialize() + "&process=ch…>	dataType	known	$('.ig-logged-link-credits').prop('href')	app
+beautified/ig-igv2-js-en-user_profile.js	189	string-literal		/tools/twitch_oauth_callback.php			known	/tools/twitch_oauth_callback.php	app
+beautified/ig-igv2-js-en-user_profile.js	189	jsluice:stringLiteral		/tools/twitch_oauth_callback.php			known	/tools/twitch_oauth_callback.php	app
+beautified/ig-igv2-js-en-user_profile.js	193	string-literal		https://id.twitch.tv/oauth2/authorize?			known	https://id.twitch.tv/oauth{n}/authorize	app
+beautified/ig-igv2-js-en-user_profile.js	193	jsluice:stringLiteral		https://id.twitch.tv/oauth2/authorize?			known	https://id.twitch.tv/oauth{n}/authorize	app
+beautified/ig-igv2-js-en-user_profile.js	209	jsluice:api.get		users/?login=EXPR	queryParams=login		known	users/?login	app
+beautified/ig-igv2-js-en-user_profile.js	210	jsluice:api.get		channels/followed?user_id=EXPR&broadcaster_id=EXPR	queryParams=user_id,broadcaster_id		known	channels/followed?broadcaster_id&user_id	app
+beautified/ig-igv2-js-en-user_profile.js	212	call:ajax	POST	'/' + window.user.lang + '/user/me'	process,user_id,twitch_token,channel_id,usid	dataType	known	/{lang}/user/me	app
+beautified/ig-igv2-js-en-user_profile.js	213	string-literal		/user/me			known	/user/me	app
+beautified/ig-igv2-js-en-user_profile.js	213	jsluice:stringLiteral		/user/me			known	/user/me	app
+beautified/ig-igv2-js-en-user_profile.js	234	string-literal		https://twitch.tv/			known	https://twitch.tv	app
+beautified/ig-igv2-js-en-user_profile.js	234	jsluice:window.open	GET	https://twitch.tv/EXPR			known	https://twitch.tv/{x}	app
+beautified/ig-igv2-js-en-user_profile.js	234	jsluice:window.open		https://twitch.tv/EXPR			known	https://twitch.tv/{x}	app
+beautified/ig-igv2-js-en-user_profile.js	234	jsluice:stringLiteral		https://twitch.tv/			known	https://twitch.tv	app
+beautified/ig-igv2-js-en-user_profile.js	248	string-literal		/tools/twitch-js-2.0.0.b42.js			known	/tools/twitch-js-{n}.{n}.{n}.b{n}.js	app
+beautified/ig-igv2-js-en-user_profile.js	248	jsluice:locationAssignment	GET	/tools/twitch-js-2.0.0.b42.js			known	/tools/twitch-js-{n}.{n}.{n}.b{n}.js	app
+beautified/ig-igv2-js-en-user_profile.js	248	jsluice:stringLiteral		/tools/twitch-js-2.0.0.b42.js			known	/tools/twitch-js-{n}.{n}.{n}.b{n}.js	app
+beautified/ig-igv2-js-en-user_profile.js	258	string-literal		https://www.instant-gaming.com/discord/			known	/discord	app
+beautified/ig-igv2-js-en-user_profile.js	258	jsluice:locationAssignment	GET	https://www.instant-gaming.com/discord/			known	/discord	app
+beautified/ig-igv2-js-en-user_profile.js	258	jsluice:stringLiteral		https://www.instant-gaming.com/discord/			known	/discord	app
+beautified/ig-igv2-js-en-user_profile.js	264	string-literal		https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/			known	https://addons.mozilla.org/en-us/firefox/addon/instant-gaming	app
+beautified/ig-igv2-js-en-user_profile.js	264	jsluice:window.open	GET	https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/			known	https://addons.mozilla.org/en-us/firefox/addon/instant-gaming	app
+beautified/ig-igv2-js-en-user_profile.js	264	jsluice:window.open		https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/			known	https://addons.mozilla.org/en-us/firefox/addon/instant-gaming	app
+beautified/ig-igv2-js-en-user_profile.js	266	string-literal		https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne			known	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne	app
+beautified/ig-igv2-js-en-user_profile.js	266	jsluice:window.open	GET	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne			known	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne	app
+beautified/ig-igv2-js-en-user_profile.js	266	jsluice:window.open		https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne			known	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne	app
+beautified/ig-igv2-js-en-user_profile.js	274	string-literal		https://news.instant-gaming.com/			known	https://news.instant-gaming.com	app
+beautified/ig-igv2-js-en-user_profile.js	274	jsluice:window.open	GET	https://news.instant-gaming.com/			known	https://news.instant-gaming.com	app
+beautified/ig-igv2-js-en-user_profile.js	274	jsluice:window.open		https://news.instant-gaming.com/			known	https://news.instant-gaming.com	app
+beautified/ig-igv2-js-en-user_profile.js	285	string-literal		https://www.facebook.com/			known	https://www.facebook.com	app
+beautified/ig-igv2-js-en-user_profile.js	285	jsluice:stringLiteral		https://www.facebook.com/			known	https://www.facebook.com	app
+beautified/ig-igv2-js-en-user_profile.js	289	string-literal		https://x.com/			known	https://x.com	app
+beautified/ig-igv2-js-en-user_profile.js	289	jsluice:stringLiteral		https://x.com/			known	https://x.com	app
+beautified/ig-igv2-js-en-user_profile.js	293	string-literal		https://www.youtube.com/			known	https://www.youtube.com	app
+beautified/ig-igv2-js-en-user_profile.js	293	jsluice:stringLiteral		https://www.youtube.com/			known	https://www.youtube.com	app
+beautified/ig-igv2-js-en-user_profile.js	297	string-literal		https://www.instagram.com/			known	https://www.instagram.com	app
+beautified/ig-igv2-js-en-user_profile.js	297	jsluice:stringLiteral		https://www.instagram.com/			known	https://www.instagram.com	app
+beautified/ig-igv2-js-en-user_profile.js	311	call:ajax	POST	window.location.href	usid,process	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-user_profile.js	340	call:ajax	POST	window.location.href	process,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-wishlist.js	49	call:ajax	POST	window.location.href	process,usid,sort,hide_out_of_stock,view	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en-wishlist.js	95	call:ajax	POST	$wishlistItem.find('a.cover').attr('href')	action2,prod_id,usid	dataType	known	$wishlistitem.find('a.cover').attr('href')	app
+beautified/ig-igv2-js-en.js	8	jsluice:$.ajax	POST	/EXPR/sign-in/apple/	bodyParams=confirm_email,usid	application/x-www-form-urlencoded; charset=UTF-8	known	/{lang}/sign-in/apple	app
+beautified/ig-igv2-js-en.js	8	jsluice:$.ajax	POST	/EXPR/user/feedback	bodyParams=process,is_positive,message,type,usid	application/x-www-form-urlencoded; charset=UTF-8	known	/{lang}/user/feedback	app
+beautified/ig-igv2-js-en.js	2030	template-literal		`videos/products/${productId}/${size}/${seoName}-preview.webm?v=${timestamp}`			known	videos/products/{x}/{x}/{x}-preview.webm?v	app
+beautified/ig-igv2-js-en.js	2046	jsluice:stringLiteral		/user/			known	/user	app
+beautified/ig-igv2-js-en.js	2471	string-literal		https://twitter.com/intent/tweet?			known	https://twitter.com/intent/tweet	app
+beautified/ig-igv2-js-en.js	2471	jsluice:stringLiteral		https://twitter.com/intent/tweet?			known	https://twitter.com/intent/tweet	app
+beautified/ig-igv2-js-en.js	2478	string-literal		https://api.whatsapp.com/			known	https://api.whatsapp.com	app
+beautified/ig-igv2-js-en.js	2478	jsluice:stringLiteral		https://api.whatsapp.com/			known	https://api.whatsapp.com	app
+beautified/ig-igv2-js-en.js	2957	string-literal		/tools/fancybox3/jquery.fancybox.min.js			known	/tools/fancybox{n}/jquery.fancybox.min.js	app
+beautified/ig-igv2-js-en.js	2957	jsluice:stringLiteral		/tools/fancybox3/jquery.fancybox.min.js			known	/tools/fancybox{n}/jquery.fancybox.min.js	app
+beautified/ig-igv2-js-en.js	3041	string-literal		https://www.youtube-nocookie.com/embed/			known	https://www.youtube-nocookie.com/embed	app
+beautified/ig-igv2-js-en.js	3041	jsluice:stringLiteral		https://www.youtube-nocookie.com/embed/			known	https://www.youtube-nocookie.com/embed	app
+beautified/ig-igv2-js-en.js	3041	jsluice:stringLiteral		?autoplay=1&enablejsapi=1	queryParams=autoplay,enablejsapi		known	?autoplay&enablejsapi	app
+beautified/ig-igv2-js-en.js	3090	string-literal		https://img.youtube.com/vi/			known	https://img.youtube.com/vi	app
+beautified/ig-igv2-js-en.js	3090	jsluice:stringLiteral		https://img.youtube.com/vi/			known	https://img.youtube.com/vi	app
+beautified/ig-igv2-js-en.js	3090	jsluice:stringLiteral		/maxresdefault.jpg			known	/maxresdefault.jpg	app
+beautified/ig-igv2-js-en.js	3095	string-literal		https://img.youtube.com/vi/			known	https://img.youtube.com/vi	app
+beautified/ig-igv2-js-en.js	3095	jsluice:stringLiteral		/hqdefault.jpg			known	/hqdefault.jpg	app
+beautified/ig-igv2-js-en.js	3133	string-literal		https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js			known	https://widget.trustpilot.com/bootstrap/v{n}/tp.widget.bootstrap.min.js	app
+beautified/ig-igv2-js-en.js	3133	jsluice:window.loadScript		https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js			known	https://widget.trustpilot.com/bootstrap/v{n}/tp.widget.bootstrap.min.js	app
+beautified/ig-igv2-js-en.js	3236	string-literal		/getDataLayer			known	/getdatalayer	app
+beautified/ig-igv2-js-en.js	3236	jsluice:stringLiteral		/getDataLayer			known	/getdatalayer	app
+beautified/ig-igv2-js-en.js	3248	call:get	GET	dataLayerUrl			known	datalayerurl	app
+beautified/ig-igv2-js-en.js	3442	string-literal		/themes/igv2/js/rollbar.js			known	/themes/igv{n}/js/rollbar.js	app
+beautified/ig-igv2-js-en.js	3442	jsluice:$.getScript		/themes/igv2/js/rollbar.js			known	/themes/igv{n}/js/rollbar.js	app
+beautified/ig-igv2-js-en.js	6157	call:ajax	POST	window.location.href	process,type,id,usid	dataType	known	window.location.href	app
+beautified/ig-igv2-js-en.js	6653	string-literal		https://consent-api.instant-gaming.com			known	https://consent-api.instant-gaming.com	app
+beautified/ig-igv2-js-en.js	6653	jsluice:stringLiteral		https://consent-api.instant-gaming.com			known	https://consent-api.instant-gaming.com	app
+beautified/ig-igv2-js-en.js	6655	string-literal		https://consent-api.staging.instant-gaming.com			known	https://consent-api.staging.instant-gaming.com	app
+beautified/ig-igv2-js-en.js	6655	jsluice:stringLiteral		https://consent-api.staging.instant-gaming.com			known	https://consent-api.staging.instant-gaming.com	app
+beautified/ig-igv2-js-en.js	6684	call:fetch	POST	this.consentApiUrl	<new URLSearchParams({ lang: window.user.lang || 'e…>	mode='cors',cache	known	this.consentapiurl	app
+beautified/ig-igv2-js-en.js	6917	call:ajax	POST	window.location.href		dataType	known	window.location.href	app
+beautified/ig-igv2-js-en.js	7238	call:ajax	POST	window.location.origin + '/' + window.user.lang + '/'	process,usid	dataType	known	{x}/{x}	app
+beautified/ig-igv2-js-en.js	7445	call:ajax	POST	'/' + $('html').attr('lang') + '/sign-in/apple/'	confirm_email,usid	dataType	known	/{lang}/sign-in/apple	app
+beautified/ig-igv2-js-en.js	7446	string-literal		/sign-in/apple/			known	/sign-in/apple	app
+beautified/ig-igv2-js-en.js	7446	jsluice:stringLiteral		/sign-in/apple/			known	/sign-in/apple	app
+beautified/ig-igv2-js-en.js	7473	call:ajax	POST	'/' + $('html').attr('lang') + '/sign-in/apple/'	usid,code,state,firstname,lastname	dataType	known	/{lang}/sign-in/apple	app
+beautified/ig-igv2-js-en.js	7474	string-literal		/sign-in/apple/			known	/sign-in/apple	app
+beautified/ig-igv2-js-en.js	7506	string-literal		/user/connect/discord?context=register&guest=1&redirect_to=			known	/user/connect/discord?context&guest&redirect_to	app
+beautified/ig-igv2-js-en.js	7506	jsluice:locationAssignment	GET	/user/connect/discord?context=register&guest=1&redirect_to=EXPR	queryParams=context,guest,redirect_to		known	/user/connect/discord?context&guest&redirect_to	app
+beautified/ig-igv2-js-en.js	7506	jsluice:stringLiteral		/user/connect/discord?context=register&guest=1&redirect_to=	queryParams=guest,redirect_to,context		known	/user/connect/discord?context&guest&redirect_to	app
+beautified/ig-igv2-js-en.js	7514	call:ajax	POST	$(this).attr('action')	<$(this).serialize()>	dataType	known	$(this).attr('action')	app
+beautified/ig-igv2-js-en.js	7580	call:ajax	POST	$form.attr('action')	<$form.serialize()>	dataType,headers	known	$form.attr('action')	app
+beautified/ig-igv2-js-en.js	7665	string-literal		/themes/igv2/js/rollbar.js			known	/themes/igv{n}/js/rollbar.js	app
+beautified/ig-igv2-js-en.js	7702	string-literal		https://www.google.com/recaptcha/api.js?onload=onRecaptchaCallback&render=explicit			known	https://www.google.com/recaptcha/api.js?onload&render	app
+beautified/ig-igv2-js-en.js	7702	jsluice:$.getScript		https://www.google.com/recaptcha/api.js?onload=onRecaptchaCallback&render=explicit	queryParams=onload,render		known	https://www.google.com/recaptcha/api.js?onload&render	app
+beautified/ig-igv2-js-en.js	7776	call:ajax	POST	postUrl	action,process,usid	headers,dataType	known	posturl	app
+beautified/ig-igv2-js-en.js	7788	call:ajax	POST	postUrl	action,process,confirm_email,country,city,did,usid	headers,dataType	known	posturl	app
+beautified/ig-igv2-js-en.js	7852	call:ajax	POST	window.gsi.IgParams.postUrl	action,process,access_token,did,usid	headers,dataType	known	window.gsi.igparams.posturl	app
+beautified/ig-igv2-js-en.js	7920	string-literal		https://accounts.google.com/gsi/client			known	https://accounts.google.com/gsi/client	app
+beautified/ig-igv2-js-en.js	7920	jsluice:window.loadScript		https://accounts.google.com/gsi/client			known	https://accounts.google.com/gsi/client	app
+beautified/ig-igv2-js-en.js	7928	string-literal		https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js			known	https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/{n}/en_us/appleid.auth.js	app
+beautified/ig-igv2-js-en.js	7928	jsluice:window.loadScript		https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js			known	https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/{n}/en_us/appleid.auth.js	app
+beautified/ig-igv2-js-en.js	7951	string-literal		//connect.facebook.net/			known	//connect.facebook.net	app
+beautified/ig-igv2-js-en.js	7951	string-literal		/sdk.js			known	/sdk.js	app
+beautified/ig-igv2-js-en.js	7951	jsluice:locationAssignment	GET	//connect.facebook.net/EXPR/sdk.js			known	//connect.facebook.net/{x}/sdk.js	app
+beautified/ig-igv2-js-en.js	7951	jsluice:stringLiteral		//connect.facebook.net/			known	//connect.facebook.net	app
+beautified/ig-igv2-js-en.js	7951	jsluice:stringLiteral		/sdk.js			known	/sdk.js	app
+beautified/ig-igv2-js-en.js	7960	call:post	POST	'/' + $('html').attr('lang') + '/'	usid,process	dataType	known	/{lang}	app
+beautified/ig-igv2-js-en.js	7969	jsluice:stringLiteral		?showLoginBox=true	queryParams=showLoginBox		known	?showloginbox	app
+beautified/ig-igv2-js-en.js	7986	jsluice:document.getElementById		fba.js			known	fba.js	app
+beautified/ig-igv2-js-en.js	7998	string-literal		https://			known	https:	app
+beautified/ig-igv2-js-en.js	8224	call:ajax	POST	this.getPostUrl()	process,usid	dataType	known	this.getposturl()	app
+beautified/ig-igv2-js-en.js	8266	call:ajax	POST	this.getPostUrl()	process,usid,credential	dataType	known	this.getposturl()	app
+beautified/ig-igv2-js-en.js	8315	call:ajax	POST	enrollUrl	process,usid	dataType	known	enrollurl	app
+beautified/ig-igv2-js-en.js	8333	call:ajax	POST	enrollUrl	process,usid,credential	dataType	known	enrollurl	app
+beautified/ig-igv2-js-en.js	8469	call:ajax	POST	$form.attr('action')	<$form.serialize()>	dataType,headers	known	$form.attr('action')	app
+beautified/ig-igv2-js-en.js	9105	call:get	GET	searchUrl	<urlParams.toString()>		known	searchurl	app
+beautified/ig-igv2-js-en.js	9791	call:ajax	POST	'/' + window.user.lang + '/user/feedback'	process,is_positive,message,type,usid	dataType	known	/{lang}/user/feedback	app
+beautified/ig-igv2-js-en.js	9792	string-literal		/user/feedback			known	/user/feedback	app
+beautified/ig-igv2-js-en.js	9792	jsluice:stringLiteral		/user/feedback			known	/user/feedback	app
+beautified/ig-igv2-js-en.js	10577	call:fetch	GET	url		credentials='omit'	known	url	app
+beautified/ig-igv2-js-en.js	11310	call:ajax	GET	url		dataType	known	url	app
+beautified/ig-igv2-js-en.js	11730	string-literal		http://www.w3.org/2000/svg			known	http://www.w{n}.org/{n}/svg	app
+beautified/ig-igv2-js-en.js	11730	string-literal		http://www.w3.org/2000/svg			known	http://www.w{n}.org/{n}/svg	app
+beautified/ig-igv2-js-en.js	11730	string-literal		http://www.w3.org/2000/xmlns/			known	http://www.w{n}.org/{n}/xmlns	app
+beautified/ig-igv2-js-en.js	11730	string-literal		http://www.w3.org/1999/xlink			known	http://www.w{n}.org/{n}/xlink	app
+beautified/ig-igv2-js-en.js	11730	string-literal		http://www.w3.org/2000/svg			known	http://www.w{n}.org/{n}/svg	app
+beautified/ig-igv2-js-en.js	11730	string-literal		http://www.w3.org/2000/svg			known	http://www.w{n}.org/{n}/svg	app
+beautified/ig-igv2-js-en.js	11733	string-literal		http://www.w3.org/2000/svg			known	http://www.w{n}.org/{n}/svg	app
+beautified/ig-igv2-js-en.js	11785	string-literal		http://www\.w3\.org/2000/svg			known	http://www\.w{n}\.org/{n}/svg	app
+beautified/ig-igv2-js-en.js	11989	string-literal		http://www.w3.org/1999/xlink			known	http://www.w{n}.org/{n}/xlink	app
+beautified/ig-igv2-js-en.js	12065	string-literal		http://www.w3.org/1999/xlink			known	http://www.w{n}.org/{n}/xlink	app
+beautified/ig-igv2-js-en.js	12067	string-literal		http://www.w3.org/2000/svg			known	http://www.w{n}.org/{n}/svg	app
+beautified/ig-igv2-js-en.js	12069	string-literal		http://www.w3.org/2000/svg			known	http://www.w{n}.org/{n}/svg	app
+beautified/ig-igv2-js-en.js	12069	string-literal		http://www.w3.org/1999/xlink			known	http://www.w{n}.org/{n}/xlink	app
+beautified/ig-igv2-js-en.js	12671	string-literal		/errorCorrectLevel:			known	/errorcorrectlevel:	app
+beautified/ig-igv2-js-en.js	12671	jsluice:stringLiteral		/errorCorrectLevel:			known	/errorcorrectlevel:	app
+beautified/obh8___service_worker_66u0_sw.js	1124	string-literal		/_/service_worker			NET-NEW	/_/service_worker	gtm
+beautified/obh8___service_worker_66u0_sw.js	1124	jsluice:f.indexOf		/_/service_worker			NET-NEW	/_/service_worker	gtm
+beautified/obh8___service_worker_66u0_sw.js	1127	string-literal		/g/collect			NET-NEW	/g/collect	gtm
+beautified/obh8___service_worker_66u0_sw.js	1127	jsluice:e.pathname.startsWith		/g/collect			NET-NEW	/g/collect	gtm
+beautified/obh8_gtm.js	494	string-literal		https://connect.facebook.net/en_US/fbevents.js\			NET-NEW	https://connect.facebook.net/en_us/fbevents.js\	gtm
+beautified/obh8_gtm.js	494	jsluice:stringLiteral		/g			NET-NEW	/g	gtm
+beautified/obh8_gtm.js	494	jsluice:stringLiteral		.js			known	.js	gtm
+beautified/obh8_gtm.js	1347	string-literal		https://cmodul.solutenetwork.com/conversion\			NET-NEW	https://cmodul.solutenetwork.com/conversion\	gtm
+beautified/obh8_gtm.js	1356	string-literal		https://cmodul.solutenetwork.com/landing\			NET-NEW	https://cmodul.solutenetwork.com/landing\	gtm
+beautified/obh8_gtm.js	1366	string-literal		https://www.googletagmanager.com/gtag/js?id=AW-863222517\			NET-NEW	https://www.googletagmanager.com/gtag/js?id	gtm
+beautified/obh8_gtm.js	1384	string-literal		https://analytics.tiktok.com/i18n/pixel/events.js\			NET-NEW	https://analytics.tiktok.com/i{n}n/pixel/events.js\	gtm
+beautified/obh8_gtm.js	1384	jsluice:fl		/a			NET-NEW	/a	gtm
+beautified/obh8_gtm.js	1393	jsluice:stringLiteral		gtm.js			NET-NEW	gtm.js	gtm
+beautified/obh8_gtm.js	1696	string-literal		https://static.ads-twitter.com/uwt.js			NET-NEW	https://static.ads-twitter.com/uwt.js	gtm
+beautified/obh8_gtm.js	1696	jsluice:stringLiteral		https://static.ads-twitter.com/uwt.js			NET-NEW	https://static.ads-twitter.com/uwt.js	gtm
+beautified/obh8_gtm.js	1696	jsluice:cd		https://EXPR/debug/bootstrap?id=EXPR&src=EXPR&cond=EXPR&gtm=EXPR	queryParams=id,src,cond,gtm		NET-NEW	https://{x}/debug/bootstrap?cond&gtm&id&src	gtm
+beautified/obh8_gtm.js	2599	string-literal		https://bzrcdn.openai.com/sdk/oaiq.min.js			NET-NEW	https://bzrcdn.openai.com/sdk/oaiq.min.js	gtm
+beautified/obh8_gtm.js	2599	jsluice:stringLiteral		https://bzrcdn.openai.com/sdk/oaiq.min.js			NET-NEW	https://bzrcdn.openai.com/sdk/oaiq.min.js	gtm
+beautified/obh8_gtm.js	3481	string-literal		https://www.redditstatic.com/ads/pixel.js?pixel_id=			NET-NEW	https://www.redditstatic.com/ads/pixel.js?pixel_id	gtm
+beautified/obh8_gtm.js	3481	jsluice:stringLiteral		https://www.redditstatic.com/ads/pixel.js?pixel_id=	queryParams=pixel_id		NET-NEW	https://www.redditstatic.com/ads/pixel.js?pixel_id	gtm
+beautified/obh8_gtm.js	3563	string-literal		https://static.ads-twitter.com/uwt.js			NET-NEW	https://static.ads-twitter.com/uwt.js	gtm
+beautified/obh8_gtm.js	3734	string-literal		http://			NET-NEW	http:	gtm
+beautified/obh8_gtm.js	4264	string-literal		https://bat.bing.com/bat.js			NET-NEW	https://bat.bing.com/bat.js	gtm
+beautified/obh8_gtm.js	4264	jsluice:stringLiteral		https://bat.bing.com/bat.js			NET-NEW	https://bat.bing.com/bat.js	gtm
+beautified/obh8_gtm.js	5679	string-literal		/obh8/			NET-NEW	/obh{n}	gtm
+beautified/obh8_gtm.js	5679	jsluice:stringLiteral		/obh8/			NET-NEW	/obh{n}	gtm
+beautified/obh8_gtm.js	5691	string-literal		https://adservice.google.com/pagead/regclk			NET-NEW	https://adservice.google.com/pagead/regclk	gtm
+beautified/obh8_gtm.js	5691	jsluice:stringLiteral		https://adservice.google.com/pagead/regclk			NET-NEW	https://adservice.google.com/pagead/regclk	gtm
+beautified/obh8_gtm.js	5695	string-literal		https://cct.google/taggy/agent.js			NET-NEW	https://cct.google/taggy/agent.js	gtm
+beautified/obh8_gtm.js	5695	jsluice:stringLiteral		https://cct.google/taggy/agent.js			NET-NEW	https://cct.google/taggy/agent.js	gtm
+beautified/obh8_gtm.js	6045	string-literal		https://static.ads-twitter.com/uwt.js			NET-NEW	https://static.ads-twitter.com/uwt.js	gtm
+beautified/obh8_gtm.js	6189	string-literal		https://bzrcdn.openai.com/sdk/oaiq.min.js			NET-NEW	https://bzrcdn.openai.com/sdk/oaiq.min.js	gtm
+beautified/obh8_gtm.js	6194	string-literal		https://www.redditstatic.com/ads/pixel.js?pixel_id=*			NET-NEW	https://www.redditstatic.com/ads/pixel.js?pixel_id	gtm
+beautified/obh8_gtm.js	6194	jsluice:stringLiteral		https://www.redditstatic.com/ads/pixel.js?pixel_id=*	queryParams=pixel_id		NET-NEW	https://www.redditstatic.com/ads/pixel.js?pixel_id	gtm
+beautified/obh8_gtm.js	6268	string-literal		https://static.ads-twitter.com/uwt.js			NET-NEW	https://static.ads-twitter.com/uwt.js	gtm
+beautified/obh8_gtm.js	6324	string-literal		https://bat.bing.com/bat.js			NET-NEW	https://bat.bing.com/bat.js	gtm
+beautified/obh8_gtm.js	9538	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	9539	string-literal		http://			NET-NEW	http:	gtm
+beautified/obh8_gtm.js	9624	jsluice:stringLiteral		/d			NET-NEW	/d	gtm
+beautified/obh8_gtm.js	13264	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	13264	string-literal		http://			NET-NEW	http:	gtm
+beautified/obh8_gtm.js	13267	string-literal		https://www.google.com			NET-NEW	https://www.google.com	gtm
+beautified/obh8_gtm.js	13267	jsluice:stringLiteral		https://www.google.com			NET-NEW	https://www.google.com	gtm
+beautified/obh8_gtm.js	13268	string-literal		https://www.googleadservices.com			NET-NEW	https://www.googleadservices.com	gtm
+beautified/obh8_gtm.js	13268	jsluice:stringLiteral		https://www.googleadservices.com			NET-NEW	https://www.googleadservices.com	gtm
+beautified/obh8_gtm.js	13268	jsluice:stringLiteral		/as			NET-NEW	/as	gtm
+beautified/obh8_gtm.js	13269	string-literal		https://pagead2.googlesyndication.com			NET-NEW	https://pagead{n}.googlesyndication.com	gtm
+beautified/obh8_gtm.js	13269	jsluice:stringLiteral		https://pagead2.googlesyndication.com			NET-NEW	https://pagead{n}.googlesyndication.com	gtm
+beautified/obh8_gtm.js	13269	jsluice:stringLiteral		/gs			NET-NEW	/gs	gtm
+beautified/obh8_gtm.js	13271	string-literal		/as/d/ccm/conversion			NET-NEW	/as/d/ccm/conversion	gtm
+beautified/obh8_gtm.js	13271	string-literal		/g/d/ccm/conversion			NET-NEW	/g/d/ccm/conversion	gtm
+beautified/obh8_gtm.js	13271	string-literal		/gs/ccm/conversion			NET-NEW	/gs/ccm/conversion	gtm
+beautified/obh8_gtm.js	13271	string-literal		/d/ccm/form-data			NET-NEW	/d/ccm/form-data	gtm
+beautified/obh8_gtm.js	13271	jsluice:stringLiteral		/as/d/ccm/conversion			NET-NEW	/as/d/ccm/conversion	gtm
+beautified/obh8_gtm.js	13271	jsluice:stringLiteral		/g/d/ccm/conversion			NET-NEW	/g/d/ccm/conversion	gtm
+beautified/obh8_gtm.js	13271	jsluice:stringLiteral		/gs/ccm/conversion			NET-NEW	/gs/ccm/conversion	gtm
+beautified/obh8_gtm.js	13271	jsluice:stringLiteral		/d/ccm/form-data			NET-NEW	/d/ccm/form-data	gtm
+beautified/obh8_gtm.js	13271	jsluice:stringLiteral		/ccm/conversion			NET-NEW	/ccm/conversion	gtm
+beautified/obh8_gtm.js	13271	jsluice:stringLiteral		/as/d			NET-NEW	/as/d	gtm
+beautified/obh8_gtm.js	13271	jsluice:stringLiteral		/g/d			NET-NEW	/g/d	gtm
+beautified/obh8_gtm.js	13271	jsluice:stringLiteral		/ccm/form-data			NET-NEW	/ccm/form-data	gtm
+beautified/obh8_gtm.js	13272	jsluice:stringLiteral		/gtag/js			NET-NEW	/gtag/js	gtm
+beautified/obh8_gtm.js	13272	jsluice:stringLiteral		/gtm.js			NET-NEW	/gtm.js	gtm
+beautified/obh8_gtm.js	13272	jsluice:stringLiteral		/gtag/destination			NET-NEW	/gtag/destination	gtm
+beautified/obh8_gtm.js	13287	string-literal		http://			NET-NEW	http:	gtm
+beautified/obh8_gtm.js	13287	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	13287	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	13294	string-literal		/analytics.js			NET-NEW	/analytics.js	gtm
+beautified/obh8_gtm.js	13294	jsluice:stringLiteral		/analytics.js			NET-NEW	/analytics.js	gtm
+beautified/obh8_gtm.js	13351	string-literal		/_/service_worker/			NET-NEW	/_/service_worker	gtm
+beautified/obh8_gtm.js	13351	string-literal		/sw_iframe.html			NET-NEW	/sw_iframe.html	gtm
+beautified/obh8_gtm.js	13351	jsluice:b.indexOf		/_/service_worker/			NET-NEW	/_/service_worker	gtm
+beautified/obh8_gtm.js	13351	jsluice:stringLiteral		/sw_iframe.html			NET-NEW	/sw_iframe.html	gtm
+beautified/obh8_gtm.js	13351	jsluice:stringLiteral		/_/service_worker			NET-NEW	/_/service_worker	gtm
+beautified/obh8_gtm.js	13382	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	13390	string-literal		/ccm/conversion			NET-NEW	/ccm/conversion	gtm
+beautified/obh8_gtm.js	13390	string-literal		/as/d			NET-NEW	/as/d	gtm
+beautified/obh8_gtm.js	13390	string-literal		/ccm/conversion			NET-NEW	/ccm/conversion	gtm
+beautified/obh8_gtm.js	13390	string-literal		/ccm/conversion			NET-NEW	/ccm/conversion	gtm
+beautified/obh8_gtm.js	13390	string-literal		/g/d			NET-NEW	/g/d	gtm
+beautified/obh8_gtm.js	13392	string-literal		/pagead/conversion			NET-NEW	/pagead/conversion	gtm
+beautified/obh8_gtm.js	13392	string-literal		/pagead/conversion			NET-NEW	/pagead/conversion	gtm
+beautified/obh8_gtm.js	13392	string-literal		/pagead/1p-conversion			NET-NEW	/pagead/{n}p-conversion	gtm
+beautified/obh8_gtm.js	13392	string-literal		/pagead/uconversion			NET-NEW	/pagead/uconversion	gtm
+beautified/obh8_gtm.js	13392	string-literal		/pagead/conversion			NET-NEW	/pagead/conversion	gtm
+beautified/obh8_gtm.js	13392	string-literal		/pagead/conversion			NET-NEW	/pagead/conversion	gtm
+beautified/obh8_gtm.js	13392	string-literal		/pagead/1p-conversion			NET-NEW	/pagead/{n}p-conversion	gtm
+beautified/obh8_gtm.js	13392	string-literal		/measurement/enhanced			NET-NEW	/measurement/enhanced	gtm
+beautified/obh8_gtm.js	13392	jsluice:stringLiteral		/pagead/conversion			NET-NEW	/pagead/conversion	gtm
+beautified/obh8_gtm.js	13392	jsluice:stringLiteral		/pagead/1p-conversion			NET-NEW	/pagead/{n}p-conversion	gtm
+beautified/obh8_gtm.js	13392	jsluice:stringLiteral		/pagead/uconversion			NET-NEW	/pagead/uconversion	gtm
+beautified/obh8_gtm.js	13392	jsluice:stringLiteral		/measurement/enhanced			NET-NEW	/measurement/enhanced	gtm
+beautified/obh8_gtm.js	13394	string-literal		/as/p/c			NET-NEW	/as/p/c	gtm
+beautified/obh8_gtm.js	13394	jsluice:stringLiteral		/as/p/c			NET-NEW	/as/p/c	gtm
+beautified/obh8_gtm.js	13397	string-literal		/ccm/collect			NET-NEW	/ccm/collect	gtm
+beautified/obh8_gtm.js	13397	string-literal		/ccm/collect			NET-NEW	/ccm/collect	gtm
+beautified/obh8_gtm.js	13397	string-literal		/ccm/s/collect			NET-NEW	/ccm/s/collect	gtm
+beautified/obh8_gtm.js	13397	string-literal		/pagead/set_partitioned_cookie			NET-NEW	/pagead/set_partitioned_cookie	gtm
+beautified/obh8_gtm.js	13397	string-literal		/pagead/set_partitioned_cookie			NET-NEW	/pagead/set_partitioned_cookie	gtm
+beautified/obh8_gtm.js	13397	jsluice:stringLiteral		/ccm/collect			NET-NEW	/ccm/collect	gtm
+beautified/obh8_gtm.js	13397	jsluice:stringLiteral		/ccm/s/collect			NET-NEW	/ccm/s/collect	gtm
+beautified/obh8_gtm.js	13397	jsluice:stringLiteral		/pagead/set_partitioned_cookie			NET-NEW	/pagead/set_partitioned_cookie	gtm
+beautified/obh8_gtm.js	13399	string-literal		/pagead/viewthroughconversion			NET-NEW	/pagead/viewthroughconversion	gtm
+beautified/obh8_gtm.js	13399	string-literal		/rmkt/collect			NET-NEW	/rmkt/collect	gtm
+beautified/obh8_gtm.js	13399	jsluice:stringLiteral		/pagead/viewthroughconversion			NET-NEW	/pagead/viewthroughconversion	gtm
+beautified/obh8_gtm.js	13399	jsluice:stringLiteral		/rmkt/collect			NET-NEW	/rmkt/collect	gtm
+beautified/obh8_gtm.js	13401	string-literal		/pagead/form-data			NET-NEW	/pagead/form-data	gtm
+beautified/obh8_gtm.js	13401	string-literal		/ccm/form-data			NET-NEW	/ccm/form-data	gtm
+beautified/obh8_gtm.js	13401	string-literal		/pagead/form-data			NET-NEW	/pagead/form-data	gtm
+beautified/obh8_gtm.js	13401	string-literal		/ccm/form-data			NET-NEW	/ccm/form-data	gtm
+beautified/obh8_gtm.js	13401	jsluice:stringLiteral		/pagead/form-data			NET-NEW	/pagead/form-data	gtm
+beautified/obh8_gtm.js	13403	string-literal		/travel/flights/click/conversion			NET-NEW	/travel/flights/click/conversion	gtm
+beautified/obh8_gtm.js	13403	jsluice:stringLiteral		/travel/flights/click/conversion			NET-NEW	/travel/flights/click/conversion	gtm
+beautified/obh8_gtm.js	13406	string-literal		https://ad.doubleclick.net/activity;			NET-NEW	https://ad.doubleclick.net/activity;	gtm
+beautified/obh8_gtm.js	13406	jsluice:stringLiteral		https://ad.doubleclick.net/activity;			NET-NEW	https://ad.doubleclick.net/activity;	gtm
+beautified/obh8_gtm.js	13408	string-literal		https://ade.googlesyndication.com			NET-NEW	https://ade.googlesyndication.com	gtm
+beautified/obh8_gtm.js	13408	string-literal		/ddm/activity			NET-NEW	/ddm/activity	gtm
+beautified/obh8_gtm.js	13408	jsluice:stringLiteral		https://ade.googlesyndication.com			NET-NEW	https://ade.googlesyndication.com	gtm
+beautified/obh8_gtm.js	13408	jsluice:stringLiteral		/ddm/activity			NET-NEW	/ddm/activity	gtm
+beautified/obh8_gtm.js	13410	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	13412	string-literal		https://www.google.com/gmp/conversion;			NET-NEW	https://www.google.com/gmp/conversion;	gtm
+beautified/obh8_gtm.js	13412	jsluice:stringLiteral		https://www.google.com/gmp/conversion;			NET-NEW	https://www.google.com/gmp/conversion;	gtm
+beautified/obh8_gtm.js	13412	jsluice:stringLiteral		https://www.google.com/			NET-NEW	https://www.google.com	gtm
+beautified/obh8_gtm.js	13570	string-literal		https://www.google.com/ccm/geo			NET-NEW	https://www.google.com/ccm/geo	gtm
+beautified/obh8_gtm.js	13570	jsluice:A.fetch		https://www.google.com/ccm/geo			NET-NEW	https://www.google.com/ccm/geo	gtm
+beautified/obh8_gtm.js	13625	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	13631	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	13635	string-literal		/ag/g/c			NET-NEW	/ag/g/c	gtm
+beautified/obh8_gtm.js	13635	jsluice:stringLiteral		/ag/g/c			NET-NEW	/ag/g/c	gtm
+beautified/obh8_gtm.js	13637	string-literal		/ga/g/c			NET-NEW	/ga/g/c	gtm
+beautified/obh8_gtm.js	13637	jsluice:stringLiteral		/ga/g/c			NET-NEW	/ga/g/c	gtm
+beautified/obh8_gtm.js	13641	string-literal		https://www.google.com/			NET-NEW	https://www.google.com	gtm
+beautified/obh8_gtm.js	13650	string-literal		/measurement/conversion			NET-NEW	/measurement/conversion	gtm
+beautified/obh8_gtm.js	13650	jsluice:stringLiteral		/measurement/conversion			NET-NEW	/measurement/conversion	gtm
+beautified/obh8_gtm.js	13651	string-literal		/measurement/conversion			NET-NEW	/measurement/conversion	gtm
+beautified/obh8_gtm.js	13653	string-literal		/g/measurement/conversion			NET-NEW	/g/measurement/conversion	gtm
+beautified/obh8_gtm.js	13653	jsluice:stringLiteral		/g/measurement/conversion			NET-NEW	/g/measurement/conversion	gtm
+beautified/obh8_gtm.js	13658	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	13662	jsluice:fl		/td			NET-NEW	/td	gtm
+beautified/obh8_gtm.js	14806	string-literal		https://www.googletagmanager.com/			NET-NEW	https://www.googletagmanager.com	gtm
+beautified/obh8_gtm.js	14806	jsluice:stringLiteral		https://www.googletagmanager.com/			NET-NEW	https://www.googletagmanager.com	gtm
+beautified/obh8_gtm.js	14806	jsluice:stringLiteral		https://www.googletagmanager.com			NET-NEW	https://www.googletagmanager.com	gtm
+beautified/obh8_gtm.js	19019	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	19021	string-literal		/pagead/gen_204?id=tcfe			NET-NEW	/pagead/gen_{n}?id	gtm
+beautified/obh8_gtm.js	19021	jsluice:stringLiteral		/pagead/gen_204?id=tcfe	queryParams=id		NET-NEW	/pagead/gen_{n}?id	gtm
+beautified/obh8_gtm.js	19733	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	21942	string-literal		/_/service_worker			NET-NEW	/_/service_worker	gtm
+beautified/obh8_gtm.js	21969	jsluice:stringLiteral		sw.js			NET-NEW	sw.js	gtm
+beautified/obh8_gtm.js	22806	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	22966	string-literal		/a?v=3&t=l			NET-NEW	/a?t&v	gtm
+beautified/obh8_gtm.js	22966	jsluice:stringLiteral		/a?v=3&t=l	queryParams=v,t		NET-NEW	/a?t&v	gtm
+beautified/obh8_gtm.js	22966	jsluice:stringLiteral		/a?			NET-NEW	/a	gtm
+beautified/obh8_gtm.js	23799	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	23799	string-literal		http://			NET-NEW	http:	gtm
+beautified/obh8_gtm.js	23860	string-literal		/gtag/js			NET-NEW	/gtag/js	gtm
+beautified/obh8_gtm.js	23860	string-literal		/gtm.js			NET-NEW	/gtm.js	gtm
+beautified/obh8_gtm.js	23869	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	23869	string-literal		http://			NET-NEW	http:	gtm
+beautified/obh8_gtm.js	23952	string-literal		/gtag/destination			NET-NEW	/gtag/destination	gtm
+beautified/obh8_gtm.js	23957	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	23957	string-literal		http://			NET-NEW	http:	gtm
+beautified/obh8_gtm.js	23988	jsluice:stringLiteral		?f=1	queryParams=f		NET-NEW	?f	gtm
+beautified/obh8_gtm.js	24891	string-literal		/gtm.js			NET-NEW	/gtm.js	gtm
+beautified/obh8_gtm.js	24891	string-literal		/gtag/js			NET-NEW	/gtag/js	gtm
+beautified/obh8_gtm.js	24892	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	28392	string-literal		https://www.google.com			NET-NEW	https://www.google.com	gtm
+beautified/obh8_gtm.js	28392	string-literal		https://www.youtube.com			known	https://www.youtube.com	gtm
+beautified/obh8_gtm.js	28392	string-literal		https://m.youtube.com			NET-NEW	https://m.youtube.com	gtm
+beautified/obh8_gtm.js	28392	jsluice:stringLiteral		https://www.youtube.com			known	https://www.youtube.com	gtm
+beautified/obh8_gtm.js	28392	jsluice:stringLiteral		https://m.youtube.com			NET-NEW	https://m.youtube.com	gtm
+beautified/obh8_gtm.js	30633	string-literal		http://			NET-NEW	http:	gtm
+beautified/obh8_gtm.js	30633	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	31290	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	31290	string-literal		/a?			NET-NEW	/a	gtm
+beautified/obh8_gtm.js	31538	string-literal		/_/service_worker			NET-NEW	/_/service_worker	gtm
+beautified/obh8_gtm.js	31542	string-literal		https://www.googletagmanager.com/static/service_worker/			NET-NEW	https://www.googletagmanager.com/static/service_worker	gtm
+beautified/obh8_gtm.js	31542	jsluice:stringLiteral		https://www.googletagmanager.com/static/service_worker/			NET-NEW	https://www.googletagmanager.com/static/service_worker	gtm
+beautified/obh8_gtm.js	31595	string-literal		https://www.googletagmanager.com			NET-NEW	https://www.googletagmanager.com	gtm
+beautified/obh8_gtm.js	31597	string-literal		/_/service_worker			NET-NEW	/_/service_worker	gtm
+beautified/obh8_gtm.js	31600	jsluice:stringLiteral		sw_iframe.html?			NET-NEW	sw_iframe.html	gtm
+beautified/obh8_gtm.js	31915	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	31915	string-literal		http://			NET-NEW	http:	gtm
+beautified/obh8_gtm.js	31932	jsluice:stringLiteral		www.gstatic.com/wcm/loader.js			NET-NEW	www.gstatic.com/wcm/loader.js	gtm
+beautified/obh8_gtm.js	31937	jsluice:stringLiteral		www.gstatic.com/gaphone/loader.js			NET-NEW	www.gstatic.com/gaphone/loader.js	gtm
+beautified/obh8_gtm.js	34050	string-literal		/g/collect			NET-NEW	/g/collect	gtm
+beautified/obh8_gtm.js	34050	string-literal		/ga/g/c			NET-NEW	/ga/g/c	gtm
+beautified/obh8_gtm.js	34050	string-literal		/ag/g/c			NET-NEW	/ag/g/c	gtm
+beautified/obh8_gtm.js	34050	jsluice:stringLiteral		/g/collect			NET-NEW	/g/collect	gtm
+beautified/obh8_gtm.js	34054	string-literal		/g/collect			NET-NEW	/g/collect	gtm
+beautified/obh8_gtm.js	34057	string-literal		/g/collect			NET-NEW	/g/collect	gtm
+beautified/obh8_gtm.js	36121	string-literal		https://			known	https:	gtm
+beautified/obh8_gtm.js	36121	string-literal		/debug/bootstrap?id=			NET-NEW	/debug/bootstrap?id	gtm
+beautified/obh8_gtm.js	36121	jsluice:stringLiteral		/debug/bootstrap?id=	queryParams=id		NET-NEW	/debug/bootstrap?id	gtm
+beautified/themes_igv2_js_rollbar.js	29	jsluice:stringLiteral		https://cdnjs.cloudflare.com/ajax/libs/rollbar.js/2.4.6/rollbar.min.js			NET-NEW	https://cdnjs.cloudflare.com/ajax/libs/rollbar.js/{n}.{n}.{n}/rollbar.min.js	vendor
+beautified/themes_igv2_js_vue.js	4466	jsluice:stringLiteral		https://v2.vuejs.org/v2/guide/components.html#data-Must-Be-a-Function			NET-NEW	https://v{n}.vuejs.org/v{n}/guide/components.html#data-must-be-a-function	vendor
+beautified/themes_igv2_js_vue.js	9439	jsluice:stringLiteral		https://github.com/vuejs/vue-devtools			NET-NEW	https://github.com/vuejs/vue-devtools	vendor
+beautified/tools_twitch-js-2.0.0.b42.js	4235	jsluice:stringLiteral		https://api.twitch.tv/helix			NET-NEW	https://api.twitch.tv/helix	vendor
+beautified/tools_twitch-js-2.0.0.b42.js	4238	jsluice:stringLiteral		https://api.twitch.tv/kraken			NET-NEW	https://api.twitch.tv/kraken	vendor
+inline/beautified/1beb083d2f54.js	1	string-literal		https://www.instant-gaming.com/en/discord			NET-NEW	/{lang}/discord	inline-app
+inline/beautified/1beb083d2f54.js	1	jsluice:stringLiteral		https://www.instant-gaming.com/en/discord			NET-NEW	/{lang}/discord	inline-app
+inline/beautified/227fdf041a7e.js	34	string-literal		/en/search/			known	/{lang}/search	inline-app
+inline/beautified/227fdf041a7e.js	34	jsluice:stringLiteral		/en/search/			known	/{lang}/search	inline-app
+inline/beautified/227fdf041a7e.js	35	string-literal		/en/discover/developers/			NET-NEW	/{lang}/discover/developers	inline-app
+inline/beautified/227fdf041a7e.js	35	jsluice:stringLiteral		/en/discover/developers/			NET-NEW	/{lang}/discover/developers	inline-app
+inline/beautified/2d6711451664.js	14	jsluice:stringLiteral		gtm.js			NET-NEW	gtm.js	inline-app
+inline/beautified/2d6711451664.js	20	string-literal		/obh8/?id=			NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/2d6711451664.js	20	jsluice:locationAssignment	GET	/obh8/?id=EXPREXPR	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/2d6711451664.js	20	jsluice:stringLiteral		/obh8/?id=	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/356b839326aa.js	4	string-literal		https://www.instant-gaming.com/en/sign-in/apple/			known	/{lang}/sign-in/apple	inline-app
+inline/beautified/356b839326aa.js	4	jsluice:stringLiteral		https://www.instant-gaming.com/en/sign-in/apple/			known	/{lang}/sign-in/apple	inline-app
+inline/beautified/5365b0810496.js	1	string-literal		/en/create-an-account/			NET-NEW	/{lang}/create-an-account	inline-app
+inline/beautified/5365b0810496.js	1	jsluice:stringLiteral		/en/create-an-account/			NET-NEW	/{lang}/create-an-account	inline-app
+inline/beautified/5365b0810496.js	2	string-literal		/en/create-an-account/?after_signup=			NET-NEW	/{lang}/create-an-account/?after_signup	inline-app
+inline/beautified/5365b0810496.js	2	jsluice:stringLiteral		/en/create-an-account/?after_signup=	queryParams=after_signup		NET-NEW	/{lang}/create-an-account/?after_signup	inline-app
+inline/beautified/604bf951a0dc.js	1	string-literal		/en/create-an-account/			NET-NEW	/{lang}/create-an-account	inline-app
+inline/beautified/604bf951a0dc.js	1	jsluice:stringLiteral		/en/create-an-account/			NET-NEW	/{lang}/create-an-account	inline-app
+inline/beautified/604bf951a0dc.js	2	string-literal		/en/create-an-account/?after_signup=			NET-NEW	/{lang}/create-an-account/?after_signup	inline-app
+inline/beautified/604bf951a0dc.js	2	jsluice:stringLiteral		/en/create-an-account/?after_signup=	queryParams=after_signup		NET-NEW	/{lang}/create-an-account/?after_signup	inline-app
+inline/beautified/604bf951a0dc.js	13	string-literal		https://www.instant-gaming.com/en/discord			NET-NEW	/{lang}/discord	inline-app
+inline/beautified/604bf951a0dc.js	21	string-literal		https://www.instagram.com/instantgamingen/			NET-NEW	https://www.instagram.com/instantgamingen	inline-app
+inline/beautified/604bf951a0dc.js	29	string-literal		https://twitch.tv/instantgamingen			NET-NEW	https://twitch.tv/instantgamingen	inline-app
+inline/beautified/604bf951a0dc.js	37	string-literal		https://x.com/InstantGaming			NET-NEW	https://x.com/instantgaming	inline-app
+inline/beautified/604bf951a0dc.js	45	string-literal		https://www.youtube.com/@InstantGamingOfficial			NET-NEW	https://www.youtube.com/@instantgamingofficial	inline-app
+inline/beautified/604bf951a0dc.js	77	template-literal		`giveaway/christmas`			NET-NEW	giveaway/christmas	inline-app
+inline/beautified/60bb3414a3f8.js	11	string-literal		https://tk.instant-gaming.com/50326/tag_50326_1.js			NET-NEW	https://tk.instant-gaming.com/{n}/tag_{n}_{n}.js	inline-app
+inline/beautified/60bb3414a3f8.js	11	jsluice:(function(u) {     var d = document,         s = d.getElementsByTagName('script')[0],         g = d.createElement('script');     g.type = 'text/javascript';     g.src = u;     g.defer = !0;     g.async = !0;     s.parentNode.insertBefore(g, s) })		https://tk.instant-gaming.com/50326/tag_50326_1.js			NET-NEW	https://tk.instant-gaming.com/{n}/tag_{n}_{n}.js	inline-app
+inline/beautified/692feb50a72a.js	26	string-literal		https://www.instant-gaming.com			known	/	inline-app
+inline/beautified/692feb50a72a.js	26	jsluice:stringLiteral		https://www.instant-gaming.com			known	/	inline-app
+inline/beautified/692feb50a72a.js	27	string-literal		https://gaming-cdn.com/			known	https://gaming-cdn.com	inline-app
+inline/beautified/692feb50a72a.js	27	jsluice:stringLiteral		https://gaming-cdn.com/			known	https://gaming-cdn.com	inline-app
+inline/beautified/6fcec7b92084.js	14	jsluice:stringLiteral		gtm.js			NET-NEW	gtm.js	inline-app
+inline/beautified/6fcec7b92084.js	20	string-literal		/obh8/?id=			NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/6fcec7b92084.js	20	jsluice:locationAssignment	GET	/obh8/?id=EXPREXPR	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/6fcec7b92084.js	20	jsluice:stringLiteral		/obh8/?id=	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/82e86f5c06e1.js	14	jsluice:stringLiteral		gtm.js			NET-NEW	gtm.js	inline-app
+inline/beautified/82e86f5c06e1.js	20	string-literal		/obh8/?id=			NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/82e86f5c06e1.js	20	jsluice:locationAssignment	GET	/obh8/?id=EXPREXPR	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/82e86f5c06e1.js	20	jsluice:stringLiteral		/obh8/?id=	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/856051a396b9.js	5	string-literal		https://search.instant-gaming.com/search/products			NET-NEW	https://search.instant-gaming.com/search/products	inline-app
+inline/beautified/8c190f1b3643.js	29	string-literal		https://www.instant-gaming.com/en/payment-22761-cronos-lazarus-pc-steam/			NET-NEW	/{lang}/payment-{n}-cronos-lazarus-pc-steam	inline-app
+inline/beautified/8c190f1b3643.js	75	string-literal		https://www.instant-gaming.com/en/22761-buy-cronos-lazarus-pc-steam/			NET-NEW	/{lang}/{n}-buy-cronos-lazarus-pc-steam	inline-app
+inline/beautified/8c190f1b3643.js	76	jsluice:stringLiteral		https://gaming-cdn.com/images/products/22761/450x258/cronos-lazarus-pc-steam-cover.jpg?v=1796311119	queryParams=v		NET-NEW	https://gaming-cdn.com/images/products/{n}/{n}x{n}/cronos-lazarus-pc-steam-cover.jpg?v	inline-app
+inline/beautified/8c190f1b3643.js	85	string-literal		https://www.instant-gaming.com/user/<handle>			NET-NEW	/user/<handle>	inline-app
+inline/beautified/8c190f1b3643.js	102	string-literal		https://www.instant-gaming.com/en/user/<handle>			NET-NEW	/{lang}/user/<handle>	inline-app
+inline/beautified/8c190f1b3643.js	111	string-literal		https://www.instant-gaming.com/en/user/<handle>			NET-NEW	/{lang}/user/<handle>	inline-app
+inline/beautified/8c190f1b3643.js	120	string-literal		https://www.instant-gaming.com/en/user/<handle>			NET-NEW	/{lang}/user/<handle>	inline-app
+inline/beautified/8c190f1b3643.js	160	string-literal		https://www.instant-gaming.com/en/22761-buy-cronos-lazarus-pc-steam/			NET-NEW	/{lang}/{n}-buy-cronos-lazarus-pc-steam	inline-app
+inline/beautified/8c190f1b3643.js	170	string-literal		https://www.instant-gaming.com/user/<handle>			NET-NEW	/user/<handle>	inline-app
+inline/beautified/8c190f1b3643.js	207	string-literal		https://www.instant-gaming.com/en/22761-buy-cronos-lazarus-pc-steam/			NET-NEW	/{lang}/{n}-buy-cronos-lazarus-pc-steam	inline-app
+inline/beautified/8c190f1b3643.js	217	string-literal		https://www.instant-gaming.com/user/<handle>			NET-NEW	/user/<handle>	inline-app
+inline/beautified/8c190f1b3643.js	275	string-literal		/en/create-an-account/?after_signup=			NET-NEW	/{lang}/create-an-account/?after_signup	inline-app
+inline/beautified/8c190f1b3643.js	275	jsluice:stringLiteral		/en/create-an-account/?after_signup=	queryParams=after_signup		NET-NEW	/{lang}/create-an-account/?after_signup	inline-app
+inline/beautified/8c190f1b3643.js	277	string-literal		https://www.instant-gaming.com/en/cart/			NET-NEW	/{lang}/cart	inline-app
+inline/beautified/8c190f1b3643.js	277	jsluice:stringLiteral		https://www.instant-gaming.com/en/cart/			NET-NEW	/{lang}/cart	inline-app
+inline/beautified/8c190f1b3643.js	290	call:post	POST	''	action2		NET-NEW(shape)	/	inline-app
+inline/beautified/914a6e843b73.js	26	string-literal		https://www.instant-gaming.com			known	/	inline-app
+inline/beautified/914a6e843b73.js	26	jsluice:stringLiteral		https://www.instant-gaming.com			known	/	inline-app
+inline/beautified/914a6e843b73.js	27	string-literal		https://gaming-cdn.com/			known	https://gaming-cdn.com	inline-app
+inline/beautified/914a6e843b73.js	27	jsluice:stringLiteral		https://gaming-cdn.com/			known	https://gaming-cdn.com	inline-app
+inline/beautified/bfba46ae3a08.js	14	jsluice:stringLiteral		gtm.js			NET-NEW	gtm.js	inline-app
+inline/beautified/bfba46ae3a08.js	20	string-literal		/obh8/?id=			NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/bfba46ae3a08.js	20	jsluice:locationAssignment	GET	/obh8/?id=EXPREXPR	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/bfba46ae3a08.js	20	jsluice:stringLiteral		/obh8/?id=	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/c3d7e63ea69e.js	32	string-literal		/en/search/			known	/{lang}/search	inline-app
+inline/beautified/c3d7e63ea69e.js	32	jsluice:stringLiteral		/en/search/			known	/{lang}/search	inline-app
+inline/beautified/c3d7e63ea69e.js	33	string-literal		/en/discover/developers/			NET-NEW	/{lang}/discover/developers	inline-app
+inline/beautified/c3d7e63ea69e.js	33	jsluice:stringLiteral		/en/discover/developers/			NET-NEW	/{lang}/discover/developers	inline-app
+inline/beautified/c5ff3b4b8c76.js	3	string-literal		https://www.instant-gaming.com/en/settings/			NET-NEW	/{lang}/settings	inline-app
+inline/beautified/c5ff3b4b8c76.js	3	jsluice:stringLiteral		https://www.instant-gaming.com/en/settings/			NET-NEW	/{lang}/settings	inline-app
+inline/beautified/d030d83291c4.js	5	string-literal		https://search.instant-gaming.com/search/products			NET-NEW	https://search.instant-gaming.com/search/products	inline-app
+inline/beautified/e69a44f416a5.js	32	string-literal		/en/search/			known	/{lang}/search	inline-app
+inline/beautified/e69a44f416a5.js	32	jsluice:stringLiteral		/en/search/			known	/{lang}/search	inline-app
+inline/beautified/e69a44f416a5.js	33	string-literal		/en/discover/developers/			NET-NEW	/{lang}/discover/developers	inline-app
+inline/beautified/e69a44f416a5.js	33	jsluice:stringLiteral		/en/discover/developers/			NET-NEW	/{lang}/discover/developers	inline-app
+inline/beautified/f48ff08979d9.js	14	jsluice:stringLiteral		gtm.js			NET-NEW	gtm.js	inline-app
+inline/beautified/f48ff08979d9.js	20	string-literal		/obh8/?id=			NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/f48ff08979d9.js	20	jsluice:locationAssignment	GET	/obh8/?id=EXPREXPR	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/f48ff08979d9.js	20	jsluice:stringLiteral		/obh8/?id=	queryParams=id		NET-NEW	/obh{n}/?id	inline-app
+inline/beautified/febef34e77a4.js	2	string-literal		https://www.instant-gaming.com/fr/rechercher/			NET-NEW	/{lang}/rechercher	inline-app
+inline/beautified/febef34e77a4.js	3	string-literal		https://www.instant-gaming.com/en/search/			known	/{lang}/search	inline-app
+inline/beautified/febef34e77a4.js	4	string-literal		https://www.instant-gaming.com/de/suche/			known	/{lang}/suche	inline-app
+inline/beautified/febef34e77a4.js	5	string-literal		https://www.instant-gaming.com/es/busquedas/			known	/{lang}/busquedas	inline-app
+inline/beautified/febef34e77a4.js	6	string-literal		https://www.instant-gaming.com/it/ricerca/			known	/{lang}/ricerca	inline-app
+inline/beautified/febef34e77a4.js	7	string-literal		https://www.instant-gaming.com/pt/pesquisar/			NET-NEW	/{lang}/pesquisar	inline-app
+inline/beautified/febef34e77a4.js	8	string-literal		https://www.instant-gaming.com/da/soeg/			NET-NEW	/{lang}/soeg	inline-app
+inline/beautified/febef34e77a4.js	9	string-literal		https://www.instant-gaming.com/nl/zoek/			NET-NEW	/{lang}/zoek	inline-app
+inline/beautified/febef34e77a4.js	10	string-literal		https://www.instant-gaming.com/pl/szukaj/			NET-NEW	/{lang}/szukaj	inline-app
+inline/beautified/febef34e77a4.js	11	string-literal		https://www.instant-gaming.com/br/pesquisar/			NET-NEW	/{lang}/pesquisar	inline-app

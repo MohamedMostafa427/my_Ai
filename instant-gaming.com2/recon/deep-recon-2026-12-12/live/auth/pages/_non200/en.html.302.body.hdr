@@ -1,0 +1,21 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 302 
+link: </themes/assets/store/store.css?v=9ce43c62>; as=style; rel=preload, </themes/assets/store/barlow-regular.woff2>; as=font; crossorigin; rel=preload; type=font/woff2, </themes/assets/store/barlow-medium.woff2>; as=font; crossorigin; rel=preload; type=font/woff2
+date: Sat, 12 Dec 2026 16:35:40 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+x-ig-cacheable: 1
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+location: /?showLoginBox=true
+vary: Accept-Encoding
+alt-svc: h3=":443"; ma=86400
+cache-control: public, max-age=60
+expires: Sat, 12 Dec 2026 16:36:40 GMT
+cf-cache-status: EXPIRED
+set-cookie: __cf_bm=BEfohs7sng8IleX1XPuIxsafB6BTfGWilVmpDvhH3Ic-1797093340.772603-1.0.1.1-4SvzPlODb_K5SuKgi9t0EPaehIvvY68abMd5.tzNcKY5Z9elrKsuDjTlrKhuidWMtm0NRKqjtI.F0GCeBVTyJd3yWo3SBZ9wECociSWDWqsmBvZ5tSM4WvBh2tcGP0CJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Sat, 12 Dec 2026 17:05:40 GMT
+cf-ray: a68e24c3daff1624-MRS
+server-timing: earlyhints
+

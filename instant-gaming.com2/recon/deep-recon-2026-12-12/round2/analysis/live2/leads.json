@@ -1,0 +1,90 @@
+[
+ {
+  "title": "Activation token (register mail) likely carries the per-account splice marker and is exposed inside the Mailgun click-tracking URL",
+  "status": "new-lead",
+  "ceiling": "Info/Low alone (token-design weakness); raises the stakes of the open reset T1 probe",
+  "evidence": "round2/inbox/token-reuse.tsv:11 (k10 activation token [alnum:32], mixed case like the reset hash, unlike lowercase-hex verify-device k45 at :46); round2/inbox/link-shapes.tsv:4 (S03: activation URL /en/create-an-account/<uid8>-<alnum32>/ delivered ONLY via email.email.instant-gaming.com/c/<base64url(zlib(v=2 d,e,h,i,l,r,t,v))>, so l= and r= are plaintext-recoverable); round2/inbox/messages.tsv:2,5 (register mails click-tracked, lostpassword/steam_guard track-clicks false); sibling recon/srcreview-2026-09-07/priors/PRIORS.md:860-890 (token = [0:2] offset + [2:4] length + hex body with a per-ACCOUNT base62 marker shared by reset hash and 1-year auto cookie)",
+  "why": "No prior work looked at the activation token class. If it is splice-built, an activation link that is never rotated, sits in mailboxes, and passes through Mailgun discloses the same per-account marker that reset hashes and auto cookies depend on. If the open T1 hypothesis (only header+marker validated) later holds, an old activation mail becomes reset-token material.",
+  "next_step": "Zero target traffic: TD1 - operator decodes the own A1 /c/ link (base64url -> zlib inflate -> parse form -> l=), splits the activation token into header/marker; TD2 - same for the own A2 reset token; compare both markers with A's auto-cookie marker. Equal markers = cross-class contamination now includes activation mails (log it). Only then consider TL1 (sibling T1, 1 reset token)."
+ },
+ {
+  "title": "Giveaway partner code reflected inside an inline JS template literal (url: `giveaway/<code>`)",
+  "status": "new-lead",
+  "ceiling": "Medium (reflected XSS on www, which sends no CSP; UI:R) only if a raw backtick survives; otherwise none",
+  "evidence": "round2/live/www/pages/es_giveaway_ANALISTABITS.html:5697 (`url: \\`giveaway/ANALISTABITS\\``) and :156-166 (hreflang hrefs carry the same path segment); live/www/pages/en_giveaway_christmas.live1.html:4059 (same construct); round2/census/route-templates.txt:1118 (archived unknown code -> 404) and :1119 (archived valid code + '&igr=...' suffix in the path -> 200)",
+  "why": "The page answers 200 for a valid code followed by extra path characters. If the template prints the raw request segment instead of the DB-canonical code, a backtick or ${ breaks out of the template literal. Prior is low (code probably canonical; Cloudflare may block).",
+  "next_step": "Operator fires through Burp, unauthenticated: G1 GET /es/giveaway/ANALISTABITS&zq7k and read line url: `giveaway/...` + hreflang. Only if the suffix is reflected: G2 GET /es/giveaway/ANALISTABITS&zq7%60k and check whether the backtick is raw, escaped, stripped or WAF-blocked. Benign marker only, never alert(). Kill: 404 or canonical-only reflection."
+ },
+ {
+  "title": "Token-bearing landing URLs (verify-device, activation) vs third-party scripts that ship the full URL (Wizaly url=, GA4 page_location, New Relic)",
+  "status": "new-lead",
+  "ceiling": "Info/Low (finding-41 class: auth material to third parties; verify-device only matters with the victim password)",
+  "evidence": "round2/inbox/link-shapes.tsv:32 (/en/verify-device/<uid8>-<hex32>/), :4 (activation); analysis/other/beautified/tk_tag_50326_1.js:1172-1180 (ui(): url: e(o,f), f=213 keeps scheme, host, port, path and query), :1473 (URL-split regex), :70-80 (e()); every www page loads the tk tag, the /obh8/ GTM proxy and NREUM (round-2 page census); sibling runsheet-pwreset-userid-binding-2026-07-25.md:19 (reset GET 302s to a tokenless URL, so the reset class is not affected)",
+  "why": "If either link renders 200 at the token URL instead of redirecting first, the token path lands in Wizaly/GA/NR logs. Single-use or redirect-first behaviour kills it.",
+  "next_step": "AL1, natural flow only: on the next own new-device verification mail, click the link in the operator browser via Burp, note 200 vs 302, search Burp history for the token string in requests to tk.instant-gaming.com, GA collect and bam.nr-data.net, then GET the link once more to check reuse. No extra logins."
+ },
+ {
+  "title": "Search proxy raw query DSL: baseline captured, single-variable variants staged",
+  "status": "already-known-open",
+  "ceiling": "Info/Low (catalogue/business data); Medium only if draft/unreleased product data or a non-product collection is reachable",
+  "evidence": "round2/live/search/search_products_q-elden.json.hdr:6-15 (static ACAO www, no ACAC, public s-maxage=900, cf-cache-status MISS); round2/live/search/BASELINE.json (found 82, 60 hits, document-only reshaping); round2/analysis/live2/search-schema.tsv (30 API doc fields; 12 SSR-only fields incl. objectID, price_eur, retail_prices, country_blacklist); round2/analysis/live2/search-config.json (bestsellers sort uses hidden _nb_orders, all sorts use _trending_score); round2/live/www/pages/en_discover_developers_bloober-team.html:385 (client sends is_draft=0 + country filters as pageFilter)",
+  "why": "Sales-volume and trending signals exist only inside sort expressions; draft/region filtering may be a client-side default; filter values may reach Typesense filter_by raw (arsenal T-0008 shape). The baseline does not prove server-side default filtering.",
+  "next_step": "Operator fires <=10 spaced unauthenticated GETs via Burp, one variable each (staged-tests.tsv S0-S7): facets=_nb_orders; _nb_orders=1..1000000000; sort_by=_nb_orders:asc; is_draft=1 (then any=is_draft:1 if ignored); name= clean/garbage/backtick triple; /search/companies and /search/tags; per_page=250 once. Kill per row; stop at one record if user-like data appears."
+ },
+ {
+  "title": "Discord bot connect redirect_to: logged-out first hop captured, logged-in off-host test staged",
+  "status": "already-known-open",
+  "ceiling": "Low (open redirect after OAuth consent; no code or token in that hop)",
+  "evidence": "round2/live/discord/_non200/user_connect_discord_context-discord_bot.body.302.body.hdr:6 (302 -> /en/?showLoginBox=true&afterLogin=1&redirect=b:<base64 of the full connect URL including redirect_to and flash=0>; no discord.com hop, no state/nonce while logged out); analysis/www/beautified/ig-igv2-js-en-discordBot.js:4587 (redirect_to built client-side), :4596 (guild_id); sibling runsheet-discord-surface-2026-08-02.md:313-342 (redirect= refuted, redirect_uri hardcoded)",
+  "why": "redirect_to survives verbatim inside a same-origin redirect=b: value, which passes the f07 allowlist, so the only open question is whether the post-OAuth landing honours an off-host redirect_to.",
+  "next_step": "Controlled A logged in, operator browser via Burp: D1 GET /user/connect/discord?context=discord_bot&redirect_to=https://igqa-r2.invalid/x&flash=0 and record the authorize Location (client_id, redirect_uri, state length/charset, whether redirect_to is echoed); D2 approve consent with an operator-owned Discord account without adding a guild and read the IG callback Location; D3 parser variants only if a validator shows. Never DELETE a guild you do not own."
+ },
+ {
+  "title": "Reset-token splice construction: hex-body validation (T1) and epoch extension (P1) still untested on the 2026-12 build",
+  "status": "already-known-open",
+  "ceiling": "Low (sibling honest severity P2/LOW)",
+  "evidence": "round2/inbox/link-shapes.tsv:20 and token-reuse.tsv:39-40 (reset link /en/lost-password/<uid8>-<alnum32>.<epoch10>/, epoch = issue second, mixed-case token, not click-tracked); sibling recon/srcreview-2026-09-07/priors/PRIORS.md:860-890, recon/deep-hunt-2026-08-05/LENS1-abonnement-corpus.md:140-200; runsheet-pwreset-userid-binding-2026-07-25.md section 12 (a rejected completion consumes the reset context) and section 14 (uid swap clean negative)",
+  "why": "Round 2 shows the same token family is still in use. Whether the server checks the 22-hex body or only header+marker is still untested.",
+  "next_step": "TD2 desk decomposition of the own A2 token (zero traffic), then TL1: fresh own reset, change ONE body hex char outside the marker window, GET the link; the 302 destination is the oracle (/en/lost-password/?process=newpassword vs /en/). One reset token per probe against the IP-keyed 3/hr limit; never complete a password change."
+ },
+ {
+  "title": "Public profile surface (getUserGames vs hide_games, toggle_feedback_ban UI, exposed fields) unreached behind the Cloudflare managed challenge",
+  "status": "already-known-open",
+  "ceiling": "Low",
+  "evidence": "round2/live/profiles/_non200/en_user_gamer-10288f3_A.html.403.body.hdr:3,8 (403, cf-mitigated: challenge; body 'Just a moment...', cType managed, cZone www.instant-gaming.com, 19:28:26Z); sibling recon/gapreview-2026-09-07/FINDINGS-INDEX.md:410 (challenge covers /{lang}/user/<slug> since 2026-09); analysis/www/beautified/ig-igv2-js-en-user_profile.js:17-41 (getUserGames page=(data-page||1)+1, hasMore), :332-366 (toggle_feedback_ban)",
+  "why": "A scripted client cannot pass the challenge and bot evasion is off the table. The challenge is long-standing, not a sign of remediation.",
+  "next_step": "P1: fix Chrome->Burp routing (memory browser-burp-routing), then load own A profile in the operator browser with the human solving the challenge; capture the SSR games section, hide_games behaviour and whether .profile-feedback-ban renders for B viewing A. The getUserGames privacy check stays an operator decision (IDOR class dropped)."
+ },
+ {
+  "title": "DiscordChannel <a :href> sink: source is staff article data, not customer input",
+  "status": "already-known-open",
+  "ceiling": "Info (staff/CMS-compromise prerequisite)",
+  "evidence": "analysis/other/beautified/news_DeRZWLsq.js:2523 (j = s(S.content.discord_channel_url ?? null)), :2429-2450 (DiscordChannel href: r.url, no scheme check); round2/live/news/pages/en_articles_23533-rayman-legends-review.html:246 (window.appData.content.discord_channel_url = null)",
+  "why": "Round 1 filed this as a new lead. Round 2 shows the value is an article-level SSR field set in the CMS, so no customer-controlled path was found.",
+  "next_step": "Fire nothing. Close unless a user-writable path to discord_channel_url turns up."
+ },
+ {
+  "title": "Takeover of the 7 flagged vendor CNAMEs (consent-api x2, email.{email,n,news,test-email}, tk)",
+  "status": "already-refuted",
+  "ceiling": "none",
+  "evidence": "round2/dns/flagged.tsv:2-8; round2/live/dangling/SIGNATURES.tsv:2-4 and the three .hdr files (consent-api x2: 200 empty, Google Frontend, x-cloud-trace-context; email.email: 19 B Go 404); round2/analysis/live2/dangling-verdicts.tsv; sibling notes.md:816-818,1887-1894,2447",
+  "why": "No provider-side unclaimed signature. The GAE mapping is live and Google requires domain verification. Mailgun CNAMEs point at the apex with verified, DKIM-signing sending domains. The Wizaly tenant serves the live IG tag.",
+  "next_step": "None. Optional DN1: one GET each to email.news/email.n/email.test-email expecting the same 19 B Go 404."
+ },
+ {
+  "title": "Open redirect through a forged Mailgun /c/ destination on email.*.instant-gaming.com",
+  "status": "already-refuted",
+  "ceiling": "none",
+  "evidence": "round2/inbox/link-shapes.tsv:2-15 (h = per-link keyed signature, 0/98 unkeyed hash matches); sibling recon/gapreview-2026-09-07/FINDINGS-INDEX.md:413 (forged tokens -> bare 404, no Location)",
+  "why": "The destination is covered by a keyed signature.",
+  "next_step": "None."
+ },
+ {
+  "title": "Reset uid<->hash swap and verify-device hash forge",
+  "status": "already-refuted",
+  "ceiling": "none",
+  "evidence": "sibling runsheet-pwreset-userid-binding-2026-07-25.md section 14 (clean negative); com2 notes.md:128 (12 md5/sha1 candidates, no match: salted/HMAC); round2/inbox/token-reuse.tsv:46 (verify-device lowercase hex32, a different generator from the splice family)",
+  "why": "Already tested and closed.",
+  "next_step": "None."
+ }
+]

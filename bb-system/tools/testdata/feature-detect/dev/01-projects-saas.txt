@@ -1,0 +1,14 @@
+# SYNTHETIC surface harvest (hand-written, not from any real host)
+GET https://app.lab.example.test/login            -> 200  form: email,password  "Forgot password?" link
+POST https://app.lab.example.test/api/session     -> 200  Set-Cookie: sid=...; HttpOnly; SameSite=Lax
+GET https://app.lab.example.test/reset-password?token=...   password reset link via email
+POST https://app.lab.example.test/api/auth/mfa/verify  {"code":"123456"}   2FA / OTP verify
+GET https://app.lab.example.test/settings/email   change email form (current password not required)
+GET https://api.lab.example.test/v1/projects/{projectId}            -> 200  JSON  {"id":1042,"owner_id":77,"name":"..."}
+PATCH https://api.lab.example.test/v1/projects/{projectId}          role: member/admin/owner
+POST https://api.lab.example.test/v1/projects/{projectId}/invites   invite member by email, invite token link /join?invite=...
+GET https://api.lab.example.test/v1/projects/{projectId}/export?format=csv   CSV export download
+POST https://api.lab.example.test/v1/webhooks   {"url":"https://..."}  webhook URL field, test delivery button
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9....   (JWT in Authorization header)
+GET https://api.lab.example.test/graphql  introspection disabled
+Server: nginx · X-Powered-By: Express · bundle main.3f9a.js with sourceMappingURL=main.3f9a.js.map

@@ -1,0 +1,13 @@
+# ig-igv2-js-en-product.js vs sib-0803/www-product.js [secondary(historical; newer prior already in baseline)]
+# lines added 46 removed 23; security-keyword lines: +5 -1
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++1078: window.productAboutModal = null;
++1080: window.productAboutModal = new Vue({
++1156: window.openLanguagesFooter();
++1197: geoipCountryCode: $('meta[name=ig-usid]').length ? window.user.countryCode : null,
++1466: const action = $this.hasClass('selected') ? 'removeFromWishlist' : 'addToWishlist';
+
+## REMOVED (security-keyword lines)
+-1447: const action = $this.hasClass('wishlist-added') ? 'removeFromWishlist' : 'addToWishlist';

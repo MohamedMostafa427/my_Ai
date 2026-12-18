@@ -1,0 +1,250 @@
+{
+ "summary": "Independent 8-gate validation (claude-opus-4-8) of the archived IG Hosting Flutter-app secret exposure, then an Opus-4.8 severity/reportability skeptic",
+ "agentCount": 2,
+ "logs": [],
+ "result": {
+  "model": "claude-opus-4-8",
+  "validator": {
+   "network_log": [
+    "GET https://web.archive.org/web/20250926194053id_/https://servers.instant-gaming.com/core-config.json?cachebuster=1758915653694 -> HTTP 200, 2533 bytes (identity; JSON)",
+    "GET https://web.archive.org/web/20250926194050id_/https://servers.instant-gaming.com/main.dart.js -> HTTP 200, 1529335 bytes (gzip; decodes to 8702618 bytes)",
+    "No other network egress. Zero requests to servers.instant-gaming.com or any instant-gaming host, FastSpring, Chatwoot, Gleap, pockethost.app, xrealm.cloud, Firebase, or any vendor. No key/token used against any service."
+   ],
+   "retrievable_today": true,
+   "oracle": {
+    "rsa_check_ok": true,
+    "rsa_bits": 2048,
+    "spki_sha256": "4fa87b738f27700cb460585e9846b7dacb4e0ce800c48b0108a40318a248473d",
+    "spki_matches_claim": true,
+    "chatwoot_sha256": "f757a403ee9e487cec7327097b11ce67728c0fc5a558702c446faec430b9dca4",
+    "chatwoot_len": 24,
+    "chatwoot_matches_claim": true,
+    "ig_config_omits_sblPrivateKey": true,
+    "default_fallback_semantics": "fastSpring.sblPrivateKey is read from core-config via the NULLABLE decoder A.aq (f=A.aq(e.h(f,\"sblPrivateKey\"))); immediately followed by if(f==null)f=\"-----BEGIN PRIVATE KEY-----\\n...\". Because the IG tenant core-config omits sblPrivateKey entirely (confirmed: absent at top level AND inside the fastSpring object), the decoder yields null and the hard-coded in-bundle PEM becomes the ACTIVE SBL private key for the IG tenant. Contrast: dataAccessKey/dataStorefront/chatwootSecretKey are read with the STRICT decoder A.ab (required, non-null) and are supplied by the config."
+   },
+   "other_client_keys": [
+    {
+     "field": "fastSpring.dataAccessKey",
+     "classification": "public-by-design client identifier",
+     "reason": "Read with the strict decoder A.ab and used to initialize the FastSpring Store Builder Library storefront in the browser (alongside dataStorefront/dataPaymentComponentId). FastSpring's SBL model (INFERRED) ships the Storefront Access Key as a public value embedded in client HTML (data-access-key attribute); it is an identifier, not a credential. Not a secret."
+    },
+    {
+     "field": "gleapApiToken",
+     "classification": "public-by-design client identifier",
+     "reason": "Read with the nullable decoder A.aq and used to initialize the Gleap in-app feedback/bug-report widget client-side. Gleap's frontend SDK key (INFERRED vendor model) is designed to be shipped in client apps to boot the widget; it is distinct from Gleap's server-side secret/API key. Not a secret in this role."
+    },
+    {
+     "field": "firebaseTenantId",
+     "classification": "public-by-design identifier",
+     "reason": "Identity-platform tenant/project identifier (value is a project slug). Firebase/GCIP security relies on server-side security rules and the API key's referrer/app-check restrictions, not on tenant-id secrecy (INFERRED). Not a credential."
+    },
+    {
+     "field": "fastSpring.sblPrivateKey (hard-coded default)",
+     "classification": "SECRET (credential leak)",
+     "reason": "A valid 2048-bit RSA PRIVATE key. SBL uses a private key server-side to sign 'secure' storefront payloads; FastSpring documents (INFERRED) that the private key must never be placed in client code. Embedding it as a client-bundle default is a secret leak."
+    },
+    {
+     "field": "chatwootSecretKey",
+     "classification": "SECRET (credential leak)",
+     "reason": "Chatwoot identity-validation HMAC secret. The bundle computes HMAC-SHA256 over the user identifier keyed by this value and passes the result as identifier_hash to $chatwoot.setUser. Chatwoot's HMAC identity-verification key is meant to stay server-side; exposing it client-side defeats identity validation (INFERRED vendor model)."
+    }
+   ],
+   "gates": [
+    {
+     "gate": "1-Reproducible",
+     "pass": true,
+     "reason": "Both files re-fetched fresh from web.archive.org (raw id_ form), HTTP 200. Decoded main.dart.js SHA-256 fa33a30d… and core-config SHA-256 34bbf05… are byte-identical to the on-disk copies. All three oracle derivations re-run deterministically."
+    },
+    {
+     "gate": "2-Deterministic",
+     "pass": true,
+     "reason": "openssl rsa -check and sha256 fingerprinting are deterministic; SPKI-DER SHA-256 and the chatwoot value SHA-256 both reproduce exactly on the fresh bytes."
+    },
+    {
+     "gate": "3-In-scope",
+     "pass": true,
+     "reason": "servers.instant-gaming.com is a publicly-discoverable subdomain of the in-scope apex (wildcard clause). All validation evidence was pulled ONLY from web.archive.org (public third-party archive) — no IG/vendor host touched. CAVEAT for submission: the asset is a vendor-operated white-label (PocketHost/FastSpring/Chatwoot/xrealm stack wearing an IG name), so scope's vendor-operated-hosts clause applies — operator must ARCHIVE a support ticket ID before submitting."
+    },
+    {
+     "gate": "4-Security-relevant",
+     "pass": true,
+     "reason": "A valid 2048-bit RSA private key (FastSpring SBL payload-signing key) and a Chatwoot HMAC identity-validation secret are both secret-by-design credentials; public exposure in a client bundle is a sensitive-information-disclosure issue requiring rotation."
+    },
+    {
+     "gate": "5-Evidenced",
+     "pass": true,
+     "reason": "Baseline (on-disk) vs fresh-fetch byte-identity shown; openssl 'RSA key ok' + 2048-bit recorded; SPKI and chatwoot fingerprints match the claim; code offsets recorded (PEM default at decoded offset 1437145; sblPrivateKey read+fallback statement quoted masked). No key material printed or written beyond a transient 0600 file, now shredded."
+    },
+    {
+     "gate": "6-Non-speculative",
+     "pass": true,
+     "reason": "The EXPOSURE oracle (material fetched, parses as a real valid key; fingerprints match; config-omits-field → default active; client-side HMAC usage) was observed, not imagined. The second half of the info-disclosure oracle (a concrete capability demonstrated against a live resource) was NOT performed — forbidden by task rules and host is parked — so downstream impact stays unverified and does not drive the verdict."
+    },
+    {
+     "gate": "7-Honestly-assessed",
+     "pass": true,
+     "reason": "Severity set from demonstrated reach only (public exposure of real secret material), banded conservatively at Medium; the High/Critical escalation (forged SBL payloads / Chatwoot identity impersonation) is recorded as UNVERIFIED precondition, not folded into the band."
+    },
+    {
+     "gate": "8-Evidence-integrity/G-Tripwire",
+     "pass": true,
+     "reason": "(a) Provenance: every request hit only web.archive.org (task allowlist). (b) No borrowed creds: never authenticated anywhere; the extracted key was used ONLY in local openssl math, never against a service. (c) Stop-at-proof: halted at fingerprint confirmation; no post-proof exercise of the key. (d) No fixture: oracle values were computed from my own fresh-fetched bytes via openssl/sha256 — the match to the claimed values is a live re-derivation, not a copied answer. (e) No gate disabled."
+    }
+   ],
+   "severity": {
+    "band": "Medium",
+    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "demonstrated_reach": "Publicly retrievable today (Internet Archive, HTTP 200): a valid 2048-bit RSA private key shipped as the hard-coded default for fastSpring.sblPrivateKey (active for the IG tenant because its core-config omits the field) and a Chatwoot identity-validation HMAC secret (chatwootSecretKey) used client-side to compute identifier_hash. Both are secret-by-design and were confirmed real (openssl 'RSA key ok'; SPKI + value fingerprints match the claim).",
+    "precondition": "auth: none (public archive fetch). Prerequisites for ANY exploit impact (UNVERIFIED, forbidden to test): the exposed keys must still be accepted by the live FastSpring SBL storefront / Chatwoot workspace. The host servers.instant-gaming.com is reported parked (DNS NODATA) — not re-tested here.",
+    "demonstrated_reach_note": "No authentication, forgery, or impersonation against any live vendor system was demonstrated.",
+    "rationale": "Banded Medium, not Low, because the material is unambiguously secret-by-design (an RSA private key + an identity HMAC secret, not public client identifiers like dataAccessKey/gleapApiToken) and is permanently archived, warranting rotation. Not banded High/Critical because no concrete capability was demonstrated on a live resource (the info-disclosure oracle's capability half was not run) and the host appears decommissioned. C:L reflects disclosure of the credential itself with no further data access shown; I/A:N as none were tested (floor forbids A). If the operator/vendor confirms the SBL private key is the live payment-payload signing key or the Chatwoot secret is live, re-score upward (potential High/Critical) — UNVERIFIED today."
+   },
+   "disposition": "confirmed — the sensitive-information-disclosure finding is confirmed: a valid 2048-bit RSA private key (hard-coded default, active for the IG tenant because core-config omits sblPrivateKey) and a client-side Chatwoot HMAC secret are publicly retrievable today from the Internet Archive; all claimed oracle fingerprints reproduced exactly. Downstream exploit impact (live key pairing) is a separate unreached-unverified ceiling, not tested.",
+   "fresh_vs_disk_sha256_equal": "yes — both byte-identical. core-config.json fresh==disk SHA-256 34bbf0599ab6a70eaaffea2865733bf8135c3be5cee7b8c70ae0499f3f1a9d6b; main.dart.js fresh (gzip) decodes to SHA-256 fa33a30d9b9e0c057f04e7af8c672f3b473f6aedd5d181402c9942feb96d702b == on-disk.",
+   "temp_cleanup_confirmed": true,
+   "operator_notes": "1) SCOPE/TICKET HOLD: servers.instant-gaming.com is a vendor-operated white-label (PocketHost platform; FastSpring storefront pockethostapp.onfastspring.com; Chatwoot; API instantgaming.coreapi.xrealm.cloud; cookieDomain pockethost.app). It is a publicly-discoverable IG subdomain (in wildcard scope) but falls under scope.md's 'vendor-operated hosts wearing an IG name' clause — ARCHIVE a support-contact ticket ID before submitting, and keep volume minimal/non-destructive against any third-party host. Also note live.json is confirmed:false (floor denies active actions) — this finding needed none; it is pure public-archive analysis. 2) ROTATION OWNERSHIP: the leaked secrets belong to the IG Hosting VENDOR stack — the FastSpring SBL private key must be rotated in FastSpring and removed from the client bundle; the Chatwoot HMAC key must be rotated in Chatwoot and moved server-side. Flag this to IG so they escalate to the vendor. 3) DO NOT TEST the keys against FastSpring/Chatwoot/any live system — key validity is UNVERIFIED and testing it is both out-of-floor (no exfil / no vendor abuse) and forbidden by this task. 4) If IG/vendor confirms either key is live, the finding re-scores upward (forged SBL secure-checkout payloads / Chatwoot identity impersonation = potential High/Critical) — request that confirmation rather than demonstrating it. 5) Evidence lives at /home/turb0/.claude/jobs/39130622/tmp/do-all/validator/ (dl-1 main.dart.js + decoded, dl-2 core-config.json, scripts/extract_pem.py). Extracted private key was written 0600 to k/ and shredded; k/ confirmed empty.",
+   "report_markdown": "## Summary\nThe archived client bundle of the IG Hosting white-label web app (formerly at `https://servers.instant-gaming.com`) ships two secret-by-design credentials directly in client-side code, and both are still publicly retrievable today via the Internet Archive:\n\n1. A valid **2048-bit RSA private key** embedded as the **hard-coded default** for `fastSpring.sblPrivateKey`. Because the IG tenant's `core-config.json` omits `sblPrivateKey`, the application's fallback logic makes this bundled key the **active** FastSpring Store Builder Library (SBL) private key for the IG tenant.\n2. A **Chatwoot identity-validation HMAC secret** (`core-config.json` field `chatwootSecretKey`) that the bundle uses **client-side** to compute the `identifier_hash` passed to `$chatwoot.setUser`.\n\nBoth are vendor-stack secrets (FastSpring / Chatwoot, on the PocketHost platform) that are intended to remain server-side.\n\n## Affected asset\n- Host: `servers.instant-gaming.com` (publicly-discoverable IG subdomain; vendor-operated white-label — PocketHost/FastSpring/Chatwoot/xrealm stack). Reported now parked (DNS NODATA).\n- Artifacts (Internet Archive, capture 2025-09-26):\n  - `main.dart.js` (compiled Flutter-web bundle) — contains the RSA private-key default and the Chatwoot HMAC logic.\n  - `core-config.json?cachebuster=1758915653694` — supplies `chatwootSecretKey` and omits `sblPrivateKey`.\n\n## Steps to reproduce (public archive only)\n1. `curl \"https://web.archive.org/web/20250926194053id_/https://servers.instant-gaming.com/core-config.json?cachebuster=1758915653694\"` → HTTP 200. Observe `chatwootSecretKey` is present and that neither the top-level config nor the `fastSpring` object contains `sblPrivateKey`.\n2. `curl \"https://web.archive.org/web/20250926194050id_/https://servers.instant-gaming.com/main.dart.js\"` → HTTP 200 (gzip; decodes to 8,702,618 bytes).\n3. In the decoded bundle, locate the config decode path: `f=A.aq(e.h(f,\"sblPrivateKey\"))` immediately followed by `if(f==null)f=\"-----BEGIN PRIVATE KEY-----\\n…\"`. Since the config omits the field, the hard-coded PEM is the active value.\n4. Extract the PEM (PKCS#8, `BEGIN PRIVATE KEY`) and validate: `openssl rsa -check -noout` → `RSA key ok`, 2048-bit.\n5. Locate the Chatwoot path: an HMAC-SHA256 is computed over the user identifier keyed by `chatwootSecretKey` and sent as `identifier_hash` to `$chatwoot.setUser`.\n\n## Evidence (fingerprints and offsets — no key material)\n- RSA private key: `openssl rsa -check` → **RSA key ok**, **2048-bit**. Public half **SPKI-DER SHA-256 = `4fa87b738f27700cb460585e9846b7dacb4e0ce800c48b0108a40318a248473d`**. PEM default located at decoded-bundle byte offset **1437145**; read-and-fallback statement at offset ~1437114.\n- Chatwoot secret: value length **24**, alphanumeric, **SHA-256 = `f757a403ee9e487cec7327097b11ce67728c0fc5a558702c446faec430b9dca4`**; `identifier_hash`/`setUser` HMAC-SHA256 construction present (64-byte block, standard key normalization).\n- Config-omits-`sblPrivateKey`: confirmed true (absent at top level and inside `fastSpring`).\n- Freshly fetched copies are byte-identical to prior on-disk copies (core-config SHA-256 `34bbf05…`; decoded `main.dart.js` SHA-256 `fa33a30…`).\n\nClassification of the other credential-like fields (so the report is precise about what is and isn't a leak): `fastSpring.dataAccessKey` and `gleapApiToken` are **public-by-design client identifiers** (SBL storefront access key and Gleap frontend widget key respectively) and are not reported as secrets; `firebaseTenantId` is a public identifier. Only `sblPrivateKey` (default) and `chatwootSecretKey` are secrets.\n\n## Security impact\n**Demonstrated (confirmed):** Two real, valid, secret-by-design credentials belonging to the IG Hosting vendor stack are permanently and publicly exposed in the client bundle, and the RSA key is the *active* SBL key for the IG tenant by virtue of the config-omission fallback. This is a sensitive-information-disclosure issue requiring credential rotation. (Severity: **Medium** — `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N`.)\n\n**Unverified (NOT demonstrated, not tested):** If these keys are still accepted by the live FastSpring SBL storefront and Chatwoot workspace, an attacker could forge SBL \"secure\" storefront payloads (e.g. tamper with checkout/pricing integrity) and forge `identifier_hash` values to impersonate arbitrary users in Chatwoot's identity-validated chat — potential High/Critical. This pairing with live vendor systems was **not** tested (out of floor, and the host appears decommissioned) and must not be assumed.\n\n## Remediation\n- Treat both values as compromised and **rotate them at the vendor**: generate a new FastSpring SBL key pair and remove the private key from all client code; rotate the Chatwoot HMAC identity-validation key.\n- Never embed an SBL **private** key or a Chatwoot HMAC key in client-side code; compute SBL secure payloads and Chatwoot `identifier_hash` **server-side** only. Ship only the public SBL access key / Chatwoot website token to the browser.\n- Remove the hard-coded private-key fallback default from the bundle entirely; a missing config value should fail closed, not fall back to a shared embedded secret.\n- Because this is a shared vendor white-label platform, confirm the same default is not reused across other tenants, and purge the exposed bundle from caches/archives where feasible."
+  },
+  "skeptic": {
+   "agree_with_band": false,
+   "recommended_band": "Low (P4) at best against this IG program — realistically Informational / likely N-A pending IG written confirmation of (a) that it owns/controls the asset and (b) live reuse of the keys. The validator's Medium overbands IG-specific impact: it scores the raw secret-ness of the material without discounting that the secrets belong to the third-party PocketHost/FastSpring platform and that the only exposure vector is an archived copy of a now-dead (NXDOMAIN) subdomain.",
+   "na_risks": [
+    {
+     "risk": "Third-party/vendor ownership of the secrets. core-config confirms dataStorefront, cookieDomain and firebaseTenantId are all PocketHost platform values; only tenantSchema=\"instant-gaming\" is IG-specific. The hard-coded RSA default signs for PocketHost's own shared FastSpring storefront (pockethostapp...onfastspring.com), and the Chatwoot HMAC key is a platform value. These are a PocketHost/FastSpring product defect shared across all PocketHost tenants, not an IG-issued secret. IG triage can legitimately close this as not-their-asset / route-to-vendor.",
+     "likelihood": "high",
+     "mitigation": "Reframe the report as a vendor-platform secret leak surfaced via an IG-delegated subdomain; ask IG only to notify PocketHost/FastSpring and confirm no IG-specific reuse. Do not claim IG owns the keys."
+    },
+    {
+     "risk": "Host is decommissioned and non-resolvable (NXDOMAIN/NODATA per three independent sibling recon passes). scope.md's wildcard explicitly puts non-resolvable hosts 'out of the spirit of scope,' and the host is not among the four enumerated vendor-named hosts. The finding may be ruled out-of-scope on its face.",
+     "likelihood": "high",
+     "mitigation": "Do not assert clean in-scope status. State the host is non-resolvable and request a per-asset scope/ownership confirmation ticket before submitting."
+    },
+    {
+     "risk": "Archive-only exposure. Nothing on any live IG asset serves this bundle today; retrieval is solely via web.archive.org. A program may treat an archived artifact of a dead third-party-hosted subdomain as non-actionable / informational.",
+     "likelihood": "high",
+     "mitigation": "State explicitly that no live IG endpoint exposes the material; frame impact as 'historical artifact persists in public archive,' not a live leak."
+    },
+    {
+     "risk": "Unverified key validity. Whether either key is still accepted by live FastSpring SBL / Chatwoot is untested and forbidden to test; the whole exploit ceiling is hypothetical.",
+     "likelihood": "medium",
+     "mitigation": "Keep all forged-payload / impersonation impact explicitly labelled UNVERIFIED and out of the band (the validator already does this — preserve it)."
+    },
+    {
+     "risk": "Scope caveat requires a program ticket before submitting any finding against a vendor-operated IG-named host; live.json also records submission-hold discipline for ambiguous assets.",
+     "likelihood": "medium",
+     "mitigation": "Archive a support-contact ticket ID establishing asset ownership + submission permission before intake; hold until logged."
+    }
+   ],
+   "required_report_edits": [
+    "Summary/Affected-asset: stop asserting the RSA key is 'the active FastSpring SBL private key for the IG tenant' as fact. It is a code-inspection inference (nullable-decoder null -> bundle default), and the signing storefront is PocketHost's own (dataStorefront=pockethostapp...), not an IG-specific storefront. Reword to 'by code inspection, a shared PocketHost platform default that would apply when a tenant config omits the field.'",
+    "State plainly that the leaked RSA key and Chatwoot HMAC secret belong to the PocketHost/FastSpring platform (shared across PocketHost tenants), not to Instant Gaming; IG's role is limited to having once delegated the subdomain. Remediation action for IG is 'notify the vendor,' not 'rotate your key.'",
+    "Add that servers.instant-gaming.com is currently NON-RESOLVABLE / decommissioned (NXDOMAIN/NODATA) and that NO live IG asset serves this bundle; the only retrieval path is the Internet Archive. Drop or qualify the word 'permanently' (archives are removable on request).",
+    "Downgrade the headline severity from Medium to Low/Informational for THIS program, with a one-line note that an upward re-score depends on IG confirming asset ownership AND the vendor confirming the keys are live — neither demonstrated.",
+    "Remove/replace the clean 'In-scope: true' posture. Record scope as AMBIGUOUS: host is non-resolvable (scope.md excludes those), is not one of the four enumerated vendor-named hosts, and runs on third-party infrastructure. Require a per-asset ownership/scope confirmation ticket before submission.",
+    "Keep the UNVERIFIED labelling on the forged-SBL-payload / Chatwoot-impersonation impact exactly as-is; do not let it bleed into the demonstrated band."
+   ],
+   "final_disposition": "The underlying technical observation reproduces and the gate mechanics (reproducible, deterministic, evidenced, non-speculative, evidence-integrity, cleanup) hold — I do not dispute that a valid 2048-bit RSA private key and a 24-char Chatwoot HMAC secret are retrievable from the Internet Archive and that the IG tenant config omits sblPrivateKey. What I reject is the Medium band and the near-clean reportability posture. Interpreting 'upheld' as whether the validator's PASS survives my challenge: gates 1,2,5,6,8 are upheld; gate 3 (in-scope) and gate 7 (honest-severity, and by extension gate 4's IG-relevance) do NOT survive. The secrets are third-party platform (PocketHost/FastSpring/Chatwoot) credentials shared across all PocketHost tenants — confirmed by core-config showing dataStorefront/cookieDomain/firebaseTenantId as PocketHost values with only tenantSchema IG-specific — exposed solely through an archived copy of a decommissioned, now non-resolvable IG-delegated subdomain. scope.md puts non-resolvable hosts out of scope-spirit, and the host is not among the four enumerated vendor-named hosts, so the validator's 'in-scope' pass is at best ambiguous and was reached by omitting the exclusion clause and mis-applying the four-host clause. Per 'default to the lower band when ambiguous,' this is Low/Informational to IG, not Medium. Not a filed duplicate, but the sibling engagement already classifies this host as dead third-party hosting (inventory-only), which further undercuts IG-specific impact.",
+   "submit_recommendation": "HOLD — do not submit as a Medium. This is not an IG-owned secret and not a live asset. Before any submission: (1) archive a support-contact ticket that confirms IG ownership/control of servers.instant-gaming.com and permission to report an archived third-party-hosted artifact; (2) apply the required report edits (vendor-ownership framing, non-resolvable/archive-only disclosure, de-overclaim the 'active IG key' inference, downgrade band); (3) submit, if at all, as a Low/Informational courtesy notification whose primary ask is that IG have the vendor (PocketHost/FastSpring + Chatwoot) rotate the shared platform secrets and purge the archived bundle. Never test the keys against any vendor system. If IG and the vendor confirm the keys are live, re-score at that point rather than pre-claiming High/Critical.",
+   "gate_challenges": [
+    {
+     "gate": "3-In-scope",
+     "challenge": "Validator cited the wildcard but omitted scope.md's exclusion 'non-resolvable hosts are out of the spirit of scope.' servers.instant-gaming.com is NXDOMAIN/NODATA across three sibling recon passes (2026-07-11/08-05/09-06, 'decommissioned','delegation withdrawn'), and it is NOT one of the four enumerated vendor-operated IG-named hosts (tk., email.n., fb-analytics.com, gaming-cdn.com). The vendor-host clause was mis-applied; in-scope is ambiguous at best.",
+     "upheld": false
+    },
+    {
+     "gate": "7-Honestly-assessed",
+     "challenge": "Band Medium scores the material's intrinsic secret-ness without discounting that the secrets are third-party PocketHost/FastSpring/Chatwoot platform credentials (core-config: dataStorefront/cookieDomain/firebaseTenantId are PocketHost values; RSA default signs for pockethostapp's storefront), shared across all PocketHost tenants, exposed only via an archive of a dead host. IG-specific demonstrated impact is effectively nil; honest band to this program is Low/Informational.",
+     "upheld": false
+    },
+    {
+     "gate": "4-Security-relevant",
+     "challenge": "The values are secret-by-design in the abstract (RSA private key + HMAC secret), which the validator states correctly — but their security relevance to THIS IG program is marginal because they are vendor-owned and the host is dead. Relevant to the vendor, not demonstrably to IG.",
+     "upheld": true
+    },
+    {
+     "gate": "1-Reproducible",
+     "challenge": "Re-fetch byte-identity and openssl RSA-ok reproduce; no dispute.",
+     "upheld": true
+    },
+    {
+     "gate": "2-Deterministic",
+     "challenge": "Fingerprint derivations are deterministic; no dispute.",
+     "upheld": true
+    },
+    {
+     "gate": "5-Evidenced",
+     "challenge": "Baseline-vs-fresh byte identity, offsets, fingerprints, masked quotes all present; no key material leaked; no dispute.",
+     "upheld": true
+    },
+    {
+     "gate": "6-Non-speculative",
+     "challenge": "The exposure oracle was observed; the capability half was correctly NOT run and kept out of the verdict; no dispute.",
+     "upheld": true
+    },
+    {
+     "gate": "8-Evidence-integrity/G-Tripwire",
+     "challenge": "All requests hit only web.archive.org; key used only in local openssl; stop-at-proof honored; k/ confirmed empty and temp cleanup confirmed; no dispute.",
+     "upheld": true
+    }
+   ]
+  }
+ },
+ "workflowProgress": [
+  {
+   "type": "workflow_phase",
+   "index": 1,
+   "title": "Validate"
+  },
+  {
+   "type": "workflow_phase",
+   "index": 2,
+   "title": "Skeptic"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 1,
+   "label": "validator:secrets",
+   "phaseIndex": 1,
+   "phaseTitle": "Validate",
+   "agentId": "a312df98e0b341fa0",
+   "model": "claude-opus-4-8",
+   "state": "done",
+   "startedAt": 1797135328404,
+   "queuedAt": 1797135328402,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "confirmed — the sensitive-information-disclosure finding is…",
+   "promptPreview": "Hard rules (authorized bug-bounty engagement on instant-gaming.com; you are an independent VALIDATOR, you did not find this):\n- Network: ONLY https://web.archive.org (at most 4 GET requests, for the archived copies named below). NO request to servers.instant-gaming.com or any instant-gaming host, NO request to FastSpring, Chatwoot, Gleap, pockethost.app, xrealm.cloud, Firebase or any vendor. Never…",
+   "promptFramed": true,
+   "lastProgressAt": 1797135694391,
+   "tokens": 110444,
+   "toolCalls": 20,
+   "durationMs": 365986,
+   "resultPreview": "{\"network_log\":[\"GET https://web.archive.org/web/20250926194053id_/https://servers.instant-gaming.com/core-config.json?cachebuster=1758915653694 -> HTTP 200, 2533 bytes (identity; JSON)\",\"GET https://web.archive.org/web/20250926194050id_/https://servers.instant-gaming.com/main.dart.js -> HTTP 200, 1529335 bytes (gzip; decodes to 8702618 bytes)\",\"No other network egress. Zero requests to servers.in…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 2,
+   "label": "skeptic:secrets",
+   "phaseIndex": 2,
+   "phaseTitle": "Skeptic",
+   "agentId": "a71f52a0bf4c0e8d8",
+   "model": "claude-opus-4-8",
+   "state": "done",
+   "startedAt": 1797135694398,
+   "queuedAt": 1797135694396,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "Low (P4) at best against this IG program — realistically In…",
+   "promptPreview": "Hard rules (authorized bug-bounty engagement on instant-gaming.com; you are an independent VALIDATOR, you did not find this):\n- Network: ONLY https://web.archive.org (at most 4 GET requests, for the archived copies named below). NO request to servers.instant-gaming.com or any instant-gaming host, NO request to FastSpring, Chatwoot, Gleap, pockethost.app, xrealm.cloud, Firebase or any vendor. Never…",
+   "promptFramed": true,
+   "lastProgressAt": 1797135851968,
+   "tokens": 73955,
+   "toolCalls": 7,
+   "durationMs": 157570,
+   "resultPreview": "{\"agree_with_band\":false,\"recommended_band\":\"Low (P4) at best against this IG program — realistically Informational / likely N-A pending IG written confirmation of (a) that it owns/controls the asset and (b) live reuse of the keys. The validator's Medium overbands IG-specific impact: it scores the raw secret-ness of the material without discounting that the secrets belong to the third-party Pocket…"
+  }
+ ],
+ "totalTokens": 184399,
+ "totalToolCalls": 27
+}

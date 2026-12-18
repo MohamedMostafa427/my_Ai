@@ -1,0 +1,64 @@
+[
+ "template",
+ "<script type=\"text/gtmscript\">try{var content_ids=",
+ [
+  "escape",
+  [
+   "macro",
+   3
+  ],
+  8,
+  16
+ ],
+ ".map(function(a){return a.item_id}),contents=",
+ [
+  "escape",
+  [
+   "macro",
+   3
+  ],
+  8,
+  16
+ ],
+ ".map(function(a){return{id:a.item_id,quantity:a.quantity}}),num_items=",
+ [
+  "escape",
+  [
+   "macro",
+   3
+  ],
+  8,
+  16
+ ],
+ ".reduce(function(a,b){return a+b.quantity},0);fbq(\"track\",\"Purchase\",{value:",
+ [
+  "escape",
+  [
+   "macro",
+   10
+  ],
+  8,
+  16
+ ],
+ ",currency:",
+ [
+  "escape",
+  [
+   "macro",
+   13
+  ],
+  8,
+  16
+ ],
+ ",content_name:",
+ [
+  "escape",
+  [
+   "macro",
+   42
+  ],
+  8,
+  16
+ ],
+ ",content_type:\"product\",content_ids:content_ids,contents:contents,num_items:num_items})}catch(a){console.log(\"GTM err: \"+a)};</script>"
+]

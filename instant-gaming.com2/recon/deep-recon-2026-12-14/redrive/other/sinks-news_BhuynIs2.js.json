@@ -1,0 +1,14 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/BhuynIs2.js",
+ "label": "news:BhuynIs2.js",
+ "size": 223,
+ "cats": {
+  "exec_html_sink": [
+   {
+    "off": 77,
+    "match": "innerHTML",
+    "ctx": "function e(){function e(e){let t=document.createElement(`textarea`);return t.innerHTML=e,t.value}function t(e){return e?e.charAt(0).toUpperCase()+e.slice(1).toLowerCase():``}return{decodeHtml:e,capitalize:t}}export{e as t};"
+   }
+  ]
+ }
+}

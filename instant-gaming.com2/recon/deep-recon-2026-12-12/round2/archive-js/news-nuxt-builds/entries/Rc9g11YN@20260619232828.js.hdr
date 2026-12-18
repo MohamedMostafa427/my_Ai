@@ -1,0 +1,45 @@
+# wayback id_ fetch: https://web.archive.org/web/20260619232828id_/https://news.instant-gaming.com/_nuxt/Rc9g11YN.js
+# final: https://web.archive.org/web/20260619232828id_/https://news.instant-gaming.com/_nuxt/Rc9g11YN.js
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:37:17 GMT
+Content-Type: text/javascript
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Fri, 19 Jun 2026 23:28:28 GMT
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: keep-alive
+x-archive-orig-server: cloudflare
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Tue, 16 Jun 2026 15:58:03 GMT
+x-archive-orig-age: 89247
+x-archive-orig-cf-cache-status: HIT
+x-archive-orig-cache-control: public, max-age=2678400
+x-archive-orig-expires: Mon, 20 Jul 2026 23:28:28 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-etag: W/"65461020978c0-br"
+x-archive-orig-cf-ray: a0e64f722fd3982f-YYZ
+x-archive-orig-alt-svc: h3=":443"; ma=86400
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Fri, 19 Jun 2026 23:28:28 GMT
+link: <https://news.instant-gaming.com/_nuxt/Rc9g11YN.js>; rel="original", <https://web.archive.org/web/timemap/link/https://news.instant-gaming.com/_nuxt/Rc9g11YN.js>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://news.instant-gaming.com/_nuxt/Rc9g11YN.js>; rel="timegate", <https://web.archive.org/web/20260616183947/https://news.instant-gaming.com/_nuxt/Rc9g11YN.js>; rel="first memento"; datetime="Tue, 16 Jun 2026 18:39:47 GMT", <https://web.archive.org/web/20260616184002/https://news.instant-gaming.com/_nuxt/Rc9g11YN.js>; rel="prev memento"; datetime="Tue, 16 Jun 2026 18:40:02 GMT", <https://web.archive.org/web/20260619232828/https://news.instant-gaming.com/_nuxt/Rc9g11YN.js>; rel="memento"; datetime="Fri, 19 Jun 2026 23:28:28 GMT", <https://web.archive.org/web/20260619232828/https://news.instant-gaming.com/_nuxt/Rc9g11YN.js>; rel="last memento"; datetime="Fri, 19 Jun 2026 23:28:28 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: archiveteam_archivebot_go_20260620000149_c0ee9f92/www.iofreeonline.com-inf-20260619-030925-3sdwf-00008.warc.gz
+server-timing: captures_list;dur=0.495374, exclusion.robots;dur=0.054311, exclusion.robots.policy;dur=0.043504, esindex;dur=0.009497, cdx.remote;dur=91.083413, LoadShardBlock;dur=141.975798, PetaboxLoader3.datanode;dur=113.890588, Locations.resolve;dur=408.322309, load_resource;dur=505.961511
+x-app-server: wwwb-app222-dc8
+x-ts: 200
+x-tr: 767
+server-timing: TR;dur=0,Tw;dur=845,Tc;dur=6
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

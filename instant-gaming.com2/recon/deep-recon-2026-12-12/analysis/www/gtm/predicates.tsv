@@ -1,0 +1,25 @@
+0	{"function": "_eq", "arg0": ["macro", 0], "arg1": "gtm.js"}
+1	{"function": "_eq", "arg0": ["macro", 0], "arg1": "consentUpdated"}
+2	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeProductAdded"}
+3	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeBeginCheckout"}
+4	{"function": "_eq", "arg0": ["macro", 0], "arg1": "promotionClick"}
+5	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eePurchase"}
+6	{"function": "_eq", "arg0": ["macro", 0], "arg1": "done"}
+7	{"function": "_re", "arg0": ["macro", 0], "arg1": "eeProductsListView"}
+8	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeProductDetailView"}
+9	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeCheckoutAddPaymentMethod"}
+10	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeCartView"}
+11	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeViewPromotion"}
+12	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeProductRemoved"}
+13	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeAddToWishlist"}
+14	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeLogin"}
+15	{"function": "_eq", "arg0": ["macro", 0], "arg1": "eeSignup"}
+16	{"function": "_cn", "arg0": ["macro", 24], "arg1": "Newbuyer"}
+17	{"function": "_eq", "arg0": ["macro", 0], "arg1": "GAEvent"}
+18	{"function": "_eq", "arg0": ["macro", 0], "arg1": "gtm.init_consent"}
+19	{"function": "_eq", "arg0": ["macro", 0], "arg1": "ig_cookies_consent"}
+20	{"function": "_eq", "arg0": ["macro", 0], "arg1": "gtm.scrollDepth"}
+21	{"function": "_re", "arg0": ["macro", 30], "arg1": "(^$|((^|,)6054797_212($|,)))"}
+22	{"function": "_eq", "arg0": ["macro", 0], "arg1": "gtm.load"}
+23	{"function": "_re", "arg0": ["macro", 38], "arg1": "^\\/..\\/(rechercher|search|suche|busquedas|ricerca|soke|wyszukaj|pesquisar|soka|soeg)\\/", "ignore_case": true}
+24	{"function": "_eq", "arg0": ["macro", 0], "arg1": "gtm.dom"}

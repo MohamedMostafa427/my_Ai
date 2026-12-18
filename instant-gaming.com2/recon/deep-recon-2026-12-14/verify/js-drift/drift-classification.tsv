@@ -1,0 +1,5 @@
+# SUPERSEDED — the earlier sha "CHANGED-BYTES (30)" was spurious: all 30 /min/ fetches
+# returned Cloudflare MANAGED CHALLENGE pages (403), not bundle bytes. See MANIFEST.md.
+# Bundle-content drift is UNRESOLVED (blocked by CF managed challenge on direct asset fetch).
+name	class	note
+ALL(30)	CF-MANAGED-CHALLENGE	403 interstitial, not JS; contents unretrieved via curl

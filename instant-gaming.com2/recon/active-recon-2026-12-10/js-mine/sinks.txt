@@ -1,0 +1,41 @@
+# sinks.txt — client-side exec / injection / redirect sinks (www + news)
+
+## === HTML-injection sinks (XSS surface) ===
+el.innerHTML=window.igSanitizeHtml(binding.value)   [www]  custom Vue directive (v-html-like).
+#   -> Renders HTML after passing through window.igSanitizeHtml(). This is NOT DOMPurify and NOT
+#      sanitize-html (no such lib ref); it is a custom GLOBAL sanitizer whose definition is NOT in
+#      these bundles. Security of EVERY directive-rendered field hinges on it. LEAD: recover + audit
+#      window.igSanitizeHtml (staged_probe). NB inherited memory: XSS largely server-checked on IG.
+insertAdjacentHTML('beforeend',toAppend)            library DOM-append (select2-ish); src not app-tainted here.
+# remaining ~53 innerHTML / 8 outerHTML hits = Vue/Nuxt runtime + chartjs toDataURL + select2 internals (framework noise).
+
+## === Exec sinks ===
+# eval( : ABSENT (0).  dangerouslySetInnerHTML: ABSENT.  document.write: ABSENT.
+Function("return this")()                           benign global-object polyfill (webpack/lodash), NOT user-controlled. (4x, all polyfill-class)
+
+## === Redirect sinks (location.*) ===
+# news auth flow (OPEN-REDIRECT / auth-bounce candidate):
+location.replace(`${getNewsDomain()}${createAccount}?redirectTo=b:<base64(location.href)>`)   [news DXb2zgSG.js]
+location.replace(url.toString())  where url = new URL(authDomain + 'authentication/login'), redirectTo param set
+#   -> redirectTo is base64("b:"+href) of current page; after auth user is bounced to it.
+#      LEAD: is redirectTo validated server-side? (staged_probe on auth.instant-gaming.com)
+# www payment/order redirects (server-response-controlled -> lower priority):
+location.href=data.order.redirect_url
+location.href=response.redirection
+location.href=response.redirect_url
+location.href=this.order.order_history_url  /  orderHistoryUrl
+location.href=this.savedCard.fallbackUrl||window.historyListingUrl
+location.href=window.location.href+'?showLoginBox=true'   (benign)
+
+## === postMessage sinks ===
+# NATIVE WEBVIEW BRIDGE (net-new observable: IGABridge):
+window.webkit.messageHandlers.IGABridge.postMessage(message)   [iOS WKWebView]
+window.IGABridge.sendMessage(JSON.stringify(message))          [Android]
+#   -> page<->native-app bridge; messages flow web->native. Pairs with recon/mobile-2026-12-10/ APK.
+# YouTube iframe control: postMessage(JSON.stringify({event:'command',func:'pauseVideo'}))  (benign embed)
+# news worker/state channel: t?.postMessage({value:n.encode(l.value)}) + n.decode(...)  (encode/decode sync)
+# NO window 'message' event LISTENER with a DOM-write sink found; no event.origin-gated receiver in these bundles.
+
+## === Wizaly @js: eval sink (filed f13100531) ===
+# ABSENT from this bundle set (wizaly/wiztrack/@js:/wiz_product/esv_product/utm_product all 0 hits).
+# It lives in the external analytics tag file (tag_<AID>_<TID>.js), not here. Do NOT re-investigate.

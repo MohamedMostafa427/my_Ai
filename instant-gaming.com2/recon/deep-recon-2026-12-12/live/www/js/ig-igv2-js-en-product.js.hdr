@@ -1,0 +1,19 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 200 
+date: Sat, 12 Dec 2026 16:15:34 GMT
+content-type: application/x-javascript; charset=utf-8
+server: cloudflare
+expires: Mon, 11 Jan 2027 16:15:34 GMT
+vary: Accept-Encoding
+cache-control: public, max-age=2592000
+etag: W/"pub1796719912;gz"
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+last-modified: Tue, 08 Dec 2026 08:51:52 GMT
+set-cookie: __cf_bm=lqXX9uspt8_.A24Q3MATQewc75KwYJ_mAZdb8UrU1_A-1797092134.8231075-1.0.1.1-rRcVpi1GGZiIQDgG6A2phanURQ4AN_RVnwp.xMaxmNvR9SyatBZ7WpUEXgN6iTgvj0GCFUHn1elYnQqOoc8ZpUwLRz1JT7CiBIr8ooTR1ooH_IXH2hm4wCIEFuObvg1B; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Sat, 12 Dec 2026 16:45:34 GMT
+alt-svc: h3=":443"; ma=86400
+age: 33
+cf-cache-status: HIT
+cf-ray: a68e07529d64e23f-MRS
+

@@ -1,0 +1,17 @@
+{
+ "01-projects-saas.txt": {"present": ["login","password-reset","email-change","mfa","session","orgs","roles","invites","webhooks","export-import","graphql","rest-api"],
+   "notes": {"admin":"only 'member/admin/owner' role text","register":"/join?invite= is an invite accept, not signup","url-fetch":"webhook delivery belongs to webhooks"}},
+ "02-eshop.txt": {"present": ["login","session","checkout","coupons","search","rest-api"],
+   "notes": {"export-import":"blog slug contains 'export'","rest-api":"JSON cart API + /products/{id}"}},
+ "03-static-marketing.txt": {"present": [],
+   "notes": {"subscription-billing":"static pricing page linking to sales","webhooks":"static docs page","feature-flags":"/pro is an article","invites":"blog slug","admin":"job post","session":"word in prose","graphql":"word in prose"}},
+ "04-devtools-api.txt": {"present": ["api-keys","webhooks","sso-oauth","rest-api","session"],
+   "notes": {"session":"Bearer token session","login":"login is via OAuth only, no credential form"}},
+ "05-forum.txt": {"present": ["register","login","session","comments-richtext","file-upload","profile","notifications","admin"]},
+ "06-bank-portal.txt": {"present": ["login","mfa","session","export-import"]},
+ "07-cms-admin.txt": {"present": ["login","admin","file-upload","comments-richtext","session","rest-api","search"]},
+ "08-saml-enterprise.txt": {"present": ["saml","session","impersonation","export-import","admin"]},
+ "09-subscriptions.txt": {"present": ["subscription-billing","feature-flags","account-delete","login","session"]},
+ "10-mobile-backend.txt": {"present": ["login","session","graphql","url-fetch","rest-api"],
+   "notes": {"graphql":"GraphQL body on /v1/query, no /graphql path","login":"password grant token endpoint"}}
+}

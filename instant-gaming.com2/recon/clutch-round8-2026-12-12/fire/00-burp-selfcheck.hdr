@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Connection: close
+Cache-control: no-cache, no-store
+Pragma: no-cache
+X-Frame-Options: DENY
+Content-Type: text/html; charset=utf-8
+X-Content-Type-Options: nosniff
+

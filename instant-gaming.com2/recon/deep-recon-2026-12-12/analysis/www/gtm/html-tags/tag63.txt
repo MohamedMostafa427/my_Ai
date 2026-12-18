@@ -1,0 +1,44 @@
+[
+ "template",
+ "<script type=\"text/gtmscript\">soluteConversionTracking({VALUE:",
+ [
+  "escape",
+  [
+   "macro",
+   10
+  ],
+  8,
+  16
+ ],
+ ",ORDER_ID:",
+ [
+  "escape",
+  [
+   "macro",
+   8
+  ],
+  8,
+  16
+ ],
+ ",FACTOR:\"1\",AFFILIATION:",
+ [
+  "escape",
+  [
+   "macro",
+   9
+  ],
+  8,
+  16
+ ],
+ ",STATUS:",
+ [
+  "escape",
+  [
+   "macro",
+   43
+  ],
+  8,
+  16
+ ],
+ "});\nfunction soluteConversionTracking(a){var b=2592E6,c=localStorage.getItem(\"soluteclid\");c&&1==a.STATUS&&\"14235212\"==a.AFFILIATION&&(c=c.split(\" \",2),parseInt(c[0])+b>(new Date).getTime()?(b=\"https://cmodul.solutenetwork.com/conversion\",b+=\"?val\\x3d\"+encodeURIComponent(a.VALUE),b+=\"\\x26oid\\x3d\"+encodeURIComponent(a.ORDER_ID),b+=\"\\x26factor\\x3d\"+encodeURIComponent(a.FACTOR),b+=\"\\x26url\\x3d\"+encodeURIComponent(c[1]),a=new XMLHttpRequest,a.open(\"GET\",b),a.send()):localStorage.removeItem(\"soluteclid\"))}\n;</script>"
+]

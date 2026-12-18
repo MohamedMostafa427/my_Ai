@@ -1,0 +1,46 @@
+PASS: deep-recon-2026-12-14 / passive / archive  (TASK A2 archive+URL delta, zero IG traffic)
+METHOD: third-party only (Internet Archive CDX, urlscan.io, gau, OTX). Burp down; no target traffic.
+DATE(UTC): 2026-12-14
+
+=== RAW SOURCES (raw/) ===
+cdx-www-host-collapsed.txt   787,859  www collapsed, urlkey range START..'/fr/user/gamer-ec2bfd' (contiguous, complete for range)
+cdx-www-functional.txt       375,723  www collapsed minus product/user/image, range ..'/pt/pesquisar'
+cdx-www-tail-dirs.txt         16,349  www functional-dir filter (tools|igr|sixpack|api|admin|...), range ..'/es/igr'
+cdx-www-pfx-tools.txt             90  www /tools* prefix (complete)
+cdx-www-pfx-sixpack.txt            2  www /sixpack* prefix (complete)
+cdx-www-pfx-igr.txt            5,149  www /igr* prefix (complete; affiliate handles)
+cdx-news-host.txt             34,450  news.instant-gaming.com host (complete)
+cdx-auth-host.txt                750  auth.instant-gaming.com host (complete)
+cdx-servers-host.txt              43  servers.instant-gaming.com host (complete)
+cdx-search-host.txt                1  search.instant-gaming.com -> /search/products (JSON API)
+cdx-igstaff-domain.txt           378  igstaff.com domain (all subs)
+cdx-igteam-domain.txt          1,062  ig.team domain (all subs incl devops estate)
+urlscan-instant-gaming.com.json   56  urlscan.io results (anon cap)
+gau-igstaff.txt / gau-igteam.txt  352/3  gau (wayback+cc+otx+urlscan default providers)
+
+=== ANALYSIS (diff/) ===
+summary.json                 headline counts + host lists
+net-new-urls.txt             797,976  URLs not in 12-12 baseline (archive-urls-merged 107,625 + census net-new 212,864)
+net-new-templates.txt         32,671  normalized route templates not derivable from baseline URLs
+net-new-routes-ranked.tsv     full ranked (score desc)
+net-new-routes-interesting.tsv 14,593 score>0 (hunt-interest categorized)
+net-new-params.tsv             1,416  distinct net-new query params w/ counts
+net-new-js-urls.txt            5,766  (NOTE: ~all Cloudflare cdn-cgi/challenge-platform noise; no new app bundles)
+
+=== LEADS (leads/) ===
+devops-estate-endpoints.txt    1,068  ig.team/igstaff archived endpoints (metabase/gitlab/airflow/rancher/n8n/prometheus/node)
+news-api-endpoints.txt                news /{lang}/api/articles/{id}[-slug]/comments REST API
+legacy-action-dispatcher.txt          www /?action=redirect_product|product|wishlist|search|category&prod_id
+order-view-hash-params.txt            www order-view /{id}?amount&currency&hash&orderid&reference&state
+
+=== COVERAGE ===
+CDX page-pagination (420 www pages) NOT used; superseded by collapsed streams.
+Distinct-URL coverage 971,340 fresh (vs 80/420-page census 267,824). Functional-route keyspace: COMPLETE.
+Unpulled: www product/user catalog for langs sorting after '/fr/' (it,ja,ko,nl,pl,pt+,ro,ru,sk,sv,tr,uk,zh) -> collapse to KNOWN templates, 0 net-new routes.
+
+=== BLOCKED/GAPS ===
+IA CDX intermittently load-shedding ("Temporarily Offline") on parallel bursts -> serialized, recovered.
+Recency slice (from=20261212) BLOCKED: domain+host 'from' scans -> 504 Gateway Timeout (not retried past 2x).
+gau non-wayback providers + OTX -> empty (need API keys / CommonCrawl index down / OTX auth-required).
+urlscan.io anon search capped at 56 results.
+Net-new HOSTS in-scope: 0 (all fresh in-scope hosts already in 12-12 96-name inventory).

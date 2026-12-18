@@ -1,0 +1,23 @@
+host	route	content-security-policy	access-control-allow-origin	access-control-allow-credentials	strict-transport-security	cache-control	x-frame-options	x-content-type-options	server	x-powered-by	cf-cache-status	vary	set-cookie(name|flags)
+tk.instant-gaming.com	/p/v.gif				max-age=31536000; includeSubDomains	no-cache, no-store, must-revalidate			nginx				
+tk.instant-gaming.com	/t/i.gif				max-age=31536000; includeSubDomains	no-cache, no-store, must-revalidate			nginx				
+tk.instant-gaming.com	/t/once.gif				max-age=31536000; includeSubDomains	no-cache, no-store, must-revalidate			nginx				
+tk.instant-gaming.com	/t/s.gif				max-age=31536000; includeSubDomains	no-cache, no-store, must-revalidate			nginx				
+www.fb-analytics.com	/					max-age=0, s-maxage=0, no-store, no-cache, must-revalidate			cloudflare		DYNAMIC	Accept-Encoding	__utmc|expires;Max-Age;path;secure;HttpOnly;SameSite;Partitioned
+www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.{hex}:1797341728:YKlROXI1Jw98BUybwUdUieoKgfzvnboqV9K-Y3uA2Og/{hex}								cloudflare				cf_clearance|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires __cf_bm|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires
+www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js					private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0		nosniff	cloudflare				__cf_bm|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires
+www.instant-gaming.com	/cdn-cgi/challenge-platform/scripts/jsd/main.js		*			max-age=300, stale-if-error=10800, stale-while-revalidate=10800, public			cloudflare				__cf_bm|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires
+www.instant-gaming.com	/en/blog/{token}/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite auto|expires;Max-Age;path;secure;HttpOnly;SameSite PHPSESSID|path;secure;HttpOnly ig_pid|path __cf_bm|HttpOnly;SameSite;Partitioned;Secure;Path;Domain;Expires
+www.instant-gaming.com	/en/blog/{token}/comments/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate, no-cache, private	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite
+www.instant-gaming.com	/en/blog/{token}/comments/{id}				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate, no-cache, private	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite
+www.instant-gaming.com	/en/cart/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite
+www.instant-gaming.com	/en/my-orders/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite
+www.instant-gaming.com	/en/my-orders/{id}/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite
+www.instant-gaming.com	/en/payment/				max-age=31536000; includeSubDomains	no-store, no-cache, must-revalidate	SAMEORIGIN	nosniff	cloudflare		DYNAMIC	Accept-Encoding	ig_location|expires;Max-Age;path;secure;HttpOnly;SameSite
+www.instant-gaming.com	/min/ig-igv2-js-en-cartPage.js				max-age=31536000; includeSubDomains	public, max-age=2592000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/min/ig-igv2-js-en-payment.js				max-age=31536000; includeSubDomains	public, max-age=2592000		nosniff	cloudflare		HIT	Accept-Encoding	
+www.instant-gaming.com	/obh8/					private, max-age=900			cloudflare		DYNAMIC	Accept-Encoding	
+www.instant-gaming.com	/obh8/ag/g/c		https://www.instant-gaming.com	true		no-cache, no-store, must-revalidate			cloudflare		DYNAMIC		
+www.instant-gaming.com	/obh8/g/measurement/conversion		https://www.instant-gaming.com	true		no-cache, must-revalidate		nosniff	cloudflare		DYNAMIC		
+www.instant-gaming.com	/obh8/{token}					private, max-age=900			cloudflare		DYNAMIC	Accept-Encoding	
+www.instant-gaming.com	/themes/assets/store/barlow-regular-italic.woff2				max-age=31536000; includeSubDomains	public, max-age=31536000		nosniff	cloudflare		HIT	Accept-Encoding	

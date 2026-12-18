@@ -1,0 +1,142 @@
+--- com2-1210/ig-igv2-js-en.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en.js (beautified)
+@@ -6796,7 +6796,7 @@
+                     isFromWishlist: isFromWishlist ? 1 : 0,
+                     addedAt: addedAt,
+                     recomputeRecommendedItems: this.canRecomputeRecommendedItems
+-                }, callback, 'eeProductAdded', trackingExtra).then(() => {
++                }, callback, trackingExtra).then(() => {
+                     this.resetUndoAction();
+                 });
+             }, updateQuantity(item, quantity, callback) {
+@@ -6809,7 +6809,7 @@
+                     productId: item.product_id,
+                     quantity: quantity,
+                     recomputeRecommendedItems: this.canRecomputeRecommendedItems
+-                }, callback, quantity > 0 ? 'eeProductAdded' : 'eeProductRemoved');
++                }, callback);
+             }, updatePanelItemQuantity(item, quantity = null, event = null) {
+                 let value = null !== quantity ? quantity : item.quantity;
+                 const itemPreviousQuantity = item.quantity;
+@@ -6901,7 +6901,7 @@
+                 this._doCartAjax({
+                     process: 'cartMoveToWishlist',
+                     productId: productId,
+-                }, callback, 'eeProductRemoved');
++                }, callback);
+             }, canDisplayItemDiscount(item) {
+                 return !item.product.is_ig_gift_card && item.product.discount > 0;
+             }, hasWarnings(item) {
+@@ -6912,7 +6912,7 @@
+                 window.igPopin.showWarning({
+                     message: this.joinWarnings(item, '<br>')
+                 });
+-            }, _doCartAjax(postData, callback, trackingEventName, trackingExtra = {}) {
++            }, _doCartAjax(postData, callback, trackingExtra = {}) {
+                 postData.usid = this.getUsid();
+                 return $.ajax({
+                     type: 'POST',
+@@ -6929,9 +6929,8 @@
+                             if (null !== data.recommendedItems && data.recommendedItems.length >= this.recommendedItems.length) {
+                                 this.recommendedItems = data.recommendedItems;
+                             }
+-                            if (trackingEventName) {
+-                                let productToTrack = this._buildTrackingProduct(data.item.product, data.item.quantity);
+-                                this.trackCartEvent(productToTrack, trackingEventName, null, trackingExtra);
++                            if (0 !== data.quantityDelta) {
++                                this.trackCartEvent(this._buildTrackingProduct(data.item.product, Math.abs(data.quantityDelta)), data.quantityDelta > 0 ? 'eeProductAdded' : 'eeProductRemoved', null, trackingExtra);
+                             }
+                             if (data.warning) {
+                                 window.igPopin.showWarning({
+@@ -7023,6 +7022,7 @@
+                         },
+                         'items': ga4Products,
+                         'totalCurrencyValue': parseFloat(deltaCurrencyValue).toFixed(2),
++                        'totalCurrencyMinorUnitsValue': Math.round(deltaCurrencyValue * 100),
+                         'totalEuroValue': parseFloat(deltaEuroValue).toFixed(2),
+                         'itemsValue': parseFloat(deltaCurrencyValue).toFixed(2),
+                         'itemsValueEuro': parseFloat(deltaEuroValue).toFixed(2)
+@@ -7146,11 +7146,14 @@
+         $loginContainer = $('.login-container'),
+         $body = $('body');
+     let $header = $('.parallax');
++    const isPastTopMarker = function() {
++        return $nav.length > 0 && $(window).scrollTop() > $nav.offset().top;
++    };
+     $header.ready(function() {
+         $header = $('.parallax');
+         $(document).scroll(function() {
+             $header.css('top', ($(window).scrollTop() / 4) + 'px').css('bottom', '-' + ($(window).scrollTop() / 4) + 'px');
+-            $body.toggleClass('scrolled', $(window).scrollTop() > $nav.height());
++            $body.toggleClass('scrolled', isPastTopMarker());
+         });
+     });
+     headerHeightCallback = function() {
+@@ -7167,7 +7170,7 @@
+         resetHeaderHeight();
+         setTimeout(headerHeightCallback, 100);
+     });
+-    if ($(window).scrollTop() > $nav.height()) {
++    if (isPastTopMarker()) {
+         $body.addClass('scrolled');
+     }
+     $loginContainer.click(function(e) {
+@@ -7298,6 +7301,40 @@
+         }
+     });
+ });;
++(function() {
++    function init() {
++        const banner = document.querySelector('.recap-banner-top');
++        if (!banner) {
++            return;
++        }
++        let frame = null;
++        banner.addEventListener('pointermove', function(event) {
++            if ('touch' === event.pointerType) {
++                return;
++            }
++            banner.classList.add('is-hovered');
++            const rect = banner.getBoundingClientRect();
++            const x = (event.clientX - rect.left) / rect.width;
++            const y = (event.clientY - rect.top) / rect.height;
++            cancelAnimationFrame(frame);
++            frame = requestAnimationFrame(function() {
++                banner.style.setProperty('--pointer-x', (x * 100) + '%');
++                banner.style.setProperty('--pointer-y', (y * 100) + '%');
++            });
++        });
++        banner.addEventListener('pointerleave', function() {
++            cancelAnimationFrame(frame);
++            banner.classList.remove('is-hovered');
++            banner.style.removeProperty('--pointer-x');
++            banner.style.removeProperty('--pointer-y');
++        });
++    }
++    if ('loading' === document.readyState) {
++        document.addEventListener('DOMContentLoaded', init);
++    } else {
++        defer(init);
++    }
++})();;
+ var isSubmitting = false;
+ const recaptchaSiteKey = '6LcAtSoUAAAAAPGaTTvQstuQa4RwcuPVYMdNUxt6';
+ 
+@@ -10496,7 +10533,7 @@
+             return config.url + '?' + params.toString();
+         }
+ 
+-        function toAlgoliaHit(document) {
++        function toHit(document) {
+             const hit = Object.assign({}, document, {
+                 objectID: String(document.prod_id),
+                 platforms: (document.platforms || []).map(String)
+@@ -10545,7 +10582,7 @@
+                 }
+                 return response.json();
+             }).then(response => ({
+-                hits: response.hits.map(hit => toAlgoliaHit(hit.document)),
++                hits: response.hits.map(hit => toHit(hit.document)),
+                 nbHits: response.found,
+                 page: request.page,
+                 nbPages: Math.min(Math.ceil(response.found / request.hitsPerPage), Math.floor(config.paginationLimit / request.hitsPerPage)),

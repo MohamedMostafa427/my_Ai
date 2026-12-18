@@ -1,0 +1,55 @@
+{
+ "confirmed_complete": [
+  "Passive subdomain enumeration for instant-gaming.com + igstaff.com + ig.team (plus in-scope vendor zones gaming-cdn.com, fb-analytics.com) across 6 third-party sources: subfinder -all (88), crt.sh (36), certspotter (35), hackertarget (31), rapiddns (28), urlscan (5). Merged+deduped = 93 names, all raw bytes on disk under passive/subs/raw/.",
+  "NET-NEW = 0: today's 93 merged names are a strict subset of the baseline. 0 net-new vs baseline-96 (net-new.txt) and 0 vs known-union-113 (net-new-vs-union.txt). Parser cross-checked against independent jq extraction of crt.sh (identical, 36) and certspotter (identical, 35) - no in-scope CT name falls outside the known set.",
+  "DNS resolution of all 123 names (union-113 + 10 fresh wildcard controls) over public resolvers 1.1.1.1 AND 8.8.8.8, capturing A/AAAA/CNAME/NS/MX, saved as resolved-1.1.1.1.ndjson, resolved-8.8.8.8.ndjson, resolved.ndjson (merged, resolver-tagged).",
+  "DANGLING / sitting-duck check = 0 (matches baseline '0 dangling'): zero CNAME->NXDOMAIN, zero lame (SERVFAIL/REFUSED) delegations across both resolvers. The 7 flagged vendor-front CNAMEs (consent-api x2 Google-ghs, email.* x4 Mailgun, tk Wizaly) are the SAME set as 12-12 and all still CNAME->RESOLVES (vendor resource live) - none became NXDOMAIN, so none is newly takeoverable.",
+  "Wildcard DNS confirmed (fresh zzctl-* controls) on *.staging.instant-gaming.com, *.staging.igstaff.com, *.staging.gaming-cdn.com; confirmed ABSENT on staging.ig.team and staging.fb-analytics.com.",
+  "Origin change-watch vs baseline: only 5 A-record changes, ALL same-vendor-class IP rotation (Google ghs anycast / Mailgun GCP / Wizaly AWS eu-west-3). No host moved to a raw/unfronted origin; no host stopped resolving. ZERO IG-host HTTP/probe traffic this pass; clutch.* never contacted."
+ ],
+ "counts": {
+  "names_total_passive_merged": 93,
+  "names_resolved": 123,
+  "names_resolved_non_control": 106,
+  "fresh_wildcard_controls": 10,
+  "known_union_baseline": 113,
+  "baseline_all_names": 96,
+  "net_new": 0,
+  "dangling": 0,
+  "takeover_suffix_live_unchanged": 7,
+  "origin_a_changes_same_class": 5,
+  "wildcard_zones_confirmed": 3,
+  "passive_sources_ok": 6,
+  "passive_sources_blocked": 1
+ },
+ "gaps": [
+  "otx/alienvault passive_dns BLOCKED on all 5 zones: HTTP 403 'Authentication required' (now needs an API key). Not routed around (would require operator identity/key). crt.sh + subfinder + certspotter already cover the same CT ground, so impact on coverage is low.",
+  "certspotter fb-analytics.com page 2 = HTTP 429 rate_limited (page 1 captured 1 name). Minor; crt.sh fb-analytics.com (114KB) covers that zone's CT fully.",
+  "urlscan.io returned 0 results for igstaff.com and ig.team (empty result set, not an error) - those zones are simply not in urlscan's corpus; other sources cover them.",
+  "Wildcard-artifact ambiguity: because *.staging.{instant-gaming,igstaff,gaming-cdn}.com are wildcards, specific staging host-names seen in CT cannot be confirmed as distinct live services from DNS alone - disambiguation needs a live HTTP probe (operator live step), out of scope for this passive pass.",
+  "Resolution tool: the task named dnsx; dnsx hung pathologically (>10 min, zero output, retry-timeouts on NS/MX for the ~36 NXDOMAIN names, likely resolver-side throttling of our high query volume) and was killed. Completed with dig over the identical two public resolvers (same passive DNS action, the method the 12-12 baseline used). Not an auto-mode block and not a scope change, but noting the deviation from the literal tool named."
+ ],
+ "net_new": [],
+ "raw_persisted": [
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/all-names-2026-12-14.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/name-sources.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/net-new.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/net-new-vs-union.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/resolve-names.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/resolved-1.1.1.1.ndjson",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/resolved-8.8.8.8.ndjson",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/resolved.ndjson",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/dns-classified-2026-12-14.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/flagged-2026-12-14.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/dns-summary-2026-12-14.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/origin-changes-2026-12-14.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/delta-result.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/sources-log.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/sources-status.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/MANIFEST.md",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/collect.done",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/raw/ (40 raw source responses: subfinder-all.txt, crtsh-*.json x5, certspotter-*.json x11, hackertarget-*.txt x5, rapiddns-*.html x5, urlscan-*.json x5, otx-*.json x5)",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/per-source-names/ (7 parsed per-source name lists)"
+ ],
+ "summary": "TASK A1 subdomain + DNS change-watch delta is a clean, fully-evidenced NEGATIVE: no change in attack surface vs the 12-12 baseline. Passive enumeration from 6 third-party sources (zero IG-host traffic; clutch never touched) merged to 93 names, every one of which is already in the known baseline set (union-113) - NET-NEW = 0 (verified both vs baseline-96 and vs union-113, and the crt.sh/certspotter parse was cross-checked against independent jq extraction). All 123 names were resolved over public resolvers 1.1.1.1 and 8.8.8.8 (A/AAAA/CNAME/NS/MX via dig after dnsx hung). DANGLING / sitting-duck = 0 (zero CNAME->NXDOMAIN, zero lame NS), matching the baseline '0 dangling' fact. The only CNAME-into-takeover-prone-suffix hosts are the same 7 vendor fronts as baseline (Google ghs x2, Mailgun x4, Wizaly x1) and all still resolve - not newly takeoverable. Five A-record deltas are all same-vendor-class IP rotation; no host moved to a raw origin. Wildcard DNS re-confirmed on the three *.staging.{instant-gaming,igstaff,gaming-cdn}.com zones (so CT-sourced staging names stay ambiguous without a live probe). One source blocked: otx/alienvault (403 auth-required) - skipped, not routed around. Nothing net-new to stage for the operator; DNS posture is unchanged."
+}

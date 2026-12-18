@@ -1,0 +1,12 @@
+route_name	paths(de|en|es|fr|it|pt)	chunk	api_calls	param_encoding	evidence
+index	/ ; /{lang}	zBo8f7oZ	GET home; GET articles/latest?page	-	beautified/news_BkUBPHdH.js:1988-2208
+articles-id	/de/artikel/:id() | /en/articles/:id() | /es/articulos/:id() | /fr/articles/:id() | /it/articoli/:id() | /pt/artigos/:id()	DeRZWLsq	GET articles/{id}; comments/reactions/votes/report	params.id NOT encoded (DeRZWLsq:2507)	beautified/news_BkUBPHdH.js:1988-2208
+categories-slug	/de/kategorien/:slug() | /en/categories/:slug() | /es/categorias | /fr/categories | /it/categorie | /pt/categorias	CUxUMl8_	GET categories/{slug}?page	params.slug NOT encoded (CUxUMl8_:84,104)	beautified/news_BkUBPHdH.js:1988-2208
+guidelines	/en/community-guidelines (+localized)	BlixWHoj	GET guidelines	-	
+privacy	/en/privacy-policy (+localized)	D0vM_ARq	GET privacy	-	
+reviews	/en/reviews | /fr/tests | /es/resenas | /it/recensioni (+de/pt)	BHGGKQUh	GET reviews?page	-	
+search	/en/search | /de/suche | /es/busquedas | /fr/recherche | /it/ricerca | /pt/busca	DV49py_o (+jQmijgDn, qCiR3Eb8)	GET articles/search?query&page	query encodeURIComponent (jQmijgDn:24)	
+stories	/en/stories | /de/chroniken | /es/historias | /fr/chroniques | /it/storie | /pt/cronicas	C828Nsyb	GET stories?page	-	
+terms	/en/terms-of-use (+localized)	Blcw7un4	GET terms	-	
+(layout)	default layout	1d95YD_Z	consent-api POST; profiler link (dev)	-	beautified/news_BkUBPHdH.js:2821
+(error)	404 / 500	DyuMXHGB / 01Oi3RZd	-	-	

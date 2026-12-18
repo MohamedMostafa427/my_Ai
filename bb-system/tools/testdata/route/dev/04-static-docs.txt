@@ -1,0 +1,7 @@
+# SYNTHETIC dev — static docs + marketing, traps only (docs.r4.example.test)
+GET https://docs.r4.example.test/docs/api/authentication -> 200   "Send Authorization: Bearer <YOUR_API_KEY>"
+GET https://docs.r4.example.test/docs/webhooks -> 200   example: {"url":"https://your.server/hook","events":["push"]}
+GET https://docs.r4.example.test/login -> 404
+GET https://docs.r4.example.test/blog/why-we-moved-off-jwt -> 200
+GET https://docs.r4.example.test/pricing -> 200 Free / Team / Enterprise
+Server: cloudfront

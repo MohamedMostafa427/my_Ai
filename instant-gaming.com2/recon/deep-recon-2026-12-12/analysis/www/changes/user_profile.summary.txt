@@ -1,0 +1,30 @@
+# ig-igv2-js-en-user_profile.js vs sib-0803/www-user_profile.js [primary]
+# lines added 66 removed 68; security-keyword lines: +18 -5
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++17: $('#ig-profile-games-more').click(function() {
++24: $.ajax({
++25: url: window.location.pathname,
++28: process: 'getUserGames',
++30: usid: $('meta[name=ig-usid]').attr('content')
++35: $('#ig-profile-section-games').append(response.html);
++326: ban: 'Ban this user',
++327: unban: 'Unban this user',
++328: confirmBan: 'Are you sure you want to ban %s from posting any feedback on the site?' + ' This action can be reverted from the BO',
++329: confirmUnban: 'Are you sure you want to let %s post feedback on the site again?',
++332: $('.profile-feedback-ban').click(function() {
++334: let isBanned = '1' === String($button.data('banned'));
++337: message: (isBanned ? FEEDBACK_BAN_LANG.confirmUnban : FEEDBACK_BAN_LANG.confirmBan).replace('%s', window.igSanitizeHtml($button.data('nickname'))),
++340: $.ajax({
++341: url: window.location.href,
++344: process: 'toggle_feedback_ban',
++345: usid: $('meta[name=ig-usid]').attr('content')
++356: $button.find('span').text(response.is_banned ? FEEDBACK_BAN_LANG.unban : FEEDBACK_BAN_LANG.ban);
+
+## REMOVED (security-keyword lines)
+-40: $.ajax({
+-41: url: $form.attr('action'),
+-43: data: $form.serialize() + "&process=change_rname",
+-51: window.location.reload();
+-216: if ($('.ig-profile-achievement12.ig-profile-achievement-unactive').length > 0) {

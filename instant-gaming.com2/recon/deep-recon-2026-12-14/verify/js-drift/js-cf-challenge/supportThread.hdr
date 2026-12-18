@@ -1,0 +1,22 @@
+HTTP/2 403 
+date: Mon, 14 Dec 2026 16:12:38 GMT
+content-type: text/html; charset=UTF-8
+accept-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+cf-mitigated: challenge
+content-security-policy: default-src 'none'; script-src 'nonce-sQJPxBXPrm1vUH1e09PxaR' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'
+server: cloudflare
+critical-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+cross-origin-embedder-policy: require-corp
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+origin-agent-cluster: ?1
+permissions-policy: accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+referrer-policy: same-origin
+server-timing: chlray;desc="a69e7dc52a96d893"
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+vary: accept-encoding
+set-cookie: __cf_bm=1T7igrFX_FPfDPZ.a3oVNK8VUF3vZ7djP3M7.QFZ700-1797264758.5852387-1.0.1.1-9k7z_St6ksS_VM3CRCByWgG9BR8J80QtK3c5KkUY4e17rpUaSR2BmzgQZMguG4UEUkQokJr6oXeGRJaxjb32YBoXkc_Vp7nqyxG05LjSnP8DGdSpweco4jk0D7CJk0iR; HttpOnly; Secure; Path=/; Domain=instant-gaming.com; Expires=Mon, 14 Dec 2026 16:42:38 GMT
+cf-ray: a69e7dc52a96d893-MRS
+alt-svc: h3=":443"; ma=86400
+

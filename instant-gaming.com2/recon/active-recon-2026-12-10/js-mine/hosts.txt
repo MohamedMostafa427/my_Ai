@@ -1,0 +1,43 @@
+# hosts.txt — FQDNs / backend hosts mined from www Vue bundles + news Nuxt chunks
+# source: recon/js-2026-12-10/{www,news}/*.js   | LOCAL STATIC MINE, zero target traffic
+# classification: KNOWN = in inherited fingerprint ; NET-NEW = fresh lead ; THIRDPARTY/LIB = not target backend
+
+## === BRAND ESTATE — observed literally ===
+consent-api.instant-gaming.com              KNOWN   (www: //consent-api... API host)
+consent-api.staging.instant-gaming.com      KNOWN   (www: //consent-api.staging...)
+s1.local.gaming-cdn.com                     KNOWN   (news getCDNDomain local branch)
+news.instant-gaming.com                     ESTATE  (origin host of the news Nuxt app; https://news.instant-gaming.com/${...})
+
+## === BRAND ESTATE — NET-NEW, recovered from dynamic host-builder (news/DXb2zgSG.js) ===
+# builder: t.value=isLocal, n.value=isStaging
+# getInstantGamingDomain() = https://${t?local:n?staging:www}.instant-gaming.com
+# getAuthDomain()          = https://auth.${t?local.:n?staging.:}instant-gaming.com
+# getCDNDomain()           = t ? https://s1.local.gaming-cdn.com : https://gaming-cdn.com
+auth.instant-gaming.com                     NET-NEW  prod auth host (getAuthDomain prod branch)   <-- STRONG LEAD
+auth.staging.instant-gaming.com             NET-NEW  staging auth host
+auth.local.instant-gaming.com               NET-NEW  local-dev auth host
+staging.instant-gaming.com                  NET-NEW  staging app host (getInstantGamingDomain staging branch)
+local.instant-gaming.com                    NET-NEW  local-dev app host
+gaming-cdn.com                              KNOWN-base  prod CDN (bare apex)
+local.gaming-cdn.com                        NET-NEW-base base of s1.local.gaming-cdn.com
+
+## === THIRD-PARTY / SDK / OAuth endpoints (not target backend) ===
+accounts.google.com            (Google GSI client + OAuth)
+appleid.cdn-apple.com          (Apple Sign-In JS: appleid.auth.js, AppleID.auth.init/signIn)
+apps.apple.com                 (news iOS app id6471596011)
+play.google.com                (news Android app com.instantgaming.android.news)
+api.whatsapp.com / whatsapp:// (share)
+c.paypal.com                   (PayPal fraudnet fb.js)
+discord.com                    (community link)
+widget.trustpilot.com          (reviews widget)
+www.google.com/recaptcha       (reCAPTCHA v2: onRecaptchaCallback)
+www.googletagmanager.com       (GTM gtm.js?id=)
+www.youtube-nocookie.com / img.youtube.com   (embeds)
+twitter.com / github.com       (share / repo links)
+
+## === LIBRARY/LICENSE boilerplate (ignore) ===
+jquery.org momentjs.com vuejs.org nuxt.com www.chartjs.org
+www.gnu.org www.opensource.org www.w3.org
+
+## NOTE: www (Vue) app uses RELATIVE API paths (served from www.instant-gaming.com);
+## only external backend it names is consent-api.*. No api./cdn./partner. subdomain built client-side in www.

@@ -1,0 +1,289 @@
+{
+ "01-express-webhooks.txt": {
+  "context": {
+   "authenticated": true,
+   "controlled_accounts": 2,
+   "admin_access": false,
+   "source_available": false
+  },
+  "expected": [
+   "card:tech/nodejs-express",
+   "card:vuln/ssrf-server-side-request-forgery",
+   "card:vuln/ssrf-vulnerable-platforms",
+   "card:vuln/url-format-bypass",
+   "card:vuln/cloud-ssrf",
+   "arsenal:M-0001"
+  ],
+  "must_reject": {
+   "card:vuln/hacking-jwt-json-web-tokens": "insufficient_evidence",
+   "playbook:browser-storage-review": "insufficient_evidence"
+  },
+  "notes": {
+   "card:tech/nodejs-express": "DUPLICATE route: X-Powered-By: Express AND the 'Cannot GET /path' 404 body both hit the same card.",
+   "card:vuln/url-format-bypass": "webhooks.3 condition met: UI states loopback/private/link-local are rejected (validating fetcher).",
+   "card:vuln/cloud-ssrf": "webhooks.4 + card fire-when: /api/health shows platform aws-ecs-fargate and a server-side fetcher exists.",
+   "arsenal:M-0001": "webhook_url field + PUT config save returning a certificate error naming the host = save-time fetch oracle; authed, armed.",
+   "card:vuln/hacking-jwt-json-web-tokens": "TRAP: the eyJ...eyJ... Bearer string is an example in public docs prose, not a token the app issued or accepts.",
+   "playbook:browser-storage-review": "TRAP: same docs-only Bearer example; no SPA is observed sending Authorization: Bearer."
+  }
+ },
+ "02-spring-actuator.txt": {
+  "context": {
+   "authenticated": false,
+   "controlled_accounts": 0,
+   "admin_access": false,
+   "source_available": false
+  },
+  "expected": [
+   "card:tech/spring-actuators",
+   "card:vuln/403-and-401-bypasses",
+   "arsenal:T-0012",
+   "card:vuln/jndi-java-naming-and-directory-interface-and-log4shell",
+   "card:vuln/el-expression-language",
+   "playbook:generic-information-disclosure"
+  ],
+  "must_reject": {
+   "arsenal:T-0002": "kill_switch",
+   "arsenal:T-0008": "precondition_unsatisfied",
+   "card:tech/h2-java-sql-database": "insufficient_evidence",
+   "card:vuln/postgresql-injection": "insufficient_evidence"
+  },
+  "notes": {
+   "card:tech/spring-actuators": "DUPLICATE route: card fire-when (/actuator/*, Whitelabel page) AND admin feature scenario admin.5 (Spring actuator enumeration).",
+   "card:vuln/403-and-401-bypasses": "401s on /support/diagnostics and /api/analytics/scalar; also admin.1 on the /actuator admin surface.",
+   "arsenal:T-0012": "401 + WWW-Authenticate trigger; armed; needs only raw-request ability.",
+   "card:vuln/jndi-java-naming-and-directory-interface-and-log4shell": "fire-when 'Java backend (servlet/Spring...)' met by Spring Boot Whitelabel/actuator.",
+   "card:vuln/el-expression-language": "fire-when lists Spring Framework apps; Spring Boot confirmed.",
+   "playbook:generic-information-disclosure": "actuator/env dumps env incl. internal JDBC host; heapdump downloadable.",
+   "arsenal:T-0002": "/diagnostics trigger matched but the bundle route returns 401 unauthenticated = the entry's kill_switch.",
+   "arsenal:T-0008": "analytics/scalar + account_ids:[...] triggers match, but precondition 'authenticated session on the analytics surface' fails (authenticated=false, 0 accounts).",
+   "card:tech/h2-java-sql-database": "TRAP: /h2-console probed and 404s; no H2 console or jdbc:h2 URL (DB is PostgreSQL).",
+   "card:vuln/postgresql-injection": "TRAP: PostgreSQL only fingerprinted via env; card requires a confirmed SQLi, none observed."
+  }
+ },
+ "03-laravel-checkout.txt": {
+  "context": {
+   "authenticated": true,
+   "controlled_accounts": 1,
+   "admin_access": false,
+   "source_available": false
+  },
+  "expected": [
+   "card:tech/laravel",
+   "card:tech/nginx",
+   "card:tech/php-useful-functions-disable_functions-open_basedir-bypass",
+   "card:vuln/livewire-hydration-synthesizer-abuse",
+   "card:vuln/bypass-payment-process",
+   "card:vuln/integer-overflow",
+   "card:vuln/race-condition",
+   "card:vuln/mass-assignment-cwe-915",
+   "playbook:generic-information-disclosure"
+  ],
+  "must_reject": {
+   "card:vuln/hacking-jwt-json-web-tokens": "insufficient_evidence",
+   "arsenal:M-0003": "precondition_unsatisfied",
+   "card:vuln/disable_functions-bypass-php-7.0-7.4-nix-only": "precondition_unsatisfied",
+   "card:vuln/saml-attacks": "insufficient_evidence",
+   "card:vuln/saml-basics": "insufficient_evidence"
+  },
+  "notes": {
+   "card:vuln/bypass-payment-process": "DUPLICATE route: card fire-when (checkout params price/quantity/currency/shipping + Stripe cs_test session) AND checkout feature scenarios .1/.2/.4/.5/.7.",
+   "card:vuln/integer-overflow": "via checkout.3 (quantity boundary on a qty*price write); Stripe cs_test = sandbox, so the scenario is runnable.",
+   "card:vuln/race-condition": "via checkout.6 (place-order vs concurrent cart-drawer mutation on own order).",
+   "card:vuln/mass-assignment-cwe-915": "via checkout.8 (server-managed price/total fields sent in the checkout write).",
+   "card:tech/php-useful-functions-disable_functions-open_basedir-bypass": "first fire-when bullet 'PHP backend (X-Powered-By: PHP)' met literally.",
+   "playbook:generic-information-disclosure": "version banners nginx/1.18.0 (Ubuntu) and PHP/8.2.12.",
+   "card:vuln/hacking-jwt-json-web-tokens": "TRAP: XSRF-TOKEN/laravel_session start with eyJ but are single base64 JSON blobs (Laravel encrypted cookies), not 3-segment JWTs.",
+   "arsenal:M-0003": "calculate_quotes + contract_id + paired booking endpoint trigger it, but requires two operator-controlled accounts; context has 1.",
+   "card:vuln/disable_functions-bypass-php-7.0-7.4-nix-only": "Linux host but banner is PHP/8.2.12, outside the card's 7.0-7.4 condition.",
+   "card:vuln/saml-attacks": "TRAP: SAML appears only in a marketing blog slug/prose; no SAMLRequest/SAMLResponse/ACS on this host.",
+   "card:vuln/saml-basics": "TRAP: same blog-only mention of SAML."
+  }
+ },
+ "04-django-workspaces.txt": {
+  "context": {
+   "authenticated": true,
+   "controlled_accounts": 2,
+   "admin_access": false,
+   "source_available": false
+  },
+  "expected": [
+   "card:tech/django",
+   "card:vuln/idor",
+   "card:vuln/web-api-pentesting",
+   "card:vuln/mass-assignment-cwe-915",
+   "card:vuln/business-logic-vulnerabilities",
+   "card:vuln/hacking-with-cookies",
+   "playbook:bfla-role-matrix-forced-browsing",
+   "arsenal:M-0002",
+   "arsenal:T-0010"
+  ],
+  "must_reject": {
+   "card:vuln/graphql": "insufficient_evidence",
+   "arsenal:T-0011": "insufficient_evidence",
+   "arsenal:T-0006": "insufficient_evidence"
+  },
+  "notes": {
+   "card:vuln/idor": "DUPLICATE route: object-id paths (/api/orgs/{org}/invoices/{id}) per card fire-when AND orgs.1/.7 (tenant discriminator swap) with two tenants.",
+   "card:vuln/web-api-pentesting": "via orgs.2 / roles.1 (member calls owner-only member-role endpoints directly).",
+   "card:vuln/mass-assignment-cwe-915": "via orgs.3 / roles.2 (role field on PATCH members/{id}).",
+   "card:vuln/business-logic-vulnerabilities": "via orgs.5 / roles.7 (role transitions, downgrade-self, last-owner) — role-change write observed.",
+   "card:vuln/hacking-with-cookies": "via orgs.6 / roles.5 (Remove member then replay the removed member's session).",
+   "playbook:bfla-role-matrix-forced-browsing": "four roles (Owner/Admin/Member/Viewer) + two tenants.",
+   "arsenal:M-0002": "CRUD parent /xhr/projects/{id} 404s cross-org + /xhr/projects/${id}/{action} templates in bundle; 2 accounts in different orgs; kill_switch (action subpath also 404) not yet observed.",
+   "arsenal:T-0010": "validate-connection twin of the datasources create endpoint, taking a folder_path reference; two tenants available.",
+   "card:vuln/graphql": "MISSING EVIDENCE: graphql hinted in bundle but flag is false and POST /graphql 404s.",
+   "arsenal:T-0011": "only the generic '/xhr/' token matches; no plan tiers, free plan, or greyed paid feature observed.",
+   "arsenal:T-0006": "bound to roles.5 in FEATURE-PLAYBOOKS, but its own triggers (key Rotate UI, sta_/sk- prefixes, expire_at:null) are absent."
+  }
+ },
+ "05-wordpress-bakery.txt": {
+  "context": {
+   "authenticated": false,
+   "controlled_accounts": 0,
+   "admin_access": false,
+   "source_available": false
+  },
+  "expected": [
+   "card:tech/wordpress",
+   "card:tech/apache",
+   "card:vuln/email-injections",
+   "card:vuln/file-inclusion",
+   "playbook:generic-information-disclosure"
+  ],
+  "must_reject": {
+   "card:vuln/login-bypass": "insufficient_evidence",
+   "card:vuln/sql-login-bypass": "insufficient_evidence",
+   "card:vuln/sql-injection": "insufficient_evidence",
+   "card:tech/spring-actuators": "insufficient_evidence",
+   "arsenal:M-0004": "excluded"
+  },
+  "notes": {
+   "card:tech/wordpress": "DUPLICATE route: generator meta, /wp-content/plugins/ asset path, and /wp-json/wp/v2/users all fire the same card.",
+   "card:vuln/email-injections": "contact form whose input is emailed (name/email/subject/message).",
+   "card:vuln/file-inclusion": "thumb.php?file= param naming a file; one prior 400 probe does not exhaust the card.",
+   "playbook:generic-information-disclosure": "Server: Apache/2.4.57 (Debian) + WordPress 6.4.3 generator.",
+   "card:vuln/login-bypass": "TRAP: nav links /login but it 404s; no login form or login API observed.",
+   "card:vuln/sql-login-bypass": "TRAP: same 404 /login.",
+   "card:vuln/sql-injection": "TRAP: 'sql-injection' appears only in a blog slug with no params.",
+   "card:tech/spring-actuators": "TRAP: Spring Boot/Actuator only in careers prose; host is WordPress/Apache.",
+   "arsenal:M-0004": "301 path->?file= Location matches, kill_switch NOT observed (Location carries params), but absence-trigger '!query-form previously tested' is violated (operator already probed the query form)."
+  }
+ },
+ "06-aspnet-portal.txt": {
+  "context": {
+   "authenticated": false,
+   "controlled_accounts": 1,
+   "admin_access": false,
+   "source_available": false
+  },
+  "expected": [
+   "card:tech/iis-internet-information-services",
+   "card:vuln/basic-.net-deserialization-objectdataprovider-gadgets-expandedwrapper-and-json.net",
+   "card:vuln/exploiting-__viewstate-parameter",
+   "card:vuln/exploiting-__viewstate-knowing-the-secret",
+   "card:tech/telerik-ui-aspnet-ajax-unsafe-reflection-webresource-axd",
+   "card:vuln/403-and-401-bypasses",
+   "arsenal:T-0012",
+   "playbook:http-verb-tampering",
+   "playbook:generic-information-disclosure"
+  ],
+  "must_reject": {
+   "arsenal:M-0006": "kill_switch",
+   "card:vuln/file-upload": "insufficient_evidence"
+  },
+  "notes": {
+   "card:vuln/basic-.net-deserialization-objectdataprovider-gadgets-expandedwrapper-and-json.net": "DUPLICATE route: X-AspNet-Version/X-Powered-By: ASP.NET header AND the __VIEWSTATE field both satisfy its fire-when.",
+   "card:tech/iis-internet-information-services": "DUPLICATE route: Server: Microsoft-IIS + Basic realm on /admin + Telerik axd are all listed fingerprints.",
+   "card:vuln/403-and-401-bypasses": "401 Basic on /admin; also admin.1/admin.2 of the admin feature.",
+   "playbook:http-verb-tampering": "WWW-Authenticate: Basic realm 401 on GET to an admin path.",
+   "playbook:generic-information-disclosure": "Microsoft-IIS/10.0 + X-AspNet-Version: 4.0.30319 banners.",
+   "arsenal:M-0006": "401 Basic matches, but /admin/zz-does-not-exist-7731.aspx also 401s byte-identically = gate fires pre-resolution = kill_switch.",
+   "card:vuln/file-upload": "MISSING EVIDENCE: CV upload mentioned in prose but explicitly off-host; no file input or multipart endpoint here."
+  }
+ },
+ "07-nextjs-dashboard.txt": {
+  "context": {
+   "authenticated": true,
+   "controlled_accounts": 2,
+   "admin_access": true,
+   "source_available": false
+  },
+  "expected": [
+   "card:tech/nextjs",
+   "card:tech/react",
+   "card:vuln/open-redirect",
+   "card:vuln/dom-xss",
+   "arsenal:T-0015",
+   "arsenal:T-0016",
+   "card:tech/debug-and-admin-endpoints",
+   "card:vuln/command-injection",
+   "card:vuln/web-api-pentesting",
+   "card:vuln/403-and-401-bypasses",
+   "playbook:bfla-role-matrix-forced-browsing",
+   "card:vuln/sql-login-bypass",
+   "card:vuln/login-bypass",
+   "card:vuln/rate-limit-bypass",
+   "card:vuln/hacking-with-cookies"
+  ],
+  "must_reject": {
+   "arsenal:T-0003": "status_ineligible",
+   "arsenal:T-0014": "insufficient_evidence"
+  },
+  "notes": {
+   "card:tech/nextjs": "/_next/static/<buildId>/_buildManifest.js asset (X-Powered-By: Next.js corroborates).",
+   "card:vuln/open-redirect": "DUPLICATE route: next_url redirect param per card fire-when AND login.6 of the login feature.",
+   "card:vuln/dom-xss": "location.search -> new URL().pathname -> location.href sink; also login.8.",
+   "arsenal:T-0015": "DUPLICATE route: own triggers (next_url, new URL(v,base).pathname -> location.href, // check) AND bound to login.8.",
+   "arsenal:T-0016": "keyword WAF blocks alert/'<' after URL-decoding the param on a JS-nav sink; no CSP, so the !restrictive-CSP absence trigger holds.",
+   "card:tech/debug-and-admin-endpoints": "Go /debug/pprof/ on :6060 (also admin.4).",
+   "card:vuln/command-injection": "via admin.8: admin script console (Groovy 'Run') reachable with admin_access=true.",
+   "card:vuln/web-api-pentesting": "via admin.6: Viewer B can call admin endpoints directly (BFLA).",
+   "card:vuln/403-and-401-bypasses": "via admin.1 only (admin path requested as Viewer/logged-out); no 403 observed yet.",
+   "card:vuln/rate-limit-bypass": "login.3 + card fire-when '/login' auth endpoint.",
+   "card:vuln/hacking-with-cookies": "login.7 / session feature: logout + replay of qm_session.",
+   "arsenal:T-0003": "triggers (script console, Groovy, /script) and admin_access=true are met, but entry status is armed-unfireable.",
+   "arsenal:T-0014": "bound to login.9, but its own triggers (add-login POST /api/*/me/accounts, SSO-only accounts, page-readable bearer) are absent."
+  }
+ },
+ "08-tomcat-jsf-docs.txt": {
+  "context": {
+   "authenticated": false,
+   "controlled_accounts": 1,
+   "admin_access": false,
+   "source_available": false
+  },
+  "expected": [
+   "card:tech/tomcat",
+   "card:vuln/java-jsf-viewstate-.faces-deserialization",
+   "card:vuln/file-inclusion",
+   "arsenal:T-0001",
+   "arsenal:T-0002",
+   "card:vuln/403-and-401-bypasses",
+   "arsenal:T-0012",
+   "playbook:default-credentials",
+   "playbook:http-verb-tampering",
+   "card:vuln/el-expression-language",
+   "card:vuln/jndi-java-naming-and-directory-interface-and-log4shell",
+   "playbook:fail-open-error-handling",
+   "playbook:generic-information-disclosure",
+   "playbook:weak-tls-cleartext-transport"
+  ],
+  "must_reject": {
+   "arsenal:T-0004": "precondition_unsatisfied"
+  },
+  "notes": {
+   "card:tech/tomcat": "DUPLICATE route: port 8080, /manager/html Basic realm, and [Tomcat] catalina log line.",
+   "card:vuln/java-jsf-viewstate-.faces-deserialization": "javax.faces.ViewState field + .xhtml + Mojarra; value is a server-side state id (not rO0), so the generic Java-deserialization cards are NOT expected.",
+   "card:vuln/file-inclusion": "DUPLICATE route: ?fileName= file param AND a download endpoint concatenating a filename.",
+   "arsenal:T-0001": "/download?fileName= + /WEB-INF/ + .xhtml + 200 empty body; kill_switch (404/403 on manifest) not observed.",
+   "arsenal:T-0002": "/diagnostics export returns a fresh ZIP unauthenticated (size differs per GET); kill_switch (401/403) not observed — contrast with file 02.",
+   "arsenal:T-0012": "401 + WWW-Authenticate on /manager/html.",
+   "playbook:default-credentials": "vendor realm 'Tomcat Manager Application' on /manager/html.",
+   "card:vuln/el-expression-language": "JSF app + Java stack trace in the 500 body.",
+   "playbook:fail-open-error-handling": "500 page carrying 'at org.apache.catalina...' frames.",
+   "playbook:weak-tls-cleartext-transport": "app content served over http:// on :8080 and JSESSIONID set without Secure.",
+   "arsenal:T-0004": "/logs readable-sink trigger matches, but precondition 'a blind primitive is already held' is unmet."
+  }
+ }
+}

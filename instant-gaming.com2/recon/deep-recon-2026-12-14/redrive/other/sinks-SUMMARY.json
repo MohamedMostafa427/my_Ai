@@ -1,0 +1,212 @@
+{
+ "news:01Oi3RZd.js": {
+  "size": 3379,
+  "catcounts": {
+   "exec_html_sink": 2,
+   "cspt_gadget": 2
+  }
+ },
+ "news:1d95YD_Z.js": {
+  "size": 16964,
+  "catcounts": {
+   "exec_eval": 1,
+   "redirect_sink": 3,
+   "postmessage": 1,
+   "token_url": 5,
+   "discord": 3,
+   "cspt_gadget": 1,
+   "url_scheme": 5
+  }
+ },
+ "news:B0BJBb9y.js": {
+  "size": 23733,
+  "catcounts": {
+   "exec_html_sink": 2,
+   "cspt_gadget": 3
+  }
+ },
+ "news:BHGGKQUh.js": {
+  "size": 1464,
+  "catcounts": {
+   "redirect_sink": 1,
+   "cspt_gadget": 2,
+   "url_scheme": 1
+  }
+ },
+ "news:BhuynIs2.js": {
+  "size": 223,
+  "catcounts": {
+   "exec_html_sink": 1
+  }
+ },
+ "news:BkUBPHdH.js": {
+  "size": 127436,
+  "catcounts": {
+   "exec_html_sink": 14,
+   "redirect_sink": 28,
+   "postmessage": 4,
+   "token_url": 7,
+   "cspt_gadget": 13,
+   "url_scheme": 15
+  }
+ },
+ "news:Blcw7un4.js": {
+  "size": 372,
+  "catcounts": {
+   "exec_html_sink": 2,
+   "cspt_gadget": 1,
+   "url_scheme": 1
+  }
+ },
+ "news:BlixWHoj.js": {
+  "size": 390,
+  "catcounts": {
+   "exec_html_sink": 2,
+   "cspt_gadget": 1,
+   "url_scheme": 1
+  }
+ },
+ "news:Bodlgl2W.js": {
+  "size": 1502,
+  "catcounts": {
+   "redirect_sink": 5,
+   "sso_flow": 2,
+   "token_url": 2,
+   "url_scheme": 1
+  }
+ },
+ "news:Bz8yU5al.js": {
+  "size": 98267,
+  "catcounts": {
+   "exec_html_sink": 20,
+   "exec_eval": 17,
+   "redirect_sink": 5,
+   "cspt_gadget": 13,
+   "url_scheme": 10
+  }
+ },
+ "news:C828Nsyb.js": {
+  "size": 1533,
+  "catcounts": {
+   "redirect_sink": 1,
+   "cspt_gadget": 2,
+   "url_scheme": 1
+  }
+ },
+ "news:CUxUMl8_.js": {
+  "size": 2382,
+  "catcounts": {
+   "redirect_sink": 1,
+   "cspt_gadget": 13,
+   "url_scheme": 1
+  }
+ },
+ "news:D09TRy2m.js": {
+  "size": 418,
+  "catcounts": {}
+ },
+ "news:D0vM_ARq.js": {
+  "size": 378,
+  "catcounts": {
+   "exec_html_sink": 2,
+   "cspt_gadget": 1,
+   "url_scheme": 1
+  }
+ },
+ "news:DKXZ0Tmo.js": {
+  "size": 767,
+  "catcounts": {
+   "cspt_gadget": 8
+  }
+ },
+ "news:DSxfzGzR.js": {
+  "size": 30812,
+  "catcounts": {
+   "exec_html_sink": 10,
+   "exec_eval": 1,
+   "redirect_sink": 6,
+   "token_url": 2,
+   "cspt_gadget": 1,
+   "url_scheme": 9
+  }
+ },
+ "news:DV49py_o.js": {
+  "size": 1592,
+  "catcounts": {
+   "redirect_sink": 1
+  }
+ },
+ "news:DXb2zgSG.js": {
+  "size": 49409,
+  "catcounts": {
+   "exec_eval": 4,
+   "redirect_sink": 7,
+   "postmessage": 4,
+   "token_url": 7,
+   "discord": 2,
+   "cspt_gadget": 7,
+   "url_scheme": 10
+  }
+ },
+ "news:DeRZWLsq.js": {
+  "size": 62128,
+  "catcounts": {
+   "exec_html_sink": 10,
+   "exec_eval": 1,
+   "redirect_sink": 5,
+   "token_url": 3,
+   "discord": 11,
+   "cspt_gadget": 66,
+   "url_scheme": 4
+  }
+ },
+ "news:DyuMXHGB.js": {
+  "size": 3701,
+  "catcounts": {
+   "exec_html_sink": 2,
+   "cspt_gadget": 2
+  }
+ },
+ "news:jQmijgDn.js": {
+  "size": 993,
+  "catcounts": {
+   "redirect_sink": 1,
+   "cspt_gadget": 1
+  }
+ },
+ "news:qCiR3Eb8.js": {
+  "size": 2318,
+  "catcounts": {}
+ },
+ "news:zBo8f7oZ.js": {
+  "size": 10409,
+  "catcounts": {
+   "redirect_sink": 1,
+   "cspt_gadget": 25,
+   "url_scheme": 1
+  }
+ },
+ "auth:ig-igv2-js-en.js": {
+  "size": 257695,
+  "catcounts": {
+   "exec_html_sink": 16,
+   "exec_eval": 8,
+   "redirect_sink": 51,
+   "postmessage": 9,
+   "sso_flow": 31,
+   "token_url": 7,
+   "discord": 2,
+   "cspt_gadget": 14,
+   "url_scheme": 42
+  }
+ },
+ "tk:tag_50326_1.js": {
+  "size": 32595,
+  "catcounts": {
+   "exec_eval": 3,
+   "redirect_sink": 3,
+   "postmessage": 1,
+   "url_scheme": 1
+  }
+ }
+}

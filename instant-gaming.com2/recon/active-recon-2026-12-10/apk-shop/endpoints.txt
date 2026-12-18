@@ -1,0 +1,30 @@
+# App-specific endpoints / API paths / params from com.instantgaming.android (static analysis)
+# Excludes Google Play Services / FIDO / Firebase library package paths (noise).
+
+# ---- AUTHENTICATED API (www.instant-gaming.com) ----
+POST https://www.instant-gaming.com/api/download-tokens
+    body: {"url":"<https download url on www.instant-gaming.com>"}
+    headers: Cookie: PHPSESSID=...; [auto=...]   (+ optional Authorization: <a.p stored value>)
+    resp: HTTP 201 {"content":{"token":"<32-hex>"}}
+    -> token then replayed as header  X-IG-Download-Token: <32-hex>  on the file GET
+    LEAD: server-side ownership/host validation of the attacker-supplied "url" is unknown ->
+          test for IDOR (mint token for another user's download URL) and SSRF (url fetched server-side).
+    class: c.w.h() / c.w.b()
+
+# ---- DOWNLOAD URL SHAPES (gated client-side by a.o.i to host www.instant-gaming.com) ----
+https://www.instant-gaming.com/...?order=download
+https://www.instant-gaming.com/...?export_data=1      (account data export -> saved as .json; IDOR/PII test target)
+https://www.instant-gaming.com/...?i=true
+https://www.instant-gaming.com/....pdf
+
+# ---- NEWS ----
+GET https://news.instant-gaming.com/api/articles/latest
+GET https://gaming-cdn.com/images/news/articles/...
+
+# ---- WEBVIEW SSO BRIDGE (JS evaluated by native into www.instant-gaming.com page) ----
+validateUAGToken("<google_id_token | fb_access_token>")   # native injects SSO token into site JS
+IGABridge.sendMessage(<json JSUserData>)                   # JS->native bridge, origin-gated to www.instant-gaming.com
+   dataTypes: NATIVE_SHARE, CONSENT, USER_DATA(user_id,usid,lang), ASK_REVIEW, LOGIN_GOOGLE, LOGIN_FACEBOOK, TWO_FA_ACTIVATION
+
+# ---- FCM TOPICS ----
+ig-broadcast-v2 , ig-broadcast-v2-<lang>   (subscribed) ; ig-broadcast, ig-broadcast-<lang> (unsubscribed)

@@ -1,0 +1,44 @@
+[
+ "template",
+ "<script type=\"text/gtmscript\">try{fbq(\"track\",\"Purchase new buyer\",{value:",
+ [
+  "escape",
+  [
+   "macro",
+   10
+  ],
+  8,
+  16
+ ],
+ ",currency:",
+ [
+  "escape",
+  [
+   "macro",
+   13
+  ],
+  8,
+  16
+ ],
+ ",content_name:",
+ [
+  "escape",
+  [
+   "macro",
+   42
+  ],
+  8,
+  16
+ ],
+ ",content_type:\"product\",content_ids:",
+ [
+  "escape",
+  [
+   "macro",
+   44
+  ],
+  8,
+  16
+ ],
+ ",num_items:1})}catch(a){console.log(\"GTM err: \"+a)};</script>"
+]

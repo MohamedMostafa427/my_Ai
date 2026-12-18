@@ -1,0 +1,367 @@
+{
+  "generated_utc": "2026-12-12T15:24:30Z",
+  "total_unique_names": 96,
+  "baseline": 109,
+  "net_new_count": 4,
+  "net_new": [
+    {
+      "host": "_dmarc.instant-gaming.com",
+      "dns": "NODATA for A/AAAA/CNAME (NSEC: exists); TXT v=DMARC1; p=reject",
+      "sources": [
+        "subfinder:shodan"
+      ],
+      "wildcard_suspect": false,
+      "edge": ""
+    },
+    {
+      "host": "bastien-network-tmp.instant-gaming.com",
+      "dns": "NODATA (NSEC NXNAME: name does not exist)",
+      "sources": [
+        "crtsh-psql"
+      ],
+      "wildcard_suspect": false,
+      "edge": ""
+    },
+    {
+      "host": "divi.instant-gaming.com",
+      "dns": "NODATA (NSEC NXNAME: name does not exist)",
+      "sources": [
+        "crtsh-psql"
+      ],
+      "wildcard_suspect": false,
+      "edge": ""
+    },
+    {
+      "host": "footest.instant-gaming.com",
+      "dns": "NODATA (NSEC NXNAME: name does not exist)",
+      "sources": [
+        "crtsh-psql"
+      ],
+      "wildcard_suspect": false,
+      "edge": ""
+    }
+  ],
+  "revived": [],
+  "changewatch": [
+    {
+      "host": "01net.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "admin.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "airflow-old.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "airflow.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "airflow.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "airflow2.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "bastien-26032024.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "battleroyal.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "cc.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "cc.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "divi-25032024.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "divi-network-tmp.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "dmarc.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "emailing.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "etcwmg.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "int.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "local.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "m.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "metabase-old.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "metabase.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "metabase2.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "metabase23.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "mlflow.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "n.instant-gaming.com",
+      "now": "NODATA (NSEC: name exists, no A/AAAA/CNAME)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[\"v=spf1 include:mailgun.org -all\" ] MX[15 mxa.mailgun.org.,15 mxb.mailgun.org.] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "n2.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "n3.instant-gaming.com",
+      "now": "NODATA (NSEC: name exists, no A/AAAA/CNAME)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "n8n.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "n8n.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "node-staging.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "prod.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "prometheus.prod.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "prometheus.staging.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "rancher.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "rancher2.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "rancher2.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "s1.gaming-cdn.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "s1.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "s2.gaming-cdn.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "s2.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "s3.gaming-cdn.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "s3.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "server.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "servers.instant-gaming.com",
+      "now": "NODATA (NSEC: name exists, no A/AAAA/CNAME)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[\"v=spf1 -all\" ] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "staart.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "staging.gaming-cdn.com",
+      "now": "NODATA",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "staging.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "staging.news.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "track.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "ufo.instant-gaming.com",
+      "now": "NODATA (NSEC NXNAME: name does not exist)",
+      "prior_state": "NOERROR/NODATA no A/CNAME; TXT[] MX[] AAAA[] NS[] (2026-12-10 noerror-no-web-records.txt)"
+    },
+    {
+      "host": "whw.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "wildcard.staging.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "ww45.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "www.ig.team",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    },
+    {
+      "host": "www.igstaff.com",
+      "now": "NXDOMAIN",
+      "prior_state": "NXDOMAIN @1.1.1.1/8.8.8.8/9.9.9.9 (2026-12-10 nxdomain-cross-resolver.txt)"
+    }
+  ],
+  "probe_candidates": [],
+  "sources_ok": [
+    "subfinder -all -cs (5/5 roots; providers hit: chaos, thc, virustotal, shodan, hackertarget, dnsdumpster, certspotter, waybackarchive, rapiddns, crtsh, urlscan, bevigil, hudsonrock)",
+    "crt.sh JSON (5/5 after 502/404 retries; DEGRADED for instant-gaming.com: apex/wildcard-only, byte-identical to 2026-12-10)",
+    "crt.sh Postgres replica crt.sh:5432 (5/5; DB lags, newest notBefore ~2026-10-17)",
+    "certspotter unauth (5/5; current to 2026-12-12T00:21Z; fb-analytics page 2 = 429 rate_limited)",
+    "hackertarget hostsearch (5/5)",
+    "rapiddns full=1 (5/5)",
+    "urlscan search unauth (5/5; totals 61/0/0/69/1)"
+  ],
+  "sources_failed": [
+    "anubis: jldc.me 301 (Cloudflare) -> anubisdb.com 200 [] for all 5 roots (zero data)"
+  ],
+  "controls": {
+    "fb-analytics.com": "NXDOMAIN | NXDOMAIN",
+    "gaming-cdn.com": "NXDOMAIN | NXDOMAIN",
+    "ig.team": "NXDOMAIN | NXDOMAIN",
+    "igstaff.com": "NXDOMAIN | NXDOMAIN",
+    "instant-gaming.com": "NODATA (NSEC NXNAME: name does not exist) | NODATA (NSEC NXNAME: name does not exist)",
+    "news.instant-gaming.com": "NODATA (NSEC NXNAME: name does not exist) | NODATA (NSEC NXNAME: name does not exist)",
+    "prod.ig.team": "NXDOMAIN | NXDOMAIN",
+    "staging.ig.team": "NXDOMAIN | NXDOMAIN"
+  },
+  "baseline_only": [
+    "auth.fb-analytics.com",
+    "auth.staging.instant-gaming.com",
+    "dev-8266-show-sales-previous-days.staging.igstaff.com",
+    "dmarc.instant-gaming.com",
+    "gitlab.igstaff.com",
+    "img.fb-analytics.com",
+    "mm41q-nope-8813.igstaff.com",
+    "node-staging.staging.igstaff.com",
+    "prometheus.staging.igstaff.com",
+    "qq91zz-control.staging.gaming-cdn.com",
+    "qqzz-nope-8821.staging.igstaff.com",
+    "s1.local.gaming-cdn.com",
+    "test-email.instant-gaming.com",
+    "zq7v3x-nope.fb-analytics.com",
+    "zq7v3x-nope.staging.fb-analytics.com",
+    "zq7v3x-nope.staging.gaming-cdn.com",
+    "zq7x9-control.staging.igstaff.com"
+  ],
+  "wildcard_zones": {
+    "*.staging.instant-gaming.com": "YES A 104.18.4.124,104.18.5.124",
+    "*.staging-news.instant-gaming.com": "YES A 104.18.4.124,104.18.5.124 (newly documented)",
+    "*.staging.igstaff.com": "YES CF",
+    "*.staging.gaming-cdn.com": "YES CF",
+    "*.int.igstaff.com": "NO (NXDOMAIN; wildcard cert 2026-07..09 only)",
+    "*.staging.ig.team": "NO (NXDOMAIN; cert until 2026-06-13)"
+  }
+}

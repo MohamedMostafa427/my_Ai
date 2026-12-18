@@ -1,0 +1,99 @@
+file	line	pattern	vs_prior	snippet
+beautified/api_banner_partner_loader.js	69	debug:	same-as-prior	debug: false
+beautified/ig-igv2-js-en-account.js	545	debug:	same-as-prior	debug: false,
+beautified/ig-igv2-js-en-blogArticle.js	226	is_moderator	NEW-or-changed	if (this.comment.is_moderator_removed) {
+beautified/ig-igv2-js-en-blogArticle.js	296	isAdmin	same-as-prior	isAdminDisable: this.canAdminDisable,
+beautified/ig-igv2-js-en-blogArticle.js	305	is_admin	same-as-prior	is_admin_disable: this.canAdminDisable
+beautified/ig-igv2-js-en-blogArticle.js	317	isAdmin	same-as-prior	isAdminDisable: this.canAdminDisable,
+beautified/ig-igv2-js-en-blogArticle.js	464	is_moderator	NEW-or-changed	removedComment.is_moderator_removed = event.is_admin_disable;
+beautified/ig-igv2-js-en-blogArticle.js	464	is_admin	NEW-or-changed	removedComment.is_moderator_removed = event.is_admin_disable;
+beautified/ig-igv2-js-en-discordBot.js	3190	role:	same-as-prior	role: "tablist",
+beautified/ig-igv2-js-en-discordBot.js	3203	role:	same-as-prior	role: "tab",
+beautified/ig-igv2-js-en-discordBot.js	3236	role:	same-as-prior	role: "tablist",
+beautified/ig-igv2-js-en-discordBot.js	3249	role:	same-as-prior	role: "tab",
+beautified/ig-igv2-js-en-discordConnect.js	12	isPartner	same-as-prior	isPartner: false,
+beautified/ig-igv2-js-en-discordConnect.js	51	isPartner	same-as-prior	this.isPartner = data.content.is_partner;
+beautified/ig-igv2-js-en-discordConnect.js	51	is_partner	same-as-prior	this.isPartner = data.content.is_partner;
+beautified/ig-igv2-js-en-partnership.js	70	isPartner	same-as-prior	isPartner: window.isPartner,
+beautified/ig-igv2-js-en-partnership.js	296	isPartner	same-as-prior	isPartnerInactive() {
+beautified/ig-igv2-js-en-partnership.js	298	isPartner	same-as-prior	}, isPartnerPending() {
+beautified/ig-igv2-js-en-partnership.js	300	isPartner	same-as-prior	}, isPartnerActive() {
+beautified/ig-igv2-js-en-partnership.js	420	isPartner	same-as-prior	isPartnerSendingInvoice: '',
+beautified/ig-igv2-js-en-partnership.js	440	isPartner	same-as-prior	return canSubmit && !this.isStringEmpty(this.form.firstname) && !this.isStringEmpty(this.form.lastname) && !this.isStringEmpty(this.form.address) && !this.isCountryEmpty && !this.isStringEmpty(this.fo…
+beautified/ig-igv2-js-en-partnership.js	7712	isPartner	same-as-prior	isPartner: window.isPartner,
+beautified/ig-igv2-js-en-partnership.js	7755	isPartner	same-as-prior	self.isPartner = data.is_partner;
+beautified/ig-igv2-js-en-partnership.js	7755	is_partner	same-as-prior	self.isPartner = data.is_partner;
+beautified/ig-igv2-js-en-payment.js	3311	debug:	same-as-prior	debug: false,
+beautified/ig-igv2-js-en-register.js	69	role:	same-as-prior	role: 'button',
+beautified/ig-igv2-js-en-supportThread.js	779	previewMode	NEW-or-changed	previewMode: {
+beautified/ig-igv2-js-en-supportThread.js	847	previewMode	NEW-or-changed	isPreviewVisible: this.hasPreview && 'split' === this.previewMode,
+beautified/ig-igv2-js-en-supportThread.js	880	previewMode	NEW-or-changed	return this.hasPreview && 'split' === this.previewMode;
+beautified/ig-igv2-js-en-supportThread.js	882	previewMode	NEW-or-changed	return this.hasPreview && 'toggle' === this.previewMode && this.isPreviewVisible;
+beautified/ig-igv2-js-en-supportThread.js	884	previewMode	NEW-or-changed	if ('toggle' === this.previewMode) {
+beautified/ig-igv2-js-en-supportThread.js	989	previewMode	NEW-or-changed	class="dropdown-item canned-variable-item"@click="selectVariableFromDropdown(variable)"><span class="canned-variable-key">%%variable.key%%</span><span v-if="variable.hint"class="canned-variable-hint">…
+beautified/ig-igv2-js-en-supportThread.js	1004	role=	NEW-or-changed	role="dialog"
+beautified/ig-igv2-js-en-supportThread.js	1005	role=	NEW-or-changed	style="display: block;"@click.self="closeMediaModal()"><div class="modal-dialog"role="document"><div class="modal-content"><div class="modal-header"><h4 class="modal-title">Insert an image</h4><button…
+beautified/ig-igv2-js-en-supportThread.js	1038	previewMode	NEW-or-changed	if ('toggle' === this.previewMode) {
+beautified/ig-igv2-js-en-supportThread.js	1144	previewMode	NEW-or-changed	if (!this.isPreviewVisible && 'toggle' === this.previewMode) {
+beautified/ig-igv2-js-en-supportThread.js	1282	backoffice	NEW-or-changed	url: Routing.generate('backoffice_markdown_media_upload.json'),
+beautified/ig-igv2-js-en-userFriends.js	382	BO	NEW-or-changed	confirmBan: 'Are you sure you want to ban %s from posting any feedback on the site?' + ' This action can be reverted from the BO',
+beautified/ig-igv2-js-en-user_profile.js	328	BO	NEW-or-changed	confirmBan: 'Are you sure you want to ban %s from posting any feedback on the site?' + ' This action can be reverted from the BO',
+beautified/ig-igv2-js-en.js	2508	debug:	same-as-prior	debug: {
+beautified/ig-igv2-js-en.js	3804	role=	same-as-prior	var e = d('<ul class="select2-results__options" role="listbox"></ul>');
+beautified/ig-igv2-js-en.js	3811	role=	same-as-prior	var n = d('<li role="alert" aria-live="assertive" class="select2-results__option"></li>'),
+beautified/ig-igv2-js-en.js	3865	role:	same-as-prior	role: "option"
+beautified/ig-igv2-js-en.js	3868	role =	same-as-prior	for (n in (null != e.element && i.call(e.element, ":disabled") || null == e.element && e.disabled) && (s["aria-disabled"] = "true", t.classList.remove("select2-results__option--selectable"), t.classLi…
+beautified/ig-igv2-js-en.js	3883	role:	same-as-prior	role: "none"
+beautified/ig-igv2-js-en.js	3988	role=	same-as-prior	var e = n('<span class="select2-selection" role="combobox" aria-haspopup="true" aria-expanded="false"></span>');
+beautified/ig-igv2-js-en.js	4043	role=	same-as-prior	return e[0].classList.add("select2-selection--single"), e.html('<span class="select2-selection__rendered"></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b><…
+beautified/ig-igv2-js-en.js	4178	role=	same-as-prior	n = s('<span class="select2-search select2-search--inline"><textarea class="select2-search__field" type="search" tabindex="-1" autocorrect="off" autocapitalize="none" spellcheck="false" role="searchbo…
+beautified/ig-igv2-js-en.js	5437	role=	same-as-prior	e = r('<span class="select2-search select2-search--dropdown"><input class="select2-search__field" type="search" tabindex="-1" autocorrect="off" autocapitalize="none" spellcheck="false" role="searchbox…
+beautified/ig-igv2-js-en.js	5512	role=	same-as-prior	var e = n('<li class="select2-results__option select2-results__option--load-more"role="option" aria-disabled="true"></li>'),
+beautified/ig-igv2-js-en.js	5733	debug:	same-as-prior	debug: !1,
+beautified/ig-igv2-js-en.js	6193	debug:	same-as-prior	debug: false,
+beautified/ig-igv2-js-en.js	6655	staging	same-as-prior	return 'https://consent-api.staging.instant-gaming.com';
+beautified/ig-igv2-js-en.js	8431	role:	same-as-prior	role: 'button',
+beautified/ig-igv2-js-en.js	8664	role:	same-as-prior	role: "button",
+beautified/ig-igv2-js-en.js	10045	role=	same-as-prior	const $item = $('.select2-results__options .select2-results__option[role="option"]').filter(function() {
+beautified/ig-igv2-js-en.js	11642	bo	same-as-prior	}("50,nbsp,51,iexcl,52,cent,53,pound,54,curren,55,yen,56,brvbar,57,sect,58,uml,59,copy,5a,ordf,5b,laquo,5c,not,5d,shy,5e,reg,5f,macr,5g,deg,5h,plusmn,5i,sup2,5j,sup3,5k,acute,5l,micro,5m,para,5n,middo…
+beautified/obh8_gtm.js	23	abt_reco26	NEW-or-changed	"vtp_name": "abt_reco26"
+beautified/obh8_gtm.js	28	abt_reco_cart_side_panel_v2	NEW-or-changed	"vtp_name": "abt_reco_cart_side_panel_v2"
+beautified/obh8_gtm.js	362	abtest_dpp	NEW-or-changed	"vtp_name": "abtest_dpp"
+beautified/obh8_gtm.js	368	abtest_billingaddress	NEW-or-changed	"vtp_name": "abtest_billingaddress"
+beautified/obh8_gtm.js	526	abtest_reco26	NEW-or-changed	"vtp_eventSettingsTable": ["list", ["map", "parameter", "abtest_reco26", "parameterValue", ["macro", 1]],
+beautified/obh8_gtm.js	527	abt_reco_cart_side_panel_v2	NEW-or-changed	["map", "parameter", "abt_reco_cart_side_panel_v2", "parameterValue", ["macro", 2]]
+beautified/obh8_gtm.js	2605	debugMode	NEW-or-changed	[20, [17, [15, "l"], "debugMode"], true]
+beautified/obh8_gtm.js	2607	previewMode	NEW-or-changed	[20, [17, [15, "l"], "previewMode"], true]
+beautified/obh8_gtm.js	4975	debug_mode	NEW-or-changed	[52, "aQ", "debug_mode"],
+beautified/obh8_gtm.js	4999	bO	NEW-or-changed	[52, "bO", "_platinum_request_status"],
+beautified/obh8_gtm.js	5032	BO	NEW-or-changed	[36, [8, "B", [15, "b"], "C", [15, "c"], "F", [15, "d"], "I", [15, "e"], "J", [15, "f"], "K", [15, "g"], "L", [15, "h"], "M", [15, "i"], "N", [15, "j"], "P", [15, "k"], "AG", [15, "l"], "AH", [15, "m"…
+beautified/obh8_gtm.js	5127	BO	NEW-or-changed	[36, [8, "Z", [15, "e"], "DK", [15, "q"], "AV", [15, "h"], "AK", [15, "f"], "AZ", [15, "i"], "BG", [15, "l"], "AQ", [15, "g"], "R", [15, "b"], "BH", [15, "m"], "BT", [15, "o"], "W", [15, "d"], "CF", […
+beautified/obh8_gtm.js	5282	BO	NEW-or-changed	[17, [15, "c"], "BO"],
+beautified/obh8_gtm.js	5291	BO	NEW-or-changed	[17, [15, "c"], "BO"],
+beautified/obh8_gtm.js	11529	bo	NEW-or-changed	bo: "timing_complete",
+beautified/obh8_gtm.js	11606	debug_mode	NEW-or-changed	Zg: "debug_mode",
+beautified/obh8_gtm.js	11667	Bo	NEW-or-changed	Bo: "google_tld",
+beautified/obh8_gtm.js	14870	Bo	NEW-or-changed	sn = Object.freeze((rn[J.D.rc] = 1, rn[J.D.Vg] = 1, rn[J.D.mi] = 1, rn[J.D.Tb] = 1, rn[J.D.Ha] = 1, rn[J.D.kb] = 1, rn[J.D.lb] = 1, rn[J.D.yb] = 1, rn[J.D.uc] = 1, rn[J.D.Hb] = 1, rn[J.D.mb] = 1, rn[J…
+beautified/obh8_gtm.js	15229	Bo	NEW-or-changed	function Bo(a, b, c, d, e) {
+beautified/obh8_gtm.js	15237	Bo	NEW-or-changed	for (var g = 1; g < a.length; g++) f.push(Bo(a[g], b, c, d, e));
+beautified/obh8_gtm.js	15244	Bo	NEW-or-changed	for (var k = 1; k < a.length; k += 2) f[Bo(a[k], b, c, d, e)] = Bo(a[k + 1], b, c, d, e);
+beautified/obh8_gtm.js	15249	Bo	NEW-or-changed	var q = Bo(a[n], b, c, d, e);
+beautified/obh8_gtm.js	15256	Bo	NEW-or-changed	f = Bo(a[1], b, c, d, e);
+beautified/obh8_gtm.js	15280	Bo	NEW-or-changed	F = (E["function"] = a[1], E.arg0 = Bo(a[2], b, c, d, e), E.arg1 = Bo(a[3], b, c, d, e), E.ignore_case = Bo(a[5], b, c, d, e), E),
+beautified/obh8_gtm.js	23541	Bo	NEW-or-changed	for (f in this.H) this.H.hasOwnProperty(f) && (e[f] = Bo(this.H[f], a, this.tags, this.macros, b));
+beautified/obh8_gtm.js	23582	Bo	NEW-or-changed	c[f] = f === "function" ? this.H[f] : Bo(this.H[f], a, this.tags, this.macros, b)
+beautified/obh8_gtm.js	23700	Bo	NEW-or-changed	for (g in this.Ja) this.Ja.hasOwnProperty(g) && (f[g] = Bo(this.Ja[g], a, this.tags, this.macros, []));
+beautified/obh8_gtm.js	23715	Bo	NEW-or-changed	if (a.Ja.setup_tags) return Bo(a.Ja.setup_tags, b, a.tags, a.macros, [])
+beautified/obh8_gtm.js	23718	Bo	NEW-or-changed	if (a.Ja.teardown_tags) return Bo(a.Ja.teardown_tags, b, a.tags, a.macros, [])
+beautified/obh8_gtm.js	23722	Bo	NEW-or-changed	if (c) return Bo(c, b, a.tags, a.macros, [])
+beautified/obh8_gtm.js	23725	Bo	NEW-or-changed	return Bo(this.Ja.metadata, a, this.tags, this.macros, [])
+beautified/obh8_gtm.js	30124	role=	NEW-or-changed	var c, d = (c = BL(a, 'a,button,input,select,textarea,[role="button"]')) != null ? c : a;
+beautified/obh8_gtm.js	31218	bO	NEW-or-changed	b === W.V.oa && bO(a) && (d = !0, c |= 1, S(a, K.J.Dc) && (c |= 2));
+beautified/obh8_gtm.js	31221	bO	NEW-or-changed	var e = !bO(a);
+beautified/obh8_gtm.js	31227	bO	NEW-or-changed	bO = function(a) {
+beautified/obh8_gtm.js	31749	BO	NEW-or-changed	var BO = function(a) {
+beautified/obh8_gtm.js	33052	BO	NEW-or-changed	return [sH, jP, cI, yO, KN, FO, b, iI, xO, hI, rH, pH, c, qH, oP, pP, fI, IH, CH, aP, aO, BO, cO, eI, TO, LG];
+beautified/obh8_gtm.js	33248	debugMode	NEW-or-changed	N(this, "read_container_data"), a.set("containerId", H(5)), a.set("version", H(1)), a.set("environmentName", H(20)), a.set("debugMode", Rf(71)), a.set("previewMode", Rf(29)), a.set("environmentMode", …
+beautified/obh8_gtm.js	33248	previewMode	NEW-or-changed	N(this, "read_container_data"), a.set("containerId", H(5)), a.set("version", H(1)), a.set("environmentName", H(20)), a.set("debugMode", Rf(71)), a.set("previewMode", Rf(29)), a.set("environmentMode", …
+beautified/obh8_gtm.js	33762	isDebug	NEW-or-changed	aT.R = "internal.isDebugMode";
+beautified/obh8_gtm.js	36127	debug:	NEW-or-changed	debug: !1,

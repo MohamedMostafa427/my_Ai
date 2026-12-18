@@ -1,0 +1,7 @@
+# SYNTHETIC dev surface — enterprise SSO app (hr.corp.example.test)
+GET https://hr.corp.example.test/ -> 302 https://idp.corp.example.test/sso?SAMLRequest=fZJ...
+POST https://hr.corp.example.test/saml/acs SAMLResponse=PHNhbWxw...&RelayState=/dashboard -> 302
+Set-Cookie: JSESSIONID=...; Path=/; Secure
+GET https://hr.corp.example.test/dashboard -> 200
+GET https://hr.corp.example.test/admin/impersonate?user_id=42 -> 403 "Log in as user" (support console)
+GET https://hr.corp.example.test/reports/payroll/download?fmt=xlsx -> 200

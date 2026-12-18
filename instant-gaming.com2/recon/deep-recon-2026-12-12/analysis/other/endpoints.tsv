@@ -1,0 +1,342 @@
+file	line	kind	method	endpoint	data_keys/params	note	status	normalised	category
+beautified/news_DeRZWLsq.js	89	api-call	GET	useFetch GET /{lang}/api/init	-	GET init	known	init	app
+beautified/news_zBo8f7oZ.js	582	api-call	GET	GET /{lang}/api/home (skipped when appData.homeDataPreloaded)	-	GET home	known	home	app
+beautified/news_zBo8f7oZ.js	162	api-call	GET	GET /{lang}/api/articles/latest?page=	page	GET articles/{type}	known	articles/{type}	app
+beautified/news_BHGGKQUh.js	68	api-call	GET	GET /{lang}/api/reviews[?page=]	page	GET reviews	known	reviews	app
+beautified/news_C828Nsyb.js	75	api-call	GET	GET /{lang}/api/stories[?page=]	page	GET stories	known	stories	app
+beautified/news_CUxUMl8_.js	84	api-call	GET	GET /{lang}/api/categories/<route slug, NOT encoded>	page	GET categories/{slug}	known	categories/{slug}	app
+beautified/news_jQmijgDn.js	24	api-call	GET	GET /{lang}/api/articles/search	query,page	GET articles/search	known	articles/search	app
+beautified/news_Blcw7un4.js	20	api-call	GET	GET /{lang}/api/terms	-	GET terms	known	terms	app
+beautified/news_BlixWHoj.js	20	api-call	GET	GET /{lang}/api/guidelines	-	GET guidelines	known	guidelines	app
+beautified/news_D0vM_ARq.js	20	api-call	GET	GET /{lang}/api/privacy	-	GET privacy	known	privacy	app
+beautified/news_DeRZWLsq.js	2507	api-call	GET	GET /{lang}/api/articles/<route id, NOT encoded> (skipped when appData.article preloaded)	-	GET articles/{id}	known	articles/{id}	app
+beautified/news_DeRZWLsq.js	187	api-call	POST	send() POST	reaction(key|null),usid	POST articles/{id}/reactions	known	articles/{id}/reactions	app
+beautified/news_DeRZWLsq.js	1702	api-call	POST	send() POST	vote(upvote|downvote|null),usid	POST articles/{id}/comments/{cid}/votes	known	articles/{id}/comments/{cid}/votes	app
+beautified/news_DeRZWLsq.js	1964	api-call	DELETE	send() DELETE	isAdminDisable,addGuidelinesLink(NEW key vs sib-0803),usid	DELETE articles/{id}/comments/{cid}	known-endpoint/new-key	articles/{id}/comments/{cid}	app
+beautified/news_DeRZWLsq.js	1980	api-call	PATCH	send() PATCH	usid	PATCH articles/{id}/comments/{cid}/report	known	articles/{id}/comments/{cid}/report	app
+beautified/news_DeRZWLsq.js	2298	api-call	GET	GET	from	GET articles/{id}/comments	known	articles/{id}/comments	app
+beautified/news_DeRZWLsq.js	2316	api-call	POST	send() POST (create AND edit; resp {comment,isNew})	content,current_comment_id,parent_comment_id,replied_comment_id,replied_user_id,usid	POST articles/{id}/comments	known	articles/{id}/comments	app
+beautified/news_Bodlgl2W.js	52	api-call	POST	POST /{lang}/api/authentication/logout	-	POST authentication/logout (news)	known	authentication/logout (news)	app
+beautified/news_Bodlgl2W.js	54	api-call	GET	GET https://auth.instant-gaming.com/{lang}/authentication/logout credentials:include	-	GET authentication/logout (auth host)	known	authentication/logout (auth host)	app
+beautified/news_Bodlgl2W.js	63	api-call	NAV	location.replace(auth+createAccount?redirect=b:<b64>&external_login=1)	redirectTo,redirect,external_login	NAV authentication/login (SSO)	known	authentication/login (SSO)	app
+beautified/news_1d95YD_Z.js	867	api-call	POST	POST https://consent-api[.staging].instant-gaming.com	lang,country,value(JSON),version	POST consent-api	known	consent-api	app
+beautified/auth_ig-igv2-js-en.js	6173	api-call	POST	window.location.href (process=report)	process,type,id,usid	report verb	known	{page}	app
+beautified/auth_ig-igv2-js-en.js	7561	api-call	POST	'/'+lang+'/' (process=prelogin)	usid,process	csrf_error -> ?showLoginBox=true	known	/{lang}/	app
+beautified/auth_ig-igv2-js-en.js	7076	api-call	POST	'/'+lang+'/sign-in/apple/'	usid,code,state,firstname,lastname	AppleIDSignInOnSuccess	known	/{lang}/sign-in/apple/	app
+beautified/auth_ig-igv2-js-en.js	7048	api-call	POST	'/'+lang+'/sign-in/apple/' (need_email)	confirm_email,usid	email via prompt()	known	/{lang}/sign-in/apple/	app
+beautified/auth_ig-igv2-js-en.js	7108	navigation	GET	/user/connect/discord?context=register&guest=1&redirect_to=	redirect_to (from data-redirect)	Discord register	known	/user/connect/discord	app
+beautified/auth_ig-igv2-js-en.js	7598	script-src	GET	https://<hostname minus 2 labels>.fb-analytics.com/?xl=<xl>[&xd=1 if webdriver]	xl,xd	loadFbAnalytics (auth -> auth.fb-analytics.com: NXDOMAIN per sib notes:3325)	known	//{computed}.fb-analytics.com/	app
+beautified/auth_ig-igv2-js-en.js	3451	script-src	GET	/themes/igv2/js/rollbar.js	-	$.getScript	known	/themes/igv2/js/rollbar.js	app
+beautified/auth_ig-igv2-js-en.js	6674	api-call	POST	consentApiUrl(): consent-api.instant-gaming.com only if location.host ~ ^(news|www)\.instant-gaming\.com$ ELSE consent-api.staging.instant-gaming.com (fetch at :6710)	lang,country,value(JSON),version	on auth.instant-gaming.com the regex fails -> prod auth-host consent POSTs go to the STAGING recorder (known: sib notes:3402 - Informational, not filable; no credentials sent)	known	//consent-api.staging.instant-gaming.com	app
+inline/auth_en_showLoginBox_03_015fd2c62bc9.js	11	script-src	GET	https://tk.instant-gaming.com/50326/tag_50326_1.js	-	Wizaly tag also loaded on the AUTH host (no CSP there)	known	//tk.instant-gaming.com/{n}/tag_{n}_1.js	app
+inline/auth_en_showLoginBox_07_1293708879bd.js	20	script-src	GET	/obh8/?id=' + i + dl  (i='' -> /obh8/?id=)	id,l	first-party GTM proxy; container GTM-K27NW62 v101 byte-identical to www	known	/obh8/?id=	app
+inline/auth_en_showLoginBox_09_c1283c6a2c18.js	5	api-config	GET	https://search.instant-gaming.com/search/products	language,country,paginationLimit,typedFields,sorts,facets	searchEngineConfig (www-stage item; also on auth host)	www-stage-item	//search.instant-gaming.com/search/products	app
+inline/auth_en_showLoginBox_13_e7767d2a031c.js	4	oauth-config	-	https://auth.instant-gaming.com/en/sign-in/apple/	clientId,scope,redirectURI,usePopup	IG_APPLE_INIT redirectURI (auth host variant of www)	known	//auth.instant-gaming.com/{lang}/sign-in/apple/	app
+inline/auth_en_showLoginBox_12_d14300404a22.js	5	navigation	-	https://news.instant-gaming.com	closeRedirection	showRegister(null,false,{closeRedirection}) default on auth host	known	//news.instant-gaming.com	app
+beautified/tk_tag_50326_1.js	0	vendor	GET	//tk.instant-gaming.com/c/<name>	-	tag cookie re-issuer (sib notes: clean negative)	known	//tk.instant-gaming.com/c/	vendor-wizaly
+beautified/news_DeRZWLsq.js	1235	script-src	GET	https://embed.reddit.com/widgets.js	-	NEW reddit embed loader (only when content has .embed-container.reddit); third-party script origin on a no-CSP host	NET-NEW	//embed.reddit.com/widgets.js	app
+beautified/news_01Oi3RZd.js	7	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_1d95YD_Z.js	29	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_1d95YD_Z.js	36	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_1d95YD_Z.js	44	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_1d95YD_Z.js	57	literal:chunk-ref		./Bodlgl2W.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bodlgl2W.js	app
+beautified/news_1d95YD_Z.js	60	literal:chunk-ref		./D09TRy2m.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./D09TRy2m.js	app
+beautified/news_1d95YD_Z.js	63	literal:chunk-ref		./jQmijgDn.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./jQmijgDn.js	app
+beautified/news_1d95YD_Z.js	295	literal:api-rel		categories		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js];notes	known	categories	app
+beautified/news_1d95YD_Z.js	397	literal:api-rel		reviews		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,sib-0803_news_Dca1i0Kg.js];notes	known	reviews	app
+beautified/news_1d95YD_Z.js	496	literal:url/path		https://apps.apple.com/us/app/instant-gaming-news/id6471596011		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js];notes	known	//apps.apple.com/us/app/instant-gaming-news/id6471596011	app
+beautified/news_1d95YD_Z.js	506	literal:url/path		https://play.google.com/store/apps/details?id=com.instantgaming.android.news		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js]	known	//play.google.com/store/apps/details?id	app
+beautified/news_1d95YD_Z.js	525	literal:url/path		https://news.instant-gaming.com/${o(s)}/rss.xml		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js]	known	//news.instant-gaming.com/{var}/rss.xml	app
+beautified/news_1d95YD_Z.js	533	literal:api-rel		privacy		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_B6hEOYrF.js,sib-0803_news_BQCcTKJD.js];notes	known	privacy	app
+beautified/news_1d95YD_Z.js	543	literal:api-rel		terms		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,sib-0803_news_CKw_bC0z.js]	known	terms	app
+beautified/news_1d95YD_Z.js	553	literal:api-rel		guidelines		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,sib-0803_news_DDw5iP-v.js];notes	known	guidelines	app
+beautified/news_1d95YD_Z.js	575	literal:url/path		/${e.code}		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js]	known	/{var}	app
+beautified/news_1d95YD_Z.js	841	literal:url/path		https://consent-api.instant-gaming.com		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,www-1212_ig-igv2-js-en.js]	known	//consent-api.instant-gaming.com	app
+beautified/news_1d95YD_Z.js	841	literal:url/path		https://consent-api.staging.instant-gaming.com		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,www-1212_ig-igv2-js-en.js]	known	//consent-api.staging.instant-gaming.com	app
+beautified/news_B0BJBb9y.js	16	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_B0BJBb9y.js	21	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_B0BJBb9y.js	28	literal:chunk-ref		./D09TRy2m.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./D09TRy2m.js	app
+beautified/news_B0BJBb9y.js	975	literal:asset		https://img.youtube.com/vi/${o.value}/hqdefault.jpg		prior-js-rescan[sib-0803_news_DdCdkcpR.js]	known	//img.youtube.com/vi/{var}/hqdefault.jpg	app
+beautified/news_B0BJBb9y.js	981	literal:asset		https://img.youtube.com/vi/${a(o)}/${a(c)}.jpg		prior-js-rescan[sib-0803_news_DdCdkcpR.js]	known	//img.youtube.com/vi/{var}/{var}.jpg	app
+beautified/news_B0BJBb9y.js	994	literal:url/path		http://www.w3.org/2000/svg		prior-js-rescan[com2-1210_news_DSxfzGzR.js,sib-0803_news_DdCdkcpR.js,sib-0803_news_DwFkB2aN.js,w]	known	//www.w3.org/{n}/svg	app
+beautified/news_BHGGKQUh.js	13	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_BHGGKQUh.js	16	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_BHGGKQUh.js	21	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_BHGGKQUh.js	25	literal:chunk-ref		./qCiR3Eb8.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./qCiR3Eb8.js	app
+beautified/news_BHGGKQUh.js	45	literal:api-rel		reviews		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,sib-0803_news_Dca1i0Kg.js];notes	known	reviews	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./zBo8f7oZ.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./zBo8f7oZ.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./B0BJBb9y.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./B0BJBb9y.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./D09TRy2m.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./D09TRy2m.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./DKXZ0Tmo.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./DKXZ0Tmo.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./DeRZWLsq.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./DeRZWLsq.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./Bodlgl2W.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bodlgl2W.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./BhuynIs2.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./BhuynIs2.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./CUxUMl8_.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./CUxUMl8_.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./qCiR3Eb8.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./qCiR3Eb8.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./jQmijgDn.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./jQmijgDn.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./BlixWHoj.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./BlixWHoj.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./D0vM_ARq.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./D0vM_ARq.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./BHGGKQUh.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./BHGGKQUh.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./DV49py_o.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./DV49py_o.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./C828Nsyb.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./C828Nsyb.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./Blcw7un4.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./Blcw7un4.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./1d95YD_Z.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./1d95YD_Z.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./DyuMXHGB.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./DyuMXHGB.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./error-404.Bb87HomL.css		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./error-404.Bb87HomL.css	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./01Oi3RZd.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./01Oi3RZd.js	app
+beautified/news_BkUBPHdH.js	1	literal:chunk-ref		./error-500.Bwd7zAaE.css		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./error-500.Bwd7zAaE.css	app
+beautified/news_BkUBPHdH.js	1994	literal:url/path		/de/artikel/:id()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/artikel/:id()	app
+beautified/news_BkUBPHdH.js	1998	literal:url/path		/en/articles/:id()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/articles/:id()	app
+beautified/news_BkUBPHdH.js	2002	literal:url/path		/es/articulos/:id()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/articulos/:id()	app
+beautified/news_BkUBPHdH.js	2006	literal:url/path		/fr/articles/:id()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/articles/:id()	app
+beautified/news_BkUBPHdH.js	2010	literal:url/path		/it/articoli/:id()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/articoli/:id()	app
+beautified/news_BkUBPHdH.js	2014	literal:url/path		/pt/artigos/:id()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/artigos/:id()	app
+beautified/news_BkUBPHdH.js	2018	literal:url/path		/de/kategorien/:slug()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/kategorien/:slug()	app
+beautified/news_BkUBPHdH.js	2022	literal:url/path		/en/categories/:slug()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/categories/:slug()	app
+beautified/news_BkUBPHdH.js	2026	literal:url/path		/es/categorias/:slug()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/categorias/:slug()	app
+beautified/news_BkUBPHdH.js	2030	literal:url/path		/fr/categories/:slug()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/categories/:slug()	app
+beautified/news_BkUBPHdH.js	2034	literal:url/path		/it/categorie/:slug()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/categorie/:slug()	app
+beautified/news_BkUBPHdH.js	2038	literal:url/path		/pt/categorias/:slug()		prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/categorias/:slug()	app
+beautified/news_BkUBPHdH.js	2042	literal:url/path		/de/gemeinschaftsrichtlinien		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/gemeinschaftsrichtlinien	app
+beautified/news_BkUBPHdH.js	2046	literal:url/path		/en/community-guidelines		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/community-guidelines	app
+beautified/news_BkUBPHdH.js	2050	literal:url/path		/es/normas-de-la-comunidad		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/normas-de-la-comunidad	app
+beautified/news_BkUBPHdH.js	2054	literal:url/path		/fr/regles-de-communaute		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/regles-de-communaute	app
+beautified/news_BkUBPHdH.js	2058	literal:url/path		/it/linee-guida-della-community		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/linee-guida-della-community	app
+beautified/news_BkUBPHdH.js	2062	literal:url/path		/pt/diretrizes-da-comunidade		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/diretrizes-da-comunidade	app
+beautified/news_BkUBPHdH.js	2066	literal:url/path		/de/privatsphare		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/privatsphare	app
+beautified/news_BkUBPHdH.js	2070	literal:url/path		/en/privacy-policy		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js];notes	known	/{lang}/privacy-policy	app
+beautified/news_BkUBPHdH.js	2074	literal:url/path		/es/politicas-de-privacidad		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/politicas-de-privacidad	app
+beautified/news_BkUBPHdH.js	2078	literal:url/path		/fr/politique-de-confidentialite		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/politique-de-confidentialite	app
+beautified/news_BkUBPHdH.js	2082	literal:url/path		/it/informativa-sulla-privacy		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/informativa-sulla-privacy	app
+beautified/news_BkUBPHdH.js	2086	literal:url/path		/pt/politica-de-privacidade		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/politica-de-privacidade	app
+beautified/news_BkUBPHdH.js	2090	literal:url/path		/de/reviews		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/reviews	app
+beautified/news_BkUBPHdH.js	2094	literal:url/path		/en/reviews		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js];notes	known	/{lang}/reviews	app
+beautified/news_BkUBPHdH.js	2098	literal:url/path		/es/resenas		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/resenas	app
+beautified/news_BkUBPHdH.js	2102	literal:url/path		/fr/tests		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/tests	app
+beautified/news_BkUBPHdH.js	2106	literal:url/path		/it/recensioni		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/recensioni	app
+beautified/news_BkUBPHdH.js	2110	literal:url/path		/pt/reviews		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/reviews	app
+beautified/news_BkUBPHdH.js	2114	literal:url/path		/de/suche		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/suche	app
+beautified/news_BkUBPHdH.js	2118	literal:url/path		/en/search		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js];notes	known	/{lang}/search	app
+beautified/news_BkUBPHdH.js	2122	literal:url/path		/es/busquedas		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/busquedas	app
+beautified/news_BkUBPHdH.js	2126	literal:url/path		/fr/recherche		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/recherche	app
+beautified/news_BkUBPHdH.js	2130	literal:url/path		/it/ricerca		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/ricerca	app
+beautified/news_BkUBPHdH.js	2134	literal:url/path		/pt/busca		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/busca	app
+beautified/news_BkUBPHdH.js	2138	literal:url/path		/de/chroniken		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/chroniken	app
+beautified/news_BkUBPHdH.js	2142	literal:url/path		/en/stories		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/stories	app
+beautified/news_BkUBPHdH.js	2146	literal:url/path		/es/historias		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/historias	app
+beautified/news_BkUBPHdH.js	2150	literal:url/path		/fr/chroniques		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/chroniques	app
+beautified/news_BkUBPHdH.js	2154	literal:url/path		/it/storie		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/storie	app
+beautified/news_BkUBPHdH.js	2158	literal:url/path		/pt/cronicas		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/cronicas	app
+beautified/news_BkUBPHdH.js	2162	literal:url/path		/de/allgemeine-nutzungsbedingungen		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/allgemeine-nutzungsbedingungen	app
+beautified/news_BkUBPHdH.js	2166	literal:url/path		/en/terms-of-use		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js];notes	known	/{lang}/terms-of-use	app
+beautified/news_BkUBPHdH.js	2170	literal:url/path		/es/condiciones-generales-de-uso		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/condiciones-generales-de-uso	app
+beautified/news_BkUBPHdH.js	2174	literal:url/path		/fr/conditions-generale-d-utilisation		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/conditions-generale-d-utilisation	app
+beautified/news_BkUBPHdH.js	2178	literal:url/path		/it/condizioni-generali-di-utilizzo		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/condizioni-generali-di-utilizzo	app
+beautified/news_BkUBPHdH.js	2182	literal:url/path		/pt/termos-de-uso		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}/termos-de-uso	app
+beautified/news_BkUBPHdH.js	2186	literal:url/path		/de		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}	app
+beautified/news_BkUBPHdH.js	2190	literal:url/path		/en		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}	app
+beautified/news_BkUBPHdH.js	2194	literal:url/path		/es		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}	app
+beautified/news_BkUBPHdH.js	2198	literal:url/path		/fr		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}	app
+beautified/news_BkUBPHdH.js	2202	literal:url/path		/it		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}	app
+beautified/news_BkUBPHdH.js	2206	literal:url/path		/pt		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js,sib-0803_news_DwFkB2aN.js]	known	/{lang}	app
+beautified/news_BkUBPHdH.js	3073	literal:url/path		/_i18n		prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	/_i18n	app
+beautified/news_BkUBPHdH.js	5962	literal:url/path		/_i18n/${{de:		prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	/_i18n/${{de:	app
+beautified/news_Blcw7un4.js	6	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_Blcw7un4.js	10	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_Blcw7un4.js	13	literal:api-rel		terms		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,sib-0803_news_CKw_bC0z.js]	known	terms	app
+beautified/news_BlixWHoj.js	6	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_BlixWHoj.js	10	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_BlixWHoj.js	13	literal:api-rel		guidelines		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,sib-0803_news_DDw5iP-v.js];notes	known	guidelines	app
+beautified/news_Bodlgl2W.js	10	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_Bodlgl2W.js	15	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_Bodlgl2W.js	52	literal:api-rel		authentication/logout		prior-js-rescan[com2-1210_news_Bodlgl2W.js,sib-0803_news_BT_AvcGB.js];notes	known	authentication/logout	app
+beautified/news_Bodlgl2W.js	63	literal:api-rel		authentication/login		prior-js-rescan[com2-1210_news_Bodlgl2W.js,sib-0803_news_BT_AvcGB.js];notes	known	authentication/login	app
+beautified/news_Bz8yU5al.js	59	literal:url/path		https://nuxt.com/docs/4.x/errors/${e.replace(		prior-js-rescan[com2-1210_news_Bz8yU5al.js]	known	//nuxt.com/docs/4.x/errors/${e.replace(	framework
+beautified/news_Bz8yU5al.js	1298	literal:url/path		https://vuejs.org/error-reference/#runtime-${n}		prior-js-rescan[com2-1210_news_Bz8yU5al.js,sib-0803_news_DwFkB2aN.js]	known	//vuejs.org/error-reference/#runtime-{var}	framework
+beautified/news_Bz8yU5al.js	4864	literal:url/path		https://gaming-cdn.com		prior-endpoints;prior-js-rescan[com2-1210_news_Bz8yU5al.js];notes	known	//gaming-cdn.com	framework
+beautified/news_Bz8yU5al.js	4867	literal:url/path		https://img.youtube.com		prior-js-rescan[com2-1210_news_Bz8yU5al.js]	known	//img.youtube.com	framework
+beautified/news_Bz8yU5al.js	4871	literal:asset		/assets/images/icons/favicon-ign.ico		prior-js-rescan[com2-1210_news_Bz8yU5al.js]	known	/assets/images/icons/favicon-ign.ico	framework
+beautified/news_Bz8yU5al.js	4874	literal:asset		/themes/igv2/fonts/barlow-regular.woff2		prior-js-rescan[com2-1210_news_Bz8yU5al.js]	known	/themes/igv2/fonts/barlow-regular.woff2	framework
+beautified/news_Bz8yU5al.js	4880	literal:asset		/themes/igv2/fonts/barlow-medium.woff2		prior-js-rescan[com2-1210_news_Bz8yU5al.js]	known	/themes/igv2/fonts/barlow-medium.woff2	framework
+beautified/news_Bz8yU5al.js	4887	literal:api-rel		init		prior-js-rescan[com2-1210_news_Bz8yU5al.js]	known	init	framework
+beautified/news_C828Nsyb.js	13	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_C828Nsyb.js	16	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_C828Nsyb.js	21	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_C828Nsyb.js	24	literal:chunk-ref		./jQmijgDn.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./jQmijgDn.js	app
+beautified/news_C828Nsyb.js	28	literal:chunk-ref		./qCiR3Eb8.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./qCiR3Eb8.js	app
+beautified/news_C828Nsyb.js	48	literal:api-rel		stories		prior-js-rescan[sib-0803_news_Dca1i0Kg.js,sib-0803_news_SIap-AL2.js];notes	known	stories	app
+beautified/news_CUxUMl8_.js	14	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_CUxUMl8_.js	18	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_CUxUMl8_.js	23	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_CUxUMl8_.js	29	literal:chunk-ref		./BhuynIs2.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./BhuynIs2.js	app
+beautified/news_CUxUMl8_.js	32	literal:chunk-ref		./DKXZ0Tmo.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./DKXZ0Tmo.js	app
+beautified/news_CUxUMl8_.js	36	literal:chunk-ref		./qCiR3Eb8.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./qCiR3Eb8.js	app
+beautified/news_CUxUMl8_.js	84	literal:api-rel		categories/${k.params.slug}?page=${B.value}		notes	known	categories/{var}?page	app
+beautified/news_CUxUMl8_.js	104	literal:api-rel		categories/${k.params.slug}		notes	known	categories/{var}	app
+beautified/news_D09TRy2m.js	3	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_D0vM_ARq.js	6	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_D0vM_ARq.js	10	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_D0vM_ARq.js	13	literal:api-rel		privacy		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_B6hEOYrF.js,sib-0803_news_BQCcTKJD.js];notes	known	privacy	app
+beautified/news_DKXZ0Tmo.js	3	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_DKXZ0Tmo.js	8	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_DSxfzGzR.js	41	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	framework
+beautified/news_DSxfzGzR.js	50	literal:url/path		http://www.w3.org/2000/svg		prior-js-rescan[com2-1210_news_DSxfzGzR.js,sib-0803_news_DdCdkcpR.js,sib-0803_news_DwFkB2aN.js,w]	known	//www.w3.org/{n}/svg	framework
+beautified/news_DSxfzGzR.js	51	literal:url/path		http://www.w3.org/1998/Math/MathML		prior-js-rescan[com2-1210_news_DSxfzGzR.js,sib-0803_news_DwFkB2aN.js]	known	//www.w3.org/{n}/Math/MathML	framework
+beautified/news_DSxfzGzR.js	384	literal:url/path		http://www.w3.org/1999/xlink		prior-js-rescan[com2-1210_news_DSxfzGzR.js,sib-0803_news_DwFkB2aN.js,www-1212_ig-igv2-js-en.js]	known	//www.w3.org/{n}/xlink	framework
+beautified/news_DV49py_o.js	12	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_DV49py_o.js	16	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_DV49py_o.js	19	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_DV49py_o.js	22	literal:chunk-ref		./jQmijgDn.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./jQmijgDn.js	app
+beautified/news_DV49py_o.js	26	literal:chunk-ref		./qCiR3Eb8.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./qCiR3Eb8.js	app
+beautified/news_DXb2zgSG.js	37	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_DXb2zgSG.js	52	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_DeRZWLsq.js	6	literal:chunk-ref		./B0BJBb9y.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./B0BJBb9y.js	app
+beautified/news_DeRZWLsq.js	38	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_DeRZWLsq.js	49	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_DeRZWLsq.js	59	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_DeRZWLsq.js	70	literal:chunk-ref		./Bodlgl2W.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bodlgl2W.js	app
+beautified/news_DeRZWLsq.js	73	literal:chunk-ref		./BhuynIs2.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./BhuynIs2.js	app
+beautified/news_DeRZWLsq.js	76	literal:chunk-ref		./DKXZ0Tmo.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./DKXZ0Tmo.js	app
+beautified/news_DeRZWLsq.js	89	literal:api-rel		init		prior-js-rescan[com2-1210_news_Bz8yU5al.js]	known	init	app
+beautified/news_DeRZWLsq.js	187	literal:api-rel		articles/${f.value}/reactions		prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	articles/{var}/reactions	app
+beautified/news_DeRZWLsq.js	1091	literal:url/path		https://schema.org/Person		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//schema.org/Person	app
+beautified/news_DeRZWLsq.js	1113	literal:url/path		https://schema.org/Review		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//schema.org/Review	app
+beautified/news_DeRZWLsq.js	1119	literal:url/path		https://schema.org/Rating		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//schema.org/Rating	app
+beautified/news_DeRZWLsq.js	1125	literal:url/path		https://schema.org/VideoGame		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//schema.org/VideoGame	app
+beautified/news_DeRZWLsq.js	1137	literal:url/path		https://schema.org/ItemList		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//schema.org/ItemList	app
+beautified/news_DeRZWLsq.js	1225	literal:url/path		https://platform.twitter.com/widgets.js		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//platform.twitter.com/widgets.js	app
+beautified/news_DeRZWLsq.js	1229	literal:url/path		https://platform.x.com/widgets.js		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//platform.x.com/widgets.js	app
+beautified/news_DeRZWLsq.js	1285	literal:url/path		https://schema.org/NewsArticle		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//schema.org/NewsArticle	app
+beautified/news_DeRZWLsq.js	1332	literal:url/path		https://schema.org/Organization		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//schema.org/Organization	app
+beautified/news_DeRZWLsq.js	1353	literal:url/path		https://schema.org/ListItem		prior-endpoints;prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	//schema.org/ListItem	app
+beautified/news_DeRZWLsq.js	1702	literal:api-rel		articles/${a.value}/comments/${l.value}/votes		prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	articles/{var}/comments/{var}/votes	app
+beautified/news_DeRZWLsq.js	1964	literal:api-rel		articles/${A.value}/comments/${T.value.id}		prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	articles/{var}/comments/{var}	app
+beautified/news_DeRZWLsq.js	1980	literal:api-rel		articles/${A.value}/comments/${T.value.id}/report		prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	articles/{var}/comments/{var}/report	app
+beautified/news_DeRZWLsq.js	2052	literal:asset		/themes/igv2/images/avatar2.svg			content-asset	/themes/igv2/images/avatar2.svg	app
+beautified/news_DeRZWLsq.js	2138	literal:api-rel		guidelines		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,sib-0803_news_DDw5iP-v.js];notes	known	guidelines	app
+beautified/news_DeRZWLsq.js	2297	literal:api-rel		articles/${x.value}/comments		prior-js-rescan[sib-0803_news_4Ddy4zCJ.js]	known	articles/{var}/comments	app
+beautified/news_DeRZWLsq.js	2507	literal:api-rel		articles/${r.params.id}		prior-js-rescan[sib-0803_news_4Ddy4zCJ.js];notes	known	articles/{var}	app
+beautified/news_DyuMXHGB.js	10	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_jQmijgDn.js	4	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_jQmijgDn.js	9	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_jQmijgDn.js	15	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_jQmijgDn.js	24	literal:api-rel		articles/search?query=${encodeURIComponent(e)}&page=${t}		prior-js-rescan[com2-1210_news_jQmijgDn.js,sib-0803_news_DxyX-pfX.js];notes	known	articles/search?page&query	app
+beautified/news_qCiR3Eb8.js	3	literal:chunk-ref		./B0BJBb9y.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./B0BJBb9y.js	app
+beautified/news_qCiR3Eb8.js	17	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_qCiR3Eb8.js	20	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_qCiR3Eb8.js	23	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_qCiR3Eb8.js	26	literal:chunk-ref		./jQmijgDn.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./jQmijgDn.js	app
+beautified/news_zBo8f7oZ.js	4	literal:chunk-ref		./B0BJBb9y.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./B0BJBb9y.js	app
+beautified/news_zBo8f7oZ.js	28	literal:chunk-ref		./Bz8yU5al.js		prior-endpoints;prior-js-rescan[com2-1210_news_01Oi3RZd.js,com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./Bz8yU5al.js	app
+beautified/news_zBo8f7oZ.js	32	literal:chunk-ref		./DSxfzGzR.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_DXb2zgSG.js]	known	./DSxfzGzR.js	app
+beautified/news_zBo8f7oZ.js	42	literal:chunk-ref		./DXb2zgSG.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js,com2-1210_news_Bodlgl2W.js]	known	./DXb2zgSG.js	app
+beautified/news_zBo8f7oZ.js	51	literal:chunk-ref		./D09TRy2m.js		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,com2-1210_news_BkUBPHdH.js]	known	./D09TRy2m.js	app
+beautified/news_zBo8f7oZ.js	54	literal:chunk-ref		./DKXZ0Tmo.js		prior-endpoints;prior-js-rescan[com2-1210_news_BkUBPHdH.js]	known	./DKXZ0Tmo.js	app
+beautified/news_zBo8f7oZ.js	162	literal:api-rel		articles/${M.value}?page=${e}		prior-js-rescan[sib-0803_news_Dca1i0Kg.js];notes	known	articles/{var}?page	app
+beautified/news_zBo8f7oZ.js	293	literal:api-rel		reviews		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,sib-0803_news_Dca1i0Kg.js];notes	known	reviews	app
+beautified/news_zBo8f7oZ.js	352	literal:api-rel		stories		prior-js-rescan[sib-0803_news_Dca1i0Kg.js,sib-0803_news_SIap-AL2.js];notes	known	stories	app
+beautified/news_zBo8f7oZ.js	582	literal:api-rel		home		prior-js-rescan[sib-0803_news_Dca1i0Kg.js]	known	home	app
+beautified/auth_ig-igv2-js-en.js	2042	literal:url/path		/user/		prior-endpoints;prior-js-rescan[sib-0803_auth-core.js,www-1212_ig-igv2-js-en.js]	known	/user/	app
+beautified/auth_ig-igv2-js-en.js	2467	literal:url/path		https://twitter.com/intent/tweet?		prior-endpoints;prior-js-rescan[sib-0803_auth-core.js,www-1212_ig-igv2-js-en.js]	known	//twitter.com/intent/tweet?	app
+beautified/auth_ig-igv2-js-en.js	2475	literal:url/path		https://api.whatsapp.com/		prior-endpoints;prior-js-rescan[sib-0803_auth-core.js,www-1212_ig-igv2-js-en.js]	known	//api.whatsapp.com/	app
+beautified/auth_ig-igv2-js-en.js	2966	literal:url/path		/tools/fancybox3/jquery.fancybox.min.js		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	/tools/fancybox3/jquery.fancybox.min.js	app
+beautified/auth_ig-igv2-js-en.js	3050	literal:url/path		https://www.youtube-nocookie.com/embed/		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//www.youtube-nocookie.com/embed/	app
+beautified/auth_ig-igv2-js-en.js	3099	literal:url/path		https://img.youtube.com/vi/		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//img.youtube.com/vi/	app
+beautified/auth_ig-igv2-js-en.js	3099	literal:asset		/maxresdefault.jpg		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	/maxresdefault.jpg	app
+beautified/auth_ig-igv2-js-en.js	3104	literal:asset		/hqdefault.jpg		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	/hqdefault.jpg	app
+beautified/auth_ig-igv2-js-en.js	3142	literal:url/path		https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js	app
+beautified/auth_ig-igv2-js-en.js	3245	literal:url/path		/getDataLayer		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js];notes	known	/getDataLayer	app
+beautified/auth_ig-igv2-js-en.js	6676	literal:url/path		https://consent-api.instant-gaming.com		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,www-1212_ig-igv2-js-en.js]	known	//consent-api.instant-gaming.com	app
+beautified/auth_ig-igv2-js-en.js	6678	literal:url/path		https://consent-api.staging.instant-gaming.com		prior-endpoints;prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js,www-1212_ig-igv2-js-en.js]	known	//consent-api.staging.instant-gaming.com	app
+beautified/auth_ig-igv2-js-en.js	7048	literal:url/path		/sign-in/apple/		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js];notes	known	/sign-in/apple/	app
+beautified/auth_ig-igv2-js-en.js	7302	literal:url/path		https://www.google.com/recaptcha/api.js?onload=onRecaptchaCallback&render=explicit		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//www.google.com/recaptcha/api.js?onload&render	app
+beautified/auth_ig-igv2-js-en.js	7520	literal:url/path		https://accounts.google.com/gsi/client		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//accounts.google.com/gsi/client	app
+beautified/auth_ig-igv2-js-en.js	7528	literal:url/path		https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js	app
+beautified/auth_ig-igv2-js-en.js	7551	literal:url/path		//connect.facebook.net/		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//connect.facebook.net/	app
+beautified/auth_ig-igv2-js-en.js	7551	literal:url/path		/sdk.js		prior-endpoints;prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	/sdk.js	app
+beautified/auth_ig-igv2-js-en.js	7598	literal:url/path		https://		prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//	app
+beautified/tk_tag_50326_1.js	1508	literal:url/path		//tk.instant-gaming.com		prior-endpoints;prior-js-rescan[sib-0803_tk-wizaly-tag.js];notes	known	//tk.instant-gaming.com	vendor-wizaly
+beautified/tk_tag_50326_1.js	1519	literal:url/path		/tag_		prior-endpoints;prior-js-rescan[sib-0803_tk-wizaly-tag.js]	known	/tag_	vendor-wizaly
+beautified/tk_tag_50326_1.js	1545	literal:url/path		/c/		prior-endpoints;prior-js-rescan[sib-0803_tk-wizaly-tag.js]	known	/c/	vendor-wizaly
+inline/auth_en_showLoginBox_00_f5f6e824e6b3.js	796	literal:url/path		/called			vendor-internal(NR agent)	/called	app
+inline/auth_en_showLoginBox_00_f5f6e824e6b3.js	938	literal:url/path		https://js-agent.newrelic.com/			vendor-internal(NR agent)	//js-agent.newrelic.com/	app
+inline/auth_en_showLoginBox_00_f5f6e824e6b3.js	1294	literal:url/path		https://		prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//	app
+inline/auth_en_showLoginBox_00_f5f6e824e6b3.js	1438	literal:url/path		http://custom.transaction			vendor-internal(NR agent)	//custom.transaction	app
+inline/auth_en_showLoginBox_04_e3251621e801.js	26	literal:url/path		https://www.instant-gaming.com		prior-endpoints;notes	known	//www.instant-gaming.com	app
+inline/auth_en_showLoginBox_04_e3251621e801.js	27	literal:url/path		https://gaming-cdn.com/		notes	known	//gaming-cdn.com/	app
+inline/auth_en_showLoginBox_07_1293708879bd.js	20	literal:url/path		/obh8/?id=			known(notes/prior, shape-normalisation miss)	/obh8/?id	app
+inline/auth_en_showLoginBox_09_c1283c6a2c18.js	5	literal:url/path		https:\/\/search.instant-gaming.com\/search\/products			www-stage-item	//search.instant-gaming.com/search/products	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	2	literal:url/path		https:\/\/auth.instant-gaming.com\/fr\/rechercher\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/fr/rechercher/	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	3	literal:url/path		https:\/\/auth.instant-gaming.com\/en\/search\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/en/search/	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	4	literal:url/path		https:\/\/auth.instant-gaming.com\/de\/suche\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/de/suche/	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	5	literal:url/path		https:\/\/auth.instant-gaming.com\/es\/busquedas\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/es/busquedas/	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	6	literal:url/path		https:\/\/auth.instant-gaming.com\/it\/ricerca\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/it/ricerca/	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	7	literal:url/path		https:\/\/auth.instant-gaming.com\/pt\/pesquisar\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/pt/pesquisar/	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	8	literal:url/path		https:\/\/auth.instant-gaming.com\/da\/soeg\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/da/soeg/	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	9	literal:url/path		https:\/\/auth.instant-gaming.com\/nl\/zoek\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/nl/zoek/	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	10	literal:url/path		https:\/\/auth.instant-gaming.com\/pl\/szukaj\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/pl/szukaj/	app
+inline/auth_en_showLoginBox_11_50b6ae0feb77.js	11	literal:url/path		https:\/\/auth.instant-gaming.com\/br\/pesquisar\/			page-alternate(auth host searchAlternateLinks)	//auth.instant-gaming.com/br/pesquisar/	app
+inline/auth_en_showLoginBox_12_d14300404a22.js	5	literal:url/path		https:\/\/news.instant-gaming.com		notes	known	//news.instant-gaming.com	app
+inline/news_en_00_e737837c56ec.js	796	literal:url/path		/called			vendor-internal(NR agent)	/called	app
+inline/news_en_00_e737837c56ec.js	938	literal:url/path		https://js-agent.newrelic.com/			vendor-internal(NR agent)	//js-agent.newrelic.com/	app
+inline/news_en_00_e737837c56ec.js	1294	literal:url/path		https://		prior-js-rescan[www-1212_ig-igv2-js-en.js]	known	//	app
+inline/news_en_00_e737837c56ec.js	1438	literal:url/path		http://custom.transaction			vendor-internal(NR agent)	//custom.transaction	app
+inline/news_en_03_5fce61afdc07.js	17	literal:url/path		https://www.googletagmanager.com/gtm.js?id=			known(notes/prior, shape-normalisation miss)	//www.googletagmanager.com/gtm.js?id	app
+inline/news_en_06_6d415e775de6.js	102	literal:url/path		\u002F_nuxt\u002F			known(notes/prior, shape-normalisation miss)	/_nuxt/	app
+inline/news_en_09_91a76daa23c7.js	3	literal:api-rel		categories		prior-js-rescan[com2-1210_news_1d95YD_Z.js,sib-0803_news_BQCcTKJD.js];notes	known	categories	app
+inline/news_en_09_91a76daa23c7.js	81	literal:api-rel		stories		prior-js-rescan[sib-0803_news_Dca1i0Kg.js,sib-0803_news_SIap-AL2.js];notes	known	stories	app
+inline/news_en_09_91a76daa23c7.js	150	literal:url/path		\/en\/create-an-account\/		notes	known	/{lang}/create-an-account/	app
+inline/news_en_09_91a76daa23c7.js	151	literal:url/path		\/en\/search\/		notes	known	/{lang}/search/	app
+inline/news_en_09_91a76daa23c7.js	152	literal:url/path		\/en\/pre-orders\/			known(notes/prior, shape-normalisation miss)	/{lang}/pre-orders/	app
+inline/news_en_09_91a76daa23c7.js	154	literal:url/path		https:\/\/www.facebook.com\/Instant.Gaming			social-link	//www.facebook.com/Instant.Gaming	app
+inline/news_en_09_91a76daa23c7.js	155	literal:url/path		https:\/\/x.com\/InstantGaming			social-link	//x.com/InstantGaming	app
+inline/news_en_09_91a76daa23c7.js	156	literal:url/path		https:\/\/instagram.com\/instantgamingen			social-link	//instagram.com/instantgamingen	app
+inline/news_en_09_91a76daa23c7.js	157	literal:url/path		https:\/\/twitch.com\/instantgamingen			social-link	//twitch.com/instantgamingen	app
+inline/news_en_09_91a76daa23c7.js	158	literal:url/path		https:\/\/youtube.com\/@InstantGamingOfficial			social-link	//youtube.com/@InstantGamingOfficial	app
+inline/news_en_09_91a76daa23c7.js	357	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23533\/cover\/350x197\/rayman-legends-review-a-modernized-return-cover6b1c040fab932.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/rayman-legends-review-a-modernized-return-cover6b1c040fab932.jpg	app
+inline/news_en_09_91a76daa23c7.js	378	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23488\/cover\/350x197\/all-you-need-to-know-about-the-game-awards-2026-cover6b1b88f9c28d6.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/all-you-need-to-know-about-the-game-awards-2026-cover6b1b88f9c28d6.jpg	app
+inline/news_en_09_91a76daa23c7.js	399	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23486\/cover\/350x197\/here-are-the-big-winners-of-the-game-awards-2026-cover6b1b43b59a603.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/here-are-the-big-winners-of-the-game-awards-2026-cover6b1b43b59a603.jpg	app
+inline/news_en_09_91a76daa23c7.js	420	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23513\/cover\/350x197\/fromsoftware-presents-armored-core-prisoner-s-vigil-scheduled-for-2027-cover6b1b88b019df9.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/fromsoftware-presents-armored-core-prisoner-s-vigil-scheduled-for-2027-cover6b1b88b019df9.jpg	app
+inline/news_en_09_91a76daa23c7.js	441	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23505\/cover\/350x197\/hazelight-announces-it-takes-another-two-for-2028-cover6b1b885ff165b.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/hazelight-announces-it-takes-another-two-for-2028-cover6b1b885ff165b.jpg	app
+inline/news_en_09_91a76daa23c7.js	463	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23538\/cover\/350x197\/wuthering-waves-will-get-update-4-0-on-december-22-cover6b1c24b62e80c.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/wuthering-waves-will-get-update-4-0-on-december-22-cover6b1c24b62e80c.jpg	app
+inline/news_en_09_91a76daa23c7.js	484	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23537\/cover\/350x197\/new-details-on-the-lord-of-the-rings-legolas-cover6b1c17ab9c964.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/new-details-on-the-lord-of-the-rings-legolas-cover6b1c17ab9c964.jpg	app
+inline/news_en_09_91a76daa23c7.js	505	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23536\/cover\/350x197\/it-s-best-to-have-played-the-witcher-3-before-tackling-the-fourth-installment-cover6b1c13d61e1d9.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/it-s-best-to-have-played-the-witcher-3-before-tackling-the-fourth-installment-cover6b1c13d61e1d9.jpg	app
+inline/news_en_09_91a76daa23c7.js	526	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23535\/cover\/350x197\/there-will-be-a-collaboration-between-escape-from-tarkov-and-gray-zone-warfare-cover6b1c0c70df28b.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/there-will-be-a-collaboration-between-escape-from-tarkov-and-gray-zone-warfare-cover6b1c0c70df28b.jpg	app
+inline/news_en_09_91a76daa23c7.js	547	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23534\/cover\/350x197\/the-duskbloods-40-gb-and-a-game-key-card-cover6b1c07cd38d28.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/the-duskbloods-40-gb-and-a-game-key-card-cover6b1c07cd38d28.jpg	app
+inline/news_en_09_91a76daa23c7.js	589	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23532\/cover\/350x197\/the-last-clair-obscur-expedition-33-concert-aims-to-draw-80-000-people-in-paris-cover6b1bfc7f9a7a7.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/the-last-clair-obscur-expedition-33-concert-aims-to-draw-80-000-people-in-paris-cover6b1bfc7f9a7a7.jpg	app
+inline/news_en_09_91a76daa23c7.js	610	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23531\/cover\/350x197\/spyro-a-realm-beyond-may-be-a-game-key-card-in-europe-cover6b1bf5e84d21a.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/spyro-a-realm-beyond-may-be-a-game-key-card-in-europe-cover6b1bf5e84d21a.jpg	app
+inline/news_en_09_91a76daa23c7.js	631	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23530\/cover\/350x197\/humankind-2-will-launch-in-early-access-on-march-16-2027-cover6b1be49d84f2c.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/humankind-2-will-launch-in-early-access-on-march-16-2027-cover6b1be49d84f2c.jpg	app
+inline/news_en_09_91a76daa23c7.js	652	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23529\/cover\/350x197\/xbox-responds-to-the-big-controversy-surrounding-the-big-walk-creator-s-remarks-at-the-2026-game-awards-cover6b1be35ad4091.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/xbox-responds-to-the-big-controversy-surrounding-the-big-walk-creator-s-remarks-at-the-2026-game-awards-cover6b1be35ad4091.jpg	app
+inline/news_en_09_91a76daa23c7.js	673	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23528\/cover\/350x197\/these-are-the-pc-system-requirements-for-final-fantasy-vii-revelation-cover6b1bd753a2308.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/these-are-the-pc-system-requirements-for-final-fantasy-vii-revelation-cover6b1bd753a2308.jpg	app
+inline/news_en_09_91a76daa23c7.js	694	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23527\/cover\/350x197\/the-duskbloods-will-have-a-limited-edition-switch-2-on-march-18-2027-cover6b1bd187503c0.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/the-duskbloods-will-have-a-limited-edition-switch-2-on-march-18-2027-cover6b1bd187503c0.jpg	app
+inline/news_en_09_91a76daa23c7.js	715	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23526\/cover\/350x197\/turok-origins-is-back-with-a-new-video-cover6b1b8644e3299.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/turok-origins-is-back-with-a-new-video-cover6b1b8644e3299.jpg	app
+inline/news_en_09_91a76daa23c7.js	736	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23525\/cover\/350x197\/resident-evil-fragments-a-new-nine-episode-series-has-been-officially-announced-cover6b1b83f105b08.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/resident-evil-fragments-a-new-nine-episode-series-has-been-officially-announced-cover6b1b83f105b08.jpg	app
+inline/news_en_09_91a76daa23c7.js	757	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23524\/cover\/350x197\/mega-man-dual-override-will-be-released-on-december-16-cover6b1b81fc4adf1.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/mega-man-dual-override-will-be-released-on-december-16-cover6b1b81fc4adf1.jpg	app
+inline/news_en_09_91a76daa23c7.js	778	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23523\/cover\/350x197\/metro-2039-gets-a-new-trailer-at-the-game-awards-cover6b1b80bc324a7.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/metro-2039-gets-a-new-trailer-at-the-game-awards-cover6b1b80bc324a7.jpg	app
+inline/news_en_09_91a76daa23c7.js	799	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23522\/cover\/350x197\/a-first-look-at-the-third-season-for-fallout-ahead-of-its-summer-2027-premiere-cover6b1b7d7b3e0c7.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/a-first-look-at-the-third-season-for-fallout-ahead-of-its-summer-2027-premiere-cover6b1b7d7b3e0c7.jpg	app
+inline/news_en_09_91a76daa23c7.js	841	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23521\/cover\/350x197\/persona-6-got-a-brief-teaser-at-the-game-awards-cover6b1b7a0cf0096.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/persona-6-got-a-brief-teaser-at-the-game-awards-cover6b1b7a0cf0096.jpg	app
+inline/news_en_09_91a76daa23c7.js	884	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23450\/cover\/350x197\/2026-have-the-most-anticipated-games-stood-the-test-of-the-public-cover6b1963020d57f.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/{n}-have-the-most-anticipated-games-stood-the-test-of-the-public-cover6b1963020d57f.jpg	app
+inline/news_en_09_91a76daa23c7.js	905	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23281\/cover\/350x197\/recompilation-a-new-lease-on-life-for-videogames-cover6b0eaf2ebc818.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/recompilation-a-new-lease-on-life-for-videogames-cover6b0eaf2ebc818.jpg	app
+inline/news_en_09_91a76daa23c7.js	948	literal:asset		https:\/\/gaming-cdn.com\/images\/news\/articles\/23387\/cover\/350x197\/review-of-hela-of-mice-and-magic-tiny-creatures-big-mission-cover6b168ae93a175.jpg			content-asset	//gaming-cdn.com/images/news/articles/{n}/cover/350x197/review-of-hela-of-mice-and-magic-tiny-creatures-big-mission-cover6b168ae93a175.jpg	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://schema.org			ns/schema	//schema.org	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://auth.instant-gaming.com/#organization			seo-jsonld(auth host)	//auth.instant-gaming.com/#organization	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://auth.instant-gaming.com/		notes	known	//auth.instant-gaming.com/	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:asset		https://auth.instant-gaming.com/themes/igv2/images/logos/logo-instant-gaming.svg			content-asset	//auth.instant-gaming.com/themes/igv2/images/logos/logo-instant-gaming.svg	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://auth.instant-gaming.com/en/support/			seo-jsonld(auth host)	//auth.instant-gaming.com/en/support/	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://x.com/InstantGaming			social-link	//x.com/InstantGaming	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://www.facebook.com/Instant.Gaming			social-link	//www.facebook.com/Instant.Gaming	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://www.instagram.com/instantgamingen/			social-link	//www.instagram.com/instantgamingen/	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://www.youtube.com/@InstantGamingOfficial			social-link	//www.youtube.com/@InstantGamingOfficial	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://twitch.tv/instantgamingen			social-link	//twitch.tv/instantgamingen	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://www.trustpilot.com/review/instant-gaming.com			social-link	//www.trustpilot.com/review/instant-gaming.com	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://schema.org/MerchantReturnFiniteReturnWindow			ns/schema	//schema.org/MerchantReturnFiniteReturnWindow	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://schema.org/FreeReturn			ns/schema	//schema.org/FreeReturn	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://schema.org/FullRefund			ns/schema	//schema.org/FullRefund	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://auth.instant-gaming.com/en/terms-of-use/			seo-jsonld(auth host)	//auth.instant-gaming.com/en/terms-of-use/	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://auth.instant-gaming.com/#website			seo-jsonld(auth host)	//auth.instant-gaming.com/#website	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://auth.instant-gaming.com/en/		notes	known	//auth.instant-gaming.com/en/	app
+inline/auth_en_showLoginBox_08_fd8d267bec49.json	1	literal:url/path		https://auth.instant-gaming.com/en/search/?q={search_term_string}			seo-jsonld(auth host)	//auth.instant-gaming.com/en/search/?q	app
+inline/news_en_01_85df4343f723.json	1	literal:url/path		/_nuxt/BkUBPHdH.js			known(notes/prior, shape-normalisation miss)	/_nuxt/BkUBPHdH.js	app

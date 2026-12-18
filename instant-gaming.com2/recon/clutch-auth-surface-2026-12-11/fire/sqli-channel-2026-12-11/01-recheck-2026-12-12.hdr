@@ -1,0 +1,14 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 403 
+date: Fri, 11 Dec 2026 22:04:35 GMT
+content-type: text/html; charset=UTF-8
+cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+expires: Thu, 01 Jan 1970 00:00:01 GMT
+referrer-policy: same-origin
+x-frame-options: SAMEORIGIN
+set-cookie: __cf_bm=bYWTTJW4ijEfB2GpYH2VjcB1s3RG1TnM5zCvxQVPmSs-1797026675.7744381-1.0.1.1-S4_ilauwlP5_3YSnqkcOvPktW85YB3ekqh4yz4Nl7RFwWwV4gLycANJarnI5TCwIYErUpnEsM1KX6LOkoo5ZdxfvMIjPCu3fc3iZkn8MEo3M1Qw3oZm_FIpwij94DiI_; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Fri, 11 Dec 2026 22:34:35 GMT
+server: cloudflare
+cf-ray: a687c9339bd09818-MRS
+alt-svc: h3=":443"; ma=86400
+

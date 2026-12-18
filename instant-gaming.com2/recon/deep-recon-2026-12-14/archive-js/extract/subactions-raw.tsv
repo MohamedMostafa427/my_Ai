@@ -1,0 +1,26 @@
+subaction	file	line	snippet
+action_follow_ig_tw	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4521	'ig-contest-social-twitter': 'action_follow_ig_tw',
+action_follow_ig_instagram	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4522	'ig-contest-social-instagram': 'action_follow_ig_instagram',
+action_follow_ig_yt	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4523	'ig-contest-social-youtube': 'action_follow_ig_yt',
+action_follow_ig_twitch	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4524	'ig-contest-social-twitch': 'action_follow_ig_twitch',
+action_follow_partner_instagram	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4525	'ig-contest-social-partner-instagram': 'action_follow_partner_instagram',
+action_follow_partner_fb	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4526	'ig-contest-social-partner-fb': 'action_follow_partner_fb',
+action_follow_partner_tw	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4527	'ig-contest-social-partner-tw': 'action_follow_partner_tw',
+action_follow_partner_yt	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4528	'ig-contest-social-partner-youtube': 'action_follow_partner_yt',
+action_follow_partner_twitch	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4529	'ig-contest-social-partner-twitch': 'action_follow_partner_twitch',
+action_follow_partner_tiktok	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4530	'ig-contest-social-partner-tiktok': 'action_follow_partner_tiktok',
+action_follow_partner_discord	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4531	'ig-contest-social-partner-discord': 'action_follow_partner_discord',
+action_share_fb	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4532	'ig-contest-social-facebook-share': 'action_share_fb',
+action_share_tw	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4533	'ig-contest-social-twitter-share': 'action_share_tw'
+action_follow_ig_tw	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4719	data: 'action_follow_ig_tw',
+action_follow_ig_yt	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4869	let data = $this.hasClass('ig-contest-social-youtube') ? 'action_follow_ig_yt' : 'action_follow_partner_yt';
+action_follow_partner_yt	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	4869	let data = $this.hasClass('ig-contest-social-youtube') ? 'action_follow_ig_yt' : 'action_follow_partner_yt';
+action_follow_ig_fb	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	5113	dataToSend.splice($.inArray('verify_fb_like', dataToSend), 1, 'action_follow_ig_fb');
+action_share_fb	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	5169	data: 'action_share_fb',
+action_share_tw	min-ig-igv1-js__ig-igv1-js-contest_v=1641567206@20220614075836.js.beaut.js	5193	data: 'action_share_tw',
+action_follow_partner_fb	min-ig-js__www.instant-gaming.com_ig-js-contest_v=1516381794@20180214204006.js.beaut.js	3559	'ig-contest-social-partner-fb': 'action_follow_partner_fb',
+action_follow_partner_tw	min-ig-js__www.instant-gaming.com_ig-js-contest_v=1516381794@20180214204006.js.beaut.js	3560	'ig-contest-social-partner-tw': 'action_follow_partner_tw',
+action_share_fb	min-ig-js__www.instant-gaming.com_ig-js-contest_v=1516381794@20180214204006.js.beaut.js	3561	'ig-contest-social-facebook-share': 'action_share_fb',
+action_share_tw	min-ig-js__www.instant-gaming.com_ig-js-contest_v=1516381794@20180214204006.js.beaut.js	3562	'ig-contest-social-twitter-share': 'action_share_tw'
+action_share_fb	min-ig-js__www.instant-gaming.com_ig-js-contest_v=1516381794@20180214204006.js.beaut.js	4108	data: 'action_share_fb',
+action_share_tw	min-ig-js__www.instant-gaming.com_ig-js-contest_v=1516381794@20180214204006.js.beaut.js	4137	data: 'action_share_tw',

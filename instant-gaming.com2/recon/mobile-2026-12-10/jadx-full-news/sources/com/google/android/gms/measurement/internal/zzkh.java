@@ -1,0 +1,51 @@
+package com.google.android.gms.measurement.internal;
+
+import android.text.TextUtils;
+import java.util.Objects;
+import java.util.concurrent.atomic.AtomicReference;
+
+/* JADX INFO: compiled from: r8-map-id-e1c6f55ac485730347bd0a50f39895075f4465f320570ac22570ffed2288e77f */
+/* JADX INFO: loaded from: classes.dex */
+final class zzkh implements Runnable {
+    final /* synthetic */ long zza;
+    final /* synthetic */ zzlj zzb;
+
+    zzkh(zzlj zzljVar, long j10) {
+        this.zza = j10;
+        Objects.requireNonNull(zzljVar);
+        this.zzb = zzljVar;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        zzlj zzljVar = this.zzb;
+        zzljVar.zzg();
+        zzljVar.zzb();
+        zzic zzicVar = zzljVar.zzu;
+        zzicVar.zzaW().zzj().zza("Resetting analytics data (FE)");
+        zzic zzicVar2 = zzljVar.zzu;
+        zzoc zzocVarZzh = zzicVar2.zzh();
+        zzocVarZzh.zzg();
+        zzocVarZzh.zzb.zzc();
+        zzicVar2.zzv().zzi();
+        boolean z10 = !zzljVar.zzu.zzB();
+        zzhh zzhhVarZzd = zzicVar.zzd();
+        zzhhVarZzd.zzc.zzb(this.zza);
+        zzic zzicVar3 = zzhhVarZzd.zzu;
+        if (!TextUtils.isEmpty(zzicVar3.zzd().zzq.zza())) {
+            zzhhVarZzd.zzq.zzb(null);
+        }
+        zzhhVarZzd.zzk.zzb(0L);
+        zzhhVarZzd.zzl.zzb(0L);
+        if (!zzicVar3.zzc().zzt()) {
+            zzhhVarZzd.zzm(z10);
+        }
+        zzhhVarZzd.zzr.zzb(null);
+        zzhhVarZzd.zzs.zzb(0L);
+        zzhhVarZzd.zzt.zzb(null);
+        zzicVar2.zzt().zzB();
+        zzicVar2.zzh().zza.zza();
+        zzljVar.zzc = z10;
+        zzicVar2.zzt().zzC(new AtomicReference());
+    }
+}

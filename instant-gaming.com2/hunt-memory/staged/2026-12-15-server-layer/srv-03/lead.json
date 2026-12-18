@@ -1,0 +1,15 @@
+{"id":"srv-03","class":"layer-map / error-info-disclosure","endpoint":"www.instant-gaming.com: PUT/OPTIONS blog comments, PUT/TRACE /en/, /themes/igv2/js%2fvue.min.js, /server-status, /server-info, /icons/README, oversized header, CRLF-in-$uri",
+"evidence":"evidence/blog-comments-xacct-2026-12-15/20261215T145133Z-VT-put-D.json (stock Apache 405, truncated); execution/next-pass-plan-2026-12-15.md T1-5; fingerprint.md:9 nginx attribution actually from clutch/api (sibling notes.md:3869); 2022 archive /min/ Server: nginx",
+"capability":"unauthenticated",
+"hypothesis":"identify which hop answers each path class (CF/nginx/Apache/PHP), capture Apache/nginx versions from stock pages, and detect mod_status/mod_info exposure through the proxy hop; M5 decides whether nginx serves /themes itself (gates srv-04/srv-05)",
+"variable":"one method / path / header per request",
+"expected_signal":"per-request classifier class (runsheet table); <address>/<center> version strings; 200 server-status/info",
+"rank":{"impact":"L","exploitability":"H","evidence":"M"},
+"staged_dir":"hunt-memory/staged/2026-12-15-server-layer/srv-03/","confirm_req":"requests.http#M1",
+"ladder":[
+ {"rung":1,"req":"requests.http#M1..M5","oracle":"layer class + versions; M5 200 JS = nginx static /themes","stop_if":"CF challenge -> stop that rung"},
+ {"rung":2,"req":"requests.http#M6,M7","oracle":"200 Apache Server Status/Information through proxy","stop_if":"200 -> STOP after one response, redact IPs/URLs"},
+ {"rung":3,"req":"requests.http#M8,M9,M10","oracle":"icons alias present / which hop 400s oversize header / injected X-Igqa-Crlf response header","stop_if":"CRLF positive -> STOP, operator decision"}],
+"on_block":{"likely_control":"CF WAF signature on %0d%0a","next_experiment":"M10 once with %E5%98%8A%E5%98%8D, then abandon"},
+"unfired_preconditions":[],
+"floor_notes":"All Info-class alone; M6/M7 re-staged despite 2026-06-30 origin-direct '404 or Apache-403' because the nginx hop is new evidence and that result was not itemised. TRACE must be curl (fetch forbids TRACE)."}

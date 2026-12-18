@@ -1,0 +1,15 @@
+id	url	reason
+legacy-ig-igv1-js-contest.js	https://www.instant-gaming.com/min/ig-igv1-js-contest.js?v=1641567206	lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)
+legacy-ig-igv1-js-lostpassword.js	https://www.instant-gaming.com/min/ig-igv1-js-lostpassword.js?v=1644488965	lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)
+legacy-ig-igv1-js-payment.js	https://www.instant-gaming.com/min/ig-igv1-js-payment.js?v=1646931895	lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)
+legacy-ig-igv1-js-user_profile.js	https://www.instant-gaming.com/min/ig-igv1-js-user_profile.js?v=1647886891	lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)
+legacy-ig-igv2-js-landing_pages.js	https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=479a2511	lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)
+legacy-ig-js-payment.js	https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555	lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)
+profile-B-gamer-32b736d	https://www.instant-gaming.com/en/user/gamer-32b736d/	lane stopped: cf-mitigated: challenge at https://www.instant-gaming.com/en/user/gamer-10288f3/ (cf-ray a68f21d5489318a5-MRS)
+auth-bundle-home	https://auth.instant-gaming.com/min/ig-igv2-js-en-home.js?v=9ce43c62	not refetched: round-1 already fetched it on auth (200, 0 B = absent) -> reused
+www-dlc-product	(none sent; candidate https://www.instant-gaming.com/en/19387-buy-warhammer-40-000-rogue-trader-season-pass-2-pc-mac-steam/)	DLC page type ALREADY collected in round 1: en_product_22761-cronos-lazarus.html is a DLC (is_dlc=1 in the round-1 en_upcoming.html product JSON object "22761"); a 2nd DLC page would be redundant
+www-faq/contest	(none)	no actual FAQ or contest link in saved round-1 HTML or passive/archive (net-new-urls.txt / archive-urls-merged.txt / raw)
+www-giveaway-soffarox	(none)	SOFFAROX appears only as an igr= referral code (getDataLayer?igr=SOFFAROX, GA dl=?igr=SOFFAROX), never as a /giveaway/ path -> constructing it would be path guessing; used archived /es/giveaway/ANALISTABITS instead
+news-article-hop	(none)	article answered 200 directly; the 2nd allowed news GET was not needed
+auth-page-referenced-js	(none)	auth 404 pages reference only /themes/igv2/js/jquery-3.6.3.min.js (round-1 auth copy, byte-identical to www) -> nothing new to fetch
+www-tutorials-bundle	https://www.instant-gaming.com/min/ig-igv2-js-en-tutorials.js?v=9ce43c62	referenced by /en/tutorial-steam but round 1 already fetched it (200, 0 B absent) -> not refetched

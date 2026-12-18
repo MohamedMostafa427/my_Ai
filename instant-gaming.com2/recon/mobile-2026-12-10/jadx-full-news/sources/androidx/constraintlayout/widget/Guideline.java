@@ -1,0 +1,80 @@
+package androidx.constraintlayout.widget;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.util.AttributeSet;
+import android.view.View;
+
+/* JADX INFO: compiled from: r8-map-id-e1c6f55ac485730347bd0a50f39895075f4465f320570ac22570ffed2288e77f */
+/* JADX INFO: loaded from: classes.dex */
+public class Guideline extends View {
+    private boolean mFilterRedundantCalls;
+
+    public Guideline(Context context) {
+        super(context);
+        this.mFilterRedundantCalls = true;
+        super.setVisibility(8);
+    }
+
+    @Override // android.view.View
+    protected void onMeasure(int i10, int i11) {
+        setMeasuredDimension(0, 0);
+    }
+
+    public void setFilterRedundantCalls(boolean z10) {
+        this.mFilterRedundantCalls = z10;
+    }
+
+    public void setGuidelineBegin(int i10) {
+        ConstraintLayout.b bVar = (ConstraintLayout.b) getLayoutParams();
+        if (this.mFilterRedundantCalls && bVar.f2183a == i10) {
+            return;
+        }
+        bVar.f2183a = i10;
+        setLayoutParams(bVar);
+    }
+
+    public void setGuidelineEnd(int i10) {
+        ConstraintLayout.b bVar = (ConstraintLayout.b) getLayoutParams();
+        if (this.mFilterRedundantCalls && bVar.f2185b == i10) {
+            return;
+        }
+        bVar.f2185b = i10;
+        setLayoutParams(bVar);
+    }
+
+    public void setGuidelinePercent(float f10) {
+        ConstraintLayout.b bVar = (ConstraintLayout.b) getLayoutParams();
+        if (this.mFilterRedundantCalls && bVar.f2187c == f10) {
+            return;
+        }
+        bVar.f2187c = f10;
+        setLayoutParams(bVar);
+    }
+
+    public Guideline(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+        this.mFilterRedundantCalls = true;
+        super.setVisibility(8);
+    }
+
+    public Guideline(Context context, AttributeSet attributeSet, int i10) {
+        super(context, attributeSet, i10);
+        this.mFilterRedundantCalls = true;
+        super.setVisibility(8);
+    }
+
+    public Guideline(Context context, AttributeSet attributeSet, int i10, int i11) {
+        super(context, attributeSet, i10);
+        this.mFilterRedundantCalls = true;
+        super.setVisibility(8);
+    }
+
+    @Override // android.view.View
+    public void draw(Canvas canvas) {
+    }
+
+    @Override // android.view.View
+    public void setVisibility(int i10) {
+    }
+}

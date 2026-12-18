@@ -1,0 +1,9 @@
+# discordBot  new=/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/www/js/ig-igv2-js-en-discordBot.js
+# prior=/home/turb0/Targets/instant-gaming.com/recon/live-collect/corpus-2026-08-03/www/www-discordBot.js
+# string-literal set diff: + added in live, - removed vs prior
++ %s/user/connect/discord?context=discord_bot&redirect_to=%s/%s/discord/bot/callback/&flash=0%s
++ %s/user/connect/discord?context=discord_bot_guild&guild_id=%s
+- %s/user/connect/discord?context=discord_bot&redirect=%s/%s/discord/bot/callback/&flash=0%s
+- %s/user/connect/discord?context=discord_bot_guild
+- /discord/bot/callback/guild
+- https://discord.com/oauth2/authorize?scope=bot+applications.commands&disable_guild_select=true&response_type=code&redirect_uri=%s&permissions=311654075392&client_id=%s&guild_id=%s

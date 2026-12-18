@@ -1,0 +1,34 @@
+2026/12/15-14:21:25.537 81ed2 Creating DB /home/turb0/Targets/instant-gaming.com2/.crawl-chrome-profile/Default/IndexedDB/https_www.paypal.com_0.indexeddb.leveldb since it was missing.
+2026/12/15-14:21:25.544 81ed2 Reusing MANIFEST /home/turb0/Targets/instant-gaming.com2/.crawl-chrome-profile/Default/IndexedDB/https_www.paypal.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/15-14:21:25.778 81ed2 Level-0 table #5: started
+2026/12/15-14:21:25.782 81ed2 Level-0 table #5: 234079 bytes OK
+2026/12/15-14:21:25.785 81ed2 Delete type=0 #3
+2026/12/15-14:21:25.926 81ed3 Level-0 table #7: started
+2026/12/15-14:21:25.938 81ed3 Level-0 table #7: 234245 bytes OK
+2026/12/15-14:21:25.943 81ed3 Delete type=0 #4
+2026/12/15-14:21:26.107 81ed5 Level-0 table #9: started
+2026/12/15-14:21:26.111 81ed5 Level-0 table #9: 234498 bytes OK
+2026/12/15-14:21:26.116 81ed5 Delete type=0 #6
+2026/12/15-14:21:26.268 81ed2 Compacting 1@0 + 1@1 files
+2026/12/15-14:21:26.276 81ed2 Generated table #10@0: 1042 keys, 23831 bytes
+2026/12/15-14:21:26.276 81ed2 Compacted 1@0 + 1@1 files => 23831 bytes
+2026/12/15-14:21:26.280 81ed2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/15-14:21:26.280 81ed2 Delete type=2 #9
+2026/12/15-14:21:26.280 81ed2 Delete type=2 #7
+2026/12/15-14:21:26.366 81ee1 Level-0 table #12: started
+2026/12/15-14:21:26.370 81ee1 Level-0 table #12: 177636 bytes OK
+2026/12/15-14:21:26.373 81ee1 Delete type=0 #8
+2026/12/15-14:21:26.374 81ed2 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at '\x00\x01\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 4713 : 1
+2026/12/15-14:21:26.374 81ed2 Compacting 1@0 + 1@1 files
+2026/12/15-14:21:26.379 81ed2 Generated table #13@0: 1440 keys, 12490 bytes
+2026/12/15-14:21:26.379 81ed2 Compacted 1@0 + 1@1 files => 12490 bytes
+2026/12/15-14:21:26.382 81ed2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/15-14:21:26.382 81ed2 Delete type=2 #12
+2026/12/15-14:21:26.382 81ed2 Manual compaction at level-0 from '\x00\x01\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 4713 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/15-14:21:26.382 81ed2 Manual compaction at level-1 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at '\x00\x01\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 5855 : 0
+2026/12/15-14:21:26.382 81ed2 Compacting 1@1 + 1@2 files
+2026/12/15-14:21:26.386 81ed2 Generated table #14@1: 6 keys, 275 bytes
+2026/12/15-14:21:26.386 81ed2 Compacted 1@1 + 1@2 files => 275 bytes
+2026/12/15-14:21:26.389 81ed2 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/15-14:21:26.389 81ed2 Delete type=2 #13
+2026/12/15-14:21:26.389 81ed2 Manual compaction at level-1 from '\x00\x01\x01\x02\x03\x00\x00\x00\x00\x00\x00,@' @ 5855 : 0 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

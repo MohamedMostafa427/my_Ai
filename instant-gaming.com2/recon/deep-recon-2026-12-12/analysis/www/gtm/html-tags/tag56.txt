@@ -1,0 +1,54 @@
+[
+ "template",
+ "<script type=\"text/gtmscript\">try{fbq(\"track\",\"ViewContent\",{value:",
+ [
+  "escape",
+  [
+   "macro",
+   3
+  ],
+  8,
+  16
+ ],
+ "[0].price,currency:",
+ [
+  "escape",
+  [
+   "macro",
+   4
+  ],
+  8,
+  16
+ ],
+ ",content_name:",
+ [
+  "escape",
+  [
+   "macro",
+   3
+  ],
+  8,
+  16
+ ],
+ "[0].item_name,content_category:",
+ [
+  "escape",
+  [
+   "macro",
+   3
+  ],
+  8,
+  16
+ ],
+ "[0].item_category,content_type:\"product\",content_ids:",
+ [
+  "escape",
+  [
+   "macro",
+   3
+  ],
+  8,
+  16
+ ],
+ "[0].item_id})}catch(a){console.log(\"GTM err: \"+a)};</script>"
+]

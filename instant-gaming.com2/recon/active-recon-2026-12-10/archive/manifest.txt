@@ -1,0 +1,38 @@
+ARCHIVE / HISTORICAL-URL MINING PASS — instant-gaming.com2
+Date (UTC): 2026-12-10
+Mode: PASSIVE third-party archives only. ZERO target traffic. Operator-fires gate intact.
+Hosts requested: www.instant-gaming.com, instant-gaming.com, news.instant-gaming.com, igstaff.com (+subs accepted)
+
+SOURCES / STATUS
+  gau 2.2.4            : OK (wayback+otx+commoncrawl+urlscan wrapper). Rich pull for news (34357) during a
+                        brief window ~15:21; sparse for www/apex (see outage note).
+  waybackurls         : FAILED (returned 0 for every host; silent parse failure against IA CDX).
+  web.archive.org CDX : PARTIAL. Lightweight queries OK early (igstaff domain=378); went "Temporarily
+                        Offline" (503) for all www/domain-wide/filter/page queries thereafter. Main-estate
+                        (*.instant-gaming.com) wayback trove NOT retrieved — IA outage. RE-PULL when IA recovers.
+  CommonCrawl index   : DOWN (connection refused 54.237.141.66:80) during retries.
+  otx AlienVault      : BLOCKED (403 "Authentication required" — now needs API key).
+  urlscan.io          : OK (1 page, 66 urls, 31 hosts; most hosts are external referrer/affiliate sites).
+
+DELIVERABLES (this dir)
+  all-urls.txt              34801  merged+deduped URLs (good sources only; IA error-pages excluded)
+  params.txt                   60  distinct query-param NAMES (freq-sorted, cleaned of &amp;/&/\n
+                                    parsing artifacts); params-with-counts.txt has counts
+  interesting.txt            2093  URLs matching secrets/debug/admin/api/config/file regex
+  interesting-templated.txt  1684  interesting URLs collapsed ({lang}/{id}/{hash}) + group counts
+  subdomains.txt               11  in-estate hosts appearing in archived URLs
+  subdomains-netnew.txt         0  net-new vs 74-host prior-recon baseline (the 2 listed are bare apexes)
+  raw/                            per-source raw outputs (gau-*, cdx-*, urlscan-*, wb-* errors)
+
+NET-NEW SUBDOMAINS: none (all 11 in-estate hosts already in prior-recon baseline).
+
+TOP LEADS (all HISTORICAL captures — confirm still-live via low-volume operator GET before relying):
+  1. igstaff.com absolute-path disclosure: /home/igstaff/public_html/ (cPanel docroot) in two archived URLs.
+  2. igstaff legacy stack (IN SCOPE, ticket 12889489): phpBB forums (/forumigame/, /forummielwar/),
+     OGame-clone /igame/ + /igame/alpha/ dev build (fetchpass.php, allopass payment hook), whw module= CMS,
+     rg-erdr.php redirector, sid= session-in-URL.
+  3. news.instant-gaming.com (Nuxt): unauth REST api (/{lang}/api/init|home|guidelines|articles/latest?page),
+     /.well-known/openid-configuration + nodeinfo, /_nuxt/builds/meta/instant-gaming.json build meta.
+
+STILL-UNHARVESTED (for next pass): full wayback corpus for www.instant-gaming.com (shop) + domain-wide
+subdomain sweep — blocked by IA "Temporarily Offline". Re-run CDX page API when web.archive.org recovers.

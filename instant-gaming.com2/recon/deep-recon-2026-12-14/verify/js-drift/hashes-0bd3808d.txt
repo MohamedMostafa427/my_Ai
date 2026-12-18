@@ -1,0 +1,32 @@
+# www /min/ bundles on ?v=0bd3808d — fetched 2026-12-14 via built-in browser (logged-out, same-origin fetch), all 30 HTTP 200, 0 challenged
+# name utf8_bytes sha256[:16]
+account 108046 2b90d194350afc29
+blogArticle 13660 4a729d339e453136
+cartPage 2774 f57c4a9a8365ecb9
+category 461 62e3b5a25defb4f0
+contact 11703 1819690dc8ffdf2a
+discordBot 94031 cffabee3c34b8a14
+discordConnect 878 b226607a88ec93a4
+feedback 1687 1d745119f6a744e2
+giftCard 461 62e3b5a25defb4f0
+giveaway 14520 b1027ae7a0a43fff
+history 3612 0d3ff3dd2481a3e7
+historyDetails 23574 cd6b26ed88e9650d
+home 1054 38761969c77ebd0e
+lostpassword 2161 8e11d6d6b1ac32c6
+main 365244 cf9d44d68d7f6680
+partnership 197064 7d05f434d64f1561
+payment 164087 a6c07467d92e65f4
+product 34728 5f6c78eb01cd5983
+recap 16406 d602a6bfff7c4955
+redeem 190 f60a1bd0e26cf06b
+register 6288 2a65284f0a38d3aa
+reviewPage 4818 b2bfc17c7f416222
+search 461 62e3b5a25defb4f0
+subHome 730 a14946233b21e600
+supportThread 52002 3495d42c78dc53a6
+topsales 1583 f679f8dc4015ca95
+upcoming_games 6737 c0aeef6abaa40cbb
+userFriends 11734 ccc00580299f3242
+user_profile 10148 2e435b16c454a67c
+wishlist 3604 5a03e25d2c09f6d5

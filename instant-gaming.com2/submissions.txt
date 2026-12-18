@@ -1,0 +1,4 @@
+# Submissions tracker — instant-gaming.com2
+# Format (tab-separated): <UUID>  <severity>  <VRT-or-class>  <one-line title>
+# Append with /remember after each submission; use for chain cross-references.
+

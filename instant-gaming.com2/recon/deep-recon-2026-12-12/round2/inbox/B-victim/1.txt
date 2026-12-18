@@ -1,0 +1,257 @@
+# inbox census - controlled mailbox B-victim - message 1 of 2
+# Per-user values are redacted to [charset:length#kNN]; kNN is a run-local id (same id = same value,
+# see ../token-reuse.tsv). [mbox:<label>] = our own mail.tm address. No link in this file was opened/fetched.
+From: Instant Gaming <noreply@email.instant-gaming.com>
+To: [mbox:B-victim]
+Subject: Activation of your Instant Gaming account.
+Date (mail.tm received): 2026-12-09T18:10:58+00:00
+Message-ID: <[d:14#k54].[hex:16#k55]@email.instant-gaming.com>
+X-Mailgun-Tag: register
+X-Mailgun-Track-Clicks: (absent -> domain default: click tracking ON)
+Return-Path: <bounce+[hex:6#k84].[hex:6#k02]-[mbox-local:B-victim]=[mbox-domain]@email.instant-gaming.com>  (VERP: recipient address embedded)
+X-Mailgun-Sid: [alnum:67#k85]= decodes-> JSON[[hex:5#k86], [mbox:B-victim], [hex:6#k02]] embeds=['email(plain,b64)', 'email(plain,b64url)']
+X-Mailgun-Sending-Ip: 161.38.198.254  (Mailgun sending IP - infrastructure, not personal)
+Received: from/by v5254.v5f3f3cc0.usw1.send.mailgun.net in.mail.tm || from/by [hex:64]
+DKIM-Signature: d=email.instant-gaming.com; s=krs; h=Content-Transfer-Encoding: Content-Type: Message-Id: To: To: From: From: Subject: Subject: Mime-Version: Date: Sender: Sender
+Content-Type: text/html; charset="utf-8"
+Header names present: Delivered-To, Return-Path, Received, DKIM-Signature, X-Mailgun-Sid, Received, X-Mailgun-Sending-Ip, Sender, Date, Mime-Version, Subject, From, To, X-Mailgun-Tag, Message-Id, Content-Type, Content-Transfer-Encoding
+List-Unsubscribe header: ABSENT
+Body source: mail.tm `text` field (derived by mail.tm from the html; source is text/html only); size=32550B
+
+== LINKS (30 distinct, document order; html attributes + text part + headers) ==
+L1  purpose=mailgun-click-tracking -> homepage  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:219#k51]
+    decoded offline (whole:b64url->164B zlib->207B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k53]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL http://www.instant-gaming.com/>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k53 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k51 [b64url:219] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L2  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/logo-email.png?v=3
+L3  purpose=mailgun-click-tracking -> activation  where=html:a@href,text  anchor="Activate your account."
+    https://email.email.instant-gaming.com/c/[b64url:343#k57]
+    decoded offline (whole:b64url->257B zlib->353B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k58]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://www.instant-gaming.com/en/create-an-account/[uid(B):8d]-[alnum:32#k59]/?utm_source=email&utm_medium=transactional&utm_campaign=register>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k58 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token uid [d:8]: IS own account uid (B-victim)
+    token k59 [alnum:32] [a-zA-Z0-9] role=activation path token (inside mailgun l=) mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k57 [b64url:343] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)', 'uid(plain,b64url+zlib)']
+L4  purpose=mailgun-click-tracking -> discord-invite-redirect(IG)  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:228#k60]
+    decoded offline (whole:b64url->171B zlib->218B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k61]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://www.instant-gaming.com/discord/>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k61 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k60 [b64url:228] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L5  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-discord.png?v=3
+L6  purpose=mailgun-click-tracking -> social  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:228#k62]
+    decoded offline (whole:b64url->171B zlib->204B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k63]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://x.com/InstantGaming>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k63 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k62 [b64url:228] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L7  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-xcom.png?v=3
+L8  purpose=mailgun-click-tracking -> social  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:236#k64]
+    decoded offline (whole:b64url->177B zlib->221B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k65]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://www.instagram.com/instantgamingen/>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k65 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k64 [b64url:236] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L9  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-instagram.png?v=3
+L10  purpose=mailgun-click-tracking -> social  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:250#k66]
+    decoded offline (whole:b64url->187B zlib->225B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k67]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://www.youtube.com/@InstantGamingOfficial>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k67 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k66 [b64url:250] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L11  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-youtube.png?v=3
+L12  purpose=mailgun-click-tracking -> social  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:232#k68]
+    decoded offline (whole:b64url->174B zlib->214B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k69]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://www.twitch.tv/instantgamingen>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k69 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k68 [b64url:232] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L13  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-twitch.png?v=3
+L14  purpose=mailgun-click-tracking -> social  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:239#k70]
+    decoded offline (whole:b64url->179B zlib->216B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k71]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://www.facebook.com/Instant.Gaming>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k71 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k70 [b64url:239] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L15  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-facebook.png?v=3
+L16  purpose=mailgun-click-tracking -> browser-extension-store  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:280#k72]
+    decoded offline (whole:b64url->210B zlib->272B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k73]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k73 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k72 [b64url:280] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L17  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-extension.png?v=3
+L18  purpose=mailgun-click-tracking -> app-store  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:270#k74]
+    decoded offline (whole:b64url->202B zlib->256B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k75]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://play.google.com/store/apps/details?id=com.instantgaming.android>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k75 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k74 [b64url:270] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L19  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-google-store.png?v=3
+L20  purpose=mailgun-click-tracking -> app-store  where=html:a@href,text
+    https://email.email.instant-gaming.com/c/[b64url:243#k76]
+    decoded offline (whole:b64url->182B zlib->235B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k77]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL https://apps.apple.com/app/instant-gaming/id1199040135>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k77 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k76 [b64url:243] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L21  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-apple-store.png?v=3
+L22  purpose=mailgun-click-tracking -> news-site  where=html:a@href,text  anchor="IG News"
+    https://email.email.instant-gaming.com/c/[b64url:216#k78]
+    decoded offline (whole:b64url->162B zlib->205B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k79]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL http://news.instant-gaming.com>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k79 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k78 [b64url:216] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L23  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/email-news-logo.png?v=4
+L24  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/news-footer.png?v=4
+L25  purpose=mailgun-click-tracking -> discord-invite-redirect(IG)  where=html:a@href,text  anchor="IG Discord"
+    https://email.email.instant-gaming.com/c/[b64url:226#k80]
+    decoded offline (whole:b64url->169B zlib->214B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k81]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&l=<URL http://www.instant-gaming.com/discord>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k81 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k80 [b64url:226] [a-zA-Z0-9_-] role=mailgun /c/ click path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L26  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/discord-footer-icon.png?v=2
+L27  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/discord-footer-gems.png?v=2
+L28  purpose=mailgun-open-tracking  where=html:img@src,text
+    https://email.email.instant-gaming.com/o/[b64url:187#k82]
+    decoded offline (whole:b64url->140B zlib->166B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k52]&h=[hex:32#k83]&i=<[d:14#k54].[hex:16#k55]@email.instant-gaming.com>&r=[mbox:B-victim]&t=register&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k52 [d:10] [0-9] role=mailgun payload e (epoch) mails=B1 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k83 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=B1 embeds=[]
+    token k54 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=B1 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k55 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=B1 embeds=[]
+    token k56 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=B1,B2 embeds=[]
+    token k82 [b64url:187] [a-zA-Z0-9_-] role=mailgun /o/ open path token mails=B1 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L29  purpose=html-boilerplate(doctype/xmlns)  where=tool-extract
+    http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd
+L30  purpose=html-boilerplate(doctype/xmlns)  where=tool-extract
+    http://www.w3.org/1999/xhtml
+
+== BODY (redacted) ==
+Instant Gaming
+[https://www.instant-gaming.com/themes/igv2/images/emails/logo-email.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:219#k51]
+
+WELCOME
+
+Your account has been successfully created. Please activate it by clicking on
+the button below.
+
+Activate your account.
+[https://email.email.instant-gaming.com/c/[b64url:343#k57]]
+Discord
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-discord.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:228#k60]
+Twitter
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-xcom.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:228#k62]
+Instagram
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-instagram.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:236#k64]
+Youtube
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-youtube.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:250#k66]
+Twitch
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-twitch.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:232#k68]
+Facebook
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-facebook.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:239#k70]
+extension
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-extension.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:280#k72]
+Instant Gaming App Google Store
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-google-store.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:270#k74]
+Instant Gaming App Apple Store
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-apple-store.png?v=3]
+https://email.email.instant-gaming.com/c/[b64url:243#k76]
+
+[https://www.instant-gaming.com/themes/igv2/images/emails/email-news-logo.png?v=4]
+https://email.email.instant-gaming.com/c/[b64url:216#k78]
+Video games news on PC and consoles
+[https://www.instant-gaming.com/themes/igv2/images/emails/news-footer.png?v=4]
+https://email.email.instant-gaming.com/c/[b64url:216#k78]
+IG News
+[https://email.email.instant-gaming.com/c/[b64url:216#k78]]
+
+[https://www.instant-gaming.com/themes/igv2/images/emails/discord-footer-icon.png?v=2]
+https://email.email.instant-gaming.com/c/[b64url:226#k80]
+You want to be part of a great +400 000 gamers family? Join our Discord server
+and share amazing moments with us!
+[https://www.instant-gaming.com/themes/igv2/images/emails/discord-footer-gems.png?v=2]
+https://email.email.instant-gaming.com/c/[b64url:226#k80]
+IG Discord
+[https://email.email.instant-gaming.com/c/[b64url:226#k80]]
+
+Aliasing DMCC Office 1204, Jumeirah Business Center 3Cluster Y, Jumeirah Lakes
+Towers, UAE
+
+[https://email.email.instant-gaming.com/o/[b64url:187#k82]]

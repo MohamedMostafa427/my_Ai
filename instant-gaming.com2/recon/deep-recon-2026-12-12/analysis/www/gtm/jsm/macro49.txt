@@ -1,0 +1,14 @@
+[
+ "template",
+ "(function(){try{return ",
+ [
+  "escape",
+  [
+   "macro",
+   17
+  ],
+  8,
+  16
+ ],
+ "[0].id}catch(a){}})();"
+]

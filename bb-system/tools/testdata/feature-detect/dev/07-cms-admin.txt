@@ -1,0 +1,9 @@
+# SYNTHETIC dev surface — media CMS (cms.dev.example.test)
+GET https://cms.dev.example.test/wp-login.php -> 200
+GET https://cms.dev.example.test/wp-admin/ -> 302 wp-login.php
+POST https://cms.dev.example.test/wp-admin/async-upload.php multipart/form-data filename="photo.jpg"
+POST https://cms.dev.example.test/wp-json/wp/v2/comments {"content":"<b>hi</b>"} rich comment
+Set-Cookie: wordpress_logged_in_abc=...; HttpOnly
+GET https://cms.dev.example.test/wp-json/wp/v2/users -> 200
+GET https://cms.dev.example.test/wp-json/wp/v2/posts/{id} -> 200
+GET https://cms.dev.example.test/?s=report -> 200 search results

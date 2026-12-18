@@ -1,0 +1,292 @@
+host	route	loc	key	example
+tk.instant-gaming.com	/p/v.gif	query	action_name	Cart
+tk.instant-gaming.com	/p/v.gif	query	action_name	Make your payment
+tk.instant-gaming.com	/p/v.gif	query	action_name	The highest-rated video games of 2026
+tk.instant-gaming.com	/p/v.gif	query	consentRequired_esvcv	0
+tk.instant-gaming.com	/p/v.gif	query	countryCode_esvcv	***
+tk.instant-gaming.com	/p/v.gif	query	customerStatus_esvcv	Visitor
+tk.instant-gaming.com	/p/v.gif	query	esvccid	4c7f4f09502a6b214b33
+tk.instant-gaming.com	/p/v.gif	query	esvid	A50326
+tk.instant-gaming.com	/p/v.gif	query	esvlv	5
+tk.instant-gaming.com	/p/v.gif	query	esvr	0f6cff31
+tk.instant-gaming.com	/p/v.gif	query	esvr	2c24125b
+tk.instant-gaming.com	/p/v.gif	query	esvr	30fc0f6d
+tk.instant-gaming.com	/p/v.gif	query	esvtid	1
+tk.instant-gaming.com	/p/v.gif	query	esvts	1797344051935
+tk.instant-gaming.com	/p/v.gif	query	esvts	1797344630929
+tk.instant-gaming.com	/p/v.gif	query	esvts	1797344645952
+tk.instant-gaming.com	/p/v.gif	query	esvtv	15
+tk.instant-gaming.com	/p/v.gif	query	esvuid	58e777071a27a0dc2de
+tk.instant-gaming.com	/p/v.gif	query	exuid_esvcv	33296479
+tk.instant-gaming.com	/p/v.gif	query	gt_ms	0
+tk.instant-gaming.com	/p/v.gif	query	gt_ms	506
+tk.instant-gaming.com	/p/v.gif	query	hasConsent_esvcv	1
+tk.instant-gaming.com	/p/v.gif	query	tsid	1797344051935
+tk.instant-gaming.com	/p/v.gif	query	tsid	1797344630929
+tk.instant-gaming.com	/p/v.gif	query	tsid	1797344645952
+tk.instant-gaming.com	/p/v.gif	query	uid	33296479
+tk.instant-gaming.com	/p/v.gif	query	url	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-20
+tk.instant-gaming.com	/p/v.gif	query	url	https://www.instant-gaming.com/en/cart/
+tk.instant-gaming.com	/p/v.gif	query	url	https://www.instant-gaming.com/en/payment/
+tk.instant-gaming.com	/t/i.gif	query	customerStatus	Visitor
+tk.instant-gaming.com	/t/i.gif	query	esvccid	4c7f4f09502a6b214b33
+tk.instant-gaming.com	/t/i.gif	query	esvid	A50326
+tk.instant-gaming.com	/t/i.gif	query	esvlv	5
+tk.instant-gaming.com	/t/i.gif	query	esvr	0aec5fb7
+tk.instant-gaming.com	/t/i.gif	query	esvr	10e3c85e
+tk.instant-gaming.com	/t/i.gif	query	esvr	13b6d12b
+tk.instant-gaming.com	/t/i.gif	query	esvr	3ad25917
+tk.instant-gaming.com	/t/i.gif	query	esvr	6281611f
+tk.instant-gaming.com	/t/i.gif	query	esvr	6dfa2869
+tk.instant-gaming.com	/t/i.gif	query	esvr	82fa26c3
+tk.instant-gaming.com	/t/i.gif	query	esvr	e08f0700
+tk.instant-gaming.com	/t/i.gif	query	esvr	fba17e74
+tk.instant-gaming.com	/t/i.gif	query	esvtid	1
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797344052063
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797344052064
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797344052065
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797344631065
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797344631066
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797344646054
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797344646055
+tk.instant-gaming.com	/t/i.gif	query	esvtv	15
+tk.instant-gaming.com	/t/i.gif	query	esvuid	58e777071a27a0dc2de
+tk.instant-gaming.com	/t/i.gif	query	exuid	33296479
+tk.instant-gaming.com	/t/i.gif	query	exuid	c1b05bfea6af88b862fdccf99d9e4a84
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797344052063
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797344052064
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797344052065
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797344631065
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797344631066
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797344646054
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797344646055
+tk.instant-gaming.com	/t/once.gif	query	consentRequired	0
+tk.instant-gaming.com	/t/once.gif	query	count	1
+tk.instant-gaming.com	/t/once.gif	query	countryCode	***
+tk.instant-gaming.com	/t/once.gif	query	customerStatus	Visitor
+tk.instant-gaming.com	/t/once.gif	query	esvccid	4c7f4f09502a6b214b33
+tk.instant-gaming.com	/t/once.gif	query	esvfrom	https://www.instant-gaming.com/en/payment/
+tk.instant-gaming.com	/t/once.gif	query	esvid	A50326
+tk.instant-gaming.com	/t/once.gif	query	esvlv	5
+tk.instant-gaming.com	/t/once.gif	query	esvr	44ea43ab
+tk.instant-gaming.com	/t/once.gif	query	esvtid	1
+tk.instant-gaming.com	/t/once.gif	query	esvts	1797344646056
+tk.instant-gaming.com	/t/once.gif	query	esvtv	15
+tk.instant-gaming.com	/t/once.gif	query	esvuid	58e777071a27a0dc2de
+tk.instant-gaming.com	/t/once.gif	query	event	begin_checkout
+tk.instant-gaming.com	/t/once.gif	query	exuid	33296479
+tk.instant-gaming.com	/t/once.gif	query	hasConsent	1
+tk.instant-gaming.com	/t/once.gif	query	tsid	1797344646056
+tk.instant-gaming.com	/t/s.gif	query	consentRequired_esvcv	0
+tk.instant-gaming.com	/t/s.gif	query	countryCode_esvcv	***
+tk.instant-gaming.com	/t/s.gif	query	customerStatus_esvcv	Visitor
+tk.instant-gaming.com	/t/s.gif	query	esvbis	0
+tk.instant-gaming.com	/t/s.gif	query	esvccid	4c7f4f09502a6b214b33
+tk.instant-gaming.com	/t/s.gif	query	esvfrom	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-20
+tk.instant-gaming.com	/t/s.gif	query	esvid	A50326
+tk.instant-gaming.com	/t/s.gif	query	esvlv	5
+tk.instant-gaming.com	/t/s.gif	query	esvr	06c69e20
+tk.instant-gaming.com	/t/s.gif	query	esvrsl	1563x1042
+tk.instant-gaming.com	/t/s.gif	query	esvtid	1
+tk.instant-gaming.com	/t/s.gif	query	esvts	1797344051935
+tk.instant-gaming.com	/t/s.gif	query	esvtv	15
+tk.instant-gaming.com	/t/s.gif	query	esvuid	58e777071a27a0dc2de
+tk.instant-gaming.com	/t/s.gif	query	exuid_esvcv	33296479
+tk.instant-gaming.com	/t/s.gif	query	hasConsent_esvcv	1
+tk.instant-gaming.com	/t/s.gif	query	nu	1
+tk.instant-gaming.com	/t/s.gif	query	tsid	1797344051935
+www.fb-analytics.com	/	query	xt	d28adf26a1cbe8dbb6ee8e1f76fe3298
+www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js	query	ray	a6a60da1a9f7aa1e
+www.instant-gaming.com	/cdn-cgi/challenge-platform/scripts/jsd/main.js	query	ray	a6a60da1a9f7aa1e
+www.instant-gaming.com	/en/blog/{token}/comments/	body	content	igqa-A-target2
+www.instant-gaming.com	/en/blog/{token}/comments/	body	current_comment_id	
+www.instant-gaming.com	/en/blog/{token}/comments/	body	parent_comment_id	
+www.instant-gaming.com	/en/blog/{token}/comments/	body	replied_comment_id	
+www.instant-gaming.com	/en/blog/{token}/comments/	body	replied_user_id	
+www.instant-gaming.com	/en/blog/{token}/comments/	body	type	save-comment
+www.instant-gaming.com	/en/blog/{token}/comments/	body	usid	***
+www.instant-gaming.com	/en/cart/	body	process	cartUpdateQuantity
+www.instant-gaming.com	/en/cart/	body	productId	15505
+www.instant-gaming.com	/en/cart/	body	productId	23901
+www.instant-gaming.com	/en/cart/	body	productId	3306
+www.instant-gaming.com	/en/cart/	body	quantity	0
+www.instant-gaming.com	/en/cart/	body	quantity	1
+www.instant-gaming.com	/en/cart/	body	recomputeRecommendedItems	false
+www.instant-gaming.com	/en/cart/	body	usid	***
+www.instant-gaming.com	/en/my-orders/{id}/	body	current_statuses	-1
+www.instant-gaming.com	/en/my-orders/{id}/	body	process	update_status
+www.instant-gaming.com	/en/my-orders/{id}/	body	usid	***
+www.instant-gaming.com	/en/payment/	body	address	ddgdf
+www.instant-gaming.com	/en/payment/	body	bin	[REDACTED]
+www.instant-gaming.com	/en/payment/	body	country_code	***
+www.instant-gaming.com	/en/payment/	body	ct	
+www.instant-gaming.com	/en/payment/	body	ewallet	[REDACTED]
+www.instant-gaming.com	/en/payment/	body	fullname	df
+www.instant-gaming.com	/en/payment/	body	ioBB	
+www.instant-gaming.com	/en/payment/	body	is_ajax_response	1
+www.instant-gaming.com	/en/payment/	body	merchant_id	000000000206025
+www.instant-gaming.com	/en/payment/	body	merchant_name	InstantGamingUSD
+www.instant-gaming.com	/en/payment/	body	payment-platform	CARD
+www.instant-gaming.com	/en/payment/	body	paypal_save	on
+www.instant-gaming.com	/en/payment/	body	pi	
+www.instant-gaming.com	/en/payment/	body	platform	12
+www.instant-gaming.com	/en/payment/	body	platform_method	2
+www.instant-gaming.com	/en/payment/	body	pp	
+www.instant-gaming.com	/en/payment/	body	process	pay
+www.instant-gaming.com	/en/payment/	body	s_spm	
+www.instant-gaming.com	/en/payment/	body	usid	***
+www.instant-gaming.com	/min/ig-igv2-js-en-cartPage.js	query	v	0bb4744f
+www.instant-gaming.com	/min/ig-igv2-js-en-payment.js	query	v	0bb4744f
+www.instant-gaming.com	/obh8/	query	id	
+www.instant-gaming.com	/obh8/ag/g/c	body	_et	3
+www.instant-gaming.com	/obh8/ag/g/c	body	_et	6 en=scroll_to_90
+www.instant-gaming.com	/obh8/ag/g/c	body	cu	USD en=view_item_list
+www.instant-gaming.com	/obh8/ag/g/c	body	en	scroll_to_10
+www.instant-gaming.com	/obh8/ag/g/c	body	en	scroll_to_75
+www.instant-gaming.com	/obh8/ag/g/c	body	en	view_cart
+www.instant-gaming.com	/obh8/ag/g/c	body	ep.item_list_id	Wishlist
+www.instant-gaming.com	/obh8/ag/g/c	body	ep.item_list_id	cart_page_recommended
+www.instant-gaming.com	/obh8/ag/g/c	body	ep.item_list_name	Wishlist en=view_item
+www.instant-gaming.com	/obh8/ag/g/c	body	ep.item_list_name	cart_page_recommended en=view_item_list
+www.instant-gaming.com	/obh8/ag/g/c	body	gap.gtb	2
+www.instant-gaming.com	/obh8/ag/g/c	body	gap.gtb	2 en=scroll_to_10
+www.instant-gaming.com	/obh8/ag/g/c	body	gap.gtb	2 en=scroll_to_25
+www.instant-gaming.com	/obh8/ag/g/c	body	gap.gtb	2 en=scroll_to_50
+www.instant-gaming.com	/obh8/ag/g/c	body	gap.gtb	2 en=scroll_to_75
+www.instant-gaming.com	/obh8/ag/g/c	body	pr1	nmNo Man's Sky~id414~pr16.13~k0price_eur~v014.99~qt1~caSteam~k1currency~v1USD~ln
+www.instant-gaming.com	/obh8/ag/g/c	body	pr1	nmStarpoint Gemini Warlords Gold Pack~id3306~pr2.14~k0price_eur~v01.99~brLittle 
+www.instant-gaming.com	/obh8/ag/g/c	body	pr1	nmWindows 11 Pro~id13376~pr32.26~k0price_eur~v029.99~qt1~caMicrosoft Store~k1cur
+www.instant-gaming.com	/obh8/ag/g/c	body	pr2	nm7 Days to Die~id1028~pr17.95~k0price_eur~v016.69~qt1~caSteam~k1currency~v1USD~
+www.instant-gaming.com	/obh8/ag/g/c	body	pr2	nmAbyssal Lapidary~id24370~pr12.90~k0price_eur~v011.99~qt1~caSteam~k1currency~v1
+www.instant-gaming.com	/obh8/ag/g/c	body	pr2	nmGrand Theft Auto VI~id15505~pr69.91~k0price_eur~v064.99~brRockstar Games~qt4~c
+www.instant-gaming.com	/obh8/ag/g/c	body	pr3	nmHOT WHEELS Infinite Rush~id23901~pr43.02~k0price_eur~v039.99~brMilestone S.r.l
+www.instant-gaming.com	/obh8/ag/g/c	body	pr3	nmSystem Shock~id1839~pr2.25~k0price_eur~v02.09~qt1~caSteam~k1currency~v1USD~lnc
+www.instant-gaming.com	/obh8/ag/g/c	query	_c	1
+www.instant-gaming.com	/obh8/ag/g/c	query	_et	1
+www.instant-gaming.com	/obh8/ag/g/c	query	_et	136
+www.instant-gaming.com	/obh8/ag/g/c	query	_et	4913
+www.instant-gaming.com	/obh8/ag/g/c	query	_et	6
+www.instant-gaming.com	/obh8/ag/g/c	query	_et	9693
+www.instant-gaming.com	/obh8/ag/g/c	query	_eu	EAAAAGQC
+www.instant-gaming.com	/obh8/ag/g/c	query	_eu	EEAAAGQC
+www.instant-gaming.com	/obh8/ag/g/c	query	_gaz	1
+www.instant-gaming.com	/obh8/ag/g/c	query	_gsid	l2CYZmkFiGFSFzs0VRATmLtbcUOAO3MIYQ
+www.instant-gaming.com	/obh8/ag/g/c	query	_p	1797344051749
+www.instant-gaming.com	/obh8/ag/g/c	query	_p	1797344630899
+www.instant-gaming.com	/obh8/ag/g/c	query	_p	1797344645945
+www.instant-gaming.com	/obh8/ag/g/c	query	_prs	ok
+www.instant-gaming.com	/obh8/ag/g/c	query	_s	1
+www.instant-gaming.com	/obh8/ag/g/c	query	_s	2
+www.instant-gaming.com	/obh8/ag/g/c	query	_s	3
+www.instant-gaming.com	/obh8/ag/g/c	query	_s	4
+www.instant-gaming.com	/obh8/ag/g/c	query	_s	5
+www.instant-gaming.com	/obh8/ag/g/c	query	_s	6
+www.instant-gaming.com	/obh8/ag/g/c	query	_s	7
+www.instant-gaming.com	/obh8/ag/g/c	query	_tu	CA
+www.instant-gaming.com	/obh8/ag/g/c	query	_uip	::
+www.instant-gaming.com	/obh8/ag/g/c	query	ae	a
+www.instant-gaming.com	/obh8/ag/g/c	query	are	1
+www.instant-gaming.com	/obh8/ag/g/c	query	cid	225956747.1797337111
+www.instant-gaming.com	/obh8/ag/g/c	query	cu	USD
+www.instant-gaming.com	/obh8/ag/g/c	query	dl	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-20
+www.instant-gaming.com	/obh8/ag/g/c	query	dl	https://www.instant-gaming.com/en/cart/
+www.instant-gaming.com	/obh8/ag/g/c	query	dl	https://www.instant-gaming.com/en/payment/
+www.instant-gaming.com	/obh8/ag/g/c	query	dma	0
+www.instant-gaming.com	/obh8/ag/g/c	query	dt	Cart
+www.instant-gaming.com	/obh8/ag/g/c	query	dt	Make your payment
+www.instant-gaming.com	/obh8/ag/g/c	query	dt	The highest-rated video games of 2026
+www.instant-gaming.com	/obh8/ag/g/c	query	ec_mode	a
+www.instant-gaming.com	/obh8/ag/g/c	query	ecid	1120472297
+www.instant-gaming.com	/obh8/ag/g/c	query	en	begin_checkout
+www.instant-gaming.com	/obh8/ag/g/c	query	en	scroll
+www.instant-gaming.com	/obh8/ag/g/c	query	en	scroll_to_10
+www.instant-gaming.com	/obh8/ag/g/c	query	en	scroll_to_25
+www.instant-gaming.com	/obh8/ag/g/c	query	en	scroll_to_50
+www.instant-gaming.com	/obh8/ag/g/c	query	en	user_engagement
+www.instant-gaming.com	/obh8/ag/g/c	query	en	view_item
+www.instant-gaming.com	/obh8/ag/g/c	query	ep.coupon	
+www.instant-gaming.com	/obh8/ag/g/c	query	ep.value	2.14
+www.instant-gaming.com	/obh8/ag/g/c	query	epn.percent_scrolled	90
+www.instant-gaming.com	/obh8/ag/g/c	query	fp	1
+www.instant-gaming.com	/obh8/ag/g/c	query	frm	0
+www.instant-gaming.com	/obh8/ag/g/c	query	gaf	2
+www.instant-gaming.com	/obh8/ag/g/c	query	gap.gtb	2
+www.instant-gaming.com	/obh8/ag/g/c	query	gcd	13t3t3t3t5l1
+www.instant-gaming.com	/obh8/ag/g/c	query	gcs	G111
+www.instant-gaming.com	/obh8/ag/g/c	query	gdid	dNzQzZD
+www.instant-gaming.com	/obh8/ag/g/c	query	gtb	2
+www.instant-gaming.com	/obh8/ag/g/c	query	gtm	45g92e6cb1h1v888486115z876054797za20kzb76054797zd76054797xf4
+www.instant-gaming.com	/obh8/ag/g/c	query	gtm	45g92e6cb1h1v888486115za20kzb76054797zd76054797xf4
+www.instant-gaming.com	/obh8/ag/g/c	query	ir	1
+www.instant-gaming.com	/obh8/ag/g/c	query	npa	0
+www.instant-gaming.com	/obh8/ag/g/c	query	pr1	nmStarpoint Gemini Warlords Gold Pack~id3306~pr2.14~k0price_eur~v01.99~brLittle 
+www.instant-gaming.com	/obh8/ag/g/c	query	pscdl	noapi
+www.instant-gaming.com	/obh8/ag/g/c	query	rcb	17
+www.instant-gaming.com	/obh8/ag/g/c	query	rcb	18
+www.instant-gaming.com	/obh8/ag/g/c	query	rcb	8
+www.instant-gaming.com	/obh8/ag/g/c	query	sct	2
+www.instant-gaming.com	/obh8/ag/g/c	query	seg	0
+www.instant-gaming.com	/obh8/ag/g/c	query	seg	1
+www.instant-gaming.com	/obh8/ag/g/c	query	sid	1797342682
+www.instant-gaming.com	/obh8/ag/g/c	query	sr	1563x1042
+www.instant-gaming.com	/obh8/ag/g/c	query	tag_exp	115616985~115938465~115938469~120213116~120385423~124706729~124706737~124843772
+www.instant-gaming.com	/obh8/ag/g/c	query	tag_exp	115938466~115938468~119793973~120213116~120385422~123322201~124706729~124706737
+www.instant-gaming.com	/obh8/ag/g/c	query	tag_exp	115938466~115938468~120213116~120385423~124411064~124706729~124706737
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	133201
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	133218
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	138218
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	1459
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	1591
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	579453
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	5922
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	60932
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	6461
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	65944
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	847
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	869
+www.instant-gaming.com	/obh8/ag/g/c	query	tid	G-GQL10ZG0DF
+www.instant-gaming.com	/obh8/ag/g/c	query	uaa	x86
+www.instant-gaming.com	/obh8/ag/g/c	query	uab	64
+www.instant-gaming.com	/obh8/ag/g/c	query	uafvl	Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0
+www.instant-gaming.com	/obh8/ag/g/c	query	uam	
+www.instant-gaming.com	/obh8/ag/g/c	query	uamb	0
+www.instant-gaming.com	/obh8/ag/g/c	query	uap	Linux
+www.instant-gaming.com	/obh8/ag/g/c	query	uapv	
+www.instant-gaming.com	/obh8/ag/g/c	query	uaw	0
+www.instant-gaming.com	/obh8/ag/g/c	query	ul	en-us
+www.instant-gaming.com	/obh8/ag/g/c	query	ur	EG-C
+www.instant-gaming.com	/obh8/ag/g/c	query	v	2
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	_tu	CA
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	auid	912396318.1797337111
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	capi	1
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	currency_code	***
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	cv	11
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	dma	0
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	en	begin_checkout
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	fmt	8
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	frm	0
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	fst	1797344645986
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	gacid	225956747.1797337111
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	gcd	13t3t3t3t5l1
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	gcs	G111
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	gtm	45g92e6cb1h1v888486115z876054797za20kzb76054797zd76054797xecxf4
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	hn	www.googleadservices.com
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	npa	0
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	pscdl	noapi
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	random	1797344645986
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	rcb	17
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	tag_exp	115938466~115938468~119793973~120213116~120385422~123322201~124706729~124706737
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	tiba	Make your payment
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	tid	G-GQL10ZG0DF
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	u_h	1042
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	u_w	1563
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	uaa	x86
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	uab	64
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	uafvl	Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	uam	
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	uamb	0
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	uap	Linux
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	uapv	
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	uaw	0
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	url	https://www.instant-gaming.com/en/payment/
+www.instant-gaming.com	/obh8/g/measurement/conversion	query	value	2.14

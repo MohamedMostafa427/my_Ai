@@ -1,0 +1,25 @@
+HTTP/1.1 200 Connection established
+
+HTTP/1.1 401 Unauthorized
+Date: Fri, 11 Dec 2026 17:23:41 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 115
+Connection: keep-alive
+Cache-Control: no-store
+content-security-policy: default-src 'none'; frame-ancestors 'none'
+cross-origin-resource-policy: same-site
+referrer-policy: no-referrer
+Server: cloudflare
+strict-transport-security: max-age=63072000; includeSubDomains
+www-authenticate: Bearer error="invalid_token"
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-railway-request-id: j56Kyr2MThmq6CZb55So4g
+x-request-id: 148a11dfa02dc70e7de210b7
+x-hikari-trace: cdg1.e9jw
+x-railway-edge: cdg1
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=n7s8chTyVZ14Le5C9aI6Y9BzoiBPs7jJZYat_RExUJg-1797009821.8828013-1.0.1.1-aU_Rt8FwzEKPNKuROUbw09SbKWmHwphGTctleE71T2_r0mbuFkNPHh7jSOVN2TEkJpCcpUyI_XZDip4P6Elrcco2RiSyp4AEx5nYQyfIDD4VECpUnh8SMRR8DDEsHt9r; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Fri, 11 Dec 2026 17:53:41 GMT
+CF-RAY: a6862dbab91683cc-MRS
+alt-svc: h3=":443"; ma=86400
+

@@ -1,0 +1,25 @@
+HTTP/1.1 200 Connection established
+
+HTTP/1.1 422 Unprocessable Entity
+Date: Fri, 11 Dec 2026 15:31:01 GMT
+Content-Type: application/json; charset=utf-8
+Connection: keep-alive
+Cache-Control: no-store
+content-security-policy: default-src 'none'; frame-ancestors 'none'
+cross-origin-resource-policy: same-site
+referrer-policy: no-referrer
+Server: cloudflare
+strict-transport-security: max-age=63072000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-railway-request-id: 7T9iiK0pTNu5feQXN8N_Fg
+x-request-id: 296913d84f30017ac2715f4e
+x-hikari-trace: cdg1.e9jw
+x-railway-edge: cdg1
+vary: accept-encoding
+set-cookie: __cf_bm=DT7iICTpktAJfNZjyB55Tkfa0c.HBFEOJQajj3kh9rg-1797003060.9321377-1.0.1.1-tx81GOWj_sgsy_9d6c4YDz0dT6BQl5CtK_676KG70eHb2WqOrjJq3tvJOE6QQIpL.Fp9XFKHGkwPnDFWT7RZrVsrszAkrPj9kqUQDlo4kdBNPnLp4LD2fl0yuPanylsa; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Fri, 11 Dec 2026 16:01:01 GMT
+cf-cache-status: DYNAMIC
+CF-RAY: a68588aaccd27e89-MRS
+alt-svc: h3=":443"; ma=86400
+content-length: 392
+

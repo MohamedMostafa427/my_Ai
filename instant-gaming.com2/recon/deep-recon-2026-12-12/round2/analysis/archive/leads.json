@@ -1,0 +1,137 @@
+[
+ {
+  "id": "A2-01",
+  "title": "instant-gaming.gg is registered but its DNSimple delegation is lame (the \"Sitting Ducks\" pattern)",
+  "status": "new-lead",
+  "evidence": "round2/archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json gameserverDomain=instant-gaming.gg ; round2/analysis/archive/dns-archive-hosts.txt: the .gg parent (c.ci-servers.org) returns NS ns1/ns3.dnsimple.com + ns2.dnsimple-edge.net + ns4.dnsimple-edge.org; all 4 answer REFUSED for SOA; there is no DS; 1.1.1.1 and 8.8.8.8 give SERVFAIL with EDE 22/23; a random .gg control label gives NXDOMAIN",
+  "why": "A brand-named apex used as the hostname domain for IG Hosting game servers is delegated to a DNS provider that hosts no zone for it. If that provider lets any account create the zone, an attacker gets full DNS for instant-gaming.gg and every *.instant-gaming.gg server address.",
+  "next_step": "OPERATOR, no fire yet: (1) Verify the registrant/ownership and get explicit program scope for instant-gaming.gg. It is not a subdomain of instant-gaming.com and may be registered by the vendor. (2) Check passive-DNS history for *.instant-gaming.gg consumers. (3) Only with written approval, run card domain-subdomain-takeover P4.2: claim the zone in an operator DNSimple account, publish ONE random TXT, confirm it through the delegated NS, then remove it.",
+  "ceiling": "Full DNS control of a brand domain: content, mail and certificate issuance for *.instant-gaming.gg. The validator sets severity after the scope and ownership check."
+ },
+ {
+  "id": "A2-02",
+  "title": "IG-branded white-label hosting app ships its Chatwoot identity-validation HMAC key and computes identifier_hash in the browser",
+  "status": "new-lead",
+  "evidence": "round2/archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json chatwootSecretKey (tJVz\u2026bRbK) ; round2/archive-js/servers-flutter/main.dart@20250926194050.js @3676596: HMAC-SHA256(key=config.chatwootSecretKey via getter ga3m, msg=firebase uid) is passed as identifier_hash to $chatwoot.setUser(uid,{name,email,avatar_url,custom_attributes.firebase_uid})",
+  "why": "Shipping the HMAC key client-side defeats Chatwoot identity validation. Anyone can mint a valid identifier_hash for any known Firebase uid and act as that customer in the support inbox.",
+  "next_step": "REPORT-ONLY / scope-gated, fire nothing and never use the key. servers.instant-gaming.com is parked (no A record, TXT v=spf1 -all). The Chatwoot host and the backend are the vendor's (PocketHost/xRealm), and the Chatwoot base URL is not in this build. The operator decides whether to notify IG as a vendor secret exposed on a formerly in-scope IG subdomain.",
+  "ceiling": "Support-chat impersonation of a hosting customer whose uid is known (vendor-side). Not demonstrable within IG scope."
+ },
+ {
+  "id": "A2-03",
+  "title": "Hard-coded FastSpring SBL RSA private key (default for fastSpring.sblPrivateKey) in the white-label app",
+  "status": "new-lead",
+  "evidence": "round2/archive-js/servers-flutter/main.dart@20250926194050.js @1437145: the config parser uses an inline PKCS#8 RSA PEM (MIIE\u2026OQY=, 1217-byte DER) when the tenant config has no sblPrivateKey (the IG config has none). Nothing in this build reads the field.",
+  "why": "If this key matches the public key configured on pockethostapp.onfastspring.com, anyone can forge FastSpring secure payloads (for example price or discount overrides) on the vendor's store.",
+  "next_step": "REPORT-ONLY: never use or validate it. It is a real-money vendor store and out of scope. Include it in the same vendor-notification decision as A2-02.",
+  "ceiling": "Payment manipulation on the vendor store. Unverifiable under the floor."
+ },
+ {
+  "id": "A2-04",
+  "title": "process=contact&action2=verify_youtube_partner|verify_twitch_partner (partner_url) appears on IG www itself through 2022-04, which corrects the \"press-start only\" provenance",
+  "status": "already-known-open",
+  "evidence": "round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-contact_v=1644488965@20220402132119.js:4439-4504 (capture 2022-04-02, Last-Modified 2022-04-01; response.subscribers>=20000 / response.followers>=5000) ; round2/analysis/archive/beautified/min-ig-js/www.instant-gaming.com_ig-js-contact_v=1505207692@20180130215127.js:3431,3465",
+  "why": "The sibling recorded P1-a as staged and never fired. The G03 gap-review partly rejected it as coming from a decommissioned 2017 press-start bundle with 0 in-scope sightings. The archive shows the same verbs in www.instant-gaming.com's own contact bundle in 2018 and 2022. The new count-based contract points to a server-side YouTube/Twitch lookup keyed off an attacker-supplied URL.",
+  "next_step": "Fire the existing P1-a 3-arm discriminator from a controlled account with a fresh usid: action2=zzq_nonexistent, then verify_youtube_partner, then verify_twitch_partner, with partner_url = a unique OOB canary URL each time. Change one variable per arm and compare the response shape. An OOB hit escalates per the SSRF card rung 2.",
+  "ceiling": "Blind SSRF or URL fetch if the canary is hit; otherwise a channel-stat oracle (informational)."
+ },
+ {
+  "id": "A2-05",
+  "title": "my-orders/{order}/reveal-image/?i=true&k= is an action subpath never tested cross-account (M-0002)",
+  "status": "new-lead",
+  "evidence": "round2/census/top50-routes.tsv #35 (+ meine-bestellungen / miei-ordini variants; 8 URLs 2023-07..2026-02-05, 302 logged-out). Sibling runsheet-hidden-partnership-2026-06-24.md:154-155: the giftcard/ and activate/ subpaths are closed by finding-13 path ownership; reveal-image is not listed.",
+  "why": "Per M-0002, a per-object action subpath can sit on a different view from the parent family's ownership check. This one renders a game key as an image.",
+  "next_step": "With controlled accounts A and B, where B owns one delivered order (purchase needs operator approval), A sends one GET for /en/my-orders/<B-order>/reveal-image/?i=true&k=<k exactly as on B's own page>. Baseline: A on its own order. Kill switch: 404/302 like the parent family.",
+  "ceiling": "Cross-account game-key disclosure (High) if ownership is missing. Stop at one object."
+ },
+ {
+  "id": "A2-06",
+  "title": "Dormant profile verb getLinks returns a profile's social links (privacy twin)",
+  "status": "new-lead",
+  "evidence": "round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-user_profile_v=1647886891@20220322064803.js:3927-3948 ; round2/analysis/archive/beautified/min-ig-js/www.instant-gaming.com_ig-js-user_profile_v=1517479938@20180203184735.js:3247 ; absent from prior-verbs and r1",
+  "why": "Dispatch is exact-match, so a removed client caller does not mean a removed handler. It returns data.links, including origin_url and discord_url, possibly ignoring current visibility settings.",
+  "next_step": "Controlled A sets Discord and Origin links and the most private setting via update_profile_settings. Controlled B, and a logged-out client, each send one POST /en/user/<A-handle>/ with process=getLinks&usid. Compare against what A's rendered profile shows.",
+  "ceiling": "Low: disclosure of hidden Discord/Origin handles."
+ },
+ {
+  "id": "A2-07",
+  "title": "Unauthenticated email-link unsubscribe /{lang}/?action2=newsletter_unsubscribe&email=&uSid=",
+  "status": "new-lead",
+  "evidence": "round2/census/verbs-in-urls.tsv (newsletter_unsubscribe, 9 URLs 2023-02..08, 302) ; action2 value absent from prior-action2.txt",
+  "why": "The state change is keyed by email plus a URL token. If uSid is not bound to that email, anyone can unsubscribe arbitrary addresses. The token is also in the URL, which fires the Referer-leak card.",
+  "next_step": "Controlled A and B both subscribed. Take A's real link, swap email= to B while keeping A's uSid (one GET), then read B's settings. Control: omit uSid.",
+  "ceiling": "Low (unauthenticated integrity change on marketing preferences)."
+ },
+ {
+  "id": "A2-08",
+  "title": "session= URL parameter on www home and giveaway pages (2021-22)",
+  "status": "new-lead",
+  "evidence": "round2/census/top50-routes.tsv #13-14 (/de/?igr=goldgoblin&session=<redacted>; /de/giveaway/{handle}?session=<redacted>, 4 URLs 2021-11..2022-05)",
+  "why": "The parameter is session-shaped and its semantics are unknown: possibly an app or webview handoff or a fixation primitive. It relates to the open CRITIC lead on cross-host PHPSESSID fixation.",
+  "next_step": "One logged-out GET /en/?session=<random 32-hex>, diffed against a baseline GET: Set-Cookie values, whether PHPSESSID equals the supplied value, and logged-in markers. Stop if ignored.",
+  "ceiling": "Session fixation or login-CSRF (Medium) if adopted; none if ignored."
+ },
+ {
+  "id": "A2-09",
+  "title": "Legacy ?buypack=<ids> checkout composition on payment pages",
+  "status": "new-lead",
+  "evidence": "round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-product_v=1647886891@20220321214136.js:4065 (client joins DLC ids) ; census 42 URLs 2014..2025-08-20",
+  "why": "The client builds the pack from ids. If the server does not check that the ids are DLCs of the base product, or applies pack pricing to arbitrary ids, that is price manipulation.",
+  "next_step": "Render-only GET /en/payment-<base>-<slug>/?buypack=<a genuine DLC id>,<an unrelated higher-priced product id> on a controlled account. Read the cart/price lines and do not pay. Any payment needs explicit operator approval.",
+  "ceiling": "Business-logic price manipulation (needs a paid proof under operator approval)."
+ },
+ {
+  "id": "A2-10",
+  "title": "live_partners=<handle> product-page parameter: reflection check",
+  "status": "new-lead",
+  "evidence": "round2/census/top50-routes.tsv #42 (85 URLs 2019-02..2022-02)",
+  "why": "Partner handles are rendered into page templates; live2 already found a giveaway partner code reflected into an inline JS template literal.",
+  "next_step": "One GET /en/<id>-<slug>/?live_partners=<unique benign marker>, then grep the response for the marker and its context.",
+  "ceiling": "Reflected XSS if it lands unencoded in a script context; likely ignored today."
+ },
+ {
+  "id": "A2-11",
+  "title": "Legacy Twitter OAuth1 initiator/callback (/tools/twitter_oauth_callback.php?auth_twitter=1; giveaway auth_twitter_cb)",
+  "status": "new-lead",
+  "evidence": "round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-contest_v=1641567206@20220614075836.js:4705 ; census top50 #2 (302, 2020-06) and #12 (2022-11..12)",
+  "why": "An unlisted /tools/ OAuth handler (the sibling knew only twitch_oauth_callback.php). The callback binds a Twitter identity to a giveaway participation.",
+  "next_step": "One logged-out GET of the initiator; record the Location header only (does the IG Twitter app still mint request tokens?).",
+  "ceiling": "Low (giveaway link-CSRF)."
+ },
+ {
+  "id": "A2-12",
+  "title": "sixpack JSONP A/B proxy /sixpack//participate?...&callback=",
+  "status": "new-lead",
+  "evidence": "round2/census top50 #23 (2 URLs 2017-02, 200 application/javascript) ; sixpack client in ig-js-search 2017",
+  "why": "A JSONP callback reflected on www would give a SOME/RFD primitive.",
+  "next_step": "One GET with callback=igcb_marker and a dummy experiment. Expect 404 (likely dead).",
+  "ceiling": "Low."
+ },
+ {
+  "id": "A2-13",
+  "title": "Dormant per-network giveaway verbs (tw_follow/twitch_follow/tiktok_follow/instagram_follow/youtube_follow/validate_*_sharing/verify_*: fbtoken, access_token)",
+  "status": "already-known-open",
+  "evidence": "round2/analysis/archive/verbs-dormant.tsv rows 5-17 (contest 2018/2022/2024 bundles)",
+  "why": "The live code uses followIg/followPartner. The old exact-match handlers may still credit points, which is the operator's already-reported #11956894 class (giveaway social points without verification). The token variants mirror the round-1 registerFromGoogle audience lead.",
+  "next_step": "Do not restage. Optionally add one dispatch check (validate_tw_sharing on your own participation) as a variant on #11956894.",
+  "ceiling": "Giveaway integrity (already reported)."
+ },
+ {
+  "id": "A2-14",
+  "title": "p_verified client-only phone-verification gate before plat_id 5 payment (2022, T-0011 shape)",
+  "status": "already-known-open",
+  "evidence": "round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-payment_v=1646931895@20220312194911.js:9110 (if plat_id==5 && window.p_verified!=1 -> #pVerification) ; pVerif forms :8681-8740 ; sibling runsheet-press-start-prehunt-2026-07-09.md H11 (GATED)",
+  "why": "This is an anti-fraud gate enforced in the browser. The gate code is gone from today's payment.js.",
+  "next_step": "None without a payment attempt. That is real money and needs explicit operator approval, so it stays gated with H11.",
+  "ceiling": "Anti-fraud bypass (low security impact)."
+ },
+ {
+  "id": "A2-15",
+  "title": "Wizaly tk _debug.js (T-0005) / tk archive",
+  "status": "already-refuted",
+  "evidence": "round2/archive-js FAILURES/INDEX: tk _debug.js has no 200 capture",
+  "why": "Nothing new; T-0005 is filed (f13100531) and refuted here.",
+  "next_step": "None.",
+  "ceiling": "-"
+ }
+]

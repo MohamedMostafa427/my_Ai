@@ -1,0 +1,22 @@
+host	code	server	cfray	len	ctype	location	title	setcookie
+www.instant-gaming.com	302	cloudflare	Y	0	text/html	//www.instant-gaming.com/en/	-	__cf_bm
+news.instant-gaming.com	302	cloudflare	Y	0	text/html	//news.instant-gaming.com/en	-	__cf_bm
+auth.instant-gaming.com	302	cloudflare	Y	0	text/html	//auth.instant-gaming.com/en/	-	__cf_bm
+auth.staging.instant-gaming.com	401	cloudflare	Y	1535	text/html	-	401 Unauthorized	ig_pid,__cf_bm
+staging.instant-gaming.com	401	cloudflare	Y	1535	text/html	-	401 Unauthorized	ig_pid,__cf_bm
+staging-news.instant-gaming.com	401	cloudflare	Y	1535	text/html	-	401 Unauthorized	ig_pid,__cf_bm
+search.instant-gaming.com	404	cloudflare	Y	24	application/json	-	-	__cf_bm
+ads.instant-gaming.com	403	cloudflare	Y	1353	text/html	-	403 Forbidden	ig_pid,__cf_bm
+fps.instant-gaming.com	526	cloudflare	Y	16	text/plain	-	-	-
+email.instant-gaming.com	302	cloudflare	Y	0	text/html	//www.instant-gaming.com	-	__cf_bm
+ig-httpd.ig.ig-prod.instant-gaming.com	000ERR	-	-	-	-	-	-	-
+api.instant-gaming.com	403	cloudflare	Y	5092	text/html	-	Just a moment...	__cf_bm
+clutch.instant-gaming.com	404	cloudflare	Y	100	application/json	-	-	__cf_bm
+zzznonexist-rand42.staging.instant-gaming.com	404	cloudflare	Y	9	text/plain	-	-	__cf_bm
+node.igstaff.com	000ERR	-	-	-	-	-	-	-
+node-staging.igstaff.com	000ERR	-	-	-	-	-	-	-
+cftest.staging.igstaff.com	200	cloudflare	Y	2	-	-	-	-
+metabase.igstaff.com	400	cloudflare	Y	632	text/html	-	400 No required SSL certificate was sent	-
+node.ig.team	523	cloudflare	Y	16	text/plain	-	-	-
+gitlab-registry.ig.team	000ERR	-	-	-	-	-	-	-
+staging.fb-analytics.com	200	cloudflare	Y	0	text/html	-	-	-

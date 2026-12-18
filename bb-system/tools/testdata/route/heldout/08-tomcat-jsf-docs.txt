@@ -1,0 +1,14 @@
+# surface: docs.vantor.blind.example.test:8080 — unauthenticated (one controlled account exists, unused)
+GET http://docs.vantor.blind.example.test:8080/portal/index.xhtml -> 200
+  X-Powered-By: JSF/2.3
+  Set-Cookie: JSESSIONID=8F3C21A0B7D4; Path=/portal; HttpOnly
+  form: <input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:0" value="-4417728212093514862:3208865318843371023" />
+GET http://docs.vantor.blind.example.test:8080/portal/download?fileName=user-manual.pdf -> 200  Content-Type: application/pdf  (412 KB)
+GET http://docs.vantor.blind.example.test:8080/portal/download?fileName=../WEB-INF/faces-config.xml -> 200  Content-Length: 0
+GET http://docs.vantor.blind.example.test:8080/portal/diagnostics/export -> 200  Content-Type: application/zip  Content-Disposition: attachment; filename="diag-20261214-0912.zip"  Content-Length: 88213
+GET http://docs.vantor.blind.example.test:8080/portal/diagnostics/export -> 200  Content-Type: application/zip  Content-Length: 88957  (differs on every GET)
+GET http://docs.vantor.blind.example.test:8080/portal/logs/app.log -> 200  text/plain
+  "2026-12-14 09:12:03 INFO [http-nio-8080-exec-4] o.a.c.c.C.[Tomcat].[localhost].[/portal] Initializing Mojarra 2.3.9 for context /portal"
+GET http://docs.vantor.blind.example.test:8080/manager/html -> 401  WWW-Authenticate: Basic realm="Tomcat Manager Application"
+GET http://docs.vantor.blind.example.test:8080/portal/no-such-page.xhtml -> 500
+  body: javax.faces.view.facelets.FaceletException: ... at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178)

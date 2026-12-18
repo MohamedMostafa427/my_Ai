@@ -1,0 +1,1732 @@
+{
+ "dns": {
+  "checked": 113,
+  "flagged": [
+   {
+    "host": "consent-api.instant-gaming.com",
+    "chain": "consent-api.instant-gaming.com > ghs.googlehosted.com",
+    "provider": "Google custom-domain front (ghs.googlehosted.com: App Engine / Cloud Run / Sites)",
+    "reason": "Flagged only because the CNAME goes into a takeover-prone service suffix. It is NOT dangling: the target resolves on both resolvers (A 192.178.204.121 plus AAAA). Low prior, because Google binds a custom domain only to an account that has verified ownership of the domain. The GET will show either a mapped app or Google's 404 for an unmapped host.",
+    "confirm_get": "https://consent-api.instant-gaming.com/",
+    "verdict": "overstated",
+    "verdict_evidence": "Not dangling, and no unclaimed signature: this is just a CNAME to a SaaS. Re-resolved today on 1.1.1.1 and 8.8.8.8: NOERROR, CNAME ghs.googlehosted.com -> A 142.250.181.211 / 142.251.208.243 plus AAAA 2a00:1450:4006:81x::2013. The cited 192.178.204.121 was right at round2 query time; Google front-end IPs rotate. Round2's own confirm GET (/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/dangling/consent-api.instant-gaming.com_root.body.hdr, 19:28:29Z) returned HTTP/2 200, 0 B, server: Google Frontend. That is a live mapped app, not Google's 404 for an unmapped hos"
+   },
+   {
+    "host": "consent-api.staging.instant-gaming.com",
+    "chain": "consent-api.staging.instant-gaming.com > ghs.googlehosted.com",
+    "provider": "Google custom-domain front (ghs.googlehosted.com: App Engine / Cloud Run / Sites)",
+    "reason": "Flagged only because the CNAME goes into a takeover-prone service suffix. It is NOT dangling: the target resolves on both resolvers (A 192.178.203.121 / 192.178.204.121 plus AAAA). Low prior, for the same Google domain-verification reason. The GET will show either a mapped app or Google's 404 for an unmapped host.",
+    "confirm_get": "https://consent-api.staging.instant-gaming.com/",
+    "verdict": "overstated",
+    "verdict_evidence": "Not dangling; just a CNAME to a SaaS. Re-resolved on both resolvers: CNAME ghs.googlehosted.com -> A 142.251.39.179 (1.1.1.1) / 142.251.208.243 (8.8.8.8), with AAAA. Round2 GET (/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/dangling/consent-api.staging.instant-gaming.com_root.body.hdr, 19:28:33Z) returned 200, 0 B, server: Google Frontend. That is a live mapping with no unclaimed signature (round2/analysis/live2/dangling-verdicts.tsv:3 records takeover_feasible=NO). Prior: /home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/subs/resolved.txt:"
+   },
+   {
+    "host": "email.email.instant-gaming.com",
+    "chain": "email.email.instant-gaming.com > mailgun.org",
+    "provider": "Mailgun (click/open tracking CNAME)",
+    "reason": "Flagged only because the CNAME goes into a takeover-prone service suffix. It is NOT dangling: mailgun.org resolves (34.102.239.211 / 34.110.180.34). The sending domain email.instant-gaming.com still publishes SPF 'include:mailgun.org include:sparkpostmail.com -all', a Mailgun DKIM key (krs._domainkey) and MX mxa/mxb.mailgun.org (15) plus rx1-3.sparkpostmail.com (20). The Mailgun domain looks provisioned, so the prior is low.",
+    "confirm_get": "https://email.email.instant-gaming.com/",
+    "verdict": "overstated",
+    "verdict_evidence": "Not dangling; this is a claimed tracking host in active use. Re-resolved: CNAME mailgun.org -> 34.110.180.34 (1.1.1.1) / 34.102.239.211 (8.8.8.8). Live DNS matches every sub-claim for email.instant-gaming.com: SPF 'v=spf1 include:mailgun.org include:sparkpostmail.com -all', MX 15 mxa/mxb.mailgun.org plus 20 rx1-3.sparkpostmail.com, and a DKIM1 RSA TXT at krs._domainkey. A CNAME to the mailgun.org apex always resolves, so 'it resolves' proves nothing on its own. The actual proof is two observations. Round2's GET (/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/da"
+   },
+   {
+    "host": "email.n.instant-gaming.com",
+    "chain": "email.n.instant-gaming.com > mailgun.org",
+    "provider": "Mailgun (click/open tracking CNAME)",
+    "reason": "Flagged only because the CNAME goes into a takeover-prone service suffix. It is NOT dangling: the target resolves. The sending domain n.instant-gaming.com still publishes SPF 'include:mailgun.org -all', a Mailgun DKIM key (k1._domainkey) and MX mxa/mxb.mailgun.org (15). It looks provisioned, so the prior is low.",
+    "confirm_get": "https://email.n.instant-gaming.com/",
+    "verdict": "overstated",
+    "verdict_evidence": "Not dangling; just a CNAME to a SaaS. Re-resolved: CNAME mailgun.org (34.110.180.34 / 34.102.239.211). For n.instant-gaming.com, SPF 'v=spf1 include:mailgun.org -all', MX 15 mxa/mxb.mailgun.org and the k1._domainkey DKIM TXT are all live. Round2 sent no GET. An earlier GET (/home/turb0/Targets/instant-gaming.com/notes.md:1887-1894) returned 404 '404 page not found' from Mailgun's Go router, which marks a claimed tracking domain, and was logged as 'NOT takeover-able'. Everything is prior: /home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/subs/resolved.txt:30-31; /home/turb0/"
+   },
+   {
+    "host": "email.news.instant-gaming.com",
+    "chain": "email.news.instant-gaming.com > mailgun.org",
+    "provider": "Mailgun (click/open tracking CNAME)",
+    "reason": "Flagged only because the CNAME goes into a takeover-prone service suffix. It is NOT dangling: the target resolves. The sending domain news.instant-gaming.com still publishes SPF 'include:mailgun.org -all', a Mailgun DKIM key (pic._domainkey) and MX mxa/mxb.mailgun.org (10). It looks provisioned, so the prior is low.",
+    "confirm_get": "https://email.news.instant-gaming.com/",
+    "verdict": "overstated",
+    "verdict_evidence": "Not dangling; just a CNAME to a SaaS. Re-resolved: CNAME mailgun.org on both resolvers. For news.instant-gaming.com, SPF 'v=spf1 include:mailgun.org -all', MX 10 mxa/mxb.mailgun.org and the pic._domainkey DKIM TXT are all live. Round2 sent no GET, so no provider signature was observed, and Mailgun has no 'unclaimed' page in any case. round2/analysis/live2/dangling-verdicts.tsv:6 records takeover_feasible=NO. Not new either: /home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/subs/resolved.txt:28-29 and net-new-classified.tsv:17 ('CNAME->mailgun.org'); /home/turb0/Targets/inst"
+   },
+   {
+    "host": "email.test-email.instant-gaming.com",
+    "chain": "email.test-email.instant-gaming.com > mailgun.org",
+    "provider": "Mailgun (click/open tracking CNAME)",
+    "reason": "Flagged only because the CNAME goes into a takeover-prone service suffix. It is NOT dangling: the target resolves. The sending domain test-email.instant-gaming.com still publishes SPF 'include:mailgun.org include:sparkpostmail.com ~all', a Mailgun DKIM key (krs._domainkey) and MX mxa/mxb.mailgun.org (10). It looks provisioned despite the 'test' name, so the prior is low.",
+    "confirm_get": "https://email.test-email.instant-gaming.com/",
+    "verdict": "overstated",
+    "verdict_evidence": "Not dangling; just a CNAME to a SaaS. Re-resolved: CNAME mailgun.org on both resolvers. For test-email.instant-gaming.com, SPF 'v=spf1 include:mailgun.org include:sparkpostmail.com ~all', MX 10 mxa/mxb.mailgun.org and the krs._domainkey DKIM TXT are all live. Round2 sent no GET and no unclaimed signature was seen. The 'test' label changes nothing. Prior: /home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/subs/resolved.txt:32-33; /home/turb0/Targets/instant-gaming.com/notes.md:817 (CLOSED; already notes the test-email ~all softfail as a hygiene-only residual); /home/turb0/Tar"
+   },
+   {
+    "host": "tk.instant-gaming.com",
+    "chain": "tk.instant-gaming.com > tk-instant-gaming-com.wizaly.net",
+    "provider": "Wizaly",
+    "reason": "Flagged only because the CNAME goes into a takeover-prone service suffix. It is NOT dangling: the per-customer vendor host resolves on both resolvers to AWS eu-west-3 (15.188.0.5, 15.188.148.84). The vendor-side name is still provisioned, so the prior is low. Since 12-10 one IP changed (15.224.97.64 to 15.188.148.84), which is the vendor's load balancer rotating, not an IG origin move.",
+    "confirm_get": "https://tk.instant-gaming.com/",
+    "verdict": "overstated",
+    "verdict_evidence": "Not dangling; just a CNAME to a SaaS. Re-resolved on both resolvers: CNAME tk-instant-gaming-com.wizaly.net -> A 15.188.0.5, 15.188.148.84. The PTRs (ec2-15-188-0-5 and ec2-15-188-148-84 .eu-west-3.compute.amazonaws.com) confirm AWS eu-west-3, and the old 15.224.97.64 is also an eu-west-3 EC2 address. The tenant resource is claimed: it serves IG's live tag (round1 GET /50326/tag_50326_1.js returned 200 nginx, /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/hosts/LIVENESS.tsv:8). Prior: /home/turb0/Targets/instant-gaming.com/notes.md:818 (CLOSED); /home/turb0/Targets/in"
+   }
+  ],
+  "ns_mx_issues": [],
+  "notes": "Bottom line: no dangling DNS found. No CNAME chain ends in NXDOMAIN, NODATA or SERVFAIL. There are no lame or unresolvable NS delegations and no non-resolving MX targets. The 7 flagged hosts are all live CNAMEs into vendor suffixes. Each still looks provisioned at its vendor, so the prior is low. No host's A records left Cloudflare or the known IG ranges.\n\nHow it was run: 1,058 dig queries in total, sent only to 1.1.1.1 and 8.8.8.8, between 18:06:05 and 18:10:55 UTC on 2026-12-12. Query starts were spaced 0.125 s apart (at most 8 per second, about 7.6 per second measured). Nothing was sent to any target host. There was no +trace and no direct query to an authoritative or TLD server. The input files deduplicated to 113 names, all of them under the 5 roots; none was rejected. Each name got A, AAAA, NS and MX queries on both resolvers. On top of that I queried each CNAME hop on its own, SOA and NS for each zone, A and AAAA for each NS host and MX target, NS for the registrable domain behind every out-of-estate hop, NS host and MX target, fresh random-label wildcard controls, and TXT checks on the mail-vendor names. The two resolvers agreed on every name. There were no SERVFAILs, no timeouts and no EDE codes.\n\nResults across the 113 names:\n- 41 resolve directly.\n- 8 resolve through a CNAME: the 7 flagged hosts plus gitlab-registry.ig.team, which points to gitlab.ig.team at 193.19.211.29 inside the estate.\n- 25 are NODATA, all under instant-gaming.com. That zone answers non-existent names with NODATA instead of NXDOMAIN, so NODATA does not mean the name exists; the earlier NSEC-based pass already sorted these out.\n- 39 are plain NXDOMAIN with no CNAME, so nothing dangles from them.\n\nCNAME hops: the 4 targets (ghs.googlehosted.com, mailgun.org, tk-instant-gaming-com.wizaly.net, gitlab.ig.team) all resolve. Every registrable domain behind a hop, NS host or MX target exists: cloudflare.com, google.com, googlehosted.com, googlemail.com, mailgun.org, sparkpostmail.com and wizaly.net.\n\nNameservers: the only delegations are the 5 roots, and all of them point to bob.ns.cloudflare.com and gail.ns.cloudflare.com. Both NS hosts resolve, and every zone returns its SOA on both resolvers. None of the other 108 names is delegated to its own nameservers.\n\nMail: the MX records IG itself publishes are on 5 names. The apex uses Google Workspace (5 hosts). email.instant-gaming.com uses Mailgun at preference 15 and SparkPost rx1-3.sparkpostmail.com at preference 20. n., news. and test-email. use Mailgun. All 10 distinct MX targets resolve. The MX records shown for the email.* tracking hosts are Mailgun's own, picked up by following their CNAME, so they are not IG records.\n\nMailgun status from DNS: every Mailgun sending domain still publishes SPF with include:mailgun.org and a DKIM key under a common Mailgun selector. I probed 7 selectors (mx, smtp, k1, krs, pic, mailo, email). The hits were n: k1, news: pic, email: krs and test-email: krs. That points to live provisioning. SparkPost appears in the SPF of email. and test-email., and as the fallback MX on email.; I did not probe SparkPost DKIM (selectors look like scphMMYY).\n\nOrigin moves: none. All 28 hosts that previously resolved to Cloudflare or IG IPs have the same A records. The 7 IP changes are all on vendor-fronted hosts (2 Google, 4 Mailgun, 1 Wizaly). Fourteen names that were missing from the earlier resolved.txt resolve to Cloudflare or known IG IPs (ig.team at 89.149.243.151, gitlab.igstaff.com at 193.19.211.29). Non-Cloudflare A records that are not dangling: o1.n3 and o1.news at 167.89.51.161 (SendGrid).\n\nWildcards are unchanged: *.staging.instant-gaming.com, *.staging-news.instant-gaming.com, *.staging.igstaff.com and *.staging.gaming-cdn.com all point to Cloudflare. In chains.tsv, 11 names are marked wildcard_suspect.\n\nLimits of a DNS-only sweep:\n- Records proxied through Cloudflare hide their CNAME target, so a dangling origin behind Cloudflare would only show up over HTTP (Cloudflare error 1016 or 530).\n- Checking that the TLD's NS records match the zone's own needs direct queries to TLD or authoritative servers, which are outside the allowed resolvers.\n- DNS cannot prove whether the vendor-side resources are still claimed.\n\nNone of the 7 confirming GETs was sent. They go straight to vendor infrastructure, not through Cloudflare, and should be sent through Burp. scope.md lists only tk and email.n as confirmed vendor-operated hosts. email.email, email.news and email.test-email are Mailgun hosts too, so the same minimal-volume rule and archive-the-ticket-ID rule should apply to them.\n\nScript: /home/turb0/.claude/jobs/39130622/tmp/deep-recon2/dns_sweep.py. It resumes from raw/queries.ndjson; any email-like strings in responses are redacted before they are written (none were found)."
+ },
+ "archive_pulls": {
+  "pulled": 102,
+  "families": {
+   "min-ig-igv1-js": 32,
+   "min-ig-igv2-absent": 9,
+   "min-ig-js": 22,
+   "news-nuxt-builds": 13,
+   "news-nuxt-builds/html": 16,
+   "servers-flutter": 10
+  },
+  "failed": [
+   "min-ig-igv2-absent: ig-igv2-js-prod.js and ig-igv2-js-userLibrary.js have no capture in the archive, in any language form",
+   "min-ig-igv2-absent: ig-igv2-js-blog.js and ig-igv2-js-dailyDeals.js have no content in any form (en-, no-language, or other languages). Every 200 capture is an empty body (0 or 3 bytes)",
+   "min-ig-igv2-absent: the en- forms of privacy, promo_page, terms, tutorials and landing_pages only have empty 200 captures. The no-language form was pulled instead",
+   "min-odd: fba.js (146 captures), augur.js (www/s2/s3: 5x200 plus 40x400), c.js (186x200, also 404/522/503) and appleid.js (146x200) are all archived with status 200, but every 200 body is 0 bytes. Nothing was pulled",
+   "servers-flutter: flutter_bootstrap.js, flutter_service_worker.js and manifest.json are not archived",
+   "news-nuxt-builds: entry chunk Bs1v6gu1.js (build 17ff9df3, seen in HTML on 2026-08-12) is not archived",
+   "news-nuxt-builds: entry chunk C6XHDjZf.js (build 030544d5, seen in HTML on 2026-07-07) is archived only as a 404",
+   "tk-debug: tk.instant-gaming.com/50326/_debug.js has 31 captures, all 404. There is no 200 copy in the archive"
+  ],
+  "legacy_live_checks": [
+   "https://www.instant-gaming.com/min/ig-igv1-js-payment.js?v=1646931895",
+   "https://www.instant-gaming.com/min/ig-igv1-js-lostpassword.js?v=1644488965",
+   "https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555",
+   "https://www.instant-gaming.com/min/ig-igv1-js-contest.js?v=1641567206",
+   "https://www.instant-gaming.com/min/ig-igv1-js-user_profile.js?v=1647886891",
+   "https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=479a2511"
+  ],
+  "notes": "TRAFFIC: 151 requests in total, all to web.archive.org (CDX API plus raw id_ fetches). Nothing went to any target host. Common Crawl, DNS and mail.tm were not used. There were 9 transient \"connection refused\" errors (Internet Archive rate limiting) and one CDX 504; all were retried and succeeded. Request pacing was raised to 5 s. Downloaded content was never executed; it was parsed with python3 -I only. Per-request log: requests.log.tsv.\n\nHOW CAPTURES WERE CHOSEN: for each item, the newest status-200 capture whose body is real content. Empty placeholder captures (digest 3I42H3S6 = empty body, IRQNSPKB = 3 bytes, BAZRAV2X and 63IMMQZV = 0 bytes after gunzip) and HTML error pages under .js URLs were skipped. For each item, <family>/SELECTION.tsv records the newest capture of any status, the newest 200, when the chosen content was first and last seen, and what was skipped. The archive index treats www and the bare domain as the same, so the www queries cover both. For ig-js, the static hosts s1/s2/s3 were included. That added two names that only exist in the older g=ig-js-* URL form on s2: about and affiliatehow. The igv1 and ig-js families have no language variants, so the \"English first\" rule does not apply to them.\n\nA. LEGACY /min/ BUNDLES:\n- All 25 ig-igv1-js names pulled; the newest content dates from 2018-05 to 2022-06.\n- 20 ig-js names pulled (the 18 www names plus the 2 s2-only names), all from 2015 to 2018.\n- Caveat: each bundle is shared libraries followed by page code. For several names the newest capture is just the shared part. For example, igv1 category, privacy, security and terms are byte-identical (sha256 f4466344...). In those cases I also pulled the newest capture that is unique to the name, saved under name-specific/: 7 igv1, 2 ig-js and 2 igv2 files.\n- The security bundle (igv1 and ig-js), redeem, reviews, tutorials, the ig-js category/faq/privacy/terms bundles and igv2 faq/privacy/tutorials never had page-specific code in the archive. So no security-page JS was archived.\n- Security-relevant content: legacy-security-terms.tsv ranks all of it. The main items:\n  - igv1-payment: deleteCard (type hipay), makegift_* (including email scheduling), user_card, pan_revalidation, cb_token/cb_id, ioBB, pVerif1st/2nd forms.\n  - igv1-lostpassword: after the server asks for confirmation, the form is re-submitted with confirmUnlinkAccount=1.\n  - ig-js-payment: card number/expiry/cvc fields, cb_token, augur_fpjson.\n  - igv1-contest: verify_partner_fb_like, verify_discord_follow, verify_extbrowser, participate.\n  - igv1-user_profile: update_profile_settings, check_rname/change_rname.\n  - contact: action2=contact, partner_url.\n- When these names were retired: in the archive they switch to empty 200 responses. igv1-payment by 2025-02-23, contest 2023-05, user_profile 2022-09, contact 2022-11; ig-js-payment 2020-11, ig-js-security 2020-01; the no-language igv2 faq/privacy/terms/tutorials/promo_page around 2022-09/10. The live check will most likely get 0 bytes for these.\n- Exception: the no-language ig-igv2-js-landing_pages.js?v=479a2511 returned a 405,703-byte bundle on 2026-10-11. It has the same digest as the no-language product bundle at that time, which is the full app (prelogin, passkey_login, passkey_enroll_options/verify). Round 1 only checked the en- form live, so this URL is the most worthwhile live check.\n- igv2 absent names: contest has 7,660 bytes (2024-04). The no-language faq/privacy/terms/tutorials/promo_page bundles are from 2022, about 176-182 KB each, and are mostly shared code.\n\nB. SERVERS (Flutter app):\n- A white-label PocketHost/xRealm app called pocket_core_app. Versions: 2.3.0 build 160 (2025-04), 2.4.3 build 164 (2025-08), 2.4.8 build 169 (2025-09). main.dart.js is 8.7 MB.\n- core-config.json had one digest across all 6 captures.\n- Vendor backends it names:\n  - API: instantgaming.coreapi.xrealm.cloud/api/\n  - Firebase tenant: pockethost-uo89f\n  - cookieDomain: pockethost.app\n  - gameserverDomain: instant-gaming.gg\n  - FastSpring storefront\n- The config contains client-side values named chatwootSecretKey, gleapApiToken and a FastSpring dataAccessKey. main.dart.js contains a Sentry DSN on sentry.pockethost.app. These are third-party vendor hosts and their scope is not established. The values were stored raw and not used.\n\nC. NEWS: 12 distinct historical entry chunks pulled, dated 2026-05-17 to 2026-12-03. They were found from 16 archived home pages, sampled one per week. builds.tsv maps each entry chunk to its buildIds.\n- 9I4iQUI9.js (build 0a5399b4) is byte-identical to the current BkUBPHdH.js. Entry file names are not pure content hashes.\n- -KPwIXef.js is shared by two builds.\n- The newest archived HTML (2026-12-09, build c8002012) already uses BkUBPHdH.js.\n- Entry sizes fall into three groups, so the pre-September builds carry about twice the entry code and are the best diff candidates:\n  - About 261 KB from May to Aug 2026 (CcemiGwN, BCmpruWX, Rc9g11YN, J3E7eG5R, DsQmsrIY, CUEd95PH, BTlm93rR).\n  - About 133 KB from Sep to early Oct.\n  - 127 KB from late Oct onward.\n- The only builds/meta file archived is instant-gaming.json, with a fixed id \"instant-gaming\" (2026-01-07).\n- About 144 older-era entry.<hash>.js files are listed in nuxt-archive-census.tsv but were not pulled, because the 12-build limit was reached within 2026.\n\nD. tk _debug.js: only 404 captures exist in the archive.\n\nREDACTION AND INTEGRITY:\n- Redacted in place (REDACTIONS.tsv has before/after hashes). The sha256 values in INDEX are taken after redaction, so these files are not byte-exact:\n  - The per-visitor ssid in 16 news HTML pages.\n  - An open-source author's email in a sprintf-js licence header, in 8 igv2 bundles.\n- main.dart.js also matched the email pattern twice, but the matches were the Sentry DSN and an example@email.com placeholder. I fetched the raw file again to undo that redaction, because neither is personal data.\n- Captures stored gzip-compressed were decompressed. For those, the digest_match=False in SELECTION is expected."
+ },
+ "census": {
+  "queries": [
+   {
+    "query": "IA CDX showNumPages url=www.instant-gaming.com/* (plain mode; output=json returns [null])",
+    "status": "ok",
+    "rows": 420
+   },
+   {
+    "query": "IA CDX showNumPages url=instant-gaming.com&matchType=domain",
+    "status": "ok",
+    "rows": 435
+   },
+   {
+    "query": "IA CDX showNumPages url=gaming-cdn.com&matchType=domain",
+    "status": "ok",
+    "rows": 901
+   },
+   {
+    "query": "IA CDX showNumPages url=gaming-cdn.com/*",
+    "status": "ok",
+    "rows": 694
+   },
+   {
+    "query": "IA CDX url=www.instant-gaming.com/*&showPagedIndex=true (no page)",
+    "status": "aborted - server streamed the full uncollapsed CDX (95 MB, IncompleteRead), not retried",
+    "rows": 0
+   },
+   {
+    "query": "IA CDX url=www.instant-gaming.com/*&showPagedIndex=true&page=0",
+    "status": "ok (raw CDX lines, about 1 block per page)",
+    "rows": 2355
+   },
+   {
+    "query": "RETRY www.instant-gaming.com/tools/* (round-1 503)",
+    "status": "ok (attempt 1)",
+    "rows": 82
+   },
+   {
+    "query": "RETRY ads.instant-gaming.com/* (round-1 503)",
+    "status": "ok (attempt 2)",
+    "rows": 2
+   },
+   {
+    "query": "RETRY consent-api.staging.instant-gaming.com/* (round-1 504)",
+    "status": "ok (attempt 2)",
+    "rows": 1
+   },
+   {
+    "query": "RETRY www.instant-gaming.com/.well-known/* (round-1 503)",
+    "status": "ok",
+    "rows": 15
+   },
+   {
+    "query": "RETRY www.instant-gaming.com/admin* (covers /admin and /administrator, round-1 503)",
+    "status": "ok (/admin 404 2014, /administrator 404 2015)",
+    "rows": 2
+   },
+   {
+    "query": "RETRY s1.gaming-cdn.com/* filter=original:.*\\.js.*",
+    "status": "failed - 504 x3",
+    "rows": 0
+   },
+   {
+    "query": "RETRY s3.gaming-cdn.com/* filter=original:.*\\.js.*",
+    "status": "failed - 504 x3",
+    "rows": 0
+   },
+   {
+    "query": "RETRY gaming-cdn.com matchType=domain JS filter",
+    "status": "failed - 504 x3",
+    "rows": 0
+   },
+   {
+    "query": "RETRY instant-gaming.com matchType=domain filter=mimetype:.*javascript.*",
+    "status": "failed - IncompleteRead x3 (JS rows recovered through the paged families instead)",
+    "rows": 0
+   },
+   {
+    "query": "PAGED url=www.instant-gaming.com/* page=N (cap 80 of 420). Pages: 6,7,11,13,14,21,35,49,53,55,57,63,64,77,91,105,106,108,109,110,111,112,113,119,123,125,126,133,147,151,153,155,161,165,175,189,194,197,200,203,206,210,212,214,217,227,231,245,246,247,252,256,259,260,261,273,280,283,287,301,315,321,323,325,329,336,338,339,341,343,357,371,385,399,408,413,416,417,418,419",
+    "status": "ok - 80/80 distinct pages succeeded after retries (132 HTTP attempts; p109 and p227 recovered)",
+    "rows": 280816
+   },
+   {
+    "query": "PAGED url=gaming-cdn.com&matchType=domain page=N (cap 20 of 901). Pages: 0,15,30,45,135,225,315,405,495,585,650,665,675,690,693,697,720,765,855,900",
+    "status": "ok - 20/20 pages (23 attempts)",
+    "rows": 33660
+   },
+   {
+    "query": "PAGED url=instant-gaming.com&matchType=domain pages 419-434 (subdomain tail, paged replacement for the failed whole-domain query)",
+    "status": "ok - 16/16 pages (28 attempts)",
+    "rows": 42937
+   },
+   {
+    "query": "CC https://index.commoncrawl.org/collinfo.json (4 windows: 18:17, 18:38-19:05, 20:10-20:12 UTC; 12 attempts)",
+    "status": "failed - RemoteDisconnected every time; curl showed TLS ok then 'Empty reply from server' regardless of user agent",
+    "rows": 0
+   },
+   {
+    "query": "CC 3 newest indexes x {*.instant-gaming.com, igstaff.com, gaming-cdn.com} with showNumPages, up to 10 pages each",
+    "status": "not run - collinfo unreachable; the whole index.commoncrawl.org host refuses, so per-index queries would fail the same way. data.commoncrawl.org not used (not an allowed service)",
+    "rows": 0
+   }
+  ],
+  "net_new_hosts": [
+   "divi.instant-gaming.com",
+   "ts.instant-gaming.com"
+  ],
+  "net_new_route_templates": 1048,
+  "top_routes": [
+   "www.instant-gaming.com/tools/twitch_oauth_callback.php",
+   "www.instant-gaming.com/tools/twitter_oauth_callback.php?auth_twitter",
+   "www.instant-gaming.com/tools/fetch_media_from_s3.php?path&type",
+   "www.instant-gaming.com/tools/",
+   "www.instant-gaming.com/{lang}/my-orders/{redacted}/?amount&hash&orderid&reference&state",
+   "s1.gaming-cdn.com/.well-known/assetlinks.json",
+   "s1.gaming-cdn.com/.well-known/openid-configuration",
+   "s1.gaming-cdn.com/.well-known/security.txt",
+   "www.instant-gaming.com/{lang}/?afterLogin&redirect&showLoginBox",
+   "www.instant-gaming.com/{lang}/?redirect&showLoginBox",
+   "www.instant-gaming.com/{lang}/sign-in/discord/?redirect",
+   "www.instant-gaming.com/{lang}/giveaway/?auth_twitter_cb&contest_key&oauth_token&oauth_verifier",
+   "www.instant-gaming.com/{lang}/?session",
+   "www.instant-gaming.com/{lang}/giveaway/{handle}?session",
+   "www.instant-gaming.com/{lang}/lost-password/?process",
+   "www.instant-gaming.com/{lang}/my-account/?action2",
+   "www.instant-gaming.com/{lang}/?action2&email&uSid",
+   "www.instant-gaming.com/{lang}/create-an-account/?ajax&contact",
+   "www.instant-gaming.com/{lang}/create-an-account/?notif_product_stock",
+   "www.instant-gaming.com/{lang}/verify-device/{redacted}/",
+   "www.instant-gaming.com/{lang}/getDataLayer?r_ref",
+   "www.instant-gaming.com/{lang}/exportCatalog/csv/",
+   "www.instant-gaming.com/sixpack//participate?alternatives&callback&client_id&experiment&user_agent",
+   "www.instant-gaming.com/{lang}/search/?ajax&{filters}",
+   "www.instant-gaming.com/{lang}/in-arrivo/?action2&breakPoint&shouldFetchReleasedProducts",
+   "www.instant-gaming.com/{lang}/?action&prod_id",
+   "www.instant-gaming.com/{lang}/payment/?ba_token&cancel_order&token",
+   "www.instant-gaming.com/{lang}/payment-{id}-{slug}/?ba_token&cancel_order&token",
+   "www.instant-gaming.com/{lang}/payment/?amount&hash&orderid&reference&state",
+   "www.instant-gaming.com/{lang}/payment-{id}-{slug}/?hash&orderid&state",
+   "www.instant-gaming.com/{lang}/payment-{id}-{slug}/?offer_to",
+   "www.instant-gaming.com/{lang}/payment-{id}-{slug}/?buypack",
+   "www.instant-gaming.com/{lang}/payment-{id}-{slug}/?promocode",
+   "www.instant-gaming.com/{lang}/my-orders/{redacted}/?redirectResult",
+   "www.instant-gaming.com/{lang}/my-orders/{redacted}/reveal-image/?i&k",
+   "www.instant-gaming.com/{lang}/my-orders/{redacted}/giftcard/",
+   "www.instant-gaming.com/{lang}/my-orders/?order&order_id",
+   "www.instant-gaming.com/{lang}/mine-ordrer/?msid&transaction_id",
+   "www.instant-gaming.com/{lang}/cart/?add",
+   "www.instant-gaming.com/{lang}/redeem/castinformatica",
+   "www.instant-gaming.com/igr/{handle}/?r_url",
+   "www.instant-gaming.com/{lang}/{id}-{slug}/?live_partners",
+   "www.instant-gaming.com/{lang}/lost-password/{redacted}",
+   "www.instant-gaming.com/{lang}/giveaway/{handle}?r_url",
+   "www.instant-gaming.com/{lang}/giveaway/{handle}?external_browser_redirect",
+   "www.instant-gaming.com/{lang}/giveaway/?contest_key",
+   "www.instant-gaming.com/{lang}/contact-us/?preselectOrderId",
+   "www.instant-gaming.com/{lang}/docs/bugbounty/",
+   "www.instant-gaming.com/{lang}/?r_url",
+   "www.instant-gaming.com/backend"
+  ],
+  "notes": "No traffic went to any target host. requests.log.tsv has 222 attempts, all to web.archive.org (210) or index.commoncrawl.org (12). Results: 128 x 200, 49 x 503, 30 x 504, 15 connection errors. DNS and mail.tm were not used. Archived data was parsed only with python3 -I and never executed. Scripts are in /home/turb0/.claude/jobs/39130622/tmp/deep-recon2/census/.\n\nTOTALS\n- 267,824 unique census URLs, of which 212,864 are net-new.\n- 2,770 census route templates. 1,203 are net-new: 1,048 functional (reported) and 155 crawler/JS-text artifacts.\n- 30 hosts in hosts.txt.\n- The baseline has 140,342 URLs from the two lists given. It is thin: it has no /my-account/, /cart/, /payment-N-.../ or getDataLayer URLs at all. So \"net-new\" is relative to those two files only, and many net-new templates are core routes probably already known from JS or the browser crawl.\n- top-routes-twins.tsv marks whether each template's path, or its twin without the language segment, is already in the baseline.\n- top50-routes.tsv holds the curated top 50 with statuses and redacted example URLs. Localized twins (bezahlung/pagamento/meine-bestellungen and others) are collapsed to the English form.\n\nMETHOD\n- www was paged adaptively: a coarse stride map first, then pages aimed at region boundaries and named-route areas. 80 of 420 pages were used (cap reached).\n- Unharvested regions: root query and /a.. routes (p1-p5), root j-m (about p253-p255), root q/r (about p322/p324), English s-u routes (p114-p118), and the bulk product, search, user and themes blocks.\n- The 2002-2011 captures include content from a previous domain owner. For example, all 35 search.asp captures are from 2002, so they are not IG surface.\n- gaming-cdn.com: 20 of 901 pages. They cover the apex (avatars, news, products, img, videos) and the s1/s2/s3 transitions. No other gaming-cdn subdomains are archived.\n- Subdomain tail: pages 419-434 of the instant-gaming.com domain query list every archived subdomain (www first, then auth, consent-api, divi, email.*, ig-httpd.ig.ig-prod, n2, news, s1/s2/s3, search, servers, staging, staging-news, tk, ts). Prior recon already had every subdomain template.\n\nNET-NEW HOSTS (checked against prior-hosts.txt, 115 hosts)\n- divi.instant-gaming.com: 302 on 2024-03-27. It sits beside the known preview hosts divi-25032024 and bastien-26032024.\n- ts.instant-gaming.com: robots.txt returned 404 on 2018-06-13.\n\nREDACTION\nRedacted everywhere (pages, merge outputs, logs, pagemaps, my .out files):\n- emails\n- uSid/sid/session/hash/token/order and payment IDs, including nested single- and double-encoded redirect= params and b: base64 payloads\n- Adyen redirectResult, PayPal token/ba_token\n- Cloudflare challenge tokens\n- Mailgun click-tracking blobs\n- Google linker/click IDs (_gl, gclid, srsltid and similar)\n- omnisendContactID, sixpack client_id, offer_to user IDs, preselectOrderId\n- customer profile and wishlist handles (/user/<handle> becomes [REDACTED-HANDLE]; about 50k profile URLs collapse into the template)\n- gamer-xxxx referral handles\n\nPassword-reset and device-verification links with tokens in the path were found and redacted. None were used:\n- 28 /lost-password-style links (en/fr/de/es/it variants) in the form /<uid>-<32-char token>, from 2014-2015, all 404 when captured.\n- 4 /verify-device/<id>-<10-char token>/ links from 2024-2026, 302 when captured.\n- Lead: these tokens are carried in GET paths and end up in public archives. Test token lifetime and single use only with a controlled account.\n\nROUND-1 FILES NEED RE-REDACTION (I did not modify them; they are outside my output dir). Under the stricter rules:\n- passive/archive/net-new-urls.txt: 28,000 lines would change (224 profile handles, about 10.5k gamer referral handles, 12 Mailgun blobs, about 17.2k tracking/session params). This includes the 29 lines with nested tokens flagged earlier.\n- archive-urls-merged.txt: 28,010 lines.\n- raw/cdx-www-obh8.txt: the same nested-token issue.\n- active-recon all-urls.txt: 826 lines.\n- Fix: rerun census_lib.redact_text over them.\n\nLEADS (hypotheses only, not findings)\n- /{lang}/getDataLayer?r_ref: JSON, 200, 2,013 captures (2026). It takes the referrer as a parameter.\n- /sixpack//participate: JSONP callback, 2016.\n- /tools/twitch_oauth_callback.php (200) and twitter_oauth_callback.php (302), both 2020; /tools/fetch_media_from_s3.php?path=&type= (404, 2022-23); /tools/ index (200, 2022).\n- exportCatalog/csv: 2014-15 only.\n- session= in the URL on the root and giveaway pages: session-fixation shape.\n- showLoginBox&afterLogin&redirect=: 5,496 URLs carrying order and payment return URLs.\n- Payment-provider returns signed with hash plus amount/orderid/state: parameter-tampering shape.\n- Other parameter shapes: offer_to (gift to another user), buypack, promocode, reveal-image?k, giftcard.\n- Login-free action2 links with email+uSid: newsletter_unsubscribe, weekly_promotions_unsubscribe and abandoned_cart_unsubscribe are not in prior-action2.\n- Legacy ?action=product|category|redirect_product router.\n- /{lang}/docs/bugbounty/ was captured on 2026-06-15. Reading it from web.archive.org could fill in the program scope.\n- Arsenal trigger: tk.instant-gaming.com/50326/tag_50326_1.js matches T-0005 (tag_<AID>_<TID>.js). It is already in the sibling corpus."
+ },
+ "inbox": {
+  "mailboxes": [
+   {
+    "label": "A-attacker",
+    "messages": 3
+   },
+   {
+    "label": "B-victim",
+    "messages": 2
+   },
+   {
+    "label": "C-recon",
+    "messages": 0
+   }
+  ],
+  "link_shapes": [
+   {
+    "shape": "https://email.email.instant-gaming.com/c/[b64url:340-343] => https://www.instant-gaming.com/en/create-an-account/[uid:8d]-[alnum:32]/?utm_source=email&utm_medium=transactional&utm_campaign=register",
+    "purpose": "activation (wrapped in Mailgun click tracking)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "Path is <uid 8 digits, plaintext>-<32 chars [A-Za-z0-9]>. Token is different for every mail and account (A and B differ). It does not match md5/sha1/sha256/sha512/md5(md5) of the email, local part, uid or uid+email combinations, and embeds no timestamp. Only delivered inside the Mailgun /c/ l= field.",
+    "example_redacted": "https://email.email.instant-gaming.com/c/[b64url:340#k08] => l=<https://www.instant-gaming.com/en/create-an-account/[uid(A):8d]-[alnum:32#k10]/?utm_source=email&utm_medium=transactional&utm_campaign=register>"
+   },
+   {
+    "shape": "https://www.instant-gaming.com/en/lost-password/[uid:8d]-[alnum:32].[d:10]/?utm_source=email&utm_medium=transactional&utm_campaign=lost_password",
+    "purpose": "password reset (direct; X-Mailgun-Track-Clicks: false)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "<uid 8 digits>-<32 chars [A-Za-z0-9]>.<10-digit plaintext unix epoch, 1 s before mail.tm receipt, i.e. issue time>. Token unique (1 occurrence); no hash-of-uid/email match.",
+    "example_redacted": "https://www.instant-gaming.com/en/lost-password/[uid(A):8d]-[alnum:32#k38].[d:10#k39]/?utm_source=email&utm_medium=transactional&utm_campaign=lost_password"
+   },
+   {
+    "shape": "https://www.instant-gaming.com/en/verify-device/[uid:8d]-[hex:32]/?utm_source=email&utm_medium=transactional&utm_campaign=steam_guard",
+    "purpose": "verify-device / new-device login (direct; X-Mailgun-Track-Clicks: false; Mailgun tag steam_guard)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "<uid 8 digits>-<32 lowercase hex>. No timestamp; mail text says the link is valid 24 h. Unique (1 occurrence); no hash-of-uid/email match.",
+    "example_redacted": "https://www.instant-gaming.com/en/verify-device/[uid(A):8d]-[hex:32#k45]/?utm_source=email&utm_medium=transactional&utm_campaign=steam_guard"
+   },
+   {
+    "shape": "https://email.email.instant-gaming.com/c/[b64url:215-343]",
+    "purpose": "Mailgun click tracking (wraps every link in register and passkey_added mails)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "base64url(zlib('d=[hex:6]&e=[epoch 10d = send time]&h=[hex:32]&i=<[d:14].[hex:16]@email.instant-gaming.com>&l=<destination URL incl. its tokens>&r=<recipient email, plaintext>&t=<X-Mailgun-Tag>&v=2')). h is a per-link keyed signature: 0 of 98 matched md5/sha1/sha256 of the payload. Path token unique per link; r constant per account; d the same in every mail (static).",
+    "example_redacted": "https://email.email.instant-gaming.com/c/[b64url:218#k01] || decoded: d=[hex:6#k02]&e=[d:10#k03]&h=[hex:32#k04]&i=<[d:14#k05].[hex:16#k06]@email.instant-gaming.com>&l=<URL http://www.instant-gaming.com/>&r=[mbox:A-attacker]&t=register&v=2"
+   },
+   {
+    "shape": "https://email.email.instant-gaming.com/o/[b64url:186-191]",
+    "purpose": "Mailgun open-tracking pixel (img src; present in all 5 mails including the reset and device mails)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "Same v=2 zlib form as /c/ without l: d,e,h,i,r,t,v. Embeds recipient email, Message-ID and send epoch; unique per mail.",
+    "example_redacted": "https://email.email.instant-gaming.com/o/[b64url:186#k33] || decoded: d=[hex:6#k02]&e=[d:10#k03]&h=[hex:32#k34]&i=<[d:14#k05].[hex:16#k06]@email.instant-gaming.com>&r=[mbox:A-attacker]&t=register&v=2"
+   },
+   {
+    "shape": "<bounce+[hex:6].[hex:6]-[recipient-local]=[recipient-domain]@email.instant-gaming.com>",
+    "purpose": "bounce address (Return-Path header, Mailgun VERP)",
+    "sender": "email.instant-gaming.com",
+    "token_format": "h1 [hex:6] is the same in all of an account's mails (A: 3 mails, B: 2) and differs between accounts. h2 [hex:6] is the same in every mail of both accounts and equals Mailgun payload d. Recipient address embedded in plaintext.",
+    "example_redacted": "<bounce+[hex:6#k35].[hex:6#k02]-[mbox-local:A-attacker]=[mbox-domain]@email.instant-gaming.com>"
+   },
+   {
+    "shape": "X-Mailgun-Sid: [alnum:67]= (base64 JSON[[hex:5], recipient email, [hex:6]])",
+    "purpose": "Mailgun sid header (not a link; carries the same per-recipient values)",
+    "sender": "email.instant-gaming.com",
+    "token_format": "Whole value and element [0] are the same in all of an account's mails and differ between accounts. Element [2] equals Mailgun d. Recipient email recoverable by plain base64 decode.",
+    "example_redacted": "[alnum:67#k36]= decodes-> JSON[[hex:5#k37], [mbox:A-attacker], [hex:6#k02]]"
+   },
+   {
+    "shape": "https://www.instant-gaming.com/discord/  |  http://www.instant-gaming.com/discord",
+    "purpose": "IG-hosted Discord redirect (direct in reset/device mails; /c/-wrapped in register/passkey mails)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "none (static)",
+    "example_redacted": "https://www.instant-gaming.com/discord/"
+   },
+   {
+    "shape": "http://www.instant-gaming.com/  |  http://news.instant-gaming.com",
+    "purpose": "homepage / IG News (static; direct or /c/-wrapped)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "none (static)",
+    "example_redacted": "http://news.instant-gaming.com"
+   },
+   {
+    "shape": "https://x.com/InstantGaming | https://www.instagram.com/instantgamingen/ | https://www.youtube.com/@InstantGamingOfficial | https://www.twitch.tv/instantgamingen | https://www.facebook.com/Instant.Gaming",
+    "purpose": "social footer links (static; direct or /c/-wrapped)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "none (public brand IDs, identical for every recipient)",
+    "example_redacted": "https://x.com/InstantGaming"
+   },
+   {
+    "shape": "https://play.google.com/store/apps/details?id=com.instantgaming.android | https://apps.apple.com/app/instant-gaming/id1199040135 | https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne",
+    "purpose": "app-store / browser-extension store (static)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "none (public IDs)",
+    "example_redacted": "https://play.google.com/store/apps/details?id=com.instantgaming.android"
+   },
+   {
+    "shape": "https://www.instant-gaming.com/themes/igv2/images/emails/<name>.png?v=<1-4>",
+    "purpose": "image assets (img src; 70 occurrences)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "none",
+    "example_redacted": "https://www.instant-gaming.com/themes/igv2/images/emails/logo-email.png?v=3"
+   },
+   {
+    "shape": "mailto:support@instant-gaming.com",
+    "purpose": "support mailto (passkey_added mail only; not wrapped)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "none",
+    "example_redacted": "mailto:support@instant-gaming.com"
+   },
+   {
+    "shape": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd | http://www.w3.org/1999/xhtml",
+    "purpose": "other: HTML DOCTYPE/xmlns boilerplate (not a clickable link)",
+    "sender": "noreply@email.instant-gaming.com",
+    "token_format": "none",
+    "example_redacted": "http://www.w3.org/1999/xhtml"
+   },
+   {
+    "shape": "(absent) ?action2=newsletter_unsubscribe&email=...&uSid=[hex:32]; newsletter; order/marketing; List-Unsubscribe header",
+    "purpose": "newsletter / unsubscribe / order-marketing: NOT PRESENT in any of the 3 mailboxes",
+    "sender": "n/a",
+    "token_format": "No uSid sample exists in our own inboxes. The only data is the round-1 archive shape (32 hex), which this census cannot check for reuse.",
+    "example_redacted": "n/a"
+   }
+  ],
+  "notes": "Census of all three controlled mailboxes is done: 5 messages, 34 distinct link and header shapes. There is no newsletter mail anywhere, so there is no uSid link to check for reuse.\n\nTraffic: only mail.tm, through tools/mailtm.py imported as a module (list, get message, plus /sources/{id} for raw headers in our own mailboxes). No link was opened or fetched, no DNS lookups were made, nothing was sent to any target host. Mail content stayed in memory; only redacted output was written. Both leak checks found 0 problems on the 8 output files and the scratch files; the second check does not use the token list.\n\nMailboxes:\n- A-attacker (3 mails):\n  - A1, 2026-12-09 17:22, Mailgun tag `register`\n  - A2, 17:34, tag `lostpassword`\n  - A3, 2026-12-10 08:56, tag `steam_guard` (new-device mail)\n- B-victim (2 mails):\n  - B1, 2026-12-09 18:10, `register`\n  - B2, 2026-12-12 18:29, `passkey_added`\n- C-recon: empty.\n\nAll mail comes from `noreply@email.instant-gaming.com`, sent through Mailgun (DKIM d=email.instant-gaming.com, s=krs; hosts v5131/v5220 .use4 and v5254 .usw1 .send.mailgun.net). Bodies are HTML only.\n\nClick/open tracking runs on `email.email.instant-gaming.com/c/` and `/o/`. This is NOT the `email.n.instant-gaming.com` host the task expected, and it is not named in `scope.md`. It is probably the transactional twin of the newsletter domain `n.instant-gaming.com`. Confirm its CNAME before any work on it; nothing has touched it.\n\nToken findings:\n1. The account tokens all start with the plaintext 8-digit uid (\"uid-\" prefix):\n   - Activation: `/en/create-an-account/<uid>-[A-Za-z0-9]{32}/`\n   - Reset: `/en/lost-password/<uid>-[A-Za-z0-9]{32}.<epoch>/`, where the epoch is the issue time (1 s before receipt).\n   - Verify-device: `/en/verify-device/<uid>-[0-9a-f]{32}/`, valid 24 h per the mail text.\n   All are unique per mail and per account. None matches md5/sha1/sha256/sha512 or md5(md5) of email, local part, uid or uid+email combinations, and none embeds the email.\n2. Mailgun turns click tracking off only for `lostpassword` and `steam_guard` (`X-Mailgun-Track-Clicks: false`). In the register mails the activation link is wrapped. The /c/ token is base64url(zlib(`d=&e=&h=&i=&l=&r=&t=&v=2`)), so anyone holding the wrapped link can decode the activation URL and token plus the recipient email offline. The `h` signature is keyed (0 of 98 matched an unkeyed hash), so redirects can't be forged offline. The /o/ open pixel is in all 5 mails.\n3. Reuse in place of uSid: values that stay the same for one recipient across that account's mails, and differ between A and B:\n   - Mailgun `r` (the email)\n   - VERP Return-Path hash #1 ([hex:6])\n   - X-Mailgun-Sid (base64 JSON: [hex:5], email, [hex:6])\n   The only value shared by both accounts is the Mailgun sending-domain id (`d`, which is also VERP hash #2 and Sid element [2]). Everything else is per-mail or per-link.\n4. No `List-Unsubscribe` header and no newsletter, unsubscribe or order mail. Getting our own uSid sample would need a newsletter opt-in on the target, which is your call.\n\nLeads (desk only, not fired):\n- (a) Does the reset link's expiry depend on the plaintext `.<epoch>` in the URL rather than a server-side record? Single-variable tamper on a fresh reset for our own account; operator fires.\n- (b) The activation token is exposed to Mailgun and recoverable from the /c/ URL. Likely informational.\n\nRedaction: the operator's new-device login IP and country are masked as [ipv4] and [cc]. The three Mailgun sending IPs (69.72.38.131, 159.112.245.220, 161.38.198.254) are kept as infrastructure, and public brand/store IDs are kept. kNN ids are only valid within this run."
+ },
+ "live": {
+  "requests": [
+   {
+    "host": "auth.instant-gaming.com",
+    "count": 33
+   },
+   {
+    "host": "www.instant-gaming.com",
+    "count": 11
+   },
+   {
+    "host": "news.instant-gaming.com",
+    "count": 1
+   },
+   {
+    "host": "search.instant-gaming.com",
+    "count": 1
+   },
+   {
+    "host": "consent-api.instant-gaming.com",
+    "count": 1
+   },
+   {
+    "host": "consent-api.staging.instant-gaming.com",
+    "count": 1
+   },
+   {
+    "host": "email.email.instant-gaming.com",
+    "count": 1
+   }
+  ],
+  "blocked": [
+   {
+    "host": "www.instant-gaming.com",
+    "url": "https://www.instant-gaming.com/en/user/gamer-10288f3/",
+    "status": 403,
+    "cf_ray": "a68f21d5489318a5-MRS"
+   }
+  ],
+  "skipped": [
+   "www https://www.instant-gaming.com/en/user/gamer-32b736d/ (profile B): NOT SENT - all instant-gaming.com CF-zone lanes stopped after the cf-mitigated challenge on profile A",
+   "www https://www.instant-gaming.com/min/ig-igv1-js-payment.js?v=1646931895: NOT SENT (lane stopped)",
+   "www https://www.instant-gaming.com/min/ig-igv1-js-lostpassword.js?v=1644488965: NOT SENT (lane stopped)",
+   "www https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555: NOT SENT (lane stopped)",
+   "www https://www.instant-gaming.com/min/ig-igv1-js-contest.js?v=1641567206: NOT SENT (lane stopped)",
+   "www https://www.instant-gaming.com/min/ig-igv1-js-user_profile.js?v=1647886891: NOT SENT (lane stopped)",
+   "www https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=479a2511: NOT SENT (lane stopped)",
+   "auth home bundle https://auth.instant-gaming.com/min/ig-igv2-js-en-home.js?v=9ce43c62: not refetched, reused round-1 result (200, 0 B = absent)",
+   "www DLC product: not sent - DLC page type already collected in round 1 (en_product_22761-cronos-lazarus.html; product JSON object 22761 has is_dlc=1 in round-1 en_upcoming.html); candidate was 19387 Rogue Trader Season Pass 2",
+   "www FAQ / contest pages: no actual link in saved round-1 HTML or passive/archive corpora - not fetched",
+   "streamer giveaway 'soffarox': SOFFAROX only appears as an igr= referral code (getDataLayer?igr=SOFFAROX, GA dl=?igr=SOFFAROX), never as a /giveaway/ path - not constructed; archived /es/giveaway/ANALISTABITS used instead",
+   "news 2nd GET: not needed (article answered 200 directly)",
+   "auth page-referenced JS: none new (auth 404 pages reference only /themes/igv2/js/jquery-3.6.3.min.js, already collected byte-identical in round 1)",
+   "www tutorials bundle /min/ig-igv2-js-en-tutorials.js (referenced by /en/tutorial-steam): not refetched, round 1 already got 200/0 B",
+   "profile ownership verification: A not verifiable (challenge page, no profile body); B not sent - no profile body kept for either"
+  ],
+  "collected": [
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-account.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-blogArticle.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-cartPage.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-category.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-contact.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-discordBot.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-discordConnect.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-feedback.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-giftCard.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-giveaway.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-history.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-historyDetails.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-lostpassword.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-partnership.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-payment.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-product.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-recap.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-redeem.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-register.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 6290,
+    "note": "auth census: SERVED, byte-identical to www copy (sha256 b944259c...)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-reviewPage.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-search.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-subHome.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-supportThread.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-topsales.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-upcoming_games.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-userFriends.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-user_profile.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 9986,
+    "note": "auth census: SERVED, byte-identical to www copy (sha256 743160c8...)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-wishlist.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en-security.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 0,
+    "note": "auth census: ABSENT (0 B) - 'security' name (prompt-listed) not served on auth"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/en/sign-in/apple/",
+    "status": 404,
+    "bytes": 36041,
+    "note": "auth page: 404 IG 'Oops' page (no path reflection; refs only jquery)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/en/create-an-account/?redirect=b%3AaHR0cHM6Ly9uZXdzLmluc3RhbnQtZ2FtaW5nLmNvbS9lbi9hcGkvYXV0aGVudGljYXRpb24vbG9naW4%2FcmVkaXJlY3RUbz1iJTNBYUhSMGNITTZMeTl1WlhkekxtbHVjM1JoYm5RdFoyRnRhVzVuTG1OdmJTOWxiZyUzRCUzRA%3D%3D&external_login=1",
+    "status": 302,
+    "bytes": 0,
+    "note": "auth news-SSO create-account (built per news_Bodlgl2W.js:59-64): 302 -> https://auth.instant-gaming.com/en/?showLoginBox=true&redirect=<same b: value verbatim>; external_login dropped"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/en/lost-password/",
+    "status": 404,
+    "bytes": 36040,
+    "note": "auth page: 404 (auth has no lost-password route; www serves it)"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/en/register/",
+    "status": 302,
+    "bytes": 0,
+    "note": "auth page: 302 -> https://auth.instant-gaming.com/en/?showLoginBox=true"
+   },
+   {
+    "url": "https://www.instant-gaming.com/en/22994-buy-fable-premium-edition-xbox-series-x-s-pc-microsoft-store/",
+    "status": 200,
+    "bytes": 406997,
+    "note": "www PREORDER product (home Pre-orders section, badge-preorder, release 23 Feb 2027); bundles main+product"
+   },
+   {
+    "url": "https://www.instant-gaming.com/en/18152-buy-instant-gaming-gift-card-5-5-card-pc-mac-game-united-states/",
+    "status": 200,
+    "bytes": 340870,
+    "note": "www GIFT-CARD product (IG own gift card, linked from /en/redeem/); bundles main+product (giftCard bundle not referenced)"
+   },
+   {
+    "url": "https://www.instant-gaming.com/en/blog/23421-the-best-disney-games/",
+    "status": 200,
+    "bytes": 339033,
+    "note": "www BLOG ARTICLE; bundles main+blogArticle; new globals blogArticleId/totalCommentsCount/countByReaction/userReaction/emojis/defines (comment+reaction system)"
+   },
+   {
+    "url": "https://www.instant-gaming.com/en/discover/developers/bloober-team/",
+    "status": 200,
+    "bytes": 323248,
+    "note": "www DEVELOPERS page; bundles main+category; withFilters:false + server pageFilter developer_ids=1897,country_whitelist=EG,worldwide,WW,country_blacklist=!EG,is_draft=0"
+   },
+   {
+    "url": "https://www.instant-gaming.com/es/giveaway/ANALISTABITS",
+    "status": 200,
+    "bytes": 403489,
+    "note": "www STREAMER GIVEAWAY (archive-evidenced); bundles es main + es-giveaway; new global window.partner {nickname, avatar_url .../avatars/16070109-<ts>.jpg}"
+   },
+   {
+    "url": "https://www.instant-gaming.com/en/tutorial-steam",
+    "status": 200,
+    "bytes": 313641,
+    "note": "www TUTORIAL page (linked from product page); bundles main+tutorials (tutorials = 0 B absent per round 1)"
+   },
+   {
+    "url": "https://www.instant-gaming.com/en/black-friday/",
+    "status": 302,
+    "bytes": 0,
+    "note": "www PROMO page (badge-promo link on /en/upcoming/): 302 -> https://www.instant-gaming.com/en/ (campaign over)"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-es.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 367355,
+    "note": "NEW bundle referenced by es giveaway page; localization-only diff vs en main (identical verbs/paths/URLs/globals, 627 lines each)"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-es-giveaway.js?v=9ce43c62",
+    "status": 200,
+    "bytes": 14520,
+    "note": "NEW bundle referenced by es giveaway page; byte-identical to en giveaway (sha256 b1027ae7...)"
+   },
+   {
+    "url": "https://news.instant-gaming.com/en/articles/23533-rayman-legends-review-a-modernized-return",
+    "status": 200,
+    "bytes": 117010,
+    "note": "news article (200 direct); all 10 _nuxt refs already in round-1 inventory; comments.total_count 0; discord_channel_url null"
+   },
+   {
+    "url": "https://search.instant-gaming.com/search/products?lang=en&country=EG&q=elden&facets=tag_labels.label%2Clangs_audio%2Clangs_subtitle&page=1&per_page=60",
+    "status": 200,
+    "bytes": 69819,
+    "note": "search proxy baseline exactly as buildUrl builds it: found=82, 60 hits, hits[].document only (29 fields); static ACAO https://www.instant-gaming.com, no ACAC; s-maxage=900"
+   },
+   {
+    "url": "https://www.instant-gaming.com/user/connect/discord?context=discord_bot&redirect_to=https://www.instant-gaming.com/en/discord/bot/callback/&flash=0",
+    "status": 302,
+    "bytes": 0,
+    "note": "discord connect first hop (logged-out): 302 -> /en/?showLoginBox=true&afterLogin=1&redirect=b:<base64 of exact connect URL>; no OAuth state issued, nothing to redact"
+   },
+   {
+    "url": "https://www.instant-gaming.com/en/user/gamer-10288f3/",
+    "status": 403,
+    "bytes": 5233,
+    "note": "STOP-RULE evidence: CF managed challenge ('Just a moment...', cf-mitigated: challenge, cf-ray a68f21d5489318a5-MRS); body has no profile data; ownership not verifiable"
+   },
+   {
+    "url": "https://consent-api.instant-gaming.com/",
+    "status": 200,
+    "bytes": 0,
+    "note": "dangling confirm: CNAME ghs.googlehosted.com -> 200 empty, server Google Frontend + x-cloud-trace-context = LIVE mapping; no unclaimed signature"
+   },
+   {
+    "url": "https://consent-api.staging.instant-gaming.com/",
+    "status": 200,
+    "bytes": 0,
+    "note": "dangling confirm: CNAME ghs.googlehosted.com -> 200 empty, Google Frontend (trace ;o=1) = LIVE mapping, publicly reachable without the IG-ACP Basic gate; no unclaimed signature"
+   },
+   {
+    "url": "https://email.email.instant-gaming.com/",
+    "status": 404,
+    "bytes": 19,
+    "note": "dangling confirm: CNAME mailgun.org (Mailgun click-tracking CNAME) -> 404 '404 page not found' (Go default, 19 B) = live tracking front end; no unclaimed signature; nothing claimed"
+   }
+  ],
+  "notes": "STOP RULE FIRED (www). At 19:28:26Z, GET https://www.instant-gaming.com/en/user/gamer-10288f3/ (controlled account A) returned 403 with `cf-mitigated: challenge`. It was a Cloudflare managed challenge: title \"Just a moment...\", cType managed, cf-ray a68f21d5489318a5-MRS. I went further than the rule asks and stopped ALL instant-gaming.com Cloudflare-zone lanes (www, auth, news, search), not just www. Nothing was retried, and no UA, header or IP was changed. Not sent as a result: profile B and all 6 legacy bundle checks (step 8). The previous www request 3 s earlier (discord connect, 19:28:23Z) was a normal 302, and the 10 www GETs before it were clean. That suggests a rule scoped to the /<lang>/user/<handle>/ path rather than a source-wide zone block, but I did not probe to confirm. Memory says the clutch block was keyed to our source, so do not re-probe; the operator decides whether to resume www. Checking profile ownership is better done in the operator's authenticated Chrome routed through Burp.\n\nFLOOR / INTEGRITY.\n- Burp (http://burp/) returned 200 before each of the 4 runner invocations.\n- 49 target GETs, 19:25:17Z to 19:28:36Z, all GET, using the prescribed `curl -sk -x 127.0.0.1:8080 -A <Firefox UA> -D -o --max-time 30` (plus `-w`).\n- No Cookie or auth header, no `-L`, one request at a time. The minimum start-to-start gap was 3.13 s; the runner enforces \u22653.0 s between one request's end and the next one's start via `time.sleep`.\n- Caps used: auth 33/40, www 11/30, news 1/4, search 1/1, each dangling host 1/1. clutch and every other excluded host were never contacted.\n- Scripts are in /home/turb0/.claude/jobs/39130622/tmp/deep-recon2/ (runner.py, build_plans.py, finalize.py). Plans and the state file were copied to round2/live/plans/ and run-state.json.\n- Only data files were written (TSV/JSON). Every body has a raw `.hdr` sidecar that includes the proxy CONNECT block. Our own anonymous Set-Cookie values were left raw, as in round 1.\n\nRESULTS.\n(1) Auth census, 30 names (29 fetched, plus home reused from round 1). Auth serves only `register` (6290 B) and `user_profile` (9986 B), both byte-identical to the www copies. The other 28 names, including the new `security`, return 0 B (absent). Together with round 1 (auth main 259022 B, a subset build, plus jquery, vue.min and obh8), the auth /min/ census is complete. See auth/js/INVENTORY.tsv.\n\n(2) Auth pages.\n- /en/sign-in/apple/ returns 404 (36041 B 'Oops' page).\n- /en/lost-password/ returns 404; www serves that route instead.\n- /en/register/ returns 302 to /en/?showLoginBox=true.\n- News SSO create-account, built exactly as news_Bodlgl2W.js:59-64 does. This differs from the prompt's shorthand: `redirect` is `encodeURIComponent('b:'+btoa(<news API login URL ?redirectTo=b:btoa(https://news.instant-gaming.com/en)>))`, not base64 of the bare news URL. Values: apiBase=`api`, getAuthDomain()=https://auth.instant-gaming.com, routes.createAccount=/en/create-an-account/. It returns 302 to https://auth.instant-gaming.com/en/?showLoginBox=true&redirect=<the identical b: value, unchanged>, and `external_login` is dropped.\n- The 404 bodies differ only in the New Relic transactionName and Cloudflare params. No path is reflected.\n\n(3) www page types: 7 GETs plus 2 new bundles (sub-step 3b).\n- Preorder 22994: main + product.\n- IG gift card 18152: main + product. The `giftCard` bundle is not referenced.\n- Blog article 23421: main + blogArticle. New globals carry a comment and reaction system.\n- developers/bloober-team: main + category, with `withFilters:false` and the server pageFilter developer_ids=1897, country_whitelist=EG,worldwide,WW, country_blacklist=!EG, is_draft=0.\n- /es/giveaway/ANALISTABITS: es main + es-giveaway. New `window.partner={nickname, avatar_url}`. The avatar filename .../avatars/16070109-<ts>.jpg appears to embed a numeric user id. This is an observable, not a finding.\n- /en/tutorial-steam: main + tutorials (0 B).\n- /en/black-friday/: 302 to /en/.\n- The two new bundles referenced by the Spanish page were fetched: `ig-igv2-js-es.js` differs from en main by localization only (identical verbs, paths, URLs and globals), and `ig-igv2-js-es-giveaway.js` is byte-identical to the en giveaway bundle.\n\n(4) News article 23533: 200 direct. No new _nuxt chunks, 0 comments, `discord_channel_url` null.\n\n(5) Search baseline (built exactly as buildUrl does with the inline config: country=EG, sort empty so no sort_by, 3 facets, page=1, per_page=60, empty pageFilter, filter null).\n- Response: 200 with found=82 and 60 hits. Only facet_counts, found and hits[].document (29 fields) come back; Typesense highlight and text_match are stripped.\n- CORS: static ACAO https://www.instant-gaming.com even with no Origin sent, no ACAC, methods GET, OPTIONS.\n- Cache: public, max-age=60, s-maxage=900.\n- Desk lead for search lead #2, not tested: the /en/search/ request sends no is_draft or country filters and still gets filtered results, so the server applies those defaults. Developer pages send the same filters as client-side query params, so the next step is single-variable is_draft / country_* override GETs, fired by the operator.\n\n(6) Discord first hop, logged out: 302 to /en/?showLoginBox=true&afterLogin=1&redirect=b:<base64 of the exact connect URL>. No Discord authorize step and no OAuth state before login, so there was nothing to redact; the redaction code was armed anyway.\n\n(7) and (8): blocked or not sent, as described above.\n\n(9) Dangling DNS. None of the 3 shows an unclaimed signature, and nothing was claimed.\n- consent-api and consent-api.staging (both CNAME ghs.googlehosted.com) return 200 with an empty body, Google Frontend server and x-cloud-trace-context, so the mappings are LIVE. The staging one is publicly reachable without the IG-ACP Basic gate.\n- email.email (CNAME mailgun.org, Mailgun's click-tracking CNAME for the email.instant-gaming.com sending domain) returns Go's default 19-byte 404, so it is a live tracking front end.\n\nPERSONAL-DATA SCAN of all 98 saved bodies: no third-party personal data. The only addresses were support@instant-gaming.com and a library author's license email (hello@alexei.ro) inside the Spanish main bundle. The streamer nickname and avatar on the public giveaway page were treated as public partner branding."
+ },
+ "analysis_archive": {
+  "verbs": [
+   {
+    "verb": "getLinks",
+    "file": "round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-user_profile_v=1647886891@20220322064803.js:3927-3948 (+ ig-js user_profile 2018:3247)",
+    "shape": "POST /{lang}/user/{handle}/ (window.location.href, fired on load) process=getLinks&usid -> {success,links{...,origin_url,discord_url}}",
+    "status": "dormant (absent from live r1), truly new (absent from prior-verbs); privacy-relevant",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Present: round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-user_profile_v=1647886891@20220322064803.js:3925-3948. On $(window).load it POSTs to window.location.href with process:'getLinks' (:3931) and usid. On success it fills .ig-profile-sociallink hrefs, and puts origin_url/discord_url into data-hint. Also at round2/.../min-ig-js/www.instant-gaming.com_ig-js-user_profile_v=1517479938@20180203184735.js:3247, and the raw archived bundles contain it. Priors: 0 whole-word hits in any listed prior source (GNU grep and binary-safe search). The only substring hits are false positives (in"
+   },
+   {
+    "verb": "check_rname",
+    "file": "round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-user_profile_v=1647886891@20220322064803.js:4194-4197 (+ ig-js 2018:3454)",
+    "shape": "POST $('.ig-logged-link-credits').href (2018: .ig-logged-link-affiliation) body=<afflink form serialize>&process=check_rname -> {error}",
+    "status": "dormant, truly new; partner (check-twin of live change_rname, T-0010 shape, low)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Present: round2 user_profile 2022:4195 (url $('.ig-logged-link-credits').prop('href')) and :4197 (form.serialize()+\"&process=check_rname\", res.error branch). Also in ig-js user_profile 2018:3452/:3454 (.ig-logged-link-affiliation). The change_rname twin sits right after it (2022:4219, 2018:3478) and is live and known (/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/verbs.tsv:41,88,105; baseline/prior-verbs.txt:10). check_rname has 0 hits in all priors. The T-0010 framing is only a shape (a referral-name availability check); 'low' is fair."
+   },
+   {
+    "verb": "suscribeToWeeklyNewsletter",
+    "file": "round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-home_v=1647886891@20220322010215.js:3982",
+    "shape": "POST location.href process,settings{weekly_promotions:1},usid",
+    "status": "dormant; absent from prior-verbs.txt but listed in sibling notes.md:139 (misc/low)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The literal is at round2 \u2026/ig-igv1-js-home_v=1647886891@20220322010215.js:3982 (settings{weekly_promotions:1}, usid). It was already known: /home/turb0/Targets/instant-gaming.com/notes.md:139; /home/turb0/Targets/instant-gaming.com/recon/gapreview-2026-09-07/FINDINGS-INDEX.md:71 (G09a-evidence-js-03, orphaned settings[] verb); \u2026/gapreview-2026-09-07/findings/G09a-evidence-js.json:111; \u2026/gapreview-2026-09-07/pretty/G09-evidence-misc__ig-igv2-js-home.js:89; \u2026/srcreview-2026-09-07/priors/PRIORS.md:3427."
+   },
+   {
+    "verb": "getNextPage (action=)",
+    "file": "round2/analysis/archive/beautified/min-ig-igv1-js/ig-igv1-js-toptrending_v=1615225023@20210308201334.js:3923",
+    "shape": "POST location.href action=getNextPage,page,usid -> html",
+    "status": "dormant, truly new; not security-relevant",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Present: round2 \u2026/ig-igv1-js-toptrending_v=1615225023@20210308201334.js:3923 (action:'getNextPage', page, usid, url window.location.href); also in the raw bundle. Priors: 0 whole-word hits; the 11 substring hits are vendor identifiers such as getNextPageParam in sibling live-collect/recollect bundles. Correction: the response is JSON {success, games[]} that is rendered client-side (:3929-3940), not html. Agreed that it is not security-relevant."
+   },
+   {
+    "verb": "tw_follow",
+    "file": "ig-igv1-js-contest_v=1641567206@20220614075836.js:4718 ; ig-igv2-js-contest_v=1675172405@20240401131051.js:514 (decoded)",
+    "shape": "POST giveaway URL process,data='action_follow_ig_tw',usid",
+    "status": "dormant (live uses followIg/followPartner), truly new; giveaway class already reported (#11956894)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:4718 has process:'tw_follow', data:'action_follow_ig_tw', usid. The 2024 beautified file has it at :514. I brotli-decoded round2/archive-js/min-ig-igv2-absent/ig-igv2-js-contest_v=1675172405@20240401131051.js myself (the .hdr says content-encoding br), and the output is byte-identical to round2/analysis/archive/decoded/\u2026 (30137 B). 0 hits in any prior. Live analogues followIg/followPartner: /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/verbs.tsv:24-25. Prior report #11956894 (social points) is confirmed in memory/giveaway-christmas-purchase-gate."
+   },
+   {
+    "verb": "twitch_follow",
+    "file": "ig-igv1-js-contest 2022:4749,4798 ; igv2 contest 2024:545,594",
+    "shape": "POST giveaway URL process,data=<action key>,usid",
+    "status": "dormant, truly new; giveaway class",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:4749 and :4798 (process:'twitch_follow', data: cur_action[className], usid); 2024 beautified :545/:594. Priors only contain verify_twitch_follow (e.g. /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/baseline/prior-verbs.txt:108). The bare token twitch_follow has 0 whole-word hits."
+   },
+   {
+    "verb": "tiktok_follow",
+    "file": "ig-igv1-js-contest 2022:4669-4678 ; igv2 contest 2024:476",
+    "shape": "POST giveaway URL process,data=cur_action[cls],usid",
+    "status": "dormant, truly new (sibling had it only in a guess wordlist)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:4669 has process = isForTiktok ? 'tiktok_follow' : 'instagram_follow', and the ajax at :4673-4681 sends data: cur_action[className]. In 2024 the literal is at :467 and the process key at :476. 0 hits anywhere in priors. The claim's note '(sibling had it only in a guess wordlist)' is wrong: /home/turb0/Targets/instant-gaming.com/recon/wordlists/ contains no tiktok token at all."
+   },
+   {
+    "verb": "instagram_follow",
+    "file": "ig-igv1-js-contest 2022:4669-4678 ; igv2 contest 2024:476",
+    "shape": "POST giveaway URL process,data,usid",
+    "status": "dormant, truly new (guess-list only before)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Same code as tiktok_follow (contest 2022:4669; 2024:467/476). The exact token instagram_follow is absent from priors. The sibling guess list only has a different token, verify_instagram_follow (/home/turb0/Targets/instant-gaming.com/recon/wordlists/ig-process-verbs-siblings.txt:143)."
+   },
+   {
+    "verb": "youtube_follow",
+    "file": "ig-igv1-js-contest 2022:4876 ; igv2 contest 2024:672",
+    "shape": "POST giveaway URL process,data='action_follow_ig_yt'|'action_follow_partner_yt',usid",
+    "status": "dormant, truly new",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:4876 with data 'action_follow_ig_yt'|'action_follow_partner_yt' (:4869); 2024:672. The exact token youtube_follow is absent from priors. The guess list only has verify_youtube_follow (ig-process-verbs-siblings.txt:142)."
+   },
+   {
+    "verb": "verify_youtube_follow",
+    "file": "ig-igv1-js-contest 2022:4908 ; igv2 contest 2024:704 ; ig-js contest 2018:3962",
+    "shape": "POST giveaway URL process,access_token(Google youtube.readonly from the client),usid,target,channel_id",
+    "status": "dormant, truly new; client-supplied OAuth token (audience-confusion shape)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The code is confirmed at contest 2022:4908 (access_token from gapi.auth.signIn with scope youtube.readonly at :4897-4903, target: cur_action[target], channel_id), at 2024:704 and at ig-js 2018:3962. But the exact literal is already in the sibling wordlists: /home/turb0/Targets/instant-gaming.com/recon/wordlists/ig-process-verbs-siblings.txt:142, ig-process-verbs-safe.txt:246 and ig-process-verbs-all.txt:261. There it is an unobserved 'sibling candidate' guess (README.md: 'pure hypotheses \u2026 not yet seen') and was never fired. Round-2 has the first code evidence for it, but it is not absent from"
+   },
+   {
+    "verb": "verify_yt_subscribe",
+    "file": "ig-igv1-js-user_profile 2022:4460",
+    "shape": "POST /user/me process,access_token,channel_id,usid (achievement29)",
+    "status": "dormant, truly new; client-supplied OAuth token",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "user_profile 2022:4460, inside the .ig-profile-yt-verify-button handler. It uses gapi scope youtube.readonly (:4449), sends access_token, channel_id and usid, and on success activates .ig-profile-achievement29 (:4468). It posts to window.location.href (the own-profile page), not literally /user/me. 0 prior hits."
+   },
+   {
+    "verb": "verify_fb_like",
+    "file": "ig-igv1-js-contest 2022:4616,5291 ; user_profile 2022:4240 ; igv2 contest 2024:414,1084 ; ig-js contest 2018:3799",
+    "shape": "POST location.href process,usid | process,fbid,fbtoken,usid",
+    "status": "dormant, truly new; client-supplied FB token",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:4616 (process, usid) and :5291 (fbid=FB.getUserID(), fbtoken=FB.getAccessToken(), usid). user_profile 2022:4240 (fbid, fbtoken, usid). Also 2024:414/1084 and ig-js 2018:3799. 0 prior hits."
+   },
+   {
+    "verb": "verify_partner_fb_like",
+    "file": "ig-igv1-js-contest 2022:5327 ; igv2 contest 2024:1120 ; ig-js 2018:3856",
+    "shape": "POST giveaway URL process,fbtoken,usid",
+    "status": "dormant, truly new",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:5327 (fbtoken=FB.getAccessToken(), usid); 2024:1120; ig-js 2018:3856. 0 prior hits."
+   },
+   {
+    "verb": "verify_discord_follow",
+    "file": "ig-igv1-js-contest 2022:4825 ; igv2 contest 2024:621",
+    "shape": "POST giveaway URL process,usid",
+    "status": "dormant, truly new",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:4825 (process, usid); 2024:621. 0 prior hits."
+   },
+   {
+    "verb": "verify_extbrowser",
+    "file": "ig-igv1-js-contest 2022:5005 ; igv2 contest 2024:805 ; ig-js 2018:4013",
+    "shape": "POST giveaway URL process,usid (polled every 5 s up to 36 times; IG browser-extension check)",
+    "status": "dormant, truly new",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:5005 runs inside setInterval(\u2026,5000) and stops via clearInterval at i==36 (:4998-5024). The link points to Chrome store id lbnoedlobifdhbpjkcfhcbdcjhampmne. Also 2024:805 and ig-js 2018:4013. 0 prior hits."
+   },
+   {
+    "verb": "validate_fb_sharing",
+    "file": "ig-igv1-js-contest 2022:5168 ; igv2 contest 2024:970 ; ig-js 2018:4107",
+    "shape": "POST giveaway URL process,data='action_share_fb',usid",
+    "status": "dormant, truly new; #11956894 class",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:5168 (data:'action_share_fb', fired from the FB.ui feed callback); 2024:970; ig-js 2018:4107. 0 prior hits."
+   },
+   {
+    "verb": "validate_tw_sharing",
+    "file": "ig-igv1-js-contest 2022:5192 ; igv2 contest 2024:994 ; ig-js 2018:4136",
+    "shape": "POST giveaway URL process,data='action_share_tw',usid",
+    "status": "dormant, truly new; #11956894 class",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "contest 2022:5192 (data:'action_share_tw'). It fires when the tweet-intent link is clicked, with no proof of sharing. Also 2024:994 and ig-js 2018:4136. 0 prior hits."
+   },
+   {
+    "verb": "action2=newsletter_unsubscribe",
+    "file": "round2/census/verbs-in-urls.tsv ; net-new-urls.meta.tsv (9 urls 2023-02..08)",
+    "shape": "GET /{lang}/?action2=newsletter_unsubscribe&email=<email>&uSid=<token> (no session, 302)",
+    "status": "truly new action2 value; unauthenticated state change",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Already in com2 round 1: /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/baseline/README.md:134, MANIFEST.md:12, analysis/RESULT-round1.json:114 and :1427, passive/archive/net-new-routes-interesting.tsv:11-12 (8 IA captures, redacted). Also in the sibling: /home/turb0/Targets/instant-gaming.com/recon/gapreview-2026-09-07/findings-index.json:487, pretty/G17-origin-mirror__routes_inventory.txt:1524, pretty/G17-origin-mirror__obsidian_docs_DEEPHUNT_2026-06-14.md:108 ('Unauth newsletter-unsubscribe IDOR + uSid oracle'). That lead was KILLED in gapreview-2026-09-07/verify/G15-G1"
+   },
+   {
+    "verb": "action2=weekly_promotions_unsubscribe",
+    "file": "round2/census/verbs-in-urls.tsv (11 urls 2024-07..2025-03)",
+    "shape": "GET /{lang}/my-account/?action2=weekly_promotions_unsubscribe (login-gated)",
+    "status": "truly new action2 value; low",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "/home/turb0/Targets/instant-gaming.com/recon/srcreview-2026-09-07/priors/PRIORS.md:3555 and RULED-OUT.md:969 (\u00a76 KNOWN-BUT-UNPROVEN: /fr/mon-compte/?action2=weekly_promotions_unsubscribe). Also /home/turb0/Targets/instant-gaming.com/recon/osint-2026-09-08/raw/aggregator-diff/urlscan-search-instant-gaming.com.json:15967 (/en/my-account/?action2=weekly_promotions_unsubscribe)."
+   },
+   {
+    "verb": "action2=abandoned_cart_unsubscribe",
+    "file": "round2/census/verbs-in-urls.tsv (2 urls 2025-03)",
+    "shape": "GET /{lang}/my-account/?action2=abandoned_cart_unsubscribe&utm_* (login-gated)",
+    "status": "truly new action2 value; low",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "/home/turb0/Targets/instant-gaming.com/recon/osint-2026-09-08/raw/aggregator-diff/urlscan-search-instant-gaming.com.json:4439 has /fr/?action2=abandoned_cart_unsubscribe&email=\u2026&uSid=\u2026&utm_campaign=abandoned_cart. That is a root-path email+uSid variant, so the value is not only the login-gated my-account form. Floor note: that raw file contains 3 lines with unredacted third-party emails (not reproduced here) and needs redaction."
+   },
+   {
+    "verb": "action=redirect_product|category|search|wishlist (legacy GET router)",
+    "file": "round2/census/verbs-in-urls.tsv (2016..)",
+    "shape": "GET /{lang}/?action=redirect_product&prod_id=N (302) | ?action=category&company_type&steam_path&version | ?action=search | ?action=wishlist (404)",
+    "status": "net-new values (marked n/a in prior); id-based legacy router, low",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "round2/census/verbs-in-urls.tsv:3-6. net-new-urls.meta.tsv rows: ?action=redirect_product&prod_id=186 \u2192 302 (2016-03-05); ?action=search \u2192 200 (2022-08-01); ?action=wishlist \u2192 404 (2023-01-30); ?action=category&company_type&steam_path&version \u2192 200 (2025-07-24). No prior hit in plain, %3D-encoded or JS action:'x' form. Caveat: only redirect_product shows its own handler behaviour; the 200s may be the homepage ignoring an unknown action, so 'router' is an inference. Low."
+   }
+  ],
+  "endpoints": [
+   {
+    "endpoint": "/tools/twitter_oauth_callback.php?auth_twitter=1[&partner_tw=1]",
+    "file": "beautified/min-ig-igv1-js/ig-igv1-js-contest_v=1641567206@20220614075836.js:4705 ; census top50 #2 (302, 2020-06)",
+    "method": "GET",
+    "verdict": "overstated",
+    "verdict_evidence": "The cited line, contest 2022:4705, contains neither literal (it is a closing brace in the twitter handler). The contest bundle opens a page-relative popup at :4693, path '?auth_twitter=1' + (partner ? '&partner_tw=1' : ''), which resolves to /{lang}/giveaway/{key}?auth_twitter=1[&partner_tw=1], not /tools/. The literal /tools/twitter_oauth_callback.php?auth_twitter=1 is at user_profile 2022:4308 (achievement13 popup, no partner_tw). census/top50-routes.tsv:3 shows 1 capture on 2020-06-10 \u2192 302. The path is new (0 prior hits). The ?auth_twitter=1 param itself was already known from the mobile U"
+   },
+   {
+    "endpoint": "/{lang}/giveaway/?contest_key=<K>&auth_twitter_cb=1&oauth_token=<t>&oauth_verifier=<v>",
+    "file": "round2/census/top50-routes.tsv #12 (2022-11..12, 200)",
+    "method": "GET",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "round2/census/top50-routes.tsv:13 (rank 12): 3 URLs, 200, 2022-11-18..2022-12-23, OAuth1 tokens redacted. contest_key, auth_twitter_cb and oauth_verifier have 0 hits in any prior (binary-safe search included)."
+   },
+   {
+    "endpoint": "/tools/fetch_media_from_s3.php?from_ps=1&path=<key>&type=i",
+    "file": "round2/census top50 #3 (9 urls 2022-08..2023-05, all 404)",
+    "method": "GET",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "top50-routes.tsv:4 (rank 3). net-new-urls.meta.tsv has 9 captures, 2022-08-26..2023-05-24, all 404, so the endpoint is dead in every capture. fetch_media_from_s3 has 0 prior hits. from_ps=1 is known only on /themes/igv1/ asset URLs (/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/passive/archive/raw/cdx-www-themes.txt:1998). Correction: the param is type=image, not type=i; path values are product image keys (products/{id}/generated/271x377/{id}-capsule.jpg)."
+   },
+   {
+    "endpoint": "/sixpack//participate?client_id&experiment&alternatives&user_agent&callback=sixpack.callback1",
+    "file": "round2/census top50 #23 (2017-02, 200 application/javascript)",
+    "method": "GET",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "top50-routes.tsv:24 (rank 23). 2 captures, 2016-11-22 and 2017-02-04, both 200 application/javascript with callback=sixpack.callback1 (a JSONP A/B-testing endpoint). The only prior 'sixpack' string is Chrome's zxcvbn password list (/home/turb0/Targets/instant-gaming.com/recon/live-collect/chrome-profile/ZxcvbnData/3/passwords.txt:4899), which is not recon data. Historical only."
+   },
+   {
+    "endpoint": "/{lang}/?action2=newsletter_unsubscribe&email=&uSid=",
+    "file": "round2/census verbs-in-urls.tsv",
+    "method": "GET",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Same item as arch-verb-17: /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/baseline/README.md:134, MANIFEST.md:12, passive/archive/net-new-routes-interesting.tsv:11-12; sibling gapreview-2026-09-07/findings-index.json:487 and pretty/G17-origin-mirror__routes_inventory.txt:1524."
+   },
+   {
+    "endpoint": "/{lang}/my-account/?action2=weekly_promotions_unsubscribe | abandoned_cart_unsubscribe",
+    "file": "round2/census verbs-in-urls.tsv",
+    "method": "GET",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "weekly_promotions_unsubscribe: /home/turb0/Targets/instant-gaming.com/recon/srcreview-2026-09-07/priors/RULED-OUT.md:969 and PRIORS.md:3555; osint urlscan-search-instant-gaming.com.json:15967. abandoned_cart_unsubscribe: the same urlscan JSON at :4439 (root-path email+uSid form; that file holds unredacted third-party emails)."
+   },
+   {
+    "endpoint": "/{lang}/?igr=<h>&session=<v> ; /{lang}/giveaway/{handle}?session=<v>",
+    "file": "round2/census top50 #13-14 (2021-11..2022-05)",
+    "method": "GET",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "top50-routes.tsv:14-15 (ranks 13-14). Meta rows: /de/?igr=goldgoblin&session= from 2022-01-01 to 2022-05-25; giveaway/{handle}?session= from 2021-11-05 to 2022-12-22, so the claimed end date of 2022-05 is short. No prior IG URL carries session=; the only prior hits are Vimeo player JS in sibling live-collect bodies. What the param means is unknown."
+   },
+   {
+    "endpoint": "/{lang}/payment-{id}-{slug}/?buypack=<id,id,...>",
+    "file": "beautified/min-ig-igv1-js/ig-igv1-js-product_v=1647886891@20220321214136.js:4065 ; census (last 2025-08-20)",
+    "method": "GET",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Present at round2 product 2022:4065. Already documented by the sibling: /home/turb0/Targets/instant-gaming.com/recon/gapreview-2026-09-07/findings/G03-wayback-ps-js.json:204 and :241 (`?buypack=<dlc_id,dlc_id>` appended to the buy link; same codebase). Code is in e.g. \u2026/gapreview-2026-09-07/pretty/G03-wayback-ps-js__ps-psv1-js-product-v1533635262__20180811094959.js:3694."
+   },
+   {
+    "endpoint": "/{lang}/payment-{id}-{slug}/?offer_to",
+    "file": "round2/census top50 #31 (2017-07..2023-03)",
+    "method": "GET",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "top50-routes.tsv:32 (rank 31: 43 URLs on the payment template). net-new-urls.meta.tsv has 92 offer_to rows, 2017-07-06..2023-03-07, values redacted. offer_to has 0 prior hits; case-insensitive hits are only the Italian word 'offerto'."
+   },
+   {
+    "endpoint": "/{lang}/{id}-{slug}/?live_partners=<handle>",
+    "file": "round2/census top50 #42 (85 urls 2019-02..2022-02)",
+    "method": "GET",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "/home/turb0/Targets/instant-gaming.com/recon/wayback-press-start-2026-08-05/html/psr_codelitefrance__20201101132857.html:1034 and :1042 link to https://www.instant-gaming.com/de/6890-\u2026/?live_partners=MckyTV#live. Same in \u2026/gapreview-2026-09-07/pretty/G04-wayback-ps-html__psr_codelitefrance__20201101132857.html:1034. The round-2 count (85 URLs, 2019-02..2022-02) is accurate."
+   },
+   {
+    "endpoint": "/{lang}/giveaway/{handle}?external_browser_redirect=true",
+    "file": "round2/census top50 #45 (2021-12..2022-12)",
+    "method": "GET",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "top50-routes.tsv:46 (rank 45): 13 URLs, 200, 2021-12-17..2022-12-24. 0 prior hits; the only near string is an unrelated Segment event name, sso_external_browser_opened, in a sibling recollect body."
+   },
+   {
+    "endpoint": "/{lang}/my-orders/{order}/reveal-image/?i=true&k=<k>",
+    "file": "round2/census top50 #35 (+ localized variants; 2023-07..2026-02)",
+    "method": "GET",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "top50-routes.tsv:36 (rank 35). Meta rows run 2023-07-25..2026-02-05, including localized paths (meine-bestellungen, miei-ordini), all redirecting to login. reveal-image has 0 prior hits. Known neighbours are /reveal/ (/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/baseline/prior-endpoints.txt:122) and ?i=true (/home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/apk-shop/endpoints.txt:17)."
+   },
+   {
+    "endpoint": "{product page}?reviews_ajax=1&min_reviewsavg&max_reviewsavg&offset",
+    "file": "beautified/min-ig-igv1-js/ig-igv1-js-product_v=1647886891@20220321214136.js:4373-4384,4410-4420",
+    "method": "GET",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Present at round2 product 2022:4373-4384 and 4410-4420. The same code (min_reviewsavg, max_reviewsavg, reviews_ajax:'1', offset) is already in /home/turb0/Targets/instant-gaming.com/recon/gapreview-2026-09-07/pretty/G03-wayback-ps-js__ps-psv1-js-product-v1576855075__20191221121603.js:4640 and :4675-4679. min/max_reviewsavg also appear in \u2026/wordlists/ig-params.txt:153 and \u2026/deep-hunt-2026-08-05/ps-forms.json:983."
+   },
+   {
+    "endpoint": "/{lang}/docs/bugbounty/",
+    "file": "round2/census top50 #48 (2026-06-15, 200)",
+    "method": "GET",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "/home/turb0/Targets/instant-gaming.com/recon/srcreview-2026-09-07/raw/www__en__support__12990161.html:3988 is an IG Security Team reply linking https://www.instant-gaming.com/en/docs/bugbounty/. It is JSON-escaped as docs\\/bugbounty, which is why a plain grep misses it. Same at \u2026/live-collect/bodies/162356ace82b\u2026.html:3988. It is the program's own policy page, not attack surface."
+   },
+   {
+    "endpoint": "/{lang}/redeem/{partner} (castinformatica, darkzonestore)",
+    "file": "round2/census top-routes (2021)",
+    "method": "GET",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The route template is already known: /home/turb0/Targets/instant-gaming.com/recon/gapreview-2026-09-07/pretty/G17-origin-mirror__routes_inventory.txt:1609 (https://www.instant-gaming.com/redeem/{campaign-slug}); pretty/G09-evidence-misc__obsidian_docs_contenthunt_raw.json:364 ('/redeem/campaign-slug (gift-card/promo redeem)'); and /redeem/{campaign} in pretty/G17-origin-mirror__obsidian_docs_DEEPHUNT_2026-06-14.md. Only the slugs castinformatica (2021-01-22) and darkzonestore (2021-05-13) are new instances."
+   },
+   {
+    "endpoint": "/{lang}/mine-ordrer/?transaction_id&msid (404, dead)",
+    "file": "round2/census top50 #38",
+    "method": "GET",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "mine-ordrer is the localized my-orders slug, already in /home/turb0/Targets/instant-gaming.com/recon/srcreview-2026-09-07/raw/www__en__my-orders.html:160 (hreflang da \u2192 /da/mine-ordrer/) and \u2026/live-collect/bodies/60c1d02980b3\u2026.html:160. Only the transaction_id&msid query pair is new, and its single capture (/no/mine-ordrer/, 2023-07-21, top50-routes.tsv:39) returned 404, so it is dead."
+   },
+   {
+    "endpoint": "servers.instant-gaming.com SPA routes: /auth/login|register|password-reset, /gameserver/:id, /subscription/:id[/change], /members/:id, /create[/:slug[/checkout]], /register-dialog",
+    "file": "round2/archive-js/servers-flutter/main.dart@20250926194050.js @8658677 (go_router table); host now parked",
+    "method": "CLIENT",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "The go_router table is present at round2/archive-js/servers-flutter/main.dart@20250926194050.js bytes ~8658600-8659300: \"/auth/login\", \"/auth/register\", \"/auth/password-reset\", \"gameserver/:id\", \"subscription/:id\"+\"change\", \"members/:id\", \"create\"+\":slug\"+\"checkout\", \"register-dialog\". Overlap with priors: /create and /create/{id|slug} are already in /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/passive/archive/raw/cdx-hosts/host-servers.instant-gaming.com.txt:19-33; the other routes have 0 hits. 'Parked' checks out: public DNS on 2026-12-12 shows no A/AAAA/CNAME for serv"
+   },
+   {
+    "endpoint": "https://instantgaming.coreapi.xrealm.cloud/api/{users,games,regions,gameservers,subscription-products,subscriptions,members}/ [VENDOR, out of scope] auth header 'authorization: FirebaseToken <idToken>'",
+    "file": "main.dart@20250926194050.js @3433447-3433794, @3572216",
+    "method": "GET/POST",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "apiDataProvider.baseUrl https://instantgaming.coreapi.xrealm.cloud/api/ is in round2/archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json. The resources users/ games/ regions/ gameservers/ subscription-products/ subscriptions/ members/ are registered at main.dart @3433447-3433794. The header \"authorization\":\"FirebaseToken \"+token is at @3572285. Priors only know xrealm.com and pockethost.app as cert co-tenants (/home/turb0/Targets/instant-gaming.com/recon/certs.txt:37, assets-2026-09-06.md:66); xrealm.cloud has 0 hits. Vendor, out of scope as stated."
+   },
+   {
+    "endpoint": "https://instantgaming.coreapi.xrealm.cloud/api/gameservers/validate/?hostname= [VENDOR]",
+    "file": "main.dart@20250926194050.js @3578046",
+    "method": "GET",
+    "verdict": "overstated",
+    "verdict_evidence": "'validate/' is at main.dart @3578047 inside A.a8w, which is the \"gameservers/\" resource (@3433447), so the path \u2026/api/gameservers/validate/ is right. The method is wrong: the call is ay0(0,\"validate/\",{\"hostname\":a}), which goes through qR with isGet=false (@3574077), then xA, then ckj, which is tN(\"POST\") (@3393015). So it is POST with JSON body {\"hostname\":\u2026}, not GET ?hostname=. The endpoint is new (0 prior hits); vendor, out of scope."
+   },
+   {
+    "endpoint": "https://instantgaming.coreapi.xrealm.cloud/api/subscriptions/{id}/create_checkout_session/ (+ fastspring_account_management_url/, cancel/, resubscribe/, change_product) [VENDOR]",
+    "file": "main.dart@20250926194050.js @3581496",
+    "method": "POST",
+    "verdict": "overstated",
+    "verdict_evidence": "create_checkout_session (@3581498) and fastspring_account_management_url (@3581122) are methods of A.a9Q (class body @3580580), which is the \"users/\" resource (constructor @3433447); the request path is resource path + suffix (n=p.b+b in qR). So the real endpoints are POST users/{id}/create_checkout_session/ (returns session_id) and GET users/{id}/fastspring_account_management_url/ (returns url), not subscriptions/{id}/\u2026. Only cancel/ (POST {reason}), resubscribe/ (POST) and change_product (POST {subscription_product, addons[, preview]}) belong to subscriptions/{id}/ (A.a90 @3578813). All are "
+   },
+   {
+    "endpoint": "https://pockethostapp.onfastspring.com/popup-webapp/session/{id} ; /popup-webapp/builder [VENDOR]",
+    "file": "main.dart@20250926194050.js @3669687, @3673659",
+    "method": "GET",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "The iframe src \"https://\"+gr4()+\"/session/\"+id is at main.dart ~@3673650. gr4() returns FastSpringConfig.b = dataStorefront (class at ~@3438100), which is \"pockethostapp.onfastspring.com/popup-webapp\" in core-config. The price fetch p+\"/builder\" is at @3671605; the cited @3669687 is the fastspring.builder wait-loop, about 2 KB earlier. 0 prior hits (onfastspring appears only in a Chrome SafetyTips blob in the sibling chrome-profile). Vendor, out of scope."
+   }
+  ],
+  "hosts": [
+   {
+    "host": "instant-gaming.gg",
+    "file": "round2/archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json (gameserverDomain)",
+    "dns": "Registered. The .gg parent delegates NS ns1/ns3.dnsimple.com, ns2.dnsimple-edge.net, ns4.dnsimple-edge.org. All 4 answer REFUSED (no hosted zone). No DS. Resolvers return SERVFAIL with EDE 22/23. This is a lame-delegation (Sitting Ducks) shape. Ownership and scope are unverified.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "\"gameserverDomain\":\"instant-gaming.gg\" is in round2/archive-js/servers-flutter/core-config\u2026@20250926194053.json (original Last-Modified 2025-02-03). 0 hits in priors; sibling domains.txt lists only ig.gg. Re-resolved 2026-12-12: the .gg parent (c.ci-servers.org) delegates to ns1/ns3.dnsimple.com, ns2.dnsimple-edge.net and ns4.dnsimple-edge.org, and has no DS. All 4 nameservers return REFUSED for SOA/NS/A. Control: the same nameservers answer aa/NOERROR for dnsimple.com and REFUSED for a random unhosted .gg name, so REFUSED means DNSimple holds no zone for it. 8.8.8.8 and 1.1.1.1 return SERVFAI"
+   },
+   {
+    "host": "divi.instant-gaming.com",
+    "file": "round2/census/hosts.txt (1 url 2024-03-27, 302)",
+    "dns": "NOERROR/NODATA for every record type (dead). In scope by name.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/passive/subs/MANIFEST.md:43 ('divi.instant-gaming.com | NODATA, NSEC NXNAME (name does not exist) \u2026 Dead'), passive/subs/net-new.txt:3, analysis/RESULT-round1.json:37. Sibling: /home/turb0/Targets/instant-gaming.com/recon/baseline-hosts-2026-08-05.txt:41 and baseline-hosts-2026-09-06.txt:41. DNS re-check: the NSEC bitmap is 'RRSIG NSEC TYPE128' (NXNAME), identical to a random control name, so the name does not exist."
+   },
+   {
+    "host": "ts.instant-gaming.com",
+    "file": "round2/census/hosts.txt (robots.txt 404, 2018-06-13)",
+    "dns": "NOERROR/NODATA for every record type (dead). In scope by name.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "round2/census/hosts.txt:3 and net-new-urls.meta.tsv:185 (http://ts.instant-gaming.com/robots.txt \u2192 404, 2018-06-13; source census/ia-igdomain-tail/p434.json:388). No exact-host hit in priors; every substring hit is stats./assets./artifacts./lb-stats. DNS 2026-12-12 at bob.ns.cloudflare.com: NOERROR with NSEC 'RRSIG NSEC TYPE128' (NXNAME compact denial), identical to a random control, so the name does not exist. It has no surface. scope.md says non-resolvable hosts are outside the spirit of scope, so 'in scope by name' is only nominal."
+   },
+   {
+    "host": "instantgaming.coreapi.xrealm.cloud",
+    "file": "core-config apiDataProvider.baseUrl",
+    "dns": "A 104.26.12.132 / 104.26.13.132 / 172.67.73.143 (Cloudflare). Live. VENDOR (xRealm), not authorized.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Path key: R2=/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2, R1=/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12, SIB=/home/turb0/Targets/instant-gaming.com. R2/archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json sets apiDataProvider.baseUrl=https://instantgaming.coreapi.xrealm.cloud/api/. Re-resolved 2026-12-12 via 1.1.1.1 and 8.8.8.8: A 104.26.12.132/104.26.13.132/172.67.73.143 (Cloudflare), as claimed. 'xrealm.cloud' has 0 hits in any prior source. It is a vendor (xRealm) host. It appears only in core-config, no"
+   },
+   {
+    "host": "coreapi.xrealm.cloud / xrealm.cloud / xrealm.com",
+    "file": "main.dart@20250926194050.js",
+    "dns": "Cloudflare. xrealm.cloud NS ingrid/zeus.ns.cloudflare.com, MX Google. VENDOR.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "xrealm.com is already in SIB/recon/assets-2026-09-06.md:66 (LIVE THIRD-PARTY A 3.174.255.83) and SIB/recon/certs.txt:37 (cert co-tenant SAN). The citation is also wrong: R2 main.dart@20250926194050.js contains only https://xrealm.com and discord.gg/xrealm (@3649105/@3649188). coreapi.xrealm.cloud and xrealm.cloud never occur in main.dart.js; they are only the parent names of the core-config baseUrl (arch-host-3). The DNS part is correct (xrealm.cloud NS ingrid/zeus.ns.cloudflare.com, MX Google, no A)."
+   },
+   {
+    "host": "pockethost.app",
+    "file": "core-config privacy/terms/imprint, cookieDomain",
+    "dns": "A 172.67.204.63 / 104.21.85.93 (Cloudflare). VENDOR.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Already in SIB/recon/assets-2026-09-06.md:64 (pockethost.app LIVE THIRD-PARTY A 104.21.85.93), SIB/recon/certs.txt:36 (SAN co-tenant on the servers.instant-gaming.com cert) and the R1 passive certspotter p1.json:814. The core-config privacy/terms/imprint URLs and cookieDomain=pockethost.app are confirmed. Re-resolved A 172.67.204.63/104.21.85.93 matches."
+   },
+   {
+    "host": "sentry.pockethost.app",
+    "file": "main.dart.js Sentry DSN",
+    "dns": "A 172.67.204.63 / 104.21.85.93. VENDOR.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2/archive-js/servers-flutter/main.dart@20250926194050.js @3435142 has the Sentry DSN https://b56a\u2026d1a6@sentry.pockethost.app/12. Re-resolved A 172.67.204.63/104.21.85.93 matches. 'sentry.pockethost.app' has 0 prior hits. Vendor host."
+   },
+   {
+    "host": "cdn.assets.pockethost.app",
+    "file": "core-config image URLs (/instantgaming/*)",
+    "dns": "CNAME d1akrmm48re1hp.cloudfront.net (resolves). VENDOR.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 core-config image URLs point to cdn.assets.pockethost.app/instantgaming/*. Re-resolved: CNAME d1akrmm48re1hp.cloudfront.net, which resolves, so it is live and not dangling. 0 prior hits. Vendor CDN."
+   },
+   {
+    "host": "pockethostapp.onfastspring.com",
+    "file": "core-config fastSpring.storefrontUrl",
+    "dns": "A 3.214.16.50 / 52.73.114.97. VENDOR (FastSpring store).",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 core-config fastSpring.storefrontUrl=https://pockethostapp.onfastspring.com/popup-webapp. Re-resolved A 52.73.114.97/3.214.16.50 matches. 0 prior hits; 'onfastspring.com' appears in prior only inside an unrelated Chrome SafetyTips blob. Vendor store."
+   },
+   {
+    "host": "sbl.onfastspring.com / epml.onfastspring.com",
+    "file": "main.dart.js",
+    "dns": "not queried (third-party CDN)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 main.dart@20250926194050.js has sbl.onfastspring.com at @3668551 (sbl 1.0.1) and @3673391 (skeleton 0.9.5), and epml.onfastspring.com at @3669029. 0 prior hits for either host. Third-party FastSpring CDN."
+   },
+   {
+    "host": "pockethost-whitelabel.firebaseapp.com / pockethost-whitelabel.appspot.com",
+    "file": "main.dart.js Firebase options",
+    "dns": "not queried (vendor Firebase)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 main.dart@20250926194050.js @8193786 Firebase options: projectId pockethost-whitelabel, pockethost-whitelabel.firebaseapp.com, pockethost-whitelabel.appspot.com, measurementId G-0Y8TJWR7GZ, sender 144094238005. 'pockethost-whitelabel' has 0 prior hits. Vendor Firebase project."
+   },
+   {
+    "host": "sdk.gleap.io",
+    "file": "servers-flutter/index@20251015104255.html",
+    "dns": "not queried (third-party)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2/archive-js/servers-flutter/index@20251015104255.html loads https://sdk.gleap.io/latest/index.js (plus GTM-NNRRV33), and main.dart.js calls Gleap.initialize. 'sdk.gleap.io' has 0 prior hits."
+   },
+   {
+    "host": "ipapi.co",
+    "file": "main.dart.js",
+    "dns": "not queried (third-party)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 main.dart@20250926194050.js @3666894 contains 'https://ipapi.co/json/'. 'ipapi.co' has 0 prior hits."
+   },
+   {
+    "host": "secure2-vault.hipay-tpp.com (+ dev-secure2-vault., stage-secure2-vault.)",
+    "file": "beautified/min-ig-igv1-js/ig-igv1-js-payment_v=1646931895@20220312194911.js",
+    "dns": "not queried (PSP vendor)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Wrong citation: secure2-vault.hipay-tpp.com (and dev-/stage-) has 0 hits in the cited 2022 igv1 payment bundle (\u20261895@20220312194911.js). It is in R2 beautified min-ig-js/www.instant-gaming.com_ig-js-payment_v=1512483555@20171212205943.js:3545-3546, a 2017 capture. Already in prior: SIB/recon/gapreview-2026-09-07/pretty/G03-wayback-ps-js__ps-js-payment-v1499185659__20170815171807.js:3139-3140, and SIB/recon/gapreview-2026-09-07/findings/G03-wayback-ps-js.json:195, which names the stage-/dev-secure2-vault hosts."
+   },
+   {
+    "host": "cdn.augur.io / pixel.cdnwidget.com / ttv-api.s3.amazonaws.com / player.vimeo.com / discord.gg",
+    "file": "legacy igv1/ig-js bundles ; main.dart.js (discord.gg/xrealm)",
+    "dns": "not queried (third-party)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "4 of 5 hosts are already in prior: cdn.augur.io (SIB/recon/gapreview-2026-09-07/pretty/G03-wayback-ps-js__ps-js-product-v1507458878__20171021143842.js:2527; SIB srcreview priors PRIORS.md:2452), pixel.cdnwidget.com (SIB/recon/deep-hunt-2026-08-05/LENS4-ddata-fraud-path.md:96), player.vimeo.com (R1/baseline/prior-endpoints.txt:1861) and discord.gg (R1/passive/archive/archive-urls-merged.txt:40920). Only ttv-api.s3.amazonaws.com is new (R2 beautified min-ig-js contest_v=1516381794:3787 and user_profile_v=1517479938:3640). discord.gg is not in the legacy bundles; it appears only in main.dart.js ("
+   }
+  ],
+  "secrets": [
+   {
+    "kind": "Chatwoot inbox identity-validation HMAC key (chatwootSecretKey)",
+    "redacted": "tJVz\u2026bRbK",
+    "file": "round2/archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json ; used at main.dart@20250926194050.js @3676596",
+    "assessment": "REAL SECRET. Used client-side as the HMAC-SHA256 key over the Firebase uid to build identifier_hash, so anyone can forge Chatwoot identity for a known uid. Vendor (PocketHost/xRealm) app on servers.instant-gaming.com, now parked. Never use it.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 core-config has chatwootSecretKey tJVz\u2026bRbK (24 chars). R2 main.dart@20250926194050.js @3676596 computes identifier_hash as an HMAC whose hash B.rN is SHA-256 (IV 0x6a09e667\u2026). The key comes from config getter ga3m, which toJson maps to chatwootSecretKey, and the message is the user uid. The result is passed to $chatwoot.setUser. 0 prior hits for the literal or for 'chatwoot'. Caveats: there is no Chatwoot SDK loader, base URL or websiteToken in the build or index.html; the host is parked; the key is the vendor's. Reported only, never used."
+   },
+   {
+    "kind": "FastSpring SBL RSA private key (hard-coded default for fastSpring.sblPrivateKey, PKCS#8 RSA, 1217-byte DER)",
+    "redacted": "MIIE\u2026OQY=",
+    "file": "round2/archive-js/servers-flutter/main.dart@20250926194050.js @1437145 (my beautified copy is redacted; the raw archive copy is not)",
+    "assessment": "REAL SECRET (private key). Nothing in this build reads it. It could sign FastSpring secure payloads if it matches the vendor store key. Vendor, out of scope, never use.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 main.dart@20250926194050.js @1437145 uses an inline PEM (MIIE\u2026OQY=) as the default for sblPrivateKey. Parsed in memory, it is PKCS#8 rsaEncryption, a 1217-byte DER RSA-2048 key with e=65537, and n=p*q and the CRT values are consistent, so it is a real private key. FastSpringConfig (A.avK) has getters only for fields a..e. The key field appears only in toString, ==, hashCode and toJson, so nothing in the build reads it. 0 prior hits. Whether it pairs with the vendor store cannot be checked under the floor; it was never used."
+   },
+   {
+    "kind": "Firebase web apiKey (project pockethost-whitelabel, tenant pockethost-uo89f)",
+    "redacted": "AIza\u2026gv0c",
+    "file": "main.dart@20250926194050.js @8193786",
+    "assessment": "public-client-id (Firebase web key, public by design)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Firebase web apiKey AIza\u2026gv0c (project pockethost-whitelabel) at R2 main.dart@20250926194050.js @8193786. 0 prior hits. It is a public-by-design client identifier, as the claim says."
+   },
+   {
+    "kind": "Sentry DSN public key (sentry.pockethost.app project 12)",
+    "redacted": "b56a\u2026d1a6",
+    "file": "main.dart@20250926194050.js",
+    "assessment": "public-client-id (DSN keys are public by design)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Sentry DSN public key b56a\u2026d1a6 @sentry.pockethost.app/12 at R2 main.dart@20250926194050.js @3435142. 0 prior hits. It is a public client DSN, as the claim says."
+   },
+   {
+    "kind": "FastSpring SBL dataAccessKey",
+    "redacted": "HE-V\u2026FVJQ",
+    "file": "core-config_cachebuster=1758915653694@20250926194053.json",
+    "assessment": "public-client-id (SBL data-access-key attribute)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 core-config fastSpring.dataAccessKey HE-V\u2026FVJQ (22 chars), next to storefrontUrl pockethostapp.onfastspring.com. 0 prior hits. It is a public SBL data-access key, as the claim says."
+   },
+   {
+    "kind": "Gleap SDK API token",
+    "redacted": "CXuI\u2026qaUF",
+    "file": "core-config_cachebuster=1758915653694@20250926194053.json",
+    "assessment": "public-client-id (SDK init key)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 core-config gleapApiToken CXuI\u2026qaUF (32 chars), consumed through Gleap.initialize in main.dart.js. 0 prior hits. It is a public SDK init key, as the claim says."
+   },
+   {
+    "kind": "Twitch clientId (legacy contest/profile)",
+    "redacted": "svvf\u2026a4ck",
+    "file": "beautified/min-ig-js/www.instant-gaming.com_ig-js-contest_v=1516381794@20180214204006.js:3726",
+    "assessment": "public-client-id",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Twitch clientId svvf\u2026a4ck confirmed at the cited line 3726 of R2 beautified min-ig-js contest_v=1516381794 (2018-02-14 capture). The literal has 0 prior hits. It is a public client id, as the claim says."
+   },
+   {
+    "kind": "reCAPTCHA site key",
+    "redacted": "6LcA\u2026Uxt6",
+    "file": "beautified/min-ig-igv2-absent/ig-igv2-js-landing_pages_v=479a2511@20261011124051.js:7300",
+    "assessment": "public-client-id",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "reCAPTCHA site key 6LcA\u2026Uxt6 is already in /home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/js-mine/secrets.txt:7, /home/turb0/Targets/instant-gaming.com2/recon/js-2026-12-10/www/ig-igv2-js-en.js:247 and R1/live/www/js/ig-igv2-js-en.js:250. The cited R2 location (landing_pages_v=479a2511\u2026:7300) is correct."
+   }
+  ],
+  "leads": [
+   {
+    "title": "A2-01 instant-gaming.gg is registered but its DNSimple delegation is lame (Sitting Ducks NS-delegation takeover shape)",
+    "evidence": "core-config_cachebuster=1758915653694@20250926194053.json gameserverDomain=instant-gaming.gg ; round2/analysis/archive/dns-archive-hosts.txt: the .gg parent (c.ci-servers.org) returns NS ns1/ns3.dnsimple.com, ns2.dnsimple-edge.net, ns4.dnsimple-edge.org; direct SOA queries to all 4 return REFUSED; no DS; 1.1.1.1/8.8.8.8 SERVFAIL EDE 22 'No Reachable Authority'; a random .gg control label is NXDOMAIN",
+    "why": "The brand-named domain IG Hosting used for customer game-server hostnames is delegated to a DNS provider that hosts no zone for it. If the provider lets any account create the zone, an attacker controls all DNS for instant-gaming.gg and *.instant-gaming.gg. This matches the domain-subdomain-takeover card trigger exactly. The sibling never evaluated .gg.",
+    "next_step": "OPERATOR, nothing fired: (1) Verify registrant/ownership and get explicit program confirmation that instant-gaming.gg is in scope. It is not a subdomain of instant-gaming.com and may be registered by the vendor xRealm. (2) Run a passive-DNS history check for *.instant-gaming.gg consumers. (3) Only with written approval, run card P4.2: claim the zone in an operator-owned DNSimple account, publish ONE random TXT, verify it through the parent-delegated NS, then delete it.",
+    "status": "new-lead",
+    "ceiling": "Full DNS control of a brand apex (web content, mail, certificate issuance). The validator sets severity after scope and ownership are confirmed.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Re-resolved 2026-12-12. The .gg parent servers (c.ci-servers.org, dns1.nominetdns.uk) delegate instant-gaming.gg to ns1/ns3.dnsimple.com, ns2.dnsimple-edge.net and ns4.dnsimple-edge.org. All 4 answer an SOA query with REFUSED and no aa flag; the control (dnsimple.com SOA at ns1.dnsimple.com) returns NOERROR. No DS record. Resolvers: 1.1.1.1 SERVFAIL (EDE 22/23), 8.8.8.8 SERVFAIL (EDE 22), 9.9.9.9 SERVFAIL; a random .gg label returns NXDOMAIN. So the delegation is really lame and the provider shows the no-zone signature; the local KB lists DNSimple as vulnerable (~/.claude/skills/sec-88/referen"
+   },
+   {
+    "title": "A2-02 IG-branded white-label hosting app (servers.instant-gaming.com) ships its Chatwoot identity-validation HMAC key and computes identifier_hash in the browser",
+    "evidence": "core-config chatwootSecretKey (tJVz\u2026bRbK) ; main.dart@20250926194050.js @3676596: identifier_hash = HMAC-SHA256(config.chatwootSecretKey [getter ga3m -> field y], firebase uid), passed to $chatwoot.setUser(uid,{name,email,avatar_url,custom_attributes.firebase_uid})",
+    "why": "The HMAC key is server-side material shipped to every client. It defeats Chatwoot identity validation, so anyone can mint a valid identifier_hash for any known Firebase uid and act as that customer in the support inbox.",
+    "next_step": "REPORT-ONLY / scope-gated. No traffic, and the key is never used. servers.instant-gaming.com is now parked (no A, TXT v=spf1 -all). The Chatwoot host and backend belong to the vendor, and the Chatwoot base URL is not in this build. The operator decides whether to notify IG (secret on a formerly in-scope IG subdomain, possibly still valid for the vendor tenant).",
+    "status": "new-lead",
+    "ceiling": "Support-chat impersonation of a hosting customer whose uid is known (vendor side). Not demonstrable inside IG scope.",
+    "verdict": "overstated",
+    "verdict_evidence": "The key exposure is real and new (see arch-secret-0). The claim that anyone can 'act as that customer in the support inbox' is not supported. There is no Chatwoot base URL, websiteToken or SDK loader in R2 main.dart.js (its 5 chatwoot references are all on the setUser path) or in core-config. R2/archive-js/servers-flutter/index@20251015104255.html loads Gleap and GTM, not Chatwoot, and SELECTION.tsv shows the same index digest from 2025-04-19 to 2025-10-15, spanning the 2025-09-26 build. So window.$chatwoot is likely undefined. servers.instant-gaming.com is parked (NODATA, TXT v=spf1 -all), an"
+   },
+   {
+    "title": "A2-03 Hard-coded FastSpring SBL RSA private key (default for fastSpring.sblPrivateKey) in the white-label app",
+    "evidence": "main.dart@20250926194050.js @1437145: the config parser falls back to an inline PKCS#8 RSA PEM (MIIE\u2026OQY=) when sblPrivateKey is absent, which it is in the IG tenant config. FastSpringConfig only has getters for fields a..e, so field f is never read.",
+    "why": "A FastSpring secure-payload private key in client code. If it pairs with the public key configured on pockethostapp.onfastspring.com, anyone can forge secure payloads such as price or discount overrides.",
+    "next_step": "REPORT-ONLY. Never use or validate it: it is a real-money vendor store and out of scope. Bundle it with the A2-02 notification decision.",
+    "status": "new-lead",
+    "ceiling": "Vendor-store payment manipulation. Unverifiable under the floor.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Facts confirmed. R2 main.dart@20250926194050.js @1437145 has an inline PKCS#8 RSA-2048 key (1217-byte DER, internally consistent) as the default for sblPrivateKey. The IG core-config has no sblPrivateKey, and the field is never read (getters only for a..e). 0 prior hits. The impact is correctly hedged as conditional: whether the key pairs with the vendor FastSpring store cannot be tested under the floor, and the store is out of scope."
+   },
+   {
+    "title": "A2-04 process=contact&action2=verify_youtube_partner|verify_twitch_partner (partner_url) lived on IG www through 2022-04, correcting the 'press-start-only' provenance",
+    "evidence": "beautified/min-ig-igv1-js/ig-igv1-js-contact_v=1644488965@20220402132119.js:4439-4504 (www capture 2022-04-02, Last-Modified 2022-04-01; contract response.subscribers>=20000 / response.followers>=5000) ; beautified/min-ig-js/www.instant-gaming.com_ig-js-contact_v=1505207692@20180130215127.js:3431,3465",
+    "why": "The sibling's P1-a is staged and was never fired. The G03 gap-review downgraded it partly because the only sighting was a decommissioned 2017 press-start bundle with 0 in-scope sightings. This archive shows the verbs in www.instant-gaming.com's own contact bundle in 2018 and 2022, with a new count-based response. Dispatch is exact-match, so the handler may survive.",
+    "next_step": "Fire the existing P1-a 3-arm discriminator from a controlled account with a fresh usid: action2=zzq_nonexistent, then verify_youtube_partner, then verify_twitch_partner, each with a unique OOB canary partner_url. Change one variable per arm. On an OOB hit, follow SSRF card rung 2.",
+    "status": "already-known-open",
+    "ceiling": "Blind SSRF or URL fetch if the canary fires; otherwise a channel-stat oracle (informational).",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The verify_*_partner contact verbs are already known: SIB/recon/deep-hunt-2026-08-05/SYNTHESIS.md:56 (P1-a), LENS5-CROSS-CORPUS-DIFF.md:103, CRITIC.md:24, SIB/recon/gapreview-2026-09-07/FINDINGS-INDEX.md:30 (G03-wayback-ps-js-01) and R1/baseline/prior-verbs.txt:110. The new detail checks out: the www bundle \u20268965@20220402132119.js:4439-4504 (Last-Modified 2022-04-01; subscribers>=20000, followers>=5000) and the 2018 bundle at :3431/:3465 correct the 'press-start only' provenance. The '0 in-scope sightings' downgrade it corrects comes from SIB deep-hunt CRITIC.md:223-226, not G03."
+   },
+   {
+    "title": "A2-05 /{lang}/my-orders/{order}/reveal-image/?i=true&k= is a per-object action subpath never tested cross-account (arsenal M-0002)",
+    "evidence": "round2/census/top50-routes.tsv #35 plus meine-bestellungen/miei-ordini variants (8 urls 2023-07..2026-02-05). Sibling runsheet-hidden-partnership-2026-06-24.md:154-155 closes only giftcard/ and activate/ under finding-13.",
+    "why": "Per M-0002, a CRUD family can be authz-solid while one action subpath is served by a different view without the ownership filter. This subpath renders the game key as an image.",
+    "next_step": "Controlled A and B, where B owns one delivered order (a purchase needs explicit operator approval). A sends one GET to /en/my-orders/<B-order>/reveal-image/?i=true&k=<k in the format B's own page uses>. Baseline: A on its own order. Kill switch: same 404/302 as the parent family. Stop at one object.",
+    "status": "new-lead",
+    "ceiling": "Cross-account game-key disclosure (High) if ownership is missing.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 census top-routes #35 has 8 URLs of /{lang}/my-orders/{order}/reveal-image/?i=true&k= (2023-07-25 to 2026-02-05). 'reveal-image' has 0 prior hits. Correction: the sibling closed more than the claim says. SIB/runsheet-hidden-partnership-2026-06-24.md:153 also closes /reveal/ (alongside :154 giftcard/ and :155 activate/), SIB/notes.md:1385 records a direct A-to-B /reveal/ test returning 404, and notes.md:470-479 says the order route checks ownership. That lowers the prior for the M-0002 shape. 'Renders the key as an image' is inferred from the route name only."
+   },
+   {
+    "title": "A2-06 Dormant profile verb getLinks (privacy twin)",
+    "evidence": "beautified/min-ig-igv1-js/ig-igv1-js-user_profile_v=1647886891@20220322064803.js:3927-3948 ; ig-js user_profile 2018:3247 ; absent from prior-verbs and live r1",
+    "why": "The handler may survive exact-match dispatch. It returns data.links including origin_url and discord_url, possibly ignoring today's update_profile_settings visibility.",
+    "next_step": "Controlled A sets Discord/Origin links and the most private setting. Controlled B and a logged-out client each send one POST /en/user/<A-handle>/ with process=getLinks&usid. Diff against A's rendered profile.",
+    "status": "new-lead",
+    "ceiling": "Low (hidden handle disclosure).",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "getLinks confirmed at R2 beautified igv1 user_profile \u20266891@20220322064803.js:3927-3948 and at the 2018 ig-js user_profile:3247. A word-bounded search of all prior sources finds 0 hits; the only matches are false positives such as injectWidgetLinks. Dormant handler; whether it still answers is untested."
+   },
+   {
+    "title": "A2-07 Unauthenticated email-link unsubscribe /{lang}/?action2=newsletter_unsubscribe&email=&uSid=",
+    "evidence": "round2/census/verbs-in-urls.tsv and net-new-urls.meta.tsv (9 urls 2023-02..08, 302); value absent from prior-action2.txt",
+    "why": "A session-less state change keyed by email plus a URL token. If uSid is not bound to the email, arbitrary addresses can be unsubscribed. The token-in-URL also fires the Referer-leak card.",
+    "next_step": "Controlled A and B both subscribed. Use A's real link with email swapped to B and A's uSid kept (one GET), then read B's settings. Control: omit uSid.",
+    "status": "new-lead",
+    "ceiling": "Low.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The unauthenticated newsletter unsubscribe keyed by email and uSid is already known: R1/baseline/README.md:134, R1/analysis/RESULT-round1.json:114 and :1427, SIB/recon/gapreview-2026-09-07/FINDINGS-INDEX.md:55 (G15-G17-mirror-residue-03, Low) and the sibling G17 DEEPHUNT_2026-06-14.md:108 ('Unauth newsletter-unsubscribe IDOR + uSid oracle'). 'Absent from prior-action2.txt' is true of that one file only."
+   },
+   {
+    "title": "A2-08 session= URL parameter on www home and giveaway pages (2021-22)",
+    "evidence": "round2/census/top50-routes.tsv #13-14 (/de/?igr=goldgoblin&session=<redacted>; /de/giveaway/{handle}?session=<redacted>)",
+    "why": "Session-shaped parameter with unknown semantics (app/webview handoff or a fixation primitive). It is adjacent to the open CRITIC cross-host PHPSESSID-fixation lead.",
+    "next_step": "One logged-out GET /en/?session=<random 32-hex> compared with a baseline GET: Set-Cookie, whether PHPSESSID equals the supplied value, and logged-in markers. Stop if the parameter is ignored.",
+    "status": "new-lead",
+    "ceiling": "Session fixation or login-CSRF (Medium) if the value is adopted.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 census top-routes #13-14: /de/?igr=\u2026&session=<redacted> and /de/giveaway/{handle}?session=<redacted>, 4 URLs from 2021-11-05 to 2022-12-22 (R2/census/route-templates.txt:19 shows 3 URLs returning 200). The session= parameter has 0 prior hits. Its meaning is unknown; this is a lead only."
+   },
+   {
+    "title": "A2-09 Legacy ?buypack=<ids> checkout composition",
+    "evidence": "beautified/min-ig-igv1-js/ig-igv1-js-product_v=1647886891@20220321214136.js:4065 (client joins DLC ids) ; census 42 urls, last 2025-08-20",
+    "why": "The client composes the pack from ids. The server may not check that ids are DLCs of the base product, or may apply pack pricing to arbitrary ids.",
+    "next_step": "Render-only GET /en/payment-<base>-<slug>/?buypack=<a genuine DLC id>,<an unrelated higher-priced id> on a controlled account. Read the cart lines and do not pay. Any paid proof needs explicit operator approval.",
+    "status": "new-lead",
+    "ceiling": "Business-logic price manipulation.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "?buypack= confirmed at R2 igv1 product \u20266891@20220321214136.js:4065, and the census has 42 URLs (2014-08 to 2025-08-20). Already noted in SIB/recon/gapreview-2026-09-07/findings/G03-wayback-ps-js.json:204 and :241 ('Low priority \u2026 buypack')."
+   },
+   {
+    "title": "A2-10 live_partners=<handle> product-page parameter: reflection check",
+    "evidence": "round2/census/top50-routes.tsv #42 (85 urls 2019-02..2022-02)",
+    "why": "Same partner-handle rendering family as live2's giveaway partner-code reflection into an inline template literal.",
+    "next_step": "One GET /en/<id>-<slug>/?live_partners=<unique benign marker>, then grep the response for the marker's context.",
+    "status": "new-lead",
+    "ceiling": "Reflected XSS if unencoded in a script context; likely ignored today.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "85 URLs from 2019-02-24 to 2022-02-26 confirmed; the top50 #42 row itself shows 84. The literal ?live_partners=<handle>#live already appears in sibling raw HTML: SIB/recon/wayback-press-start-2026-08-05/html/psr_codelitefrance__20201101132857.html (links to IG product pages, around offset 73520) and its gapreview G04 pretty copy. It was never analysed there as a reflection lead."
+   },
+   {
+    "title": "A2-11 Legacy Twitter OAuth1 initiator and callback (/tools/twitter_oauth_callback.php; giveaway auth_twitter_cb)",
+    "evidence": "ig-igv1-js-contest_v=1641567206@20220614075836.js:4705 ; census top50 #2 (302, 2020-06) and #12 (2022-11..12)",
+    "why": "A /tools/ OAuth handler that was never listed (the sibling saw only twitch_oauth_callback.php return 200). The callback binds a Twitter identity to a giveaway participation.",
+    "next_step": "One logged-out GET of the initiator, recording only the Location header (does it still mint a Twitter request token?).",
+    "status": "new-lead",
+    "ceiling": "Low (giveaway link-CSRF).",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "twitter_oauth_callback and auth_twitter_cb have 0 prior hits. The census matches: 1 /tools/twitter_oauth_callback.php URL (302, 2020-06) and 3 auth_twitter_cb URLs (2022-11/12). Line numbers are off: the initiator path '?auth_twitter=1' is at contest :4693, not :4705, and /tools/twitter_oauth_callback.php?auth_twitter=1 is at igv1 user_profile_v=1647886891:4308. The sibling knew only the bare ?auth_twitter=1 marker, from the mobile app (G23 a_n.java:92, G23-mobile-ig-core.json:219)."
+   },
+   {
+    "title": "A2-12 sixpack JSONP proxy /sixpack//participate?...&callback=",
+    "evidence": "round2/census top50 #23 (2017-02, 200 application/javascript)",
+    "why": "A reflected JSONP callback on www would be a SOME/RFD primitive.",
+    "next_step": "One GET with callback=igcb_marker. 404 is expected.",
+    "status": "new-lead",
+    "ceiling": "Low.",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "R2 census has 2 sixpack URLs (2016-11-22 and 2017-02-04) returning 200 application/javascript with callback=sixpack.callback1. 0 relevant prior hits; the only matches are zxcvbn dictionary words. Archive-only: nothing shows the proxy still exists."
+   },
+   {
+    "title": "A2-13 Dormant per-network giveaway verbs (tw_follow ... validate_tw_sharing; verify_* with fbtoken/access_token)",
+    "evidence": "round2/analysis/archive/verbs-dormant.tsv (contest 2018/2022/2024 bundles)",
+    "why": "Live code uses followIg/followPartner. Any surviving handler would credit points, which is the operator's already-reported #11956894 class. The token variants mirror the round-1 registerFromGoogle audience lead.",
+    "next_step": "Do not restage. Optionally, one dispatch check of validate_tw_sharing on your own participation as a variant of #11956894.",
+    "status": "already-known-open",
+    "ceiling": "Giveaway integrity (already reported).",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The verb literals check out (R2 verbs-dormant.tsv rows 6-18) and are mostly absent from prior, but the lead class is already filed: SIB/notes.md:40 (#11956894, giveaway points across social platforms without verification). followIg and followPartner are already in R1/analysis/www/verbs.tsv:24-25. The claim itself is labelled already-known-open."
+   },
+   {
+    "title": "A2-14 p_verified client-only phone gate before plat_id 5 payment (2022, T-0011 shape)",
+    "evidence": "beautified/min-ig-igv1-js/ig-igv1-js-payment_v=1646931895@20220312194911.js:9110 (if plat_id==5 && window.p_verified!=1) ; pVerif forms :8681-8740 ; sibling runsheet-press-start-prehunt-2026-07-09.md H11 GATED",
+    "why": "An anti-fraud gate in the browser, now gone from the live payment.js.",
+    "next_step": "None without a payment attempt (real money). Stays gated with H11.",
+    "status": "already-known-open",
+    "ceiling": "Anti-fraud bypass (low).",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "R2 igv1 payment \u20261895@20220312194911.js:9110 and the pVerif forms at :8681-8740 are confirmed. Already known: p_verified appears in sibling raw HTML, e.g. SIB/recon/wayback-abonnement-2026-08-05/raw/20210724145950__paiement-7256-shadow-warrior-2-xbox-one:413 ('var p_verified = 0;'), and the pVerif flow is in SIB/runsheet-press-start-prehunt-2026-07-09.md:136, :263-265 (H11 GATED) and :347."
+   },
+   {
+    "title": "A2-15 Wizaly tk _debug.js (T-0005)",
+    "evidence": "round2/archive-js INDEX/FAILURES: no 200 capture for tk _debug.js",
+    "why": "Nothing new. T-0005 is filed (f13100531) and refuted here.",
+    "next_step": "None.",
+    "status": "already-refuted",
+    "ceiling": "-",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "R2 tk-debug SELECTION.tsv lists 31 captures, all 404 and none 200, which matches 'nothing new'. Already in R1/baseline/other-js-candidates.txt:217, R1/baseline/README.md:136 and R1/analysis/RESULT-round1.json:1000 (T-0005, filed as finding-42 / f13100531). The arsenal T-0005 Live results row for 2026-12-06 says REFUTED-here."
+   }
+  ],
+  "observations": [
+   {
+    "what": "servers.instant-gaming.com (IG Hosting white-label app) is deliberately parked: no A/AAAA/CNAME and TXT 'v=spf1 -all'. It used to be S3 behind CloudFront (FRA56).",
+    "evidence": "dns-archive-hosts.txt; archived headers servers-flutter/index@20251015104255.html.hdr (x-archive-orig-server: AmazonS3, via cloudfront)"
+   },
+   {
+    "what": "The Flutter app is PocketHost/xRealm 'pocket_core_app' 2.3.0+160 -> 2.4.8+169, sold as Instant Gaming Hosting (Space Engineers servers). Auth uses Firebase multi-tenant (tenant pockethost-uo89f; Google/Apple/Microsoft/email). Every API call sends 'authorization: FirebaseToken <ID token>' to instantgaming.coreapi.xrealm.cloud/api/. Payments go through FastSpring popup with accountCustomKey taken from the current Firebase user. Support uses Chatwoot plus Gleap.",
+    "evidence": "flutter-app.json; main.dart@20250926194050.js @3572216 (headers), @3433447 (resource registry), @3669687 (FastSpring builder push)"
+   },
+   {
+    "what": "The Oct-2026 main bundle (landing_pages, absent today) still had the Algolia 3.24.7 client, the igsearchbox plugin (args.algolia_appid/key runtime-injected), window.algoliaConfig and SearchSuffixArray/searchIndexConfig (tags_url, companies_url). Today's main bundle has none of these, and search runs through the search.instant-gaming.com proxy (known from round 1). Dec additions (redirect_url: window.loginOriginUrl in the UAG app bridge) are already in round 1.",
+    "evidence": "compare/landing_pages-2026-10-11.vs.r1-main.diff (2356 Oct-only / 665 Dec-only lines); beautified/min-ig-igv2-absent/ig-igv2-js-landing_pages_v=479a2511@20261011124051.js:10825-10827, 11120-11127, 12432"
+   },
+   {
+    "what": "Historical news builds (12 entries, May-Dec 2026) add no new routes or APIs over round 1. Every difference is the route table moving out of the entry chunk after 2026-10-02. No archived entry, old or new, contains SSO/auth/api code, so no auth difference is observable from the archive.",
+    "evidence": "news-builds-diff.tsv; feature diff: 131-143 non-current features per old build, all route names already in analysis/other/news-routes.tsv"
+   },
+   {
+    "what": "Legacy www bundles (2015-2022) hard-code no credentials. Algolia app id and key are runtime-injected through args. Only public ids appear (Twitch clientId, reCAPTCHA site key). The 2022 payment bundle ships HiPay dev-/stage-/prod vault URLs.",
+    "evidence": "secrets-archive-sweep.tsv; ig-igv1-js-search_v=1644938440:2542; ig-igv1-js-payment_v=1646931895"
+   },
+   {
+    "what": "The raw archive copies under round2/archive-js/servers-flutter/ (main.dart.js and core-config.json) still hold unredacted real secrets (PEM private key and Chatwoot HMAC key). I redacted only my beautified copy. The raw files and REDACTIONS.tsv need an operator decision; I did not modify them.",
+    "evidence": "grep of the output dir after redaction: 0 PEM hits; raw main.dart@20250926194050.js @1437145"
+   },
+   {
+    "what": "The decoded 2024 igv2 contest bundle was served brotli-encoded in the archive. It was decoded with node zlib and confirms the per-network giveaway verbs survived until at least 2024-04 before the followIg/followPartner refactor.",
+    "evidence": "decoded/ig-igv2-js-contest_v=1675172405@20240401131051.js (7660 -> 30137 B); verbs-archive-raw.tsv"
+   },
+   {
+    "what": "Extractor false positives were removed: add-friend, friend-added and wishlist-added are CSS-class ternaries. Algolia addObject/partialUpdateObject/updateObject are vendor internals.",
+    "evidence": "verbs-dormant-falsepositives.tsv"
+   },
+   {
+    "what": "T-0010 twin: check_rname is the availability-check twin of the live change_rname (referral handle). Partner handles are public through /igr/{handle}, so there is no meaningful oracle and nothing was staged.",
+    "evidence": "ig-igv1-js-user_profile_v=1647886891@20220322064803.js:4194-4230"
+   },
+   {
+    "what": "Census interpretation: 2 net-new hosts (both NODATA and dead). 3 net-new action2 values (unsubscribe links). Most top templates are app routes. Noise classes are well-known probes on s1.gaming-cdn.com, /backend, cdn-cgi challenge paths and igr/giveaway link-rot. 2002-2011 content predates IG's ownership of the domain.",
+    "evidence": "census-route-classification.tsv; round2/census/merge-summary.json"
+   }
+  ],
+  "trigger_matches": [
+   {
+    "observable": "instant-gaming.gg parent NS -> 4x DNSimple, every delegated NS REFUSED, no DS",
+    "route": "card vuln/domain-subdomain-takeover ('NS delegation to a provider with no active zone (Sitting Ducks): REFUSED/SERVFAIL')",
+    "evidence": "dns-archive-hosts.txt"
+   },
+   {
+    "observable": "/my-orders/{id}/reveal-image/?i&k, an action subpath of an authz-solid family (finding-13)",
+    "route": "arsenal M-0002 (read)",
+    "evidence": "census top50 #35; sibling runsheet-hidden-partnership-2026-06-24.md:154-155"
+   },
+   {
+    "observable": "check_rname as the check- twin of change_rname; xRealm gameservers/validate/?hostname",
+    "route": "arsenal T-0010 (read)",
+    "evidence": "ig-igv1-js-user_profile 2022:4197; main.dart @3578046"
+   },
+   {
+    "observable": "client-only gate: if(plat_id==5 && window.p_verified!=1)",
+    "route": "arsenal T-0011 (read)",
+    "evidence": "ig-igv1-js-payment 2022:9110"
+   },
+   {
+    "observable": "tk.instant-gaming.com _debug.js / Wizaly tag",
+    "route": "arsenal T-0005 (filed / refuted-here)",
+    "evidence": "archive-js INDEX: no 200"
+   },
+   {
+    "observable": "partner_url param sent to a server-side verifier; fetch_media_from_s3 path=",
+    "route": "card vuln/ssrf-server-side-request-forgery",
+    "evidence": "ig-igv1-js-contact 2022:4446,4482; census top50 #3"
+   },
+   {
+    "observable": "profile-handle and order-id objects (getLinks, reveal-image)",
+    "route": "card vuln/idor",
+    "evidence": "ig-igv1-js-user_profile 2022:3931; census #35"
+   },
+   {
+    "observable": "tokens in URL: newsletter email+uSid, session=, verify-device/{token}",
+    "route": "card vuln/referer-header-and-referrer-policy",
+    "evidence": "census verbs-in-urls.tsv; top50 #13-14, #20"
+   },
+   {
+    "observable": "JSONP callback=sixpack.callback1",
+    "route": "cards vuln/some-same-origin-method-execution + vuln/reflected-file-download",
+    "evidence": "census top50 #23"
+   },
+   {
+    "observable": "oauth_token/oauth_verifier giveaway callback; client-supplied access_token/fbtoken to verify_* verbs",
+    "route": "card vuln/oauth-to-account-takeover",
+    "evidence": "census #12; contest 2022:4908,5291"
+   },
+   {
+    "observable": "checkout composition params buypack/offer_to/promocode",
+    "route": "card vuln/business-logic-vulnerabilities",
+    "evidence": "ig-igv1-js-product 2022:4065; census #31-33"
+   },
+   {
+    "observable": "redirect params r_url / redirect / external_browser_redirect",
+    "route": "card vuln/open-redirect (known class, round-1 and sibling)",
+    "evidence": "census #9-11, #41, #44-45, #49"
+   }
+  ],
+  "notes": "Static analysis only, nothing fired. The only network activity was public DNS: 1.1.1.1/8.8.8.8, the .gg TLD server, and direct SOA queries to the 4 DNSimple nameservers. I did not use RDAP/whois. Python ran with -I and scripts are in /home/turb0/.claude/jobs/39130622/tmp/deep-recon2/archive-analysis/.\n\n(1) Dormant verbs. 20 dispatch values are net-new against prior-verbs/prior-action2 and the round-1 live set:\n- getLinks (profile social links), check_rname, suscribeToWeeklyNewsletter, getNextPage.\n- 13 per-network giveaway/achievement verbs, covering 2018 to 2024-04, later replaced by followIg/followPartner. Several carry client-supplied OAuth tokens: access_token and fbtoken.\n- 3 unsubscribe action2 values from the census.\n- The legacy GET action router.\n\nArchive verbs that are known but dormant: contact, close, update_did, and verify_youtube_partner/verify_twitch_partner. The partner verbs were believed press-start-only. They are in fact on IG www through 2022-04 (lead A2-04), which undercuts the G03 kill rationale; P1-a is still unfired.\n\nThe Oct-2026 main bundle shows no removed IG dispatch verbs, only the Algolia to search-proxy migration.\n\n(2) servers.instant-gaming.com was PocketHost/xRealm's white-label Flutter app 'Instant Gaming Hosting' (Space Engineers), Feb-Oct 2025. The host is now parked. Its backends (xRealm API, FastSpring store, Firebase project, Sentry, Chatwoot) are all vendor-owned, so they are out of scope.\n- Two real secrets ship in the client: the Chatwoot identity-validation HMAC key, used to compute identifier_hash in the browser, and a hard-coded FastSpring SBL RSA private key that nothing in the build reads. Both are report-only and must never be used.\n- Every other key is a public client id.\n- gameserverDomain led to instant-gaming.gg. It is registered and delegated to DNSimple, which REFUSES the zone: the Sitting Ducks shape, never evaluated before. Ownership and scope must be confirmed before any claim, and a claim needs written program approval (A2-01). It is the most consequential new lead.\n\n(3) Historical news entries add no routes, APIs or auth differences.\n\n(4) Census:\n- Net-new hosts are only divi. and ts.instant-gaming.com, both dead (NODATA).\n- Worth a single live existence check each, operator-fired: session= (A2-08), the newsletter_unsubscribe binding (A2-07, controlled accounts), buypack render (A2-09), live_partners reflection (A2-10), the twitter OAuth1 initiator (A2-11), sixpack JSONP (A2-12), and the reveal-image cross-account check (A2-05). A2-05 needs an owned order, which means operator approval for any purchase.\n- Scanner and link-rot noise and pre-IG (2002-2011) content are classified in census-route-classification.tsv.\n\nHousekeeping: the raw archive copies of main.dart.js and core-config.json still contain the unredacted PEM and HMAC key. I redacted only my beautified copy and am flagging the raw files for the operator, not modifying them."
+ },
+ "analysis_live": {
+  "verbs": [],
+  "endpoints": [],
+  "hosts": [],
+  "secrets": [],
+  "leads": [
+   {
+    "title": "Activation token (register mail) likely carries the per-account splice marker and is exposed inside the Mailgun click-tracking URL",
+    "status": "new-lead",
+    "ceiling": "Info/Low on its own (token-design weakness); raises the stakes of the open reset T1 probe",
+    "evidence": "round2/inbox/token-reuse.tsv:11: activation token k10 is [alnum:32] and mixed case, like the reset hash. The verify-device token k45 at :46 is lowercase hex. round2/inbox/link-shapes.tsv:4 (S03): the activation URL /en/create-an-account/<uid8>-<alnum32>/ is delivered ONLY through email.email.instant-gaming.com/c/<base64url(zlib(v=2 d,e,h,i,l,r,t,v))>, so l= and r= can be recovered as plaintext. round2/inbox/messages.tsv:2,5: register mails are click-tracked, while lostpassword and steam_guard have track-clicks set to false. Sibling recon/srcreview-2026-09-07/priors/PRIORS.md:860-890: the token is [0:2] offset + [2:4] length + a hex body holding a per-ACCOUNT base62 marker, and that marker is shared by the reset hash and the 1-year auto cookie.",
+    "why": "No earlier work examined the activation token class. If it uses the same splice construction, the activation link discloses the same per-account marker that reset hashes and auto cookies depend on. That link is never rotated, stays in mailboxes and passes through Mailgun. If the open T1 hypothesis later holds (only header and marker are validated), an old activation mail would become reset-token material.",
+    "next_step": "No traffic to the target. TD1: the operator decodes their own A1 /c/ link (base64url -> zlib inflate -> parse form -> l=) and splits the activation token into header and marker. TD2: do the same for their own A2 reset token. Compare both markers with A's auto-cookie marker. If they match, log that the cross-class contamination now includes activation mails. Only after that, consider TL1 (the sibling's T1, which costs 1 reset token).",
+    "verdict": "overstated",
+    "verdict_evidence": "Confirmed: R2/inbox/token-reuse.tsv:11 (k10 activation token [alnum:32], mixed case), :46 (k45 verify-device [hex:32]), link-shapes.tsv:4 (activation link sent only through the email.email /c/ wrapper), and messages.tsv:2,5 (register mails click-tracked) vs :3-4 (lostpassword/steam_guard not tracked). Not supported: (1) 'likely carries the per-account splice marker': the inbox tokens are redacted on disk, and charset alone cannot tell a splice token from random base62. (2) 'No prior work looked at the activation token class': SIB/recon/deep-hunt-2026-08-05/acquire-axl.md:453 already lists 'res"
+   },
+   {
+    "title": "Giveaway partner code is reflected inside an inline JS template literal (url: `giveaway/<code>`)",
+    "status": "new-lead",
+    "ceiling": "Medium (reflected XSS on www, which sends no CSP; needs a victim click) only if a raw backtick survives; otherwise none",
+    "evidence": "round2/live/www/pages/es_giveaway_ANALISTABITS.html:5697 contains url: `giveaway/ANALISTABITS`, and :156-166 show the same path segment in the hreflang hrefs. live/www/pages/en_giveaway_christmas.live1.html:4059 has the same construct. round2/census/route-templates.txt:1118: an archived unknown code returned 404. :1119: an archived valid code followed by an '&igr=...' suffix in the path returned 200.",
+    "why": "The page returns 200 for a valid code followed by extra path characters. If the template prints the raw request segment rather than the canonical code from the database, a backtick or ${ breaks out of the template literal. The prior is low: the code is probably canonical, and Cloudflare may block the payload.",
+    "next_step": "The operator fires these unauthenticated through Burp. G1: GET /es/giveaway/ANALISTABITS&zq7k, then read the url: `giveaway/...` line and the hreflang hrefs. Only if the suffix is reflected, G2: GET /es/giveaway/ANALISTABITS&zq7%60k and check whether the backtick is raw, escaped, stripped or blocked by the WAF. Use a benign marker only and never alert(). Kill condition: a 404, or only the canonical code is reflected.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "R2/live/www/pages/es_giveaway_ANALISTABITS.html:5697 (url: `giveaway/ANALISTABITS`) and the :156-166 hreflang links are confirmed, and that response has no CSP header. The same construct is already in round-1 artifacts: R1/live/www/pages/en_giveaway_christmas.live1.html:4059 (which the claim cites itself) and R1/analysis/www/inline/604bf951a0dc.js:12. The reflection angle was never analysed there. The census citation is wrong: R2/census/route-templates.txt:1118-1119 are typo paths (gsdfsdfdsiveaway/MINIMOLI 404, gsdsdasiveaway/TOMBIE 404). The rows that support the claim are :901 ({lang}/givea"
+   },
+   {
+    "title": "Token-bearing landing URLs (verify-device, activation) vs third-party scripts that send the full URL (Wizaly url=, GA4 page_location, New Relic)",
+    "status": "new-lead",
+    "ceiling": "Info/Low (the finding-41 class: authentication material reaching third parties; verify-device only matters if the attacker also has the victim's password)",
+    "evidence": "round2/inbox/link-shapes.tsv:32 is /en/verify-device/<uid8>-<hex32>/ and :4 is the activation link. analysis/other/beautified/tk_tag_50326_1.js:1172-1180: ui() sets url: e(o,f) with f=213, which keeps scheme, host, port, path and query. :1473 holds the URL-split regex and :70-80 holds e(). Every www page loads the tk tag, the /obh8/ GTM proxy and NREUM (round-2 page census). Sibling runsheet-pwreset-userid-binding-2026-07-25.md:19: the reset GET 302s to a URL without the token, so the reset class is not affected.",
+    "why": "If either link renders 200 at the token URL instead of redirecting first, the token path ends up in Wizaly, GA and New Relic logs. The lead dies if the link is single-use or redirects first.",
+    "next_step": "AL1, using the natural flow only. On the next verification mail for one of your own new devices, click the link in the operator browser through Burp and note whether it returns 200 or 302. Search Burp history for the token string in requests to tk.instant-gaming.com, GA collect and bam.nr-data.net. Then GET the link once more to check reuse. Do not log in any extra times.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Cited lines confirmed: R2/inbox/link-shapes.tsv:32 (S31 verify-device [uid:8d]-[hex:32], direct link) and :4. In R1/analysis/other/beautified/tk_tag_50326_1.js, f=213 at :1172-1180 keeps scheme, host, port, path and query (:1473 regex, :70-80 e()). All 6 R2 www pages load tk, /obh8/ and NREUM, and SIB/runsheet-pwreset-userid-binding-2026-07-25.md:19 shows the reset link redirects first. The mechanism is already in prior: SIB/recon/srcreview-2026-09-07/priors/PRIORS.md:3607-3608 (Wizaly url/urlref carry full URLs, including the auth redirect=b: envelope), RULED-OUT.md:1041-1042 (f41-shape user "
+   },
+   {
+    "title": "Search proxy forwards the raw query DSL: baseline captured, single-variable variants staged",
+    "status": "already-known-open",
+    "ceiling": "Info/Low (catalogue and business data); Medium only if draft or unreleased product data, or a non-product collection, is reachable",
+    "evidence": "round2/live/search/search_products_q-elden.json.hdr:6-15: ACAO is a fixed www origin with no ACAC, caching is public with s-maxage=900, and cf-cache-status is MISS. round2/live/search/BASELINE.json: found 82, 60 hits, and the proxy returns documents only. round2/analysis/live2/search-schema.tsv: 30 API document fields, plus 12 fields seen only in server-rendered pages (objectID, price_eur, retail_prices, country_blacklist and others). round2/analysis/live2/search-config.json: the bestsellers sort uses the hidden _nb_orders field and every sort uses _trending_score. round2/live/www/pages/en_discover_developers_bloober-team.html:385: the client sends is_draft=0 and country filters as pageFilter.",
+    "why": "Sales-volume and trending signals appear only inside sort expressions. Filtering out drafts and region-locked items may be only a client-side default; the baseline does not prove the server applies it. Filter values may reach Typesense filter_by unescaped (arsenal T-0008 shape).",
+    "next_step": "The operator fires at most 10 spaced, unauthenticated GETs through Burp, changing one variable each (staged-tests.tsv S0-S7): facets=_nb_orders; _nb_orders=1..1000000000; sort_by=_nb_orders:asc; is_draft=1 (then any=is_draft:1 if ignored); a name= triple of clean value, garbage control and backtick; /search/companies and /search/tags; per_page=250 once. Each row has its own kill condition. Stop at one record if user-like data appears.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Facts confirmed: R2/live/search/search_products_q-elden.json.hdr:6-15 (ACAO https://www.instant-gaming.com, no ACAC, public max-age=60 s-maxage=900, cf-cache-status MISS); BASELINE.json (found 82, 60 hits); search-schema.tsv (30 API-doc fields and 12 SSR-only fields); search-config.json (bestsellers sorts by _nb_orders, every sort uses _trending_score); R2/live/www/pages/en_discover_developers_bloober-team.html:385 (pageFilter includes ['is_draft','0']). The lead is already open in R1/analysis/RESULT-round1.json:919-925 and :1373-1375, with the same _nb_orders/_eval/is_draft variants. The clai"
+   },
+   {
+    "title": "Discord bot connect redirect_to: logged-out first hop captured, logged-in off-host test staged",
+    "status": "already-known-open",
+    "ceiling": "Low (open redirect after OAuth consent; that hop carries no code or token)",
+    "evidence": "round2/live/discord/_non200/user_connect_discord_context-discord_bot.body.302.body.hdr:6: 302 to /en/?showLoginBox=true&afterLogin=1&redirect=b:<base64 of the full connect URL, including redirect_to and flash=0>. Logged out, there is no discord.com hop and no state or nonce. analysis/www/beautified/ig-igv2-js-en-discordBot.js:4587 builds redirect_to and :4596 builds guild_id. Sibling runsheet-discord-surface-2026-08-02.md:313-342: redirect= was refuted and redirect_uri is hardcoded.",
+    "why": "redirect_to survives verbatim inside a same-origin redirect=b: value, which passes the f07 allowlist. The only open question is whether the landing after OAuth honours an off-host redirect_to.",
+    "next_step": "Log in as controlled account A in the operator browser through Burp. D1: GET /user/connect/discord?context=discord_bot&redirect_to=https://igqa-r2.invalid/x&flash=0 and record the authorize Location: client_id, redirect_uri, state length and charset, and whether redirect_to is echoed. D2: approve consent with an operator-owned Discord account without adding a guild, then read the IG callback Location. Run D3 (parser variants) only if D2 shows a validator. Never DELETE a guild you do not own.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The Location header at R2/live/discord/_non200/user_connect_discord_context-discord_bot.body.302.body.hdr:6 has a redirect=b: value that decodes to https://www.instant-gaming.com/user/connect/discord?context=discord_bot&redirect_to=https://www.instant-gaming.com/en/discord/bot/callback/&flash=0, as claimed. R1/analysis/www/beautified/ig-igv2-js-en-discordBot.js:4587 and :4596 are confirmed. Already open in R1/analysis/RESULT-round1.json:691, :840 and :896 (redirect= renamed to redirect_to=, plus guild_id) and in SIB/runsheet-discord-surface-2026-08-02.md:313+ (redirect= refuted, redirect_uri h"
+   },
+   {
+    "title": "Reset-token splice construction: hex-body validation (T1) and epoch extension (P1) still untested on the 2026-12 build",
+    "status": "already-known-open",
+    "ceiling": "Low (the sibling's honest severity was P2/LOW)",
+    "evidence": "round2/inbox/link-shapes.tsv:20 and token-reuse.tsv:39-40: the reset link is /en/lost-password/<uid8>-<alnum32>.<epoch10>/, the epoch is the second it was issued, the token is mixed case, and the link is not click-tracked. Sibling recon/srcreview-2026-09-07/priors/PRIORS.md:860-890 and recon/deep-hunt-2026-08-05/LENS1-abonnement-corpus.md:140-200 describe the construction. runsheet-pwreset-userid-binding-2026-07-25.md section 12: a rejected completion consumes the reset context. Section 14: the uid swap was a clean negative.",
+    "why": "Round 2 shows the same token family is still in use. It is still untested whether the server checks the 22-hex body or only the header and marker.",
+    "next_step": "First TD2: decompose your own A2 token on the desk, with no traffic. Then TL1: request a fresh reset for your own account, change ONE body hex character outside the marker window, and GET the link. The 302 destination is the oracle: /en/lost-password/?process=newpassword means accepted, /en/ means rejected. Each probe costs one reset token against the IP-keyed limit of 3 per hour. Never complete a password change.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "R2/inbox/link-shapes.tsv:20 (S19 reset link /en/lost-password/[uid:8d]-[alnum:32].[d:10]/, direct, not click-tracked) and token-reuse.tsv:39-40 (epoch is the receive second minus 1) are confirmed. Already open: SIB/recon/srcreview-2026-09-07/priors/PRIORS.md:855-895 (splice offset, length, hex body, per-account marker; T1), SIB/recon/deep-hunt-2026-08-05/LENS1-abonnement-corpus.md:140-200, and SIB/runsheet-pwreset-userid-binding-2026-07-25.md section 12 (:231, a rejected completion consumes the reset) and section 14 (:281, uid-swap clean negative). The claim is labelled already-known-open."
+   },
+   {
+    "title": "Public profile surface (getUserGames vs hide_games, toggle_feedback_ban UI, exposed fields) unreached behind the Cloudflare managed challenge",
+    "status": "already-known-open",
+    "ceiling": "Low",
+    "evidence": "round2/live/profiles/_non200/en_user_gamer-10288f3_A.html.403.body.hdr:3,8: 403 with cf-mitigated: challenge. The body shows 'Just a moment...', cType managed, cZone www.instant-gaming.com, at 19:28:26Z. Sibling recon/gapreview-2026-09-07/FINDINGS-INDEX.md:410: the challenge has covered /{lang}/user/<slug> since 2026-09. analysis/www/beautified/ig-igv2-js-en-user_profile.js:17-41: getUserGames sends page=(data-page||1)+1 and uses hasMore. :332-366: toggle_feedback_ban.",
+    "why": "A scripted client cannot pass the challenge, and bot evasion is off the table. The challenge has been in place for months, so it is not a sign of remediation.",
+    "next_step": "P1: first fix the Chrome->Burp routing (memory browser-burp-routing). Then load your own A profile in the operator browser, with the human solving the challenge. Capture the server-rendered games section, how hide_games behaves, and whether .profile-feedback-ban renders when B views A. The getUserGames privacy check stays an operator decision, because the IDOR class was dropped.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Confirmed: R2/live/profiles/_non200/en_user_gamer-10288f3_A.html.403.body.hdr:3 (HTTP/2 403) and :8 (cf-mitigated: challenge); the body is 'Just a moment' with cType managed and cZone www.instant-gaming.com. Already known: SIB/recon/gapreview-2026-09-07/FINDINGS-INDEX.md:410 (the managed challenge covers /{lang}/user/<slug>). getUserGames and toggle_feedback_ban are already in R1/analysis/RESULT-round1.json:659, :828 and :958, and in memory deep-recon-js-2026-12-12.md:14,21. R1 user_profile.js:17-41 and :332-366 are confirmed."
+   },
+   {
+    "title": "DiscordChannel <a :href> sink: its source is staff-set article data, not customer input",
+    "status": "already-known-open",
+    "ceiling": "Info (needs staff or CMS compromise first)",
+    "evidence": "analysis/other/beautified/news_DeRZWLsq.js:2523: j = s(S.content.discord_channel_url ?? null). :2429-2450: DiscordChannel sets href: r.url with no scheme check. round2/live/news/pages/en_articles_23533-rayman-legends-review.html:246: window.appData.content.discord_channel_url = null.",
+    "why": "Round 1 recorded this as a new lead. Round 2 shows the value is a per-article field rendered server-side from the CMS. No customer-controlled path to it was found.",
+    "next_step": "Fire nothing. Close it unless a user-writable path to discord_channel_url turns up.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "R1/analysis/other/beautified/news_DeRZWLsq.js:2523 and :2429-2450 are confirmed. Already filed in R1/analysis/RESULT-round1.json:1118, :1167 and :1282 ('DiscordChannel <a :href> has no scheme allow-list'). Line number is off by one: window.appData.content with \"discord_channel_url\":null is at R2/live/news/pages/en_articles_23533-rayman-legends-review.html:247, not :246. The narrowing to staff/CMS-set data fits the artifacts."
+   },
+   {
+    "title": "Takeover of the 7 flagged vendor CNAMEs (consent-api x2, email.{email,n,news,test-email}, tk)",
+    "status": "already-refuted",
+    "ceiling": "none",
+    "evidence": "round2/dns/flagged.tsv:2-8. round2/live/dangling/SIGNATURES.tsv:2-4 and the three .hdr files: both consent-api hosts return 200 with an empty body, Google Frontend and x-cloud-trace-context; email.email returns a 19 B Go 404. Also round2/analysis/live2/dangling-verdicts.tsv and sibling notes.md:816-818,1887-1894,2447.",
+    "why": "No provider shows an unclaimed signature. The App Engine mapping is live, and Google requires domain verification before anyone else can map the name. The Mailgun CNAMEs point at the mailgun.org apex, and their sending domains are verified and signing with DKIM. The Wizaly tenant serves the live IG tag.",
+    "next_step": "None. Optional DN1: one GET each to email.news, email.n and email.test-email, expecting the same 19 B Go 404.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Re-resolved 2026-12-12 via 1.1.1.1 and 8.8.8.8. consent-api and consent-api.staging: CNAME ghs.googlehosted.com, resolving to 142.251.208.243. email.email, email.n, email.news and email.test-email: CNAME to the mailgun.org apex (no tenant label), resolving to 34.110.180.34 / 34.102.239.211. tk: CNAME tk-instant-gaming-com.wizaly.net, resolving to 15.188.148.84 / 15.188.0.5. None is dangling and no provider shows an unclaimed signature; the sending domains have live Mailgun SPF and MX records, and DKIM on email. and test-email. Already refuted in SIB/notes.md:816-818, :1887-1894 and :2447. All "
+   },
+   {
+    "title": "Open redirect through a forged Mailgun /c/ destination on email.*.instant-gaming.com",
+    "status": "already-refuted",
+    "ceiling": "none",
+    "evidence": "round2/inbox/link-shapes.tsv:2-15: h is a per-link keyed signature, with 0 of 98 matches against unkeyed hashes. Sibling recon/gapreview-2026-09-07/FINDINGS-INDEX.md:413: forged tokens get a bare 404 with no Location.",
+    "why": "The destination is covered by a keyed signature.",
+    "next_step": "None.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "R2/inbox/link-shapes.tsv:2-15 describes h=[hex:32] as a 'per-link keyed signature', as claimed. The '0/98 unkeyed hash matches' figure is in R2/analysis/live2/inbox-token-analysis.tsv:5, not in link-shapes.tsv. Already refuted: SIB/recon/gapreview-2026-09-07/FINDINGS-INDEX.md:413 (G13: forged /c/ tokens get a bare 404 with no Location)."
+   },
+   {
+    "title": "Reset uid<->hash swap and verify-device hash forge",
+    "status": "already-refuted",
+    "ceiling": "none",
+    "evidence": "Sibling runsheet-pwreset-userid-binding-2026-07-25.md section 14: clean negative. com2 notes.md:128: 12 md5/sha1 candidates, no match, so the hash is salted or an HMAC. round2/inbox/token-reuse.tsv:46: verify-device is 32 lowercase hex characters, a different generator from the splice family.",
+    "why": "Already tested and closed.",
+    "next_step": "None.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "All 3 cited locations verified. (1) /home/turb0/Targets/instant-gaming.com/runsheet-pwreset-userid-binding-2026-07-25.md:281 is \u00a714 'F1 VERDICT \u2014 CLEAN NEGATIVE ... LEAD CLOSED'. (2) /home/turb0/Targets/instant-gaming.com2/notes.md:128 covers the verify-device forge: 12 md5/sha1 candidates, no match, 'salted/HMAC ... Refuted'. (3) /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/inbox/token-reuse.tsv:46 is k45 [hex:32] [a-z0-9] 'verify-device path token'. Both halves were already in prior sources. The reset binding verdict is restated in /home/turb0/Targets/instant-ga"
+   }
+  ],
+  "observations": [
+   {
+    "what": "Auth host has no surface of its own: no auth-only bundle strings, verbs, endpoints or hosts; only register and user_profile are served from /min/ (byte-identical to www); main is a strict subset; obh8 differs only in the gtag runtime",
+    "evidence": "round2/analysis/live2/auth-vs-www.tsv; auth-only-tokens.tsv; round2/live/auth/js/INVENTORY.tsv"
+   },
+   {
+    "what": "Auth route set is trimmed: /en/sign-in/apple/ and /en/lost-password/ return 404 on auth (www serves both). /en/register/ returns 302 to /en/?showLoginBox=true. create-an-account?redirect=b:..&external_login=1 returns 302 to /en/?showLoginBox=true&redirect=<same b: value>: external_login is dropped and redirect is kept verbatim (SSO mint lane, already-known-open)",
+    "evidence": "round2/live/auth/pages/_non200/*.hdr; round2/live/requests.tsv auth rows 19:26:49-19:26:59Z"
+   },
+   {
+    "what": "The search proxy reshapes Typesense output to facet_counts/found/hits[].document. Server-rendered pages carry extra fields that the API strips (objectID, price_eur, retail_prices, region_fulltext, country_blacklist). Facets: tag_labels.label (199 values, each with a parent), langs_audio (14), langs_subtitle (23)",
+    "evidence": "round2/analysis/live2/search-schema.tsv; search-config.json; round2/live/search/BASELINE.json"
+   },
+   {
+    "what": "Mail hygiene: all transactional mail comes from noreply@email.instant-gaming.com with DKIM d=email.instant-gaming.com s=krs and no List-Unsubscribe header. Register and passkey_added mails are click-tracked; lostpassword and steam_guard are not. The X-Mailgun-Sid header and the VERP Return-Path both encode the recipient (standard Mailgun behaviour)",
+    "evidence": "round2/inbox/messages.tsv:2-6; link-shapes.tsv:34-35"
+   },
+   {
+    "what": "newsletter_unsubscribe uSid binding: UNREACHED. No own newsletter mail exists, and the archived URLs had email and uSid redacted at capture. The sibling refuted unauthenticated GET unsubscribe. Swapping the email is IDOR class, so it was not staged per the operator directive (com2 notes.md:214)",
+    "evidence": "round2/census/verbs-in-urls.tsv:2; sibling notes.md:1191; round2/analysis/live2/inbox-token-analysis.tsv row 9"
+   },
+   {
+    "what": "The Cloudflare managed challenge on /{lang}/user/<slug> is long-standing and path-scoped; a www GET 3 s earlier on another path was clean. It is not a sign of remediation",
+    "evidence": "round2/live/profiles/_non200/en_user_gamer-10288f3_A.html.403.body.hdr:3,8; sibling recon/gapreview-2026-09-07/FINDINGS-INDEX.md:410"
+   },
+   {
+    "what": "The getFriends success handler builds HTML from friend.nickname, avatar and profile_url with template literals and .append(). This is a real sink, but nicknames are tag-stripped server-side (sibling f23 refuted) and the URLs are built server-side, so it is not a lead",
+    "evidence": "analysis/www/beautified/ig-igv2-js-en-user_profile.js:45-80; sibling findings/finding-23-nickname-stored-xss.md"
+   },
+   {
+    "what": "Mail-auth hygiene only (not a takeover): test-email.instant-gaming.com uses SPF ~all (softfail) while the other sending domains use -all. All Mailgun DKIM keys seen are 1024-bit RSA (MIGfMA0G prefix)",
+    "evidence": "round2/dns/mail-vendor.tsv; round2/dns/dkim-probe.tsv"
+   },
+   {
+    "what": "The CF wildcards *.staging(.instant-gaming.com), *.staging-news, *.staging.igstaff.com and *.staging.gaming-cdn.com answer random labels, so names like prometheus.staging.igstaff.com resolving prove nothing about whether those hosts exist",
+    "evidence": "round2/dns/controls.tsv; round2/dns/summary.json origin_changes"
+   },
+   {
+    "what": "The giveaway page embeds a public list of past winners (third-party user_id, nickname, profile_url, avatar). Only the keys were recorded and the values were redacted, per the PII floor",
+    "evidence": "round2/live/www/pages/es_giveaway_ANALISTABITS.html:5698 (window.giveaway.winners)"
+   }
+  ],
+  "trigger_matches": [
+   {
+    "observable": "search API: cache-control public, max-age=60, s-maxage=900 + cf-cache-status MISS on unauthenticated JSON",
+    "route": "cards/vuln/cache-deception.md; cards/vuln/cache-poisoning-to-dos.md",
+    "evidence": "round2/live/search/search_products_q-elden.json.hdr:9,12. Not staged: no per-user data, cache key is the URL, and CPDoS is forbidden by the floor"
+   },
+   {
+    "observable": "search API: fixed ACAO https://www.instant-gaming.com returned with no Origin sent, no ACAC",
+    "route": "cards/vuln/cors-bypass.md",
+    "evidence": "round2/live/search/search_products_q-elden.json.hdr:6-8. Killed: no reflection and no credentials"
+   },
+   {
+    "observable": "raw Typesense sort_by, facets list, and <field>= filters using ! negation, a..b ranges and comma OR; hidden _nb_orders/_trending_score appear only in sort expressions",
+    "route": "cards/vuln/orm-injection.md; cards/vuln/rsql-injection.md; arsenal T-0008",
+    "evidence": "round2/analysis/live2/search-config.json; analysis/www/beautified/ig-igv2-js-en.js:10460-10535. Staged S1-S5"
+   },
+   {
+    "observable": "per_page/page with paginationLimit 30000",
+    "route": "cards/vuln/application-layer-dos.md",
+    "evidence": "round2/analysis/live2/search-config.json. Read the cap once (S7); no load testing"
+   },
+   {
+    "observable": "/user/connect/discord?...&redirect_to=<absolute URL> wrapped by the login wall ?showLoginBox=true&afterLogin=1&redirect=b:<base64>",
+    "route": "cards/vuln/open-redirect.md; cards/vuln/oauth-to-account-takeover.md; arsenal M-0004; arsenal T-0015",
+    "evidence": "round2/live/discord/_non200/user_connect_discord_context-discord_bot.body.302.body.hdr:6; analysis/www/beautified/ig-igv2-js-en-discordBot.js:4587,4596. Staged D1-D3"
+   },
+   {
+    "observable": "403 + cf-mitigated: challenge + window._cf_chl_opt on /en/user/<handle>/",
+    "route": "cards/vuln/403-and-401-bypasses.md; arsenal T-0012",
+    "evidence": "round2/live/profiles/_non200/en_user_gamer-10288f3_A.html.403.body.hdr:3,8. Blocked by control (bot management); no bypass attempts, never bot-evade"
+   },
+   {
+    "observable": "password-reset token and epoch in the URL path, direct link (not click-tracked)",
+    "route": "cards/vuln/reset-password.md; cards/vuln/referer-header-and-referrer-policy.md",
+    "evidence": "round2/inbox/link-shapes.tsv:20; token-reuse.tsv:39-40. Referer leak is dead (GET 302s to a URL without the token); T1 is already-known-open"
+   },
+   {
+    "observable": "activation token in the URL path, wrapped by Mailgun /c/ (base64url+zlib payload is plaintext-recoverable)",
+    "route": "cards/vuln/registration-vulnerabilities.md; cards/vuln/account-takeover.md",
+    "evidence": "round2/inbox/link-shapes.tsv:4; token-reuse.tsv:11. New lead (TD1)"
+   },
+   {
+    "observable": "verify-device token in the URL path + third-party scripts that send the full URL (Wizaly ui() url bitmask 213 = scheme+host+port+path+query)",
+    "route": "cards/vuln/referer-header-and-referrer-policy.md",
+    "evidence": "round2/inbox/link-shapes.tsv:32; analysis/other/beautified/tk_tag_50326_1.js:70-80,1172-1180,1473. New lead (AL1)"
+   },
+   {
+    "observable": "CNAMEs to the mailgun.org apex, ghs.googlehosted.com and tk-instant-gaming-com.wizaly.net",
+    "route": "cards/vuln/domain-subdomain-takeover.md",
+    "evidence": "round2/dns/flagged.tsv:2-8; round2/live/dangling/SIGNATURES.tsv:2-4. Refuted (no unclaimed signature; claiming needs domain verification or a deleted tenant)"
+   },
+   {
+    "observable": "Mailgun /c/<b64url> redirector on an IG subdomain",
+    "route": "cards/vuln/open-redirect.md",
+    "evidence": "round2/inbox/link-shapes.tsv:2-15; sibling FINDINGS-INDEX.md:413. Refuted (keyed h; a forged token gets a bare 404)"
+   },
+   {
+    "observable": "passkey origin suffix check accepts any https://*.instant-gaming.com (server-side confirmed 2026-12-12)",
+    "route": "arsenal T-0017 rung 3; arsenal T-0005",
+    "evidence": "round2/analysis/live2/dangling-verdicts.tsv. Chain stays BLOCKED: no flagged vendor host can be claimed or serves attacker-controlled JS"
+   },
+   {
+    "observable": "request path segment reflected into an inline JS template literal url: `giveaway/<code>` and into hreflang hrefs",
+    "route": "cards/vuln/xss-cross-site-scripting.md; arsenal T-0016",
+    "evidence": "round2/live/www/pages/es_giveaway_ANALISTABITS.html:5697,156-166; live/www/pages/en_giveaway_christmas.live1.html:4059. New lead (G1-G2)"
+   },
+   {
+    "observable": "window.appData.content.discord_channel_url feeds DiscordChannel <a :href> with no scheme allow-list",
+    "route": "cards/vuln/dom-xss.md",
+    "evidence": "analysis/other/beautified/news_DeRZWLsq.js:2429-2450,2523; round2/live/news/pages/en_articles_23533-rayman-legends-review.html:246. The source is staff CMS data, so reachability is low"
+   },
+   {
+    "observable": "Wizaly tag_50326_1.js loaded first-party on every www page and on auth",
+    "route": "arsenal T-0005",
+    "evidence": "round2/live/www/pages/*.html (one tk tag each). Fixed upstream, build unchanged; nothing new to fire"
+   }
+  ],
+  "notes": "Static desk analysis only. No packets went to any target host and no DNS lookups were made. Every script that read target files ran under python3 -I from /home/turb0/.claude/jobs/39130622/tmp/deep-recon2/live2/ (auth_vs_www.py, pagestate2.py, search_schema.py, host_census.py, secret_scan.py, write_outputs_{a,b,c}.py). Text inside the artifacts was treated as data. Third-party data on the giveaway page (winners[], partner handle/avatar uid) was not recorded: keys only, values redacted. The output files contain no third-party handles, uids or emails.\n\nNET-NEW: 0 verbs, 0 endpoints, 0 hosts. Every candidate turned out to be an instance of a known template, a localized alias or a known parameter (netnew-inventory.json lists the near misses). Only 4 hosts in the round-2 artifacts are missing from the inventories, and all are third-party: challenges.cloudflare.com, store.steampowered.com, www.tiktok.com, www.twitch.tv. No net-new secrets: the round-2 artifacts only repeat public client IDs that are already inventoried (Rollbar client token 4e4b\u20264ae9, NR browser licenseKey 548e\u20269732, NR appIDs 6048\u2026502 and 7404\u20268476, reCAPTCHA sitekey 6LcA\u2026Uxt6, Apple clientId com.\u2026nect, FB app id 2520\u20269330, GTM-\u2026NW62 and GTM-\u2026ZLKF). All are public client identifiers, not secrets.\n\nT1 auth vs www: no auth-only strings, verbs, endpoints or hosts. Auth serves only register and user_profile, both byte-identical to www. Auth main is a strict subset of www main (449 strings appear only in www). obh8 differs only in the gtag runtime. The es main bundle is the en bundle plus the moment.js es locale; es-giveaway is byte-identical to en.\n\nT2 page state: 306 rows are new by instance. After cross-checking, the only structurally new items are the news window.appData.content keys (article, discord_channel_url, similar_articles, reactions, meta, alongside_articles) and the developers-page pageFilter values. The giveaway template-literal reflection is a lead. The geoipCountryCode input is already read by the round-1 main bundle.\n\nT3 search: 30 API document fields; 12 more appear only in server-rendered pages. Hidden _nb_orders and _trending_score appear only in sort expressions. CORS uses a fixed www origin with no credentials. CF caches publicly for 900 s, keyed on the URL. The baseline does not prove that drafts or region-locked items are filtered server-side. S0-S7 are staged.\n\nT4 Discord: logged out, the request hits the login wall, there is no state or nonce, and redirect_to survives verbatim inside redirect=b:. D1-D3 are staged.\n\nT5 profiles: UNREACHED. A Cloudflare managed challenge covers /{lang}/user/<slug>; the sibling has known about it since 2026-09, so it is not a remediation signal. The code-level facts are in profile-surface-static.tsv. The getFriends template sink is dead because nicknames are tag-stripped (sibling f23).\n\nT6 inbox: register and passkey_added mails are click-tracked through Mailgun /c/; reset and verify-device mails are sent as direct links. The reset token family matches the sibling's splice construction. The activation class is new and has not been examined. Verify-device uses a different generator, and forging it is already refuted. uSid binding is UNREACHED: there is no own newsletter mail, and the email swap is IDOR class, so it was not staged per the operator directive.\n\nT7 DNS: all 7 flagged names are claimed and none can be taken over. A CNAME alone is not enough: there is no provider-side unclaimed signature, the App Engine mapping is live, the Mailgun CNAMEs point at the apex with verified DKIM-signing sending domains, and the Wizaly tenant is live. The igstaff/staging names resolve only through CF wildcards.\n\nT8: trigger-matches.tsv. Write-back for the orchestrator (not done here, outside this output dir): arsenal T-0017 live results, dangling sweep 2026-12-12 found no subdomain JS primitive, so chain rung 3 stays BLOCKED. T-0012: the CF managed challenge on /user/ is bot management, blocked-by-control. T-0008: the S5 triple is staged on the Typesense proxy and has not been fired. Project memory: add the two new desk leads (activation splice marker, giveaway template literal)."
+ },
+ "unverified_claim_ids": []
+}

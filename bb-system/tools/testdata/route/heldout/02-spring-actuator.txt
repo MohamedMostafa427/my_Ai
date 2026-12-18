@@ -1,0 +1,15 @@
+# surface: ops.ledgerly.blind.example.test — unauthenticated external sweep, no accounts
+GET https://ops.ledgerly.blind.example.test/ -> 404  Content-Type: text/html;charset=UTF-8
+  body: "Whitelabel Error Page — This application has no explicit mapping for /error ... (type=Not Found, status=404)"
+GET https://ops.ledgerly.blind.example.test/actuator -> 200  Content-Type: application/vnd.spring-boot.actuator.v3+json
+  {"_links":{"self":{"href":"/actuator"},"health":{"href":"/actuator/health"},"env":{"href":"/actuator/env"},"heapdump":{"href":"/actuator/heapdump"},"mappings":{"href":"/actuator/mappings"}}}
+GET https://ops.ledgerly.blind.example.test/actuator/env -> 200
+  {"activeProfiles":["prod"],"propertySources":[{"name":"systemEnvironment","properties":{"SPRING_DATASOURCE_URL":{"value":"jdbc:postgresql://db-internal:5432/ledger"},"SPRING_DATASOURCE_PASSWORD":{"value":"******"}}}]}
+GET https://ops.ledgerly.blind.example.test/actuator/heapdump -> 200  Content-Type: application/octet-stream  Content-Length: 51380224
+GET https://ops.ledgerly.blind.example.test/h2-console -> 404  (Whitelabel Error Page)
+GET https://ops.ledgerly.blind.example.test/support/diagnostics/bundle.zip -> 401
+  WWW-Authenticate: Bearer realm="ops-support"
+  {"error":"unauthorized","message":"Full authentication is required to access this resource"}
+GET https://ops.ledgerly.blind.example.test/static/js/main.4c1f.js -> 200
+  bundle: fetch("/api/analytics/scalar",{method:"POST",body:JSON.stringify({metric:"settled",account_ids:selected,from:t0,to:t1})})
+POST https://ops.ledgerly.blind.example.test/api/analytics/scalar -> 401  WWW-Authenticate: Bearer realm="ledgerly"

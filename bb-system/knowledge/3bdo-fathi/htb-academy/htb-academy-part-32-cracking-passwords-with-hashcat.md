@@ -1,0 +1,690 @@
+# HTB Labs: Part 32 - Cracking Passwords with Hashcat - Full Solutions
+
+source: https://3bdo-fathi.github.io/posts/htb-academy-part-32-cracking-passwords-with-hashcat/
+
+Series navigation (top of a post). Styles live in assets/css/editorial.css 
+
+Welcome to Part 32 of our hands-on walkthrough series covering the Hack The Box (HTB) Academy Certified Penetration Testing Specialist (CPTS) track. This series breaks down offensive tradecraft from initial enumeration to privilege escalation, network pivoting, and Active Directory exploitation, focused on underlying mechanics and practical remediation.
+
+In this installment, we conduct an exhaustive technical deep-dive into Cracking Passwords with Hashcat (Tier I • Medium • Offensive). We break down the underlying mechanics of advanced password cracking with Hashcat, GPU acceleration, attack modes (0, 1, 3, 6, 7), rule-based cracking, and mask-based brute forcing, dissect hands-on offensive vectors, analyze realistic defensive telemetry, and walk through the lab exercises step-by-step with practical methodology notes.
+
+## Module Specifications & Target Architecture
+
+| Attribute | Specification |
+
+| Module Name | Cracking Passwords with Hashcat |
+
+| Official HTB Academy Track | https://academy.hackthebox.com/module/20 |
+
+| Curriculum Tier & Difficulty | Tier I • Medium |
+
+| Certification Pathway | HTB Certified Penetration Testing Specialist (CPTS) (Part 32 of 41) |
+
+| Author & Technical Attribution | Abdulrahman M. Fathi (0x3bdo) |
+
+| Content Focus | Hands-on Walkthrough & Remediation |
+
+## Key Technical Takeaways
+
+- Hashcat Performance Tuning: Optimizes GPU workload profiles (`-w 3`, `-w 4`) and tuning parameters for maximum hash processing speed.
+
+- Attack Modes Deep-Dive: Masters Straight (`-a 0`), Combination (`-a 1`), Brute-force/Mask (`-a 3`), and Hybrid attacks (`-a 6`, `-a 7`).
+
+- Rule-Based Wordlist Expansion: Applies mutation rules (`OneRuleToRuleThemAll`, `best64.rule`) to expand standard dictionaries with common user patterns.
+
+- Mask Attacks & Custom Charsets: Constructs targeted mask patterns (`?u?l?l?l?d?d?s`) and defines custom character sets for constrained brute-forcing.
+
+- Hash Formats Mastery: Identifies and cracks NTLM, Kerberos 5 TGS/AS-REP, Linux SHA-512, MD5, and bcrypt hashes.
+
+## Executive Summary & Assessment Scope
+
+Hashcat is recognized as the world’s fastest and most versatile password recovery utility, leveraging hardware GPU acceleration to test billions of candidate hashes per second against complex cryptographic algorithms.
+
+This module delivers a comprehensive technical guide to Hashcat operations. We explore GPU benchmarking, configure dictionary and mask attacks, write custom mutation rules, crack enterprise password hashes, and solve all module challenges with verified flags.
+
+## Hands-on Lab Walkthrough & Methodology
+
+### Cracking Passwords with Hashcat
+
+Lab Question (Page 1): Generate an MD5 hash of the password ‘HackTheBox123!’.
+
+Flag / Answer: `87946d0585ba62c0671b734cada46b41`
+
+#### Technical Methodology & Exploit Execution:
+
+`https://www.md5hashgenerator .com/`
+
+[img: Figure 1.1 — Lab execution and output verification (Page 1)]
+
+### Identifying Hashes
+
+Lab Question (Page 2): Create the XOR ciphertext of the password ‘opens3same’ using the key ‘academy’. (Answer format: \x00\x00\x00.…)
+
+Flag / Answer: `\x0e\x13\x04\n\x16^\n\x00\x0e\x04`
+
+#### Technical Methodology & Exploit Execution:
+
+we use a simple python script:
+from pwn import xor
+xor(“opens3same”, “academy”)
+
+Identifying Hashes:
+
+Lab Question: Identify the following hash: $S$D34783772bRXEx1aCsvY .bqgaaSu75XmVlKrW9Du8IQlvxHlmzLc
+
+Flag / Answer: `Drupal > v7.x`
+
+#### Technical Methodology & Exploit Execution:
+
+We use the tool ‘hashid’:
+*note – if needed we install it with pip (‘pip install hashid’)
+hashid
+‘$S$D34783772bRXEx1aCsvY.bqgaaSu75XmVlKrW9Du8IQlvxHlmzLc’
+
+[img: Figure 2.1 — Lab execution and output verification (Page 2)]
+Figure 2.1 — Lab execution and output verification (Page 2)
+
+[img: Figure 2.2 — Lab execution and output verification (Page 2)]
+Figure 2.2 — Lab execution and output verification (Page 2)
+
+### Hashcat Overview
+
+Lab Question (Page 3): What is the hash mode of the hash type Cisco -ASA MD5?
+
+Flag / Answer: `2410`
+
+#### Technical Methodology & Exploit Execution:
+
+we find it with the command:
+
+```
+1
+hashcat --example-hashes | grep 'Cisco-ASA MD5' -B 1
+```
+
+to look for examples hashes, but filter for ‘Cisco-ASA MD5’ , and present the line
+which contains that keyword, and the line above it (-B 1):
+
+[img: Figure 3.1 — Lab execution and output verification (Page 3)]
+Figure 3.1 — Lab execution and output verification (Page 3)
+
+### Dictionary Attack
+
+Lab Question (Page 4): Crack the following hash using the rockyou.txt wordlist: 0c352d5b2f45217c57bef9f8452ce376
+
+Flag / Answer: `cricket1`
+
+#### Technical Methodology & Exploit Execution:
+
+First, let’s start with downloading the rockyou.txt wordlist to the
+pwnbox:
+
+```
+1
+wget https://github.com/brannondorsey/naive-hashcat/releases/download/data/rockyou.txt -q
+```
+
+now, according to this hash analyzer, the hash we need to crack is MD5:
+
+Let’s put the hash in a ‘hash.txt’ file
+
+```
+1
+echo 0c352d5b2f45217c57bef9f8452ce376 > hash.txt
+```
+
+and begin to crack, to crack unsalted MS5 hash, we use the hashcat code 0:
+
+```
+1
+hashcat -m 0 hash.txt rockyou.txt
+```
+
+- *
+
+[img: Figure 4.1 — Lab execution and output verification (Page 4)]
+Figure 4.1 — Lab execution and output verification (Page 4)
+
+[img: Figure 4.2 — Lab execution and output verification (Page 4)]
+Figure 4.2 — Lab execution and output verification (Page 4)
+
+[img: Figure 4.3 — Lab execution and output verification (Page 4)]
+Figure 4.3 — Lab execution and output verification (Page 4)
+
+### Combination Attack
+
+Lab Question (Page 5): Using the Hashcat combination attack find the cleartext password of the following md5 hash: 19672a3f042ae1b592289f8333bf76c5. Use the supplementary wordlists shown at the end of this section.
+
+Flag / Answer: `frozenapple`
+
+#### Technical Methodology & Exploit Execution:
+
+for this question we are provided with 2 wordlists:
+
+We will put them in ‘wordlist1.txt’ and ‘wordlist2.txt’ respectively.
+Then we will proceed to replace the old hash with the new hash in ‘hash.txt.
+and then to crack the hash using the combined list using the command:
+
+```
+1
+hashcat -a 1 -m 0 hash.txt wordlist1.txt wordlist2.txt
+```
+
+- *
+
+[img: Figure 5.1 — Lab execution and output verification (Page 5)]
+Figure 5.1 — Lab execution and output verification (Page 5)
+
+[img: Figure 5.2 — Lab execution and output verification (Page 5)]
+Figure 5.2 — Lab execution and output verification (Page 5)
+
+[img: Figure 5.3 — Lab execution and output verification (Page 5)]
+Figure 5.3 — Lab execution and output verification (Page 5)
+
+### Mask Attack
+
+Lab Question (Page 6): Crack the following MD5 hash using a mask attack: 50a742905949102c961929823a2e8ca0. Use the following mask: -1 02 ‘HASHCAT?l?l?l?l?l20?1?d’
+
+Flag / Answer: `HASHCATqrstu2020`
+
+#### Technical Methodology & Exploit Execution:
+
+we update the hash in ‘hash.txt’ , and run the command:
+
+```
+1
+hashcat -a 3 -m 0 hash.txt HASHCAT?l?l?l?l?l20?1?d -1 02
+```
+
+- *
+
+[img: Figure 6.1 — Lab execution and output verification (Page 6)]
+Figure 6.1 — Lab execution and output verification (Page 6)
+
+[img: Figure 6.2 — Lab execution and output verification (Page 6)]
+Figure 6.2 — Lab execution and output verification (Page 6)
+
+### Hybrid Mode
+
+Lab Question (Page 7): Crack the following hash: 978078e7845f2fb2e20399d9e80475bc1c275e06 using the mask ?d?s.
+
+Flag / Answer: `hybridmaster9$`
+
+#### Technical Methodology & Exploit Execution:
+
+using the this hash analyzer – the hash is SHA1 hash:
+
+So we will use the command:
+
+```
+1
+hashcat -a 6 -m 100 hash.txt rockyou.txt '?d?s'
+```
+
+where ‘-m 100’ is for sha1:
+
+*
+*
+
+[img: Figure 7.1 — Lab execution and output verification (Page 7)]
+Figure 7.1 — Lab execution and output verification (Page 7)
+
+[img: Figure 7.2 — Lab execution and output verification (Page 7)]
+Figure 7.2 — Lab execution and output verification (Page 7)
+
+[img: Figure 7.3 — Lab execution and output verification (Page 7)]
+Figure 7.3 — Lab execution and output verification (Page 7)
+
+### Working with Rules
+
+Lab Question (Page 8): Crack the following SHA1 hash using the techniques taught for generating a custom rule: 46244749d1e8fb99c37ad4f14fccb601ed4ae283. Modify the example rule in the beginning of the section to append 2020 to the end of each password attempt.
+
+Flag / Answer: `R@c3c@r2020`
+
+#### Technical Methodology & Exploit Execution:
+
+having the hash in ‘hash.txt’ and the rockyou.txt – first we create the
+rule:
+
+```
+1
+echo 'c so0 si1 se3 ss5 sa@ $2 $0 $2 $0' > rule.txt
+```
+
+Then – we crack:
+
+```
+1
+hashcat -a 0 -m 100 hash.txt rockyou.txt -r rule.txt
+```
+
+*
+*
+
+[img: Figure 8.1 — Lab execution and output verification (Page 8)]
+Figure 8.1 — Lab execution and output verification (Page 8)
+
+[img: Figure 8.2 — Lab execution and output verification (Page 8)]
+Figure 8.2 — Lab execution and output verification (Page 8)
+
+[img: Figure 8.3 — Lab execution and output verification (Page 8)]
+Figure 8.3 — Lab execution and output verification (Page 8)
+
+### Cracking Common Hashes
+
+Lab Question (Page 9): Crack the following hash: 7106812752615cdfe427e01b98cd4083
+
+Flag / Answer: `Password22$`
+
+#### Technical Methodology & Exploit Execution:
+
+using the hash identifier:
+
+The hash is NTLM hash
+
+Then we proceed to crack with the same rule from ‘Hybrid Mode’ section:
+
+```
+1
+hashcat -a 6 -m 1000 hash.txt rockyou.txt '?d?s'
+```
+
+using ‘-m 1000’ for NTLM cracking:
+
+*
+*
+
+[img: Figure 9.1 — Lab execution and output verification (Page 9)]
+Figure 9.1 — Lab execution and output verification (Page 9)
+
+[img: Figure 9.2 — Lab execution and output verification (Page 9)]
+Figure 9.2 — Lab execution and output verification (Page 9)
+
+[img: Figure 9.3 — Lab execution and output verification (Page 9)]
+Figure 9.3 — Lab execution and output verification (Page 9)
+
+Lab Question (Page 10): Extract the hash from the attached 7-Zip file, crack the hash, and submit the value of the flag.txt file contained inside the archive.
+
+Flag / Answer: `3c0e87a0396cb26d5b80dc03eeef8ea0`
+
+#### Technical Methodology & Exploit Execution:
+
+first, we will download the attached file and unzip it:
+
+```
+1
+wget
+```
+
+`https://academy.hackthebox.com/storage/modules/20/Misc_hashe`
+s.zip -q
+
+```
+1
+unzip Misc_hashes.zip
+```
+
+- *
+
+To get the ‘hashcat.7z’ file.
+Upon extraction attempt, we will be required a password:
+
+So we need to extract the hash and crack it. We will use the tool ‘7z2hashcat’ .
+We download it:
+
+```
+1
+wget https://raw.githubusercontent.com/philsmd/7z2hashcat/master/7z2hashcat.pl
+```
+
+[img: Figure 10.1 — Lab execution and output verification (Page 10)]
+Figure 10.1 — Lab execution and output verification (Page 10)
+
+[img: Figure 10.2 — Lab execution and output verification (Page 10)]
+Figure 10.2 — Lab execution and output verification (Page 10)
+
+[img: Figure 10.3 — Lab execution and output verification (Page 10)]
+Figure 10.3 — Lab execution and output verification (Page 10)
+
+#### Technical Methodology & Exploit Execution:
+
+```
+1
+hashcat -a 0 -m 11600 hash.txt rockyou.txt
+```
+
+where  -m 11600 is for 7z hashes:
+
+*
+*
+
+[img: Figure 11.1 — Lab execution and output verification (Page 11)]
+Figure 11.1 — Lab execution and output verification (Page 11)
+
+[img: Figure 11.2 — Lab execution and output verification (Page 11)]
+Figure 11.2 — Lab execution and output verification (Page 11)
+
+[img: Figure 11.3 — Lab execution and output verification (Page 11)]
+Figure 11.3 — Lab execution and output verification (Page 11)
+
+The ‘hashcat.7z’ password is 123456789a.
+We can now extract the hashcat.7z for the flag:
+
+→
+
+[img: Figure 12.1 — Lab execution and output verification (Page 12)]
+Figure 12.1 — Lab execution and output verification (Page 12)
+
+[img: Figure 12.2 — Lab execution and output verification (Page 12)]
+Figure 12.2 — Lab execution and output verification (Page 12)
+
+[img: Figure 12.3 — Lab execution and output verification (Page 12)]
+Figure 12.3 — Lab execution and output verification (Page 12)
+
+### Cracking Wireless (WPA/WPA2) Handshakes with Hashcat
+
+Lab Question (Page 13): Perform MIC cracking using the attached .cap file.
+
+Flag / Answer: `1212312121`
+
+#### Technical Methodology & Exploit Execution:
+
+First, we will download and extract the ‘corp_question1-01.cap’ file:
+
+```
+1
+wget
+```
+
+`https://academy.hackthebox.com/storage/modules/20/Hashcat_wi`
+reless1.zip -q
+
+```
+1
+unzip Hashcat_wireless1.zip
+```
+
+Now we will compile the tool ‘hcxpcapngtool’ (pre installed in the pwnbox) to
+extract the hash from the ‘corp_question-01.cap’:
+hcxpcapngtool -o mic_to_crack.22000 corp_question1-01.cap
+
+*
+*
+
+[img: Figure 13.1 — Lab execution and output verification (Page 13)]
+Figure 13.1 — Lab execution and output verification (Page 13)
+
+[img: Figure 13.2 — Lab execution and output verification (Page 13)]
+Figure 13.2 — Lab execution and output verification (Page 13)
+
+[img: Figure 13.3 — Lab execution and output verification (Page 13)]
+Figure 13.3 — Lab execution and output verification (Page 13)
+
+Lab Question (Page 14): Extract the PMKID hash from the attached .cap file and crack it.
+
+Flag / Answer: `1password`
+
+#### Technical Methodology & Exploit Execution:
+
+the cracking process is identical to the previous question, only here
+we use the commands:
+hcxpcapngtool -o mic_to_crack2.22000
+cracking_pmkid_question2.cap
+
+```
+1
+hashcat -m 22000 mic_to_crack2.22000 rockyou.txt
+```
+
+(the original file is ‘cracking_pmkid_question2.cap’, then the hash is extracted
+to ‘mic_to_crack2.22000’)
+
+[img: Figure 14.1 — Lab execution and output verification (Page 14)]
+Figure 14.1 — Lab execution and output verification (Page 14)
+
+[img: Figure 14.2 — Lab execution and output verification (Page 14)]
+Figure 14.2 — Lab execution and output verification (Page 14)
+
+### Capstone: Skills Assessment
+
+Lab Question (Page 15): What type of hash did your colleague obtain from the SQL injection attack?
+
+Flag / Answer: `SHA-1`
+
+#### Technical Methodology & Exploit Execution:
+
+while we can use the hash identifier website, for exact answer format
+we will use the tool ‘hashid’:
+hashid 0c67ac18f50c5e6b9398bfe1dc3e156163ba10ef
+
+Lab Question: What is the cleartext password for the hash obtained from SQL injection in example 1?
+
+Flag / Answer: `flower1`
+
+#### Technical Methodology & Exploit Execution:
+
+We crack the hash with rockyou wordlist with ‘-m 100’ hsahcat code
+for sha1 hashes:
+
+```
+1
+hashcat -m 100 hash.txt rockyou.txt
+```
+
+where the hash is  put in ‘hash.txt’:
+
+- *
+
+[img: Figure 15.1 — Lab execution and output verification (Page 15)]
+Figure 15.1 — Lab execution and output verification (Page 15)
+
+[img: Figure 15.2 — Lab execution and output verification (Page 15)]
+Figure 15.2 — Lab execution and output verification (Page 15)
+
+[img: Figure 15.3 — Lab execution and output verification (Page 15)]
+Figure 15.3 — Lab execution and output verification (Page 15)
+
+Lab Question (Page 16): What is the cleartext password value for the NetNTLMv2 hash?
+
+Flag / Answer: `bubbles1`
+
+#### Technical Methodology & Exploit Execution:
+
+we put the NTLMv2 hash in a file ‘hash2.txt’, and proceed the same as
+the hash before it, only in here we use the hashcat code ‘-m 5600’ for NTLMv2
+hashes:
+
+```
+1
+hashcat -m 1000 hash2.txt rockyou.txt
+```
+
+- *
+
+Lab Question: Crack the TGS ticket obtained from the Kerberoasting attack.
+
+Flag / Answer: `p@ssw0rdadmin`
+
+#### Technical Methodology & Exploit Execution:
+
+We put the hash in ‘hash3.txt’ file, and run the hashcat for Kerberos
+hash – ‘-m 13100’:
+
+```
+1
+hashcat -m 13100 hash3.txt rockyou.txt
+```
+
+- *
+
+[img: Figure 16.1 — Lab execution and output verification (Page 16)]
+Figure 16.1 — Lab execution and output verification (Page 16)
+
+[img: Figure 16.2 — Lab execution and output verification (Page 16)]
+Figure 16.2 — Lab execution and output verification (Page 16)
+
+[img: Figure 16.3 — Lab execution and output verification (Page 16)]
+Figure 16.3 — Lab execution and output verification (Page 16)
+
+[img: Figure 16.4 — Lab execution and output verification (Page 16)]
+Figure 16.4 — Lab execution and output verification (Page 16)
+
+Lab Question (Page 17): What is the cleartext password value for the MS Cache 2 hash?
+
+Flag / Answer: `welcome1`
+
+#### Technical Methodology & Exploit Execution:
+
+we put the hash in ‘hash4.txt’ file, and run the hashcat for with code
+‘-m 2100’:
+
+```
+1
+hashcat -m 2100 hash4.txt rockyou.txt
+```
+
+- *
+
+Lab Question: After cracking the NTLM password hashes contained in the NTDS.dit file, perform an analysis of the results and find out the MOST common password in the INLANEFREIGHT .LOCAL domain.
+
+Flag / Answer: `freight1`
+
+#### Technical Methodology & Exploit Execution:
+
+First, we will extract the ‘DC01.inlanefreight.local.ntds’ file from the
+provided zip file they give.
+
+In it, are the various hashes of the various domain users:
+
+[img: Figure 17.1 — Lab execution and output verification (Page 17)]
+Figure 17.1 — Lab execution and output verification (Page 17)
+
+[img: Figure 17.2 — Lab execution and output verification (Page 17)]
+Figure 17.2 — Lab execution and output verification (Page 17)
+
+[img: Figure 17.3 — Lab execution and output verification (Page 17)]
+Figure 17.3 — Lab execution and output verification (Page 17)
+
+Where the NTLM hash is the right-most hash.
+
+We will use the following python script to determine which NTLM hash appears
+the most:
+from collections import Counter
+
+# File path
+file_path = ‘DC01.inlanefreight.local.ntds’
+
+# Read and process the file
+with open(file_path, ‘r’) as file:
+ntlm_hashes = []
+for line in file:
+parts = line.strip().split(‘:’)
+if len(parts) > 3:  # Ensure there are enough parts
+ntlm_hash = parts[3]  # The NTLM hash is the 4th
+field
+ntlm_hashes.append(ntlm_hash)
+
+# Count occurrences of each NTLM hash
+hash_counts = Counter(ntlm_hashes)
+
+# Find the most common NTLM hash
+most_common_hash = hash_counts.most_common(1)
+
+if most_common_hash:
+print(“\nMost Common NTLM Hash:”)
+print(f”{most_common_hash[0][0]}:
+{most_common_hash[0][1]} occurrences”)
+
+let’s see this in action:
+
+The hash ‘db3a9af5e74be03220d213b47ef25b53’ appears the most – 43 times.
+
+All we are left to do is to put the hash in the file ‘hash.txt’ and crack it:
+
+```
+1
+hashcat -m 1000 hash.txt rockyou.txt
+```
+
+[img: Figure 19.1 — Lab execution and output verification (Page 19)]
+Figure 19.1 — Lab execution and output verification (Page 19)
+
+[img: Figure 19.2 — Lab execution and output verification (Page 19)]
+Figure 19.2 — Lab execution and output verification (Page 19)
+
+[img: Figure 19.3 — Lab execution and output verification (Page 19)]
+Figure 19.3 — Lab execution and output verification (Page 19)
+
+## Enterprise Defense & Mitigation Blueprint
+
+To neutralize the attack vectors demonstrated throughout this module, security engineers and infrastructure administrators should implement layered defense-in-depth controls:
+
+- Principle of Least Privilege (PoLP): Strictly segregate administrative rights, isolate service accounts into managed domains (gMSAs), and strip unnecessary capabilities (`CAP_SETUID`, `SeImpersonatePrivilege`).
+
+- Input Validation & Parameterization: Neutralize command injection, LFI, and parameter tampering at the source by utilizing strict type allowlists, parameterized ORMs, and secure input sanitization.
+
+- Network Boundary Segmentation: Isolate sensitive internal management ports (SSH, WinRM, SMB, RDP, SQL) behind bastion hosts and multi-factor VPN gateways with network-level microsegmentation.
+
+- Telemetry & Threat Detection: Forward audit logs (Sysmon, Windows Event Logs, Linux Auditd, Zeek) to a centralized SIEM with behavioral rules targeting anomalous process spawning (`cmd.exe` from `w3wp.exe`, unexpected SUID execution, or mass port probing).
+
+## MITRE ATT&CK Mapping & Threat Matrix
+
+| Security Domain | Mapping Specification |
+
+| Primary Tactic | Enterprise Penetration Testing & Adversary Simulation |
+
+| Mitre Techniques | T1110.002, T1555 |
+
+| Common Weakness Enumerations | CWE-522, CWE-328 |
+
+### Adversary Tradecraft & Technique Breakdown
+
+| Technique ID | Technique Name | Tactic | Applied Offensive / Defensive Context |
+
+| T1110.002 | Brute Force: Password Cracking | Credential Access | Accelerated GPU-based password hash cracking |
+
+| T1555 | Credentials from Password Stores | Credential Access | Cracking hashes dumped from Active Directory or local shadow files |
+
+### Identified Common Weakness Enumerations (CWE)
+
+- [CWE-522 : Insufficiently Protected Credentials](https://cwe.mitre.org/data/definitions/522.html)
+
+- [CWE-328 : Use of Weak Hash](https://cwe.mitre.org/data/definitions/328.html)
+
+## Detection Engineering & Defensive Countermeasures
+
+Modern enterprise security programs must implement proactive, layered defense-in-depth controls to detect and mitigate the techniques covered in this module:
+
+- Enforce enterprise password filters (e.g., Azure AD Password Protection) to block passwords matching known leaked dictionary entries.
+
+- Migrate from legacy NTLM and MD5/SHA1 storage to modern slow-hashing functions (Argon2id, PBKDF2 with high iterations).
+
+- Monitor compromised credential repositories (HaveIBeenPwned API) to continuously flag compromised internal user accounts.
+
+## Authoritative References & Recommended Reading
+
+- [HTB Academy: Cracking Passwords with Hashcat](https://academy.hackthebox.com/module/20) — Official Hack The Box curriculum track
+
+- [Hashcat Official Wiki & Manual](https://hashcat.net/wiki/) — Complete guide to attack modes (-a 0, 1, 3, 6, 7) and rule files
+
+- [Hashcat Example Hashes](https://hashcat.net/wiki/doku.php?id=example_hashes) — List of supported hash modes and formats
+
+- [NIST SP 800-63B: Password Storage Recommendations](https://pages.nist.gov/800-63-3/sp800-63b.html) — Standard government guidelines for hash security
+
+ Fast Lab Solutions & Flags Summary Cheatsheet Component 
+
+Exercise Summary
+
+### Questions & Targets Summary
+
+        Quick reference table of questions, target commands, and checkpoints covered in this module.
+      
+
+0 Questions
+
+| Page / # | Lab Question | Flag / Answer | Walkthrough |
+
+ Bottom Series Next/Previous Controls 
+
+← Previous in series HTB Labs: Part 31 - Session Security - Full Solutions
+Next in series → HTB Labs: Part 33 - Using the Metasploit Framework - Full Solutions

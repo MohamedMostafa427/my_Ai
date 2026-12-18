@@ -1,0 +1,1607 @@
+page	kind	html_line	type/method	key	value_or_detail	vs_prior_html
+en.html	meta	7		robots	index,follow,all	known
+en.html	meta	9		description	Buy your video games cheaper for PC and consoles, with the best deals, offers, p	known
+en.html	meta	14		keywords	Video games, PC, consoles, cheaper, deals, offers, promotions, discounts	known
+en.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known
+en.html	meta	16		format-detection	telephone=no	known
+en.html	meta	20		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known
+en.html	window-global	49	expr	window.askCookiesConsent		known
+en.html	window-global	49	number/bool	window.isCookiesConsentAsked		known
+en.html	window-global	49	object	window.URLS		known
+en.html	window-global	49	string	window.ASSETS_VERSION		known
+en.html	window-global	49	expr	window.isUAG		known
+en.html	window-global	49	expr	window.isUAGIGNews		known
+en.html	window-global	49	expr	window.isUAGIG		known
+en.html	window-global	49	expr	window.isMobile		known
+en.html	window-global	49	expr	window.isIOS		known
+en.html	window-global	49	object	window.user		known
+en.html	window-global	49	object	window.currencies		known
+en.html	window-global	49	object	window.globalLangs		known
+en.html	window-global	49	object	window.langs		known
+en.html	window-global	49	number/bool	window.MIN_PASSWORD_LENGTH		known
+en.html	url-field	49		WEB	https://www.instant-gaming.com	n/a
+en.html	url-field	49		CDN	https://gaming-cdn.com/	known
+en.html	window-global	119	expr	window.dataLayer		known
+en.html	url-field	157		context	https://schema.org	known
+en.html	url-field	157		id	https://www.instant-gaming.com/#organization	known
+en.html	url-field	157		url	https://www.instant-gaming.com/	known
+en.html	url-field	157		logo	https://www.instant-gaming.com/themes/igv2/images/logos/logo-instant-gaming.svg	known
+en.html	url-field	157		url	https://www.instant-gaming.com/en/support/	known
+en.html	url-field	157		returnPolicyCategory	https://schema.org/MerchantReturnFiniteReturnWindow	known
+en.html	url-field	157		returnFees	https://schema.org/FreeReturn	known
+en.html	url-field	157		refundType	https://schema.org/FullRefund	known
+en.html	url-field	157		merchantReturnLink	https://www.instant-gaming.com/en/terms-of-use/	known
+en.html	url-field	157		id	https://www.instant-gaming.com/#website	known
+en.html	url-field	157		url	https://www.instant-gaming.com/en/	known
+en.html	url-field	157		id	https://www.instant-gaming.com/#organization	known (dup of en.html)
+en.html	url-field	157		urlTemplate	https://www.instant-gaming.com/en/search/?q={search_term_string}	known
+en.html	form	352	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known
+en.html	form-input	364	input	q	form=https://www.instant-gaming.com/en/search/	known
+en.html	window-global	384	string	window._SEARCH_RESULT_		known
+en.html	window-global	384	string	window._SEARCH_RESULTS_		known
+en.html	window-global	384	object	window.searchEngineConfig		known
+en.html	url-field	384		url	https://search.instant-gaming.com/search/products	known
+en.html	window-global	1124	object	window.cart		known
+en.html	window-global	1148	string	window.langs.signInError		known
+en.html	window-global	1148	string	window.langs.uagUpdateAppleSignIn		known
+en.html	window-global	1148	string	window.ROLLBAR_ACCESS_TOKEN		known
+en.html	window-global	1148	number/bool	window.loginOriginUrl		known
+en.html	window-global	3768	object	window.searchSort		known
+en.html	window-global	3768	object	window.searchConfig		known
+en.html	window-global	3768	string	window.searchBaseUrl		known
+en.html	window-global	3768	string	window.developerBaseUrl		known
+en.html	window-global	3768	object	window.searchLanguages		known
+en.html	window-global	3768	object	window.filtersConfiguration		known
+en.html	data-attr-url	3881	img	data-src	https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1797091200	known
+en.html	data-attr-url	3942	img	data-src	https://gaming-cdn.com/images/products/22745/380x218/call-of-duty-modern-warfare-4-vault-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1797091200	known
+en.html	data-attr-url	4000	img	data-src	https://gaming-cdn.com/images/products/22761/380x218/cronos-lazarus-pc-steam-cover.jpg?v=1797091200	known
+en.html	data-attr-url	4061	img	data-src	https://gaming-cdn.com/images/products/23585/380x218/ea-sports-fc-27-xbox-series-x-s-xbox-one-microsoft-store-cover.jpg?v=1797091200	known
+en.html	data-attr-url	4228	img	data-src	https://gaming-cdn.com/images/products/22994/380x218/fable-premium-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1797091200	known
+en.html	data-attr-url	4410	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	4467	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	4524	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	4581	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	4638	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	4695	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	4752	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	4809	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	4889	img	data-src	https://gaming-cdn.com/images/products/1263/380x218/assetto-corsa-pc-steam-cover.jpg?v=1797091200	known
+en.html	data-attr-url	4942	img	data-src	https://gaming-cdn.com/images/products/22952/380x218/roblox-1000-robux-pc-cover.jpg?v=1797091200	known
+en.html	data-attr-url	4991	img	data-src	https://gaming-cdn.com/images/products/442/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5044	img	data-src	https://gaming-cdn.com/images/products/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5096	img	data-src	https://gaming-cdn.com/images/products/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5148	img	data-src	https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1797091200	known (dup of en.html)
+en.html	data-attr-url	5204	img	data-src	https://gaming-cdn.com/images/products/5679/380x218/red-dead-redemption-2-pc-game-rockstar-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5257	img	data-src	https://gaming-cdn.com/images/products/2757/380x218/injustice-2-legendary-edition-pc-steam-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5310	img	data-src	https://gaming-cdn.com/images/products/1611/380x218/human-fall-flat-pc-mac-game-steam-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5363	img	data-src	https://gaming-cdn.com/images/products/2356/380x218/nintendo-eshop-card-15eur-switch-switch-2-nintendo-eshop-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5516	img	data-src	https://gaming-cdn.com/images/products/14205/450x258/phantom-blade-zero-pc-steam-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5545	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	5598	img	data-src	https://gaming-cdn.com/images/products/9378/450x258/thymesia-pc-steam-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5627	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	5678	img	data-src	https://gaming-cdn.com/images/products/23880/450x258/crimson-desert-enhanced-charting-the-unknown-pc-mac-steam-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5707	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known
+en.html	data-attr-url	5758	img	data-src	https://gaming-cdn.com/images/products/19420/450x258/shadow-gambit-the-cursed-crew-pc-game-steam-europe-and-us-and-canada-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5787	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en.html	data-attr-url	5871	img	data-src	https://gaming-cdn.com/images/products/22643/380x218/shift-at-midnight-pc-steam-cover.jpg?v=1797091200	known
+en.html	data-attr-url	5923	img	data-src	https://gaming-cdn.com/images/products/12335/380x218/no-more-room-in-hell-2-pc-steam-cover.jpg?v=1797091200	known
+en.html	data-attr-url	6932	img	data-src	https://gaming-cdn.com/images/products/1245/380x218/syberia-2-pc-mac-game-steam-cover.jpg?v=1649154325	known
+en.html	data-attr-url	6988	img	data-src	https://gaming-cdn.com/images/products/23712/380x218/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380	known
+en.html	data-attr-url	7044	img	data-src	https://gaming-cdn.com/images/products/4732/380x218/rover-rescue-pc-game-steam-cover.jpg?v=1716392912	known
+en.html	data-attr-url	7100	img	data-src	https://gaming-cdn.com/images/products/18024/380x218/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162	known
+en.html	data-attr-url	7159	img	data-src	https://gaming-cdn.com/images/products/13400/380x218/dead-island-2-xbox-one-xbox-series-x-s-game-microsoft-store-cover.jpg?v=1739359692	known
+en.html	data-attr-url	7218	img	data-src	https://gaming-cdn.com/images/products/15004/380x218/ea-sports-fc-24-5900-fc-points-5900-fc-pc-game-ea-app-cover.jpg?v=1718719089	known
+en.html	url-field	7470		context	https://schema.org	known (dup of en.html)
+en.html	window-global	9409	object	window.searchAlternateLinks		known
+en.html	url-field	9409		fr	https://www.instant-gaming.com/fr/rechercher/	known
+en.html	url-field	9409		en	https://www.instant-gaming.com/en/search/	known
+en.html	url-field	9409		de	https://www.instant-gaming.com/de/suche/	known
+en.html	url-field	9409		es	https://www.instant-gaming.com/es/busquedas/	known
+en.html	url-field	9409		it	https://www.instant-gaming.com/it/ricerca/	known
+en.html	url-field	9409		pt	https://www.instant-gaming.com/pt/pesquisar/	known
+en.html	url-field	9409		da	https://www.instant-gaming.com/da/soeg/	known
+en.html	url-field	9409		nl	https://www.instant-gaming.com/nl/zoek/	known
+en.html	url-field	9409		pl	https://www.instant-gaming.com/pl/szukaj/	known
+en.html	url-field	9409		br	https://www.instant-gaming.com/br/pesquisar/	known
+en.html	data-attr-url	9478	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuLw%3D%3D	known
+en.html	form	9496	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known
+en.html	form-input	9503	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known
+en.html	form-input	9516	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known
+en.html	form-input	9525	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known
+en.html	form-input	9533	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known
+en.html	form-input	9540	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known
+en.html	form-input	9549	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known
+en.html	form-input	9810	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known
+en.html	form-input	9819	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known
+en.html	form-input	9851	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known
+en.html	form-input	9852	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known
+en.html	form-input	9853	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known
+en.html	form	9879	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known
+en.html	form-input	9892	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en.html	form-input	9902	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en.html	form-input	9936	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en.html	form	9943	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known
+en.html	form-input	9961	number	tfa_code	form=https://www.instant-gaming.com/en/	known
+en.html	form-input	10014	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en.html	form-input	10015	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en.html	form-input	10016	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en.html	window-global	10023	object	window.IG_APPLE_INIT		known
+en.html	url-field	10023		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known
+en.html	window-global	10032	number/bool	window.show2FA		known
+en.html	window-global	10032	string	window.passkeyGenericError		known
+en.html	window-global	10167	object	window.__CF$cv$params		known
+en_bestsellers.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_bestsellers.html	meta	9		description	Best Sellers: The Top 50 Steam, Origin, Uplay items on Instant Gaming	known (dup of en.html)
+en_bestsellers.html	meta	14		keywords	top,50,best,sellers,instant,gaming	known (dup of en.html)
+en_bestsellers.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_bestsellers.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_bestsellers.html	meta	18		ig-usid		known
+en_bestsellers.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_bestsellers.html	window-global	49	expr	window.askCookiesConsent		known (dup of en.html)
+en_bestsellers.html	window-global	49	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_bestsellers.html	window-global	49	object	window.URLS		known (dup of en.html)
+en_bestsellers.html	window-global	49	string	window.ASSETS_VERSION		known (dup of en.html)
+en_bestsellers.html	window-global	49	expr	window.isUAG		known (dup of en.html)
+en_bestsellers.html	window-global	49	expr	window.isUAGIGNews		known (dup of en.html)
+en_bestsellers.html	window-global	49	expr	window.isUAGIG		known (dup of en.html)
+en_bestsellers.html	window-global	49	expr	window.isMobile		known (dup of en.html)
+en_bestsellers.html	window-global	49	expr	window.isIOS		known (dup of en.html)
+en_bestsellers.html	window-global	49	object	window.user		known (dup of en.html)
+en_bestsellers.html	window-global	49	object	window.currencies		known (dup of en.html)
+en_bestsellers.html	window-global	49	object	window.globalLangs		known (dup of en.html)
+en_bestsellers.html	window-global	49	object	window.langs		known (dup of en.html)
+en_bestsellers.html	window-global	49	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_bestsellers.html	url-field	49		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_bestsellers.html	url-field	49		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_bestsellers.html	window-global	119	expr	window.dataLayer		known (dup of en.html)
+en_bestsellers.html	form	348	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_bestsellers.html	form-input	360	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_bestsellers.html	window-global	370	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_bestsellers.html	window-global	370	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_bestsellers.html	window-global	370	object	window.searchEngineConfig		known (dup of en.html)
+en_bestsellers.html	url-field	370		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_bestsellers.html	window-global	1110	object	window.cart		known (dup of en.html)
+en_bestsellers.html	window-global	1134	string	window.langs.signInError		known (dup of en.html)
+en_bestsellers.html	window-global	1134	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_bestsellers.html	window-global	1134	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_bestsellers.html	window-global	1134	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_bestsellers.html	window-global	3754	object	window.searchSort		known (dup of en.html)
+en_bestsellers.html	window-global	3754	object	window.searchConfig		known (dup of en.html)
+en_bestsellers.html	window-global	3754	string	window.searchBaseUrl		known (dup of en.html)
+en_bestsellers.html	window-global	3754	string	window.developerBaseUrl		known (dup of en.html)
+en_bestsellers.html	window-global	3754	object	window.searchLanguages		known (dup of en.html)
+en_bestsellers.html	window-global	3754	object	window.filtersConfiguration		known (dup of en.html)
+en_bestsellers.html	data-attr-url	3791	img	data-src	https://gaming-cdn.com/images/products/1263/380x218/assetto-corsa-pc-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	3844	img	data-src	https://gaming-cdn.com/images/products/22952/380x218/roblox-1000-robux-pc-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	3893	img	data-src	https://gaming-cdn.com/images/products/442/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	3946	img	data-src	https://gaming-cdn.com/images/products/24543/380x218/roblox-500-robux-pc-cover.jpg?v=1797091200	known
+en_bestsellers.html	data-attr-url	3996	img	data-src	https://gaming-cdn.com/images/products/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	4048	img	data-src	https://gaming-cdn.com/images/products/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	4100	img	data-src	https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	4156	img	data-src	https://gaming-cdn.com/images/products/5679/380x218/red-dead-redemption-2-pc-game-rockstar-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	4209	img	data-src	https://gaming-cdn.com/images/products/15168/380x218/roblox-2000-robux-pc-cover.jpg?v=1797091200	known
+en_bestsellers.html	data-attr-url	4259	img	data-src	https://gaming-cdn.com/images/products/13504/380x218/roblox-100-robux-pc-cover.jpg?v=1797091200	known
+en_bestsellers.html	data-attr-url	4305	img	data-src	https://gaming-cdn.com/images/products/2757/380x218/injustice-2-legendary-edition-pc-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	4358	img	data-src	https://gaming-cdn.com/images/products/2356/380x218/nintendo-eshop-card-15eur-switch-switch-2-nintendo-eshop-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	4411	img	data-src	https://gaming-cdn.com/images/products/1611/380x218/human-fall-flat-pc-mac-game-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_bestsellers.html	data-attr-url	4464	img	data-src	https://gaming-cdn.com/images/products/19387/380x218/warhammer-40-000-rogue-trader-season-pass-2-pc-mac-steam-cover.jpg?v=1797091200	known
+en_bestsellers.html	data-attr-url	4509	img	data-src	https://gaming-cdn.com/images/products/141/380x218/guild-wars-2-2000-gems-pc-ncsoft-cover.jpg?v=1797091200	known
+en_bestsellers.html	data-attr-url	4562	img	data-src	https://gaming-cdn.com/images/products/18880/380x218/roblox-300-robux-pc-cover.jpg?v=1797091200	known
+en_bestsellers.html	data-attr-url	4612	img	data-src	https://gaming-cdn.com/images/products/23788/380x218/fatal-fury-city-of-the-wolves-pc-steam-cover.jpg?v=1797091200	known
+en_bestsellers.html	window-global	4662	string	window.badge		known
+en_bestsellers.html	window-global	4662	string	window.price_format		known
+en_bestsellers.html	window-global	6582	object	window.searchAlternateLinks		known (dup of en.html)
+en_bestsellers.html	url-field	6582		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_bestsellers.html	url-field	6582		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_bestsellers.html	url-field	6582		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_bestsellers.html	url-field	6582		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_bestsellers.html	url-field	6582		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_bestsellers.html	url-field	6582		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_bestsellers.html	url-field	6582		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_bestsellers.html	url-field	6582		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_bestsellers.html	url-field	6582		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_bestsellers.html	url-field	6582		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_bestsellers.html	data-attr-url	6651	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL2Jlc3RzZWxsZXJzLw%3D%3D	known
+en_bestsellers.html	form	6669	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_bestsellers.html	form-input	6676	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_bestsellers.html	form-input	6689	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_bestsellers.html	form-input	6698	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_bestsellers.html	form-input	6706	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_bestsellers.html	form-input	6713	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_bestsellers.html	form-input	6722	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_bestsellers.html	form-input	6983	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_bestsellers.html	form-input	6992	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_bestsellers.html	form-input	7024	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_bestsellers.html	form-input	7025	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_bestsellers.html	form-input	7026	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_bestsellers.html	form	7052	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_bestsellers.html	form-input	7065	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_bestsellers.html	form-input	7075	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_bestsellers.html	form-input	7109	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_bestsellers.html	form	7116	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_bestsellers.html	form-input	7134	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_bestsellers.html	form-input	7187	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_bestsellers.html	form-input	7188	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_bestsellers.html	form-input	7189	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_bestsellers.html	window-global	7196	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_bestsellers.html	url-field	7196		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_bestsellers.html	window-global	7205	number/bool	window.show2FA		known (dup of en.html)
+en_bestsellers.html	window-global	7205	string	window.passkeyGenericError		known (dup of en.html)
+en_bestsellers.html	window-global	7340	object	window.__CF$cv$params		known (dup of en.html)
+en_blog.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_blog.html	meta	9		description	The Instant-Gaming.com Blog	known (dup of en.html)
+en_blog.html	meta	14		keywords	blog, news, video-games	known (dup of en.html)
+en_blog.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_blog.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_blog.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_blog.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_blog.html	window-global	50	expr	window.askCookiesConsent		known (dup of en.html)
+en_blog.html	window-global	50	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_blog.html	window-global	50	object	window.URLS		known (dup of en.html)
+en_blog.html	window-global	50	string	window.ASSETS_VERSION		known (dup of en.html)
+en_blog.html	window-global	50	expr	window.isUAG		known (dup of en.html)
+en_blog.html	window-global	50	expr	window.isUAGIGNews		known (dup of en.html)
+en_blog.html	window-global	50	expr	window.isUAGIG		known (dup of en.html)
+en_blog.html	window-global	50	expr	window.isMobile		known (dup of en.html)
+en_blog.html	window-global	50	expr	window.isIOS		known (dup of en.html)
+en_blog.html	window-global	50	object	window.user		known (dup of en.html)
+en_blog.html	window-global	50	object	window.currencies		known (dup of en.html)
+en_blog.html	window-global	50	object	window.globalLangs		known (dup of en.html)
+en_blog.html	window-global	50	object	window.langs		known (dup of en.html)
+en_blog.html	window-global	50	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_blog.html	url-field	50		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_blog.html	url-field	50		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_blog.html	window-global	120	expr	window.dataLayer		known (dup of en.html)
+en_blog.html	form	351	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_blog.html	form-input	363	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_blog.html	window-global	383	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_blog.html	window-global	383	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_blog.html	window-global	383	object	window.searchEngineConfig		known (dup of en.html)
+en_blog.html	url-field	383		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_blog.html	window-global	1123	object	window.cart		known (dup of en.html)
+en_blog.html	window-global	1147	string	window.langs.signInError		known (dup of en.html)
+en_blog.html	window-global	1147	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_blog.html	window-global	1147	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_blog.html	window-global	1147	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_blog.html	window-global	3767	object	window.searchSort		known (dup of en.html)
+en_blog.html	window-global	3767	object	window.searchConfig		known (dup of en.html)
+en_blog.html	window-global	3767	string	window.searchBaseUrl		known (dup of en.html)
+en_blog.html	window-global	3767	string	window.developerBaseUrl		known (dup of en.html)
+en_blog.html	window-global	3767	object	window.searchLanguages		known (dup of en.html)
+en_blog.html	window-global	3767	object	window.filtersConfiguration		known (dup of en.html)
+en_blog.html	window-global	6992	object	window.searchAlternateLinks		known (dup of en.html)
+en_blog.html	url-field	6992		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_blog.html	url-field	6992		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_blog.html	url-field	6992		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_blog.html	url-field	6992		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_blog.html	url-field	6992		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_blog.html	url-field	6992		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_blog.html	url-field	6992		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_blog.html	url-field	6992		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_blog.html	url-field	6992		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_blog.html	url-field	6992		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_blog.html	url-field	7001		context	https://schema.org	known (dup of en.html)
+en_blog.html	url-field	7001		id	https://www.instant-gaming.com/en/blog/	known
+en_blog.html	data-attr-url	7062	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL2Jsb2cv	known
+en_blog.html	form	7080	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_blog.html	form-input	7087	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_blog.html	form-input	7100	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_blog.html	form-input	7109	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_blog.html	form-input	7117	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_blog.html	form-input	7124	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_blog.html	form-input	7133	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_blog.html	form-input	7394	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_blog.html	form-input	7403	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_blog.html	form-input	7435	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_blog.html	form-input	7436	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_blog.html	form-input	7437	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_blog.html	form	7463	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_blog.html	form-input	7476	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_blog.html	form-input	7486	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_blog.html	form-input	7520	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_blog.html	form	7527	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_blog.html	form-input	7545	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_blog.html	form-input	7598	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_blog.html	form-input	7599	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_blog.html	form-input	7600	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_blog.html	window-global	7607	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_blog.html	url-field	7607		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_blog.html	window-global	7616	number/bool	window.show2FA		known (dup of en.html)
+en_blog.html	window-global	7616	string	window.passkeyGenericError		known (dup of en.html)
+en_blog.html	window-global	7751	object	window.__CF$cv$params		known (dup of en.html)
+en_daily-deals.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_daily-deals.html	meta	9		description	Discover the best Daily Deals on Instant Gaming: huge discounts on top PC, PlayS	known (dup of en.html)
+en_daily-deals.html	meta	14		keywords	daily deals, game deals, cheap games, video game discounts, PC games, PlayStatio	known (dup of en.html)
+en_daily-deals.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_daily-deals.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_daily-deals.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_daily-deals.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_daily-deals.html	window-global	50	expr	window.askCookiesConsent		known (dup of en.html)
+en_daily-deals.html	window-global	50	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_daily-deals.html	window-global	50	object	window.URLS		known (dup of en.html)
+en_daily-deals.html	window-global	50	string	window.ASSETS_VERSION		known (dup of en.html)
+en_daily-deals.html	window-global	50	expr	window.isUAG		known (dup of en.html)
+en_daily-deals.html	window-global	50	expr	window.isUAGIGNews		known (dup of en.html)
+en_daily-deals.html	window-global	50	expr	window.isUAGIG		known (dup of en.html)
+en_daily-deals.html	window-global	50	expr	window.isMobile		known (dup of en.html)
+en_daily-deals.html	window-global	50	expr	window.isIOS		known (dup of en.html)
+en_daily-deals.html	window-global	50	object	window.user		known (dup of en.html)
+en_daily-deals.html	window-global	50	object	window.currencies		known (dup of en.html)
+en_daily-deals.html	window-global	50	object	window.globalLangs		known (dup of en.html)
+en_daily-deals.html	window-global	50	object	window.langs		known (dup of en.html)
+en_daily-deals.html	window-global	50	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_daily-deals.html	url-field	50		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_daily-deals.html	url-field	50		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_daily-deals.html	window-global	120	expr	window.dataLayer		known (dup of en.html)
+en_daily-deals.html	form	351	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_daily-deals.html	form-input	363	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_daily-deals.html	window-global	383	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_daily-deals.html	window-global	383	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_daily-deals.html	window-global	383	object	window.searchEngineConfig		known (dup of en.html)
+en_daily-deals.html	url-field	383		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_daily-deals.html	window-global	1123	object	window.cart		known (dup of en.html)
+en_daily-deals.html	window-global	1147	string	window.langs.signInError		known (dup of en.html)
+en_daily-deals.html	window-global	1147	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_daily-deals.html	window-global	1147	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_daily-deals.html	window-global	1147	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_daily-deals.html	window-global	3767	object	window.searchSort		known (dup of en.html)
+en_daily-deals.html	window-global	3767	object	window.searchConfig		known (dup of en.html)
+en_daily-deals.html	window-global	3767	string	window.searchBaseUrl		known (dup of en.html)
+en_daily-deals.html	window-global	3767	string	window.developerBaseUrl		known (dup of en.html)
+en_daily-deals.html	window-global	3767	object	window.searchLanguages		known (dup of en.html)
+en_daily-deals.html	window-global	3767	object	window.filtersConfiguration		known (dup of en.html)
+en_daily-deals.html	data-attr-url	3837	img	data-src	https://gaming-cdn.com/images/products/1245/380x218/syberia-2-pc-mac-game-steam-cover.jpg?v=1649154325	known (dup of en.html)
+en_daily-deals.html	data-attr-url	3893	img	data-src	https://gaming-cdn.com/images/products/23712/380x218/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380	known (dup of en.html)
+en_daily-deals.html	data-attr-url	3949	img	data-src	https://gaming-cdn.com/images/products/4732/380x218/rover-rescue-pc-game-steam-cover.jpg?v=1716392912	known (dup of en.html)
+en_daily-deals.html	data-attr-url	4005	img	data-src	https://gaming-cdn.com/images/products/18024/380x218/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162	known (dup of en.html)
+en_daily-deals.html	data-attr-url	4064	img	data-src	https://gaming-cdn.com/images/products/13400/380x218/dead-island-2-xbox-one-xbox-series-x-s-game-microsoft-store-cover.jpg?v=1739359692	known (dup of en.html)
+en_daily-deals.html	data-attr-url	4123	img	data-src	https://gaming-cdn.com/images/products/15004/380x218/ea-sports-fc-24-5900-fc-points-5900-fc-pc-game-ea-app-cover.jpg?v=1718719089	known (dup of en.html)
+en_daily-deals.html	data-attr-url	4179	img	data-src	https://gaming-cdn.com/images/products/20799/380x218/alien-spidy-easy-breezy-pc-mac-steam-cover.jpg?v=1761041641	known
+en_daily-deals.html	data-attr-url	4235	img	data-src	https://gaming-cdn.com/images/products/12962/380x218/gotham-knights-xbox-series-x-s-game-microsoft-store-cover.jpg?v=1739369180	known
+en_daily-deals.html	data-attr-url	4294	img	data-src	https://gaming-cdn.com/images/products/14057/380x218/monster-tribe-pc-game-steam-cover.jpg?v=1748508696	known
+en_daily-deals.html	data-attr-url	4350	img	data-src	https://gaming-cdn.com/images/products/14238/380x218/hot-wheels-unleashed-2-turbocharged-pc-game-steam-cover.jpg?v=1697807166	known
+en_daily-deals.html	data-attr-url	4406	img	data-src	https://gaming-cdn.com/images/products/11341/380x218/dolmen-xbox-one-xbox-series-x-s-game-microsoft-store-cover.jpg?v=1740580546	known
+en_daily-deals.html	data-attr-url	4465	img	data-src	https://gaming-cdn.com/images/products/12308/380x218/dc-league-of-super-pets-the-adventures-of-krypto-and-ace-xbox-one-xbox-series-x-s-game-microsoft-store-cover.jpg?v=1741185948	known
+en_daily-deals.html	data-attr-url	4524	img	data-src	https://gaming-cdn.com/images/products/15607/380x218/train-simulator-new-haven-fl9-loco-pc-game-steam-cover.jpg?v=1703072459	known
+en_daily-deals.html	data-attr-url	4580	img	data-src	https://gaming-cdn.com/images/products/20483/380x218/lumo-2-pc-steam-cover.jpg?v=1761026369	known
+en_daily-deals.html	data-attr-url	4636	img	data-src	https://gaming-cdn.com/images/products/23128/380x218/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161	known
+en_daily-deals.html	data-attr-url	4692	img	data-src	https://gaming-cdn.com/images/products/10495/380x218/olliolli-world-xbox-one-xbox-series-x-s-game-microsoft-store-cover.jpg?v=1739378249	known
+en_daily-deals.html	data-attr-url	4751	img	data-src	https://gaming-cdn.com/images/products/8867/380x218/hearts-of-iron-iii-axis-minors-vehicle-pack-pc-game-steam-cover.jpg?v=1652800914	known
+en_daily-deals.html	data-attr-url	4810	img	data-src	https://gaming-cdn.com/images/products/9901/380x218/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-game-microsoft-store-cover.jpg?v=1739373913	known
+en_daily-deals.html	data-attr-url	4869	img	data-src	https://gaming-cdn.com/images/products/14586/380x218/ea-sports-fc-24-2800-fc-points-2800-fc-pc-game-ea-app-cover.jpg?v=1718879654	known
+en_daily-deals.html	data-attr-url	4925	img	data-src	https://gaming-cdn.com/images/products/21925/380x218/spellcasters-chronicles-architect-pack-pc-steam-cover.jpg?v=1772191078	known
+en_daily-deals.html	data-attr-url	4981	img	data-src	https://gaming-cdn.com/images/products/13905/380x218/exoprimal-xbox-series-x-s-xbox-one-game-microsoft-store-cover.jpg?v=1739358080	known
+en_daily-deals.html	window-global	6948	object	window.searchAlternateLinks		known (dup of en.html)
+en_daily-deals.html	url-field	6948		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_daily-deals.html	url-field	6948		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_daily-deals.html	url-field	6948		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_daily-deals.html	url-field	6948		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_daily-deals.html	url-field	6948		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_daily-deals.html	url-field	6948		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_daily-deals.html	url-field	6948		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_daily-deals.html	url-field	6948		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_daily-deals.html	url-field	6948		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_daily-deals.html	url-field	6948		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_daily-deals.html	data-attr-url	7017	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL2RhaWx5LWRlYWxzLw%3D%3D	known
+en_daily-deals.html	form	7035	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_daily-deals.html	form-input	7042	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_daily-deals.html	form-input	7055	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_daily-deals.html	form-input	7064	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_daily-deals.html	form-input	7072	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_daily-deals.html	form-input	7079	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_daily-deals.html	form-input	7088	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_daily-deals.html	form-input	7349	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_daily-deals.html	form-input	7358	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_daily-deals.html	form-input	7390	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_daily-deals.html	form-input	7391	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_daily-deals.html	form-input	7392	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_daily-deals.html	form	7418	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_daily-deals.html	form-input	7431	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_daily-deals.html	form-input	7441	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_daily-deals.html	form-input	7475	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_daily-deals.html	form	7482	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_daily-deals.html	form-input	7500	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_daily-deals.html	form-input	7553	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_daily-deals.html	form-input	7554	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_daily-deals.html	form-input	7555	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_daily-deals.html	window-global	7562	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_daily-deals.html	url-field	7562		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_daily-deals.html	window-global	7571	number/bool	window.show2FA		known (dup of en.html)
+en_daily-deals.html	window-global	7571	string	window.passkeyGenericError		known (dup of en.html)
+en_daily-deals.html	window-global	7706	object	window.__CF$cv$params		known (dup of en.html)
+en_discord.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_discord.html	meta	9		description	Join our Discord server and share amazing moments with us!	known (dup of en.html)
+en_discord.html	meta	14		keywords	discord, server, join	known (dup of en.html)
+en_discord.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_discord.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_discord.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_discord.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_discord.html	window-global	49	expr	window.askCookiesConsent		known (dup of en.html)
+en_discord.html	window-global	49	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_discord.html	window-global	49	object	window.URLS		known (dup of en.html)
+en_discord.html	window-global	49	string	window.ASSETS_VERSION		known (dup of en.html)
+en_discord.html	window-global	49	expr	window.isUAG		known (dup of en.html)
+en_discord.html	window-global	49	expr	window.isUAGIGNews		known (dup of en.html)
+en_discord.html	window-global	49	expr	window.isUAGIG		known (dup of en.html)
+en_discord.html	window-global	49	expr	window.isMobile		known (dup of en.html)
+en_discord.html	window-global	49	expr	window.isIOS		known (dup of en.html)
+en_discord.html	window-global	49	object	window.user		known (dup of en.html)
+en_discord.html	window-global	49	object	window.currencies		known (dup of en.html)
+en_discord.html	window-global	49	object	window.globalLangs		known (dup of en.html)
+en_discord.html	window-global	49	object	window.langs		known (dup of en.html)
+en_discord.html	window-global	49	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_discord.html	url-field	49		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_discord.html	url-field	49		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_discord.html	window-global	119	expr	window.dataLayer		known (dup of en.html)
+en_discord.html	form	350	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_discord.html	form-input	362	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_discord.html	window-global	382	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_discord.html	window-global	382	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_discord.html	window-global	382	object	window.searchEngineConfig		known (dup of en.html)
+en_discord.html	url-field	382		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_discord.html	window-global	1122	object	window.cart		known (dup of en.html)
+en_discord.html	window-global	1146	string	window.langs.signInError		known (dup of en.html)
+en_discord.html	window-global	1146	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_discord.html	window-global	1146	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_discord.html	window-global	1146	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_discord.html	window-global	3766	object	window.searchSort		known (dup of en.html)
+en_discord.html	window-global	3766	object	window.searchConfig		known (dup of en.html)
+en_discord.html	window-global	3766	string	window.searchBaseUrl		known (dup of en.html)
+en_discord.html	window-global	3766	string	window.developerBaseUrl		known (dup of en.html)
+en_discord.html	window-global	3766	object	window.searchLanguages		known (dup of en.html)
+en_discord.html	window-global	3766	object	window.filtersConfiguration		known (dup of en.html)
+en_discord.html	form	3837	POST		id/class=	n/a
+en_discord.html	form-input	3838	hidden	usid	form=	known
+en_discord.html	form-input	3839	hidden	action	form= value=connect	known
+en_discord.html	form	3872	POST		id/class=	n/a (dup of en_discord.html)
+en_discord.html	form-input	3873	hidden	usid	form=	known (dup of en_discord.html)
+en_discord.html	form-input	3874	hidden	action	form= value=switch	known (dup of en_discord.html)
+en_discord.html	window-global	3943	string	window.baseUrl		known
+en_discord.html	window-global	5863	object	window.searchAlternateLinks		known (dup of en.html)
+en_discord.html	url-field	5863		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_discord.html	url-field	5863		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_discord.html	url-field	5863		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_discord.html	url-field	5863		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_discord.html	url-field	5863		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_discord.html	url-field	5863		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_discord.html	url-field	5863		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_discord.html	url-field	5863		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_discord.html	url-field	5863		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_discord.html	url-field	5863		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_discord.html	data-attr-url	5932	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL2Rpc2NvcmQv	known
+en_discord.html	form	5950	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_discord.html	form-input	5957	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_discord.html	form-input	5970	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_discord.html	form-input	5979	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_discord.html	form-input	5987	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_discord.html	form-input	5994	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_discord.html	form-input	6003	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_discord.html	form-input	6264	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_discord.html	form-input	6273	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_discord.html	form-input	6305	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_discord.html	form-input	6306	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_discord.html	form-input	6307	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_discord.html	form	6333	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_discord.html	form-input	6346	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_discord.html	form-input	6356	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_discord.html	form-input	6390	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_discord.html	form	6397	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_discord.html	form-input	6415	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_discord.html	form-input	6468	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_discord.html	form-input	6469	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_discord.html	form-input	6470	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_discord.html	window-global	6477	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_discord.html	url-field	6477		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_discord.html	window-global	6486	number/bool	window.show2FA		known (dup of en.html)
+en_discord.html	window-global	6486	string	window.passkeyGenericError		known (dup of en.html)
+en_discord.html	window-global	6621	object	window.__CF$cv$params		known (dup of en.html)
+en_giveaway_christmas.live1.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_giveaway_christmas.live1.html	meta	9		description	Enter our Giveaways and win free games	known (dup of en.html)
+en_giveaway_christmas.live1.html	meta	14		keywords	Giveaways, games, free, twitch, youtube	known (dup of en.html)
+en_giveaway_christmas.live1.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_giveaway_christmas.live1.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_giveaway_christmas.live1.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_giveaway_christmas.live1.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	expr	window.askCookiesConsent		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	object	window.URLS		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	string	window.ASSETS_VERSION		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	expr	window.isUAG		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	expr	window.isUAGIGNews		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	expr	window.isUAGIG		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	expr	window.isMobile		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	expr	window.isIOS		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	object	window.user		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	object	window.currencies		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	object	window.globalLangs		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	object	window.langs		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	49	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	49		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	49		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	119	expr	window.dataLayer		known (dup of en.html)
+en_giveaway_christmas.live1.html	form	346	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	358	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	378	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	378	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	378	object	window.searchEngineConfig		known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	378		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	1118	object	window.cart		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	1142	string	window.langs.signInError		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	1142	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	1142	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	1142	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	3762	object	window.searchSort		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	3762	object	window.searchConfig		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	3762	string	window.searchBaseUrl		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	3762	string	window.developerBaseUrl		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	3762	object	window.searchLanguages		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	3762	object	window.filtersConfiguration		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	4040	number/bool	window.hasNicknameAchievement		NET-NEW
+en_giveaway_christmas.live1.html	window-global	4040	number/bool	window.hasAvatarAchievement		NET-NEW
+en_giveaway_christmas.live1.html	window-global	4040	string	window.accountUrl		NET-NEW
+en_giveaway_christmas.live1.html	window-global	4047	string	window.signup_url		known
+en_giveaway_christmas.live1.html	window-global	4047	string	window.manual_signup_url		known
+en_giveaway_christmas.live1.html	window-global	4047	object	window.giveaway		NET-NEW
+en_giveaway_christmas.live1.html	url-field	4047		url	https://www.instant-gaming.com/en/discord	known
+en_giveaway_christmas.live1.html	url-field	4047		url	https://www.instagram.com/instantgamingen/	known
+en_giveaway_christmas.live1.html	url-field	4047		url	https://twitch.tv/instantgamingen	known
+en_giveaway_christmas.live1.html	url-field	4047		url	https://x.com/InstantGaming	known
+en_giveaway_christmas.live1.html	url-field	4047		url	https://www.youtube.com/@InstantGamingOfficial	known
+en_giveaway_christmas.live1.html	window-global	5981	object	window.searchAlternateLinks		known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	5981		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_giveaway_christmas.live1.html	data-attr-url	6050	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL2dpdmVhd2F5L2NocmlzdG1hcw%3D%3D	known
+en_giveaway_christmas.live1.html	form	6068	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6075	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6088	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6097	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6105	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6112	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6121	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6382	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6391	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6423	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6424	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6425	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_giveaway_christmas.live1.html	form	6451	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6464	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6474	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6508	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_giveaway_christmas.live1.html	form	6515	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6533	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6586	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6587	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_giveaway_christmas.live1.html	form-input	6588	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	6595	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_giveaway_christmas.live1.html	url-field	6595		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	6604	number/bool	window.show2FA		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	6604	string	window.passkeyGenericError		known (dup of en.html)
+en_giveaway_christmas.live1.html	window-global	6739	object	window.__CF$cv$params		known (dup of en.html)
+en_l_thegameawards.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_l_thegameawards.html	meta	9		description	The Game Awards 2026	known (dup of en.html)
+en_l_thegameawards.html	meta	14		keywords	the game awards, tga, the game awards 2026	known (dup of en.html)
+en_l_thegameawards.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_l_thegameawards.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_l_thegameawards.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_l_thegameawards.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_l_thegameawards.html	window-global	50	expr	window.askCookiesConsent		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	object	window.URLS		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	string	window.ASSETS_VERSION		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	expr	window.isUAG		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	expr	window.isUAGIGNews		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	expr	window.isUAGIG		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	expr	window.isMobile		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	expr	window.isIOS		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	object	window.user		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	object	window.currencies		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	object	window.globalLangs		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	object	window.langs		known (dup of en.html)
+en_l_thegameawards.html	window-global	50	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_l_thegameawards.html	url-field	50		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_l_thegameawards.html	url-field	50		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_l_thegameawards.html	window-global	120	expr	window.dataLayer		known (dup of en.html)
+en_l_thegameawards.html	form	348	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_l_thegameawards.html	form-input	360	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_l_thegameawards.html	window-global	380	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_l_thegameawards.html	window-global	380	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_l_thegameawards.html	window-global	380	object	window.searchEngineConfig		known (dup of en.html)
+en_l_thegameawards.html	url-field	380		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_l_thegameawards.html	window-global	1120	object	window.cart		known (dup of en.html)
+en_l_thegameawards.html	window-global	1144	string	window.langs.signInError		known (dup of en.html)
+en_l_thegameawards.html	window-global	1144	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_l_thegameawards.html	window-global	1144	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_l_thegameawards.html	window-global	1144	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_l_thegameawards.html	window-global	3764	object	window.searchSort		known (dup of en.html)
+en_l_thegameawards.html	window-global	3764	object	window.searchConfig		known (dup of en.html)
+en_l_thegameawards.html	window-global	3764	string	window.searchBaseUrl		known (dup of en.html)
+en_l_thegameawards.html	window-global	3764	string	window.developerBaseUrl		known (dup of en.html)
+en_l_thegameawards.html	window-global	3764	object	window.searchLanguages		known (dup of en.html)
+en_l_thegameawards.html	window-global	3764	object	window.filtersConfiguration		known (dup of en.html)
+en_l_thegameawards.html	data-attr-url	3813	img	data-src	https://gaming-cdn.com/images/products/14680/380x218/2xko-pc-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	3859	img	data-src	https://gaming-cdn.com/images/products/24831/380x218/armored-core-prisoner-s-vigil-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	3905	img	data-src	https://gaming-cdn.com/images/products/24834/380x218/ace-attorney-next-chapter-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	3951	img	data-src	https://gaming-cdn.com/images/products/15545/380x218/arknights-endfield-pc-epic-games-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	3997	img	data-src	https://gaming-cdn.com/images/products/19503/380x218/atomic-heart-the-cube-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4043	img	data-src	https://gaming-cdn.com/images/products/20690/380x218/avatar-legends-the-fighting-game-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4089	img	data-src	https://gaming-cdn.com/images/products/18030/380x218/back-4-blood-2-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4135	img	data-src	https://gaming-cdn.com/images/products/24814/380x218/besiege-together-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4181	img	data-src	https://gaming-cdn.com/images/products/15526/380x218/big-walk-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4227	img	data-src	https://gaming-cdn.com/images/products/24820/380x218/bioshock-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4273	img	data-src	https://gaming-cdn.com/images/products/5934/380x218/bioshock-memento-mori-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4319	img	data-src	https://gaming-cdn.com/images/products/24813/380x218/c2135-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4365	img	data-src	https://gaming-cdn.com/images/products/16809/380x218/call-of-duty-modern-warfare-4-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4411	img	data-src	https://gaming-cdn.com/images/products/20167/380x218/cinder-city-pc-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4457	img	data-src	https://gaming-cdn.com/images/products/22782/380x218/clutch-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4503	img	data-src	https://gaming-cdn.com/images/products/24823/380x218/codename-rain-pc-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4549	img	data-src	https://gaming-cdn.com/images/products/22850/380x218/crossfire-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4595	img	data-src	https://gaming-cdn.com/images/products/24832/380x218/dawnfire-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4641	img	data-src	https://gaming-cdn.com/images/products/24828/380x218/dead-rising-wreckoning-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4687	img	data-src	https://gaming-cdn.com/images/products/23000/380x218/dressmaker-pc-mac-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4733	img	data-src	https://gaming-cdn.com/images/products/21656/380x218/ea-sports-fc-27-pc-ea-app-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4787	img	data-src	https://gaming-cdn.com/images/products/15539/380x218/exodus-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4833	img	data-src	https://gaming-cdn.com/images/products/21949/380x218/esoteric-ebb-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4887	img	data-src	https://gaming-cdn.com/images/products/18032/380x218/final-fantasy-vii-revelation-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4933	img	data-src	https://gaming-cdn.com/images/products/7187/380x218/fable-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	4979	img	data-src	https://gaming-cdn.com/images/products/6703/380x218/fae-tactics-pc-game-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5033	img	data-src	https://gaming-cdn.com/images/products/22936/380x218/final-fantasy-resonance-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5087	img	data-src	https://gaming-cdn.com/images/products/24830/380x218/for-the-stars-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5133	img	data-src	https://gaming-cdn.com/images/products/24665/380x218/forefront-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5179	img	data-src	https://gaming-cdn.com/images/products/2500/380x218/fortnite-pc-epic-games-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5225	img	data-src	https://gaming-cdn.com/images/products/19535/380x218/forza-horizon-6-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5279	img	data-src	https://gaming-cdn.com/images/products/24838/380x218/forza-horizon-6-racers-paradise-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5328	img	data-src	https://gaming-cdn.com/images/products/9572/380x218/gears-of-war-e-day-pc-xbox-series-x-s-microsoft-store-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5382	img	data-src	https://gaming-cdn.com/images/products/18613/380x218/god-of-war-laufey-playstation-5-playstation-store-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5431	img	data-src	https://gaming-cdn.com/images/products/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1797091200	known (dup of en.html)
+en_l_thegameawards.html	data-attr-url	5488	img	data-src	https://gaming-cdn.com/images/products/23748/380x218/humankind-2-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5534	img	data-src	https://gaming-cdn.com/images/products/6852/380x218/injustice-3-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5580	img	data-src	https://gaming-cdn.com/images/products/22170/380x218/into-the-radius-2-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5626	img	data-src	https://gaming-cdn.com/images/products/24825/380x218/it-takes-another-two-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5672	img	data-src	https://gaming-cdn.com/images/products/13296/380x218/judas-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5718	img	data-src	https://gaming-cdn.com/images/products/9675/380x218/kingdom-hearts-iv-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5764	img	data-src	https://gaming-cdn.com/images/products/24822/380x218/lufona-lior-s-nocturne-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5810	img	data-src	https://gaming-cdn.com/images/products/21520/380x218/life-is-strange-reunion-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5864	img	data-src	https://gaming-cdn.com/images/products/847/380x218/lords-of-the-fallen-ii-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5910	img	data-src	https://gaming-cdn.com/images/products/15900/380x218/lost-hellden-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	5956	img	data-src	https://gaming-cdn.com/images/products/24835/380x218/lost-order-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6002	img	data-src	https://gaming-cdn.com/images/products/22677/380x218/meccha-chameleon-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6048	img	data-src	https://gaming-cdn.com/images/products/15600/380x218/mouse-p-i-for-hire-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6102	img	data-src	https://gaming-cdn.com/images/products/16464/380x218/marvel-rivals-pc-game-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6148	img	data-src	https://gaming-cdn.com/images/products/21410/380x218/mewgenics-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6194	img	data-src	https://gaming-cdn.com/images/products/10390/380x218/mina-the-hollower-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6245	img	data-src	https://gaming-cdn.com/images/products/22854/380x218/monster-hunter-wilds-ascendance-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6294	img	data-src	https://gaming-cdn.com/images/products/24818/380x218/nautus-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6340	img	data-src	https://gaming-cdn.com/images/products/15090/380x218/nakwon-last-paradise-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6386	img	data-src	https://gaming-cdn.com/images/products/22040/380x218/nekome-nazi-hunter-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6432	img	data-src	https://gaming-cdn.com/images/products/24817/380x218/ovates-of-the-wheel-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6478	img	data-src	https://gaming-cdn.com/images/products/13656/380x218/persona-6-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6524	img	data-src	https://gaming-cdn.com/images/products/24821/380x218/project-sanguis-pc-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6570	img	data-src	https://gaming-cdn.com/images/products/9029/380x218/replaced-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6624	img	data-src	https://gaming-cdn.com/images/products/24824/380x218/resident-evil-requiem-echoes-of-spencer-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6673	img	data-src	https://gaming-cdn.com/images/products/20199/380x218/resident-evil-veronica-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6719	img	data-src	https://gaming-cdn.com/images/products/21941/380x218/stage-tour-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6765	img	data-src	https://gaming-cdn.com/images/products/24827/380x218/sundown-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6811	img	data-src	https://gaming-cdn.com/images/products/18713/380x218/saros-playstation-5-playstation-store-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6860	img	data-src	https://gaming-cdn.com/images/products/18301/380x218/screamer-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6914	img	data-src	https://gaming-cdn.com/images/products/23777/380x218/silver-palace-pc-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	6960	img	data-src	https://gaming-cdn.com/images/products/16589/380x218/slay-the-spire-2-pc-mac-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7006	img	data-src	https://gaming-cdn.com/images/products/14870/380x218/soulframe-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7052	img	data-src	https://gaming-cdn.com/images/products/16524/380x218/spyro-a-realm-beyond-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7098	img	data-src	https://gaming-cdn.com/images/products/19161/380x218/star-wars-zero-company-pc-ea-app-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7144	img	data-src	https://gaming-cdn.com/images/products/8671/380x218/star-wars-knights-of-the-old-republic-remake-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7190	img	data-src	https://gaming-cdn.com/images/products/24837/380x218/sword-and-fairy-the-twin-blades-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7236	img	data-src	https://gaming-cdn.com/images/products/24819/380x218/tales-of-the-abyss-reprise-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7282	img	data-src	https://gaming-cdn.com/images/products/21401/380x218/tankrat-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7328	img	data-src	https://gaming-cdn.com/images/products/24666/380x218/teenage-mutant-ninja-turtles-empire-city-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7374	img	data-src	https://gaming-cdn.com/images/products/24815/380x218/the-fall-of-sil-myrrha-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7420	img	data-src	https://gaming-cdn.com/images/products/24836/380x218/the-lord-of-the-rings-legolas-pc-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7466	img	data-src	https://gaming-cdn.com/images/products/22895/380x218/the-simpsons-hit-and-run-remake-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7512	img	data-src	https://gaming-cdn.com/images/products/1497/380x218/the-witcher-3-wild-hunt-remastered-pc-gog-com-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7566	img	data-src	https://gaming-cdn.com/images/products/6962/380x218/the-witcher-4-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7612	img	data-src	https://gaming-cdn.com/images/products/19485/380x218/thief-vr-legacy-of-shadow-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7666	img	data-src	https://gaming-cdn.com/images/products/21122/380x218/trails-in-the-sky-2nd-chapter-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7720	img	data-src	https://gaming-cdn.com/images/products/18295/380x218/turok-origins-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7766	img	data-src	https://gaming-cdn.com/images/products/24816/380x218/veera-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7812	img	data-src	https://gaming-cdn.com/images/products/16079/380x218/vindictus-defying-fate-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7858	img	data-src	https://gaming-cdn.com/images/products/22864/380x218/vivarium-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7904	img	data-src	https://gaming-cdn.com/images/products/9466/380x218/warframe-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7950	img	data-src	https://gaming-cdn.com/images/products/24826/380x218/warrants-a-ready-or-not-story-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	data-attr-url	7996	img	data-src	https://gaming-cdn.com/images/products/18945/380x218/wuthering-waves-pc-steam-cover.jpg?v=1797091200	known
+en_l_thegameawards.html	window-global	9972	object	window.searchAlternateLinks		known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_l_thegameawards.html	url-field	9972		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_l_thegameawards.html	data-attr-url	10041	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL2wvdGhlZ2FtZWF3YXJkcw%3D%3D	known
+en_l_thegameawards.html	form	10059	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_l_thegameawards.html	form-input	10066	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10079	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10088	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10096	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10103	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10112	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10373	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10382	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10414	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_l_thegameawards.html	form-input	10415	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10416	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_l_thegameawards.html	form	10442	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_l_thegameawards.html	form-input	10455	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10465	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10499	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_l_thegameawards.html	form	10506	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_l_thegameawards.html	form-input	10524	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10577	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10578	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_l_thegameawards.html	form-input	10579	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_l_thegameawards.html	window-global	10586	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_l_thegameawards.html	url-field	10586		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_l_thegameawards.html	window-global	10595	number/bool	window.show2FA		known (dup of en.html)
+en_l_thegameawards.html	window-global	10595	string	window.passkeyGenericError		known (dup of en.html)
+en_l_thegameawards.html	window-global	10730	object	window.__CF$cv$params		known (dup of en.html)
+en_latest-game-reviews.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_latest-game-reviews.html	meta	9		description	Reviews of clients who used our services to get game keys and cards	known (dup of en.html)
+en_latest-game-reviews.html	meta	14		keywords	reviews, review, keys	known (dup of en.html)
+en_latest-game-reviews.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_latest-game-reviews.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_latest-game-reviews.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_latest-game-reviews.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	expr	window.askCookiesConsent		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	object	window.URLS		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	string	window.ASSETS_VERSION		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	expr	window.isUAG		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	expr	window.isUAGIGNews		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	expr	window.isUAGIG		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	expr	window.isMobile		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	expr	window.isIOS		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	object	window.user		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	object	window.currencies		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	object	window.globalLangs		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	object	window.langs		known (dup of en.html)
+en_latest-game-reviews.html	window-global	50	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_latest-game-reviews.html	url-field	50		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_latest-game-reviews.html	url-field	50		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_latest-game-reviews.html	window-global	120	expr	window.dataLayer		known (dup of en.html)
+en_latest-game-reviews.html	form	350	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_latest-game-reviews.html	form-input	362	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_latest-game-reviews.html	window-global	382	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_latest-game-reviews.html	window-global	382	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_latest-game-reviews.html	window-global	382	object	window.searchEngineConfig		known (dup of en.html)
+en_latest-game-reviews.html	url-field	382		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_latest-game-reviews.html	window-global	1122	object	window.cart		known (dup of en.html)
+en_latest-game-reviews.html	window-global	1146	string	window.langs.signInError		known (dup of en.html)
+en_latest-game-reviews.html	window-global	1146	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_latest-game-reviews.html	window-global	1146	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_latest-game-reviews.html	window-global	1146	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_latest-game-reviews.html	window-global	3766	object	window.searchSort		known (dup of en.html)
+en_latest-game-reviews.html	window-global	3766	object	window.searchConfig		known (dup of en.html)
+en_latest-game-reviews.html	window-global	3766	string	window.searchBaseUrl		known (dup of en.html)
+en_latest-game-reviews.html	window-global	3766	string	window.developerBaseUrl		known (dup of en.html)
+en_latest-game-reviews.html	window-global	3766	object	window.searchLanguages		known (dup of en.html)
+en_latest-game-reviews.html	window-global	3766	object	window.filtersConfiguration		known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	3835	img	data-src	https://gaming-cdn.com/images/products/9879/450x258/inscryption-pc-game-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	3864	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	3930	img	data-src	https://gaming-cdn.com/images/products/8537/450x258/the-bus-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	3959	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	4031	img	data-src	https://gaming-cdn.com/images/products/4456/450x258/injustice-2-ultimate-pack-pc-game-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	4060	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	4126	img	data-src	https://gaming-cdn.com/images/products/14205/450x258/phantom-blade-zero-pc-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	4155	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	4234	img	data-src	https://gaming-cdn.com/images/products/17062/450x258/incursion-red-river-pc-game-steam-europe-and-us-and-canada-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	4263	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	4329	img	data-src	https://gaming-cdn.com/images/products/9408/450x258/ace-combat-8-wings-of-theve-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	4358	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	4424	img	data-src	https://gaming-cdn.com/images/products/7831/450x258/assassin-s-creed-valhalla-season-pass-pc-game-ubisoft-connect-europe-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	4453	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	4519	img	data-src	https://gaming-cdn.com/images/products/22526/450x258/star-wars-galactic-racer-deluxe-edition-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	4548	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	4614	img	data-src	https://gaming-cdn.com/images/products/22210/450x258/the-legend-of-zelda-ocarina-of-time-switch-2-nintendo-eshop-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	4643	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	4709	img	data-src	https://gaming-cdn.com/images/products/15204/450x258/indika-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	4738	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	4822	img	data-src	https://gaming-cdn.com/images/products/5813/450x258/path-of-exile-2-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	4851	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	4917	img	data-src	https://gaming-cdn.com/images/products/17372/450x258/doom-doom-ii-pc-game-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	4946	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5012	img	data-src	https://gaming-cdn.com/images/products/3093/450x258/the-elder-scrolls-v-skyrim-special-edition-special-edition-xbox-one-xbox-series-x-s-game-microsoft-store-europe-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	5041	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5107	img	data-src	https://gaming-cdn.com/images/products/14205/450x258/phantom-blade-zero-pc-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5136	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	5202	img	data-src	https://gaming-cdn.com/images/products/9584/450x258/fortnite-minty-legends-pack-1000-v-bucks-xbox-one-xbox-series-x-s-microsoft-store-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	5231	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5303	img	data-src	https://gaming-cdn.com/images/products/21701/450x258/wwe-2k26-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	5332	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5398	img	data-src	https://gaming-cdn.com/images/products/10000/450x258/sker-ritual-pc-game-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	5427	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5499	img	data-src	https://gaming-cdn.com/images/products/12953/450x258/marvel-s-spider-man-miles-morales-pc-game-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	5528	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5600	img	data-src	https://gaming-cdn.com/images/products/1263/450x258/assetto-corsa-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	5629	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5695	img	data-src	https://gaming-cdn.com/images/products/22343/450x258/graveyard-keeper-2-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	5724	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5790	img	data-src	https://gaming-cdn.com/images/products/22526/450x258/star-wars-galactic-racer-deluxe-edition-pc-steam-cover.jpg?v=1797091200	known (dup of en_latest-game-reviews.html)
+en_latest-game-reviews.html	data-attr-url	5819	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	5885	img	data-src	https://gaming-cdn.com/images/products/22688/450x258/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	5914	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	5980	img	data-src	https://gaming-cdn.com/images/products/12658/450x258/call-of-the-wild-the-angler-pc-game-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6009	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	6075	img	data-src	https://gaming-cdn.com/images/products/17684/450x258/microsoft-flight-simulator-2024-pc-xbox-series-x-s-microsoft-store-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6104	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	6170	img	data-src	https://gaming-cdn.com/images/products/5679/450x258/red-dead-redemption-2-pc-game-rockstar-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6199	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	6265	img	data-src	https://gaming-cdn.com/images/products/9093/450x258/ghost-of-tsushima-director-s-cut-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6294	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	6360	img	data-src	https://gaming-cdn.com/images/products/15506/450x258/grand-theft-auto-vi-playstation-5-playstation-store-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6389	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	6458	img	data-src	https://gaming-cdn.com/images/products/7549/450x258/lords-of-the-fallen-deluxe-edition-deluxe-edition-pc-game-steam-europe-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6487	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	6553	img	data-src	https://gaming-cdn.com/images/products/23073/450x258/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6582	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	6666	img	data-src	https://gaming-cdn.com/images/products/5653/450x258/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6695	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	6761	img	data-src	https://gaming-cdn.com/images/products/16853/450x258/superhot-one-of-us-bundle-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6790	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	6874	img	data-src	https://gaming-cdn.com/images/products/4211/450x258/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	6903	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	6972	img	data-src	https://gaming-cdn.com/images/products/4824/450x258/elden-ring-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	7001	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	7067	img	data-src	https://gaming-cdn.com/images/products/2090/450x258/dead-cells-pc-mac-game-steam-europe-and-us-and-canada-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	7096	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7162	img	data-src	https://gaming-cdn.com/images/products/16003/450x258/news-tower-pc-mac-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	7191	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7257	img	data-src	https://gaming-cdn.com/images/products/10715/450x258/return-to-monkey-island-pc-mac-game-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	7286	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	7355	img	data-src	https://gaming-cdn.com/images/products/1904/450x258/dead-by-daylight-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	7384	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7450	img	data-src	https://gaming-cdn.com/images/products/9378/450x258/thymesia-pc-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7479	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7559	img	data-src	https://gaming-cdn.com/images/products/23880/450x258/crimson-desert-enhanced-charting-the-unknown-pc-mac-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7588	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7668	img	data-src	https://gaming-cdn.com/images/products/16085/450x258/elden-ring-playstation-5-playstation-4-game-playstation-store-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	7697	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7769	img	data-src	https://gaming-cdn.com/images/products/19420/450x258/shadow-gambit-the-cursed-crew-pc-game-steam-europe-and-us-and-canada-cover.jpg?v=1797091200	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7798	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7868	img	data-src	https://gaming-cdn.com/images/products/3098/450x258/assetto-corsa-ultimate-edition-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	7897	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	7963	img	data-src	https://gaming-cdn.com/images/products/22210/450x258/the-legend-of-zelda-ocarina-of-time-switch-2-nintendo-eshop-cover.jpg?v=1797091200	known (dup of en_latest-game-reviews.html)
+en_latest-game-reviews.html	data-attr-url	7992	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	8058	img	data-src	https://gaming-cdn.com/images/products/15505/450x258/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	8087	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	8153	img	data-src	https://gaming-cdn.com/images/products/1611/450x258/human-fall-flat-pc-mac-game-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	8182	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known (dup of en_latest-game-reviews.html)
+en_latest-game-reviews.html	data-attr-url	8251	img	data-src	https://gaming-cdn.com/images/products/13437/450x258/far-cry-6-deluxe-edition-deluxe-edition-pc-game-ubisoft-connect-europe-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	8280	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	8349	img	data-src	https://gaming-cdn.com/images/products/22688/450x258/warhammer-40-000-dawn-of-war-iv-commander-edition-pc-steam-cover.jpg?v=1797091200	known (dup of en_latest-game-reviews.html)
+en_latest-game-reviews.html	data-attr-url	8378	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	8444	img	data-src	https://gaming-cdn.com/images/products/1421/450x258/battlefield-1-pc-game-origin-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	8473	img	data-src	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	8540	img	data-src	https://gaming-cdn.com/images/products/19942/450x258/firefighting-simulator-ignite-pc-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	8569	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	data-attr-url	8635	img	data-src	https://gaming-cdn.com/images/products/15729/450x258/ultrakill-pc-game-steam-cover.jpg?v=1797091200	known
+en_latest-game-reviews.html	data-attr-url	8664	img	data-src	https://gaming-cdn.com/images/avatars/<id>	known
+en_latest-game-reviews.html	window-global	8846	string	window.fullPageLimit		NET-NEW
+en_latest-game-reviews.html	window-global	10765	object	window.searchAlternateLinks		known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_latest-game-reviews.html	url-field	10765		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_latest-game-reviews.html	data-attr-url	10834	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL2xhdGVzdC1nYW1lLXJldmlld3Mv	known
+en_latest-game-reviews.html	form	10852	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_latest-game-reviews.html	form-input	10859	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	10872	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	10881	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	10889	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	10896	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	10905	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11166	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11175	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11207	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11208	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11209	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_latest-game-reviews.html	form	11235	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11248	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11258	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11292	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_latest-game-reviews.html	form	11299	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11317	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11370	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11371	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_latest-game-reviews.html	form-input	11372	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_latest-game-reviews.html	window-global	11379	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_latest-game-reviews.html	url-field	11379		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_latest-game-reviews.html	window-global	11388	number/bool	window.show2FA		known (dup of en.html)
+en_latest-game-reviews.html	window-global	11388	string	window.passkeyGenericError		known (dup of en.html)
+en_latest-game-reviews.html	window-global	11523	object	window.__CF$cv$params		known (dup of en.html)
+en_lost-password.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_lost-password.html	meta	9		description	Lost your password?	known (dup of en.html)
+en_lost-password.html	meta	14		keywords	Lost,password,lost your password	known (dup of en.html)
+en_lost-password.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_lost-password.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_lost-password.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_lost-password.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_lost-password.html	window-global	50	expr	window.askCookiesConsent		known (dup of en.html)
+en_lost-password.html	window-global	50	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_lost-password.html	window-global	50	object	window.URLS		known (dup of en.html)
+en_lost-password.html	window-global	50	string	window.ASSETS_VERSION		known (dup of en.html)
+en_lost-password.html	window-global	50	expr	window.isUAG		known (dup of en.html)
+en_lost-password.html	window-global	50	expr	window.isUAGIGNews		known (dup of en.html)
+en_lost-password.html	window-global	50	expr	window.isUAGIG		known (dup of en.html)
+en_lost-password.html	window-global	50	expr	window.isMobile		known (dup of en.html)
+en_lost-password.html	window-global	50	expr	window.isIOS		known (dup of en.html)
+en_lost-password.html	window-global	50	object	window.user		known (dup of en.html)
+en_lost-password.html	window-global	50	object	window.currencies		known (dup of en.html)
+en_lost-password.html	window-global	50	object	window.globalLangs		known (dup of en.html)
+en_lost-password.html	window-global	50	object	window.langs		known (dup of en.html)
+en_lost-password.html	window-global	50	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_lost-password.html	url-field	50		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_lost-password.html	url-field	50		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_lost-password.html	window-global	120	expr	window.dataLayer		known (dup of en.html)
+en_lost-password.html	form	350	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_lost-password.html	form-input	362	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_lost-password.html	window-global	382	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_lost-password.html	window-global	382	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_lost-password.html	window-global	382	object	window.searchEngineConfig		known (dup of en.html)
+en_lost-password.html	url-field	382		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_lost-password.html	window-global	1122	object	window.cart		known (dup of en.html)
+en_lost-password.html	window-global	1146	string	window.langs.signInError		known (dup of en.html)
+en_lost-password.html	window-global	1146	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_lost-password.html	window-global	1146	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_lost-password.html	window-global	1146	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_lost-password.html	window-global	3766	object	window.searchSort		known (dup of en.html)
+en_lost-password.html	window-global	3766	object	window.searchConfig		known (dup of en.html)
+en_lost-password.html	window-global	3766	string	window.searchBaseUrl		known (dup of en.html)
+en_lost-password.html	window-global	3766	string	window.developerBaseUrl		known (dup of en.html)
+en_lost-password.html	window-global	3766	object	window.searchLanguages		known (dup of en.html)
+en_lost-password.html	window-global	3766	object	window.filtersConfiguration		known (dup of en.html)
+en_lost-password.html	form	3797	POST	https://www.instant-gaming.com/en/lost-password/	id/class=ig-lostpassword-form	known
+en_lost-password.html	form-input	3801	text	email	form=https://www.instant-gaming.com/en/lost-password/	known (dup of en.html)
+en_lost-password.html	form-input	3809	hidden	process	form=https://www.instant-gaming.com/en/lost-password/ value=lostpassword	known (dup of en.html)
+en_lost-password.html	form-input	3810	hidden	usid	form=https://www.instant-gaming.com/en/lost-password/	known (dup of en_discord.html)
+en_lost-password.html	window-global	5730	object	window.searchAlternateLinks		known (dup of en.html)
+en_lost-password.html	url-field	5730		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_lost-password.html	url-field	5730		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_lost-password.html	url-field	5730		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_lost-password.html	url-field	5730		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_lost-password.html	url-field	5730		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_lost-password.html	url-field	5730		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_lost-password.html	url-field	5730		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_lost-password.html	url-field	5730		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_lost-password.html	url-field	5730		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_lost-password.html	url-field	5730		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_lost-password.html	data-attr-url	5799	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL2xvc3QtcGFzc3dvcmQv	known
+en_lost-password.html	form	5817	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_lost-password.html	form-input	5824	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_lost-password.html	form-input	5837	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_lost-password.html	form-input	5846	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_lost-password.html	form-input	5854	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_lost-password.html	form-input	5861	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_lost-password.html	form-input	5870	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_lost-password.html	form-input	6131	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_lost-password.html	form-input	6140	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_lost-password.html	form-input	6172	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_lost-password.html	form-input	6173	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_lost-password.html	form-input	6174	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_lost-password.html	form	6200	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_lost-password.html	form-input	6213	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_lost-password.html	form-input	6223	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_lost-password.html	form-input	6257	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_lost-password.html	form	6264	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_lost-password.html	form-input	6282	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_lost-password.html	form-input	6335	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_lost-password.html	form-input	6336	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_lost-password.html	form-input	6337	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_lost-password.html	window-global	6344	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_lost-password.html	url-field	6344		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_lost-password.html	window-global	6353	number/bool	window.show2FA		known (dup of en.html)
+en_lost-password.html	window-global	6353	string	window.passkeyGenericError		known (dup of en.html)
+en_lost-password.html	window-global	6488	object	window.__CF$cv$params		known (dup of en.html)
+en_pc.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_pc.html	meta	9		description	Buy your PC games cheaper, with the best deals, offers, promotions and discounts	known (dup of en.html)
+en_pc.html	meta	14		keywords	PC games, cheaper, deals, offers, promotions, discounts	known (dup of en.html)
+en_pc.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_pc.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_pc.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_pc.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_pc.html	window-global	49	expr	window.askCookiesConsent		known (dup of en.html)
+en_pc.html	window-global	49	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_pc.html	window-global	49	object	window.URLS		known (dup of en.html)
+en_pc.html	window-global	49	string	window.ASSETS_VERSION		known (dup of en.html)
+en_pc.html	window-global	49	expr	window.isUAG		known (dup of en.html)
+en_pc.html	window-global	49	expr	window.isUAGIGNews		known (dup of en.html)
+en_pc.html	window-global	49	expr	window.isUAGIG		known (dup of en.html)
+en_pc.html	window-global	49	expr	window.isMobile		known (dup of en.html)
+en_pc.html	window-global	49	expr	window.isIOS		known (dup of en.html)
+en_pc.html	window-global	49	object	window.user		known (dup of en.html)
+en_pc.html	window-global	49	object	window.currencies		known (dup of en.html)
+en_pc.html	window-global	49	object	window.globalLangs		known (dup of en.html)
+en_pc.html	window-global	49	object	window.langs		known (dup of en.html)
+en_pc.html	window-global	49	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_pc.html	url-field	49		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_pc.html	url-field	49		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_pc.html	window-global	119	expr	window.dataLayer		known (dup of en.html)
+en_pc.html	form	349	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_pc.html	form-input	361	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_pc.html	window-global	381	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_pc.html	window-global	381	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_pc.html	window-global	381	object	window.searchEngineConfig		known (dup of en.html)
+en_pc.html	url-field	381		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_pc.html	window-global	1121	object	window.cart		known (dup of en.html)
+en_pc.html	window-global	1145	string	window.langs.signInError		known (dup of en.html)
+en_pc.html	window-global	1145	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_pc.html	window-global	1145	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_pc.html	window-global	1145	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_pc.html	window-global	3765	object	window.searchSort		known (dup of en.html)
+en_pc.html	window-global	3765	object	window.searchConfig		known (dup of en.html)
+en_pc.html	window-global	3765	string	window.searchBaseUrl		known (dup of en.html)
+en_pc.html	window-global	3765	string	window.developerBaseUrl		known (dup of en.html)
+en_pc.html	window-global	3765	object	window.searchLanguages		known (dup of en.html)
+en_pc.html	window-global	3765	object	window.filtersConfiguration		known (dup of en.html)
+en_pc.html	data-attr-url	4092	img	data-src	https://gaming-cdn.com/images/products/22745/380x218/call-of-duty-modern-warfare-4-vault-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	4149	img	data-src	https://gaming-cdn.com/images/products/22761/380x218/cronos-lazarus-pc-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	4209	img	data-src	https://gaming-cdn.com/images/products/21656/380x218/ea-sports-fc-27-pc-ea-app-cover.jpg?v=1797091200	known (dup of en_l_thegameawards.html)
+en_pc.html	data-attr-url	4266	img	data-src	https://gaming-cdn.com/images/products/17585/380x218/archeage-chronicles-pc-steam-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4371	img	data-src	https://gaming-cdn.com/images/products/10435/380x218/roblox-10000-robux-pc-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4421	img	data-src	https://gaming-cdn.com/images/products/22953/380x218/roblox-11000-robux-pc-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4471	img	data-src	https://gaming-cdn.com/images/products/15005/380x218/ea-sports-fc-24-12000-fc-points-12000-fc-pc-game-ea-app-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4521	img	data-src	https://gaming-cdn.com/images/products/21494/380x218/madden-nfl-26-12000-madden-points-pc-ea-app-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4571	img	data-src	https://gaming-cdn.com/images/products/21798/380x218/overwatch-10000-1600-bonus-overwatch-coins-pc-battle-net-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4621	img	data-src	https://gaming-cdn.com/images/products/24513/380x218/ea-sports-fc-27-12000-fc-points-pc-ea-app-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4671	img	data-src	https://gaming-cdn.com/images/products/7995/380x218/roblox-4500-robux-pc-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4721	img	data-src	https://gaming-cdn.com/images/products/18879/380x218/roblox-4000-robux-pc-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4771	img	data-src	https://gaming-cdn.com/images/products/21588/380x218/roblox-5250-robux-pc-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	4843	img	data-src	https://gaming-cdn.com/images/products/1263/380x218/assetto-corsa-pc-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	4895	img	data-src	https://gaming-cdn.com/images/products/22952/380x218/roblox-1000-robux-pc-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	4943	img	data-src	https://gaming-cdn.com/images/products/442/380x218/minecraft-java-and-bedrock-edition-pc-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	4994	img	data-src	https://gaming-cdn.com/images/products/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	5046	img	data-src	https://gaming-cdn.com/images/products/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	5098	img	data-src	https://gaming-cdn.com/images/products/5679/380x218/red-dead-redemption-2-pc-game-rockstar-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	5150	img	data-src	https://gaming-cdn.com/images/products/19387/380x218/warhammer-40-000-rogue-trader-season-pass-2-pc-mac-steam-cover.jpg?v=1797091200	known (dup of en_bestsellers.html)
+en_pc.html	data-attr-url	5194	img	data-src	https://gaming-cdn.com/images/products/23788/380x218/fatal-fury-city-of-the-wolves-pc-steam-cover.jpg?v=1797091200	known (dup of en_bestsellers.html)
+en_pc.html	data-attr-url	5246	img	data-src	https://gaming-cdn.com/images/products/2757/380x218/injustice-2-legendary-edition-pc-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	5298	img	data-src	https://gaming-cdn.com/images/products/141/380x218/guild-wars-2-2000-gems-pc-ncsoft-cover.jpg?v=1797091200	known (dup of en_bestsellers.html)
+en_pc.html	data-attr-url	5350	img	data-src	https://gaming-cdn.com/images/products/1611/380x218/human-fall-flat-pc-mac-game-steam-cover.jpg?v=1797091200	known (dup of en.html)
+en_pc.html	data-attr-url	5456	img	data-src	https://gaming-cdn.com/images/products/18856/380x218/runescape-12-months-membership-pc-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5506	img	data-src	https://gaming-cdn.com/images/products/3169/380x218/xbox-game-pass-essential-12-month-xbox-one-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5556	img	data-src	https://gaming-cdn.com/images/products/18855/380x218/runescape-90-days-membership-pc-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5606	img	data-src	https://gaming-cdn.com/images/products/18854/380x218/runescape-45-days-membership-pc-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5656	img	data-src	https://gaming-cdn.com/images/products/18853/380x218/runescape-30-days-membership-pc-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5721	img	data-src	https://gaming-cdn.com/images/products/24845/380x218/sailwind-pc-steam-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5764	img	data-src	https://gaming-cdn.com/images/products/24844/380x218/rule-of-iron-dark-age-pc-steam-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5807	img	data-src	https://gaming-cdn.com/images/products/24843/380x218/last-call-market-pc-steam-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5850	img	data-src	https://gaming-cdn.com/images/products/24842/380x218/pestbound-pc-steam-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5893	img	data-src	https://gaming-cdn.com/images/products/24841/380x218/twin-peaks-the-game-pc-steam-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	5936	img	data-src	https://gaming-cdn.com/images/products/24840/380x218/we-need-more-nails-pc-steam-cover.jpg?v=1797091200	known
+en_pc.html	data-attr-url	6000	img	data-src	https://gaming-cdn.com/images/products/23777/380x218/silver-palace-pc-cover.jpg?v=1796999225	known
+en_pc.html	data-attr-url	6043	img	data-src	https://gaming-cdn.com/images/products/24764/380x218/slimetopia-pc-steam-cover.jpg?v=1796995738	known
+en_pc.html	data-attr-url	6086	img	data-src	https://gaming-cdn.com/images/products/24765/380x218/standard-procedures-pc-cover.jpg?v=1796641376	known
+en_pc.html	url-field	6696		context	https://schema.org	known (dup of en.html)
+en_pc.html	window-global	8635	object	window.searchAlternateLinks		known (dup of en.html)
+en_pc.html	url-field	8635		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_pc.html	url-field	8635		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_pc.html	url-field	8635		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_pc.html	url-field	8635		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_pc.html	url-field	8635		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_pc.html	url-field	8635		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_pc.html	url-field	8635		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_pc.html	url-field	8635		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_pc.html	url-field	8635		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_pc.html	url-field	8635		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_pc.html	url-field	8644		context	https://schema.org	known (dup of en.html)
+en_pc.html	url-field	8644		id	https://www.instant-gaming.com/en/pc/	known
+en_pc.html	data-attr-url	8705	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL3BjLw%3D%3D	known
+en_pc.html	form	8723	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_pc.html	form-input	8730	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_pc.html	form-input	8743	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_pc.html	form-input	8752	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_pc.html	form-input	8760	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_pc.html	form-input	8767	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_pc.html	form-input	8776	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_pc.html	form-input	9037	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_pc.html	form-input	9046	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_pc.html	form-input	9078	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_pc.html	form-input	9079	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_pc.html	form-input	9080	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_pc.html	form	9106	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_pc.html	form-input	9119	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_pc.html	form-input	9129	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_pc.html	form-input	9163	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_pc.html	form	9170	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_pc.html	form-input	9188	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_pc.html	form-input	9241	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_pc.html	form-input	9242	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_pc.html	form-input	9243	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_pc.html	window-global	9250	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_pc.html	url-field	9250		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_pc.html	window-global	9259	number/bool	window.show2FA		known (dup of en.html)
+en_pc.html	window-global	9259	string	window.passkeyGenericError		known (dup of en.html)
+en_pc.html	window-global	9394	object	window.__CF$cv$params		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	meta	9		description	Buy Cronos: Lazarus - PC (Steam) cheaper on Instant Gaming, the place to buy you	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	meta	14		keywords	Buy,Cronos: Lazarus - PC (Steam)	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	meta	20		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	expr	window.askCookiesConsent		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	object	window.URLS		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	string	window.ASSETS_VERSION		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	expr	window.isUAG		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	expr	window.isUAGIGNews		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	expr	window.isUAGIG		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	expr	window.isMobile		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	expr	window.isIOS		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	object	window.user		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	object	window.currencies		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	object	window.globalLangs		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	object	window.langs		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	49	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	49		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	49		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	119	expr	window.dataLayer		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form	351	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	363	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	383	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	383	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	383	object	window.searchEngineConfig		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	383	array	window.searchLastSeen		known
+en_product_22761-cronos-lazarus.html	url-field	383		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	1124	object	window.cart		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	1148	string	window.langs.signInError		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	1148	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	1148	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	1148	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	3768	object	window.searchSort		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	3768	object	window.searchConfig		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	3768	string	window.searchBaseUrl		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	3768	string	window.developerBaseUrl		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	3768	object	window.searchLanguages		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	3768	object	window.filtersConfiguration		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	data-attr-url	3954	img	data-src	https://gaming-cdn.com/images/products/22761/616x353/cronos-lazarus-pc-steam-cover.jpg?v=1796311119	known
+en_product_22761-cronos-lazarus.html	data-attr-url	4176	img	data-src	https://gaming-cdn.com/images/products/17854/250x143/17854-cover.jpg?v=1797091200	known
+en_product_22761-cronos-lazarus.html	data-attr-url	5137	img	data-src	https://gaming-cdn.com/images/products/19144/380x218/no-i-m-not-a-human-pc-steam-cover.jpg?v=1758529130	known
+en_product_22761-cronos-lazarus.html	data-attr-url	5189	img	data-src	https://gaming-cdn.com/images/products/19887/380x218/the-headliners-pc-steam-cover.jpg?v=1753800631	known
+en_product_22761-cronos-lazarus.html	data-attr-url	5241	img	data-src	https://gaming-cdn.com/images/products/486/380x218/the-evil-within-pc-game-steam-cover.jpg?v=1705330553	known
+en_product_22761-cronos-lazarus.html	form-input	5398	checkbox	toggleAllLanguages	form=<none>	known
+en_product_22761-cronos-lazarus.html	window-global	6420	object	window.productModel		known
+en_product_22761-cronos-lazarus.html	window-global	6420	number/bool	window.userReview		known
+en_product_22761-cronos-lazarus.html	window-global	6420	array	window.countriesAvailability		known
+en_product_22761-cronos-lazarus.html	window-global	6420	string	window.countryWorldwide		known
+en_product_22761-cronos-lazarus.html	window-global	6420	object	window.productAgeRatingsByCountry		NET-NEW
+en_product_22761-cronos-lazarus.html	window-global	6420	number/bool	window.star_width		known
+en_product_22761-cronos-lazarus.html	window-global	6420	string	window.price_format		known (dup of en_bestsellers.html)
+en_product_22761-cronos-lazarus.html	window-global	6420	number/bool	window.twitch_player		known
+en_product_22761-cronos-lazarus.html	window-global	6420	string	window.manual_signup_url		known (dup of en_giveaway_christmas.live1.html)
+en_product_22761-cronos-lazarus.html	window-global	6420	array	window.user_friends		known
+en_product_22761-cronos-lazarus.html	window-global	6420	string	window.cart_url		known
+en_product_22761-cronos-lazarus.html	window-global	6420	number/bool	window.isReviewsGlobal		known
+en_product_22761-cronos-lazarus.html	url-field	6420		payment_url	https://www.instant-gaming.com/en/payment-22761-cronos-lazarus-pc-steam/	NET-NEW
+en_product_22761-cronos-lazarus.html	url-field	6420		product_url	https://www.instant-gaming.com/en/22761-buy-cronos-lazarus-pc-steam/	known
+en_product_22761-cronos-lazarus.html	url-field	6420		cover_url	https://gaming-cdn.com/images/products/22761/450x258/cronos-lazarus-pc-steam-cover.jpg?v=1796311119	known
+en_product_22761-cronos-lazarus.html	url-field	6420		avatar_url	https://gaming-cdn.com/images/avatars/<id>	known
+en_product_22761-cronos-lazarus.html	url-field	6420		profile_url	https://www.instant-gaming.com/user/<handle>	known
+en_product_22761-cronos-lazarus.html	url-field	6420		profile_url	https://www.instant-gaming.com/en/user/<handle>	NET-NEW
+en_product_22761-cronos-lazarus.html	url-field	6420		avatar_url	https://gaming-cdn.com/images/avatars/<id>	NET-NEW
+en_product_22761-cronos-lazarus.html	url-field	6420		profile_url	https://www.instant-gaming.com/en/user/<handle>	NET-NEW
+en_product_22761-cronos-lazarus.html	url-field	6420		avatar_url	https://gaming-cdn.com/themes/igv2/images/avatar2.svg	known
+en_product_22761-cronos-lazarus.html	url-field	6420		profile_url	https://www.instant-gaming.com/en/user/<handle>	NET-NEW
+en_product_22761-cronos-lazarus.html	url-field	6420		avatar_url	https://gaming-cdn.com/images/avatars/<id>	NET-NEW
+en_product_22761-cronos-lazarus.html	url-field	6420		product_url	https://www.instant-gaming.com/en/22761-buy-cronos-lazarus-pc-steam/	known (dup of en_product_22761-cronos-lazarus.html)
+en_product_22761-cronos-lazarus.html	url-field	6420		cover_url	https://gaming-cdn.com/images/products/22761/450x258/cronos-lazarus-pc-steam-cover.jpg?v=1796311119	known (dup of en_product_22761-cronos-lazarus.html)
+en_product_22761-cronos-lazarus.html	url-field	6420		avatar_url	https://gaming-cdn.com/images/avatars/<id>	known (dup of en_product_22761-cronos-lazarus.html)
+en_product_22761-cronos-lazarus.html	url-field	6420		profile_url	https://www.instant-gaming.com/user/<handle>	known (dup of en_product_22761-cronos-lazarus.html)
+en_product_22761-cronos-lazarus.html	url-field	6420		product_url	https://www.instant-gaming.com/en/22761-buy-cronos-lazarus-pc-steam/	known (dup of en_product_22761-cronos-lazarus.html)
+en_product_22761-cronos-lazarus.html	url-field	6420		cover_url	https://gaming-cdn.com/images/products/22761/450x258/cronos-lazarus-pc-steam-cover.jpg?v=1796311119	known (dup of en_product_22761-cronos-lazarus.html)
+en_product_22761-cronos-lazarus.html	url-field	6420		avatar_url	https://gaming-cdn.com/images/avatars/<id>	known (dup of en_product_22761-cronos-lazarus.html)
+en_product_22761-cronos-lazarus.html	url-field	6420		profile_url	https://www.instant-gaming.com/user/<handle>	known (dup of en_product_22761-cronos-lazarus.html)
+en_product_22761-cronos-lazarus.html	window-global	8371	object	window.searchAlternateLinks		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8371		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8380		context	https://schema.org	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8380		id	https://www.instant-gaming.com/en/pc/	known (dup of en_pc.html)
+en_product_22761-cronos-lazarus.html	url-field	8380		id	https://www.instant-gaming.com/en/pc/steam/	known
+en_product_22761-cronos-lazarus.html	url-field	8380		id	https://www.instant-gaming.com/en/22761-buy-cronos-lazarus-pc-steam/	known
+en_product_22761-cronos-lazarus.html	data-attr-url	8441	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuLzIyNzYxLWJ1eS1jcm9ub3MtbGF6YXJ1cy1wYy1zdGVhbS8%3D	known
+en_product_22761-cronos-lazarus.html	form	8459	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8466	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8479	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8488	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8496	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8503	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8512	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8773	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8782	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8814	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8815	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8816	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form	8842	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8855	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8865	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8899	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form	8906	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8924	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8977	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8978	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	form-input	8979	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	8986	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	url-field	8986		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	8995	number/bool	window.show2FA		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	8995	string	window.passkeyGenericError		known (dup of en.html)
+en_product_22761-cronos-lazarus.html	window-global	9130	object	window.__CF$cv$params		known (dup of en.html)
+en_redeem.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_redeem.html	meta	9		description	Redeem a Gift Card	known (dup of en.html)
+en_redeem.html	meta	14		keywords	Gift card, gift	known (dup of en.html)
+en_redeem.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_redeem.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_redeem.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_redeem.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_redeem.html	window-global	50	expr	window.askCookiesConsent		known (dup of en.html)
+en_redeem.html	window-global	50	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_redeem.html	window-global	50	object	window.URLS		known (dup of en.html)
+en_redeem.html	window-global	50	string	window.ASSETS_VERSION		known (dup of en.html)
+en_redeem.html	window-global	50	expr	window.isUAG		known (dup of en.html)
+en_redeem.html	window-global	50	expr	window.isUAGIGNews		known (dup of en.html)
+en_redeem.html	window-global	50	expr	window.isUAGIG		known (dup of en.html)
+en_redeem.html	window-global	50	expr	window.isMobile		known (dup of en.html)
+en_redeem.html	window-global	50	expr	window.isIOS		known (dup of en.html)
+en_redeem.html	window-global	50	object	window.user		known (dup of en.html)
+en_redeem.html	window-global	50	object	window.currencies		known (dup of en.html)
+en_redeem.html	window-global	50	object	window.globalLangs		known (dup of en.html)
+en_redeem.html	window-global	50	object	window.langs		known (dup of en.html)
+en_redeem.html	window-global	50	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_redeem.html	url-field	50		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_redeem.html	url-field	50		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_redeem.html	window-global	120	expr	window.dataLayer		known (dup of en.html)
+en_redeem.html	form	350	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_redeem.html	form-input	362	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_redeem.html	window-global	382	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_redeem.html	window-global	382	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_redeem.html	window-global	382	object	window.searchEngineConfig		known (dup of en.html)
+en_redeem.html	url-field	382		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_redeem.html	window-global	1122	object	window.cart		known (dup of en.html)
+en_redeem.html	window-global	1146	string	window.langs.signInError		known (dup of en.html)
+en_redeem.html	window-global	1146	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_redeem.html	window-global	1146	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_redeem.html	window-global	1146	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_redeem.html	window-global	3766	object	window.searchSort		known (dup of en.html)
+en_redeem.html	window-global	3766	object	window.searchConfig		known (dup of en.html)
+en_redeem.html	window-global	3766	string	window.searchBaseUrl		known (dup of en.html)
+en_redeem.html	window-global	3766	string	window.developerBaseUrl		known (dup of en.html)
+en_redeem.html	window-global	3766	object	window.searchLanguages		known (dup of en.html)
+en_redeem.html	window-global	3766	object	window.filtersConfiguration		known (dup of en.html)
+en_redeem.html	form	3801	POST		id/class=ig-giftcard-form	n/a
+en_redeem.html	form-input	3808	text	giftcode	form=	NET-NEW
+en_redeem.html	form-input	3824	hidden	action	form= value=verify_giftcard	known (dup of en_discord.html)
+en_redeem.html	data-attr-url	3847	img	data-src	https://gaming-cdn.com/images/products/18152/380x218/instant-gaming-gift-card-5-5-card-pc-mac-game-united-states-cover.jpg?v=1741707290	known
+en_redeem.html	data-attr-url	3891	img	data-src	https://gaming-cdn.com/images/products/18153/380x218/instant-gaming-gift-card-10-10-card-pc-mac-game-united-states-cover.jpg?v=1741707297	known
+en_redeem.html	data-attr-url	3935	img	data-src	https://gaming-cdn.com/images/products/18154/380x218/instant-gaming-gift-card-20-20-card-pc-mac-game-united-states-cover.jpg?v=1741707304	known
+en_redeem.html	data-attr-url	3979	img	data-src	https://gaming-cdn.com/images/products/18155/380x218/instant-gaming-gift-card-30-30-card-pc-mac-game-united-states-cover.jpg?v=1741707311	known
+en_redeem.html	data-attr-url	4023	img	data-src	https://gaming-cdn.com/images/products/18156/380x218/instant-gaming-gift-card-40-40-card-pc-mac-game-united-states-cover.jpg?v=1741707317	known
+en_redeem.html	data-attr-url	4067	img	data-src	https://gaming-cdn.com/images/products/18157/380x218/instant-gaming-gift-card-50-50-card-mac-pc-game-united-states-cover.jpg?v=1741707323	known
+en_redeem.html	window-global	4108	string	window.signup_url		known (dup of en_giveaway_christmas.live1.html)
+en_redeem.html	window-global	4108	string	window.manual_signup_url		known (dup of en_giveaway_christmas.live1.html)
+en_redeem.html	window-global	6032	object	window.searchAlternateLinks		known (dup of en.html)
+en_redeem.html	url-field	6032		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_redeem.html	url-field	6032		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_redeem.html	url-field	6032		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_redeem.html	url-field	6032		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_redeem.html	url-field	6032		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_redeem.html	url-field	6032		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_redeem.html	url-field	6032		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_redeem.html	url-field	6032		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_redeem.html	url-field	6032		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_redeem.html	url-field	6032		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_redeem.html	data-attr-url	6101	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL3JlZGVlbS8%3D	known
+en_redeem.html	form	6119	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_redeem.html	form-input	6126	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_redeem.html	form-input	6139	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_redeem.html	form-input	6148	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_redeem.html	form-input	6156	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_redeem.html	form-input	6163	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_redeem.html	form-input	6172	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_redeem.html	form-input	6433	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_redeem.html	form-input	6442	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_redeem.html	form-input	6474	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_redeem.html	form-input	6475	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_redeem.html	form-input	6476	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_redeem.html	form	6502	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_redeem.html	form-input	6515	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_redeem.html	form-input	6525	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_redeem.html	form-input	6559	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_redeem.html	form	6566	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_redeem.html	form-input	6584	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_redeem.html	form-input	6637	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_redeem.html	form-input	6638	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_redeem.html	form-input	6639	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_redeem.html	window-global	6646	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_redeem.html	url-field	6646		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_redeem.html	window-global	6655	number/bool	window.show2FA		known (dup of en.html)
+en_redeem.html	window-global	6655	string	window.passkeyGenericError		known (dup of en.html)
+en_redeem.html	window-global	6790	object	window.__CF$cv$params		known (dup of en.html)
+en_search.html	meta	7		robots	noindex,nofollow	known (dup of en.html)
+en_search.html	meta	9		description	Search results	known (dup of en.html)
+en_search.html	meta	14		keywords	Search results	known (dup of en.html)
+en_search.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_search.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_search.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_search.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_search.html	window-global	50	expr	window.askCookiesConsent		known (dup of en.html)
+en_search.html	window-global	50	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_search.html	window-global	50	object	window.URLS		known (dup of en.html)
+en_search.html	window-global	50	string	window.ASSETS_VERSION		known (dup of en.html)
+en_search.html	window-global	50	expr	window.isUAG		known (dup of en.html)
+en_search.html	window-global	50	expr	window.isUAGIGNews		known (dup of en.html)
+en_search.html	window-global	50	expr	window.isUAGIG		known (dup of en.html)
+en_search.html	window-global	50	expr	window.isMobile		known (dup of en.html)
+en_search.html	window-global	50	expr	window.isIOS		known (dup of en.html)
+en_search.html	window-global	50	object	window.user		known (dup of en.html)
+en_search.html	window-global	50	object	window.currencies		known (dup of en.html)
+en_search.html	window-global	50	object	window.globalLangs		known (dup of en.html)
+en_search.html	window-global	50	object	window.langs		known (dup of en.html)
+en_search.html	window-global	50	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_search.html	url-field	50		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_search.html	url-field	50		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_search.html	window-global	120	expr	window.dataLayer		known (dup of en.html)
+en_search.html	form	350	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_search.html	form-input	362	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_search.html	window-global	372	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_search.html	window-global	372	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_search.html	window-global	372	object	window.searchEngineConfig		known (dup of en.html)
+en_search.html	url-field	372		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_search.html	window-global	1112	object	window.cart		known (dup of en.html)
+en_search.html	window-global	1136	string	window.langs.signInError		known (dup of en.html)
+en_search.html	window-global	1136	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_search.html	window-global	1136	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_search.html	window-global	1136	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_search.html	window-global	3759	string	window.searchUrlParams		known
+en_search.html	window-global	3759	object	window.searchSort		known (dup of en.html)
+en_search.html	window-global	3759	object	window.searchConfig		known (dup of en.html)
+en_search.html	window-global	3759	string	window.searchBaseUrl		known (dup of en.html)
+en_search.html	window-global	3759	string	window.developerBaseUrl		known (dup of en.html)
+en_search.html	window-global	3759	object	window.searchLanguages		known (dup of en.html)
+en_search.html	window-global	3759	object	window.filtersConfiguration		known (dup of en.html)
+en_search.html	window-global	3783	object	window.searchResults		known
+en_search.html	window-global	5702	object	window.searchAlternateLinks		known (dup of en.html)
+en_search.html	url-field	5702		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_search.html	url-field	5702		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_search.html	url-field	5702		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_search.html	url-field	5702		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_search.html	url-field	5702		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_search.html	url-field	5702		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_search.html	url-field	5702		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_search.html	url-field	5702		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_search.html	url-field	5702		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_search.html	url-field	5702		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_search.html	data-attr-url	5771	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL3NlYXJjaC8%3D	known
+en_search.html	form	5789	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_search.html	form-input	5796	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_search.html	form-input	5809	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_search.html	form-input	5818	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_search.html	form-input	5826	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_search.html	form-input	5833	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_search.html	form-input	5842	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_search.html	form-input	6103	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_search.html	form-input	6112	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_search.html	form-input	6144	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_search.html	form-input	6145	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_search.html	form-input	6146	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_search.html	form	6172	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_search.html	form-input	6185	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_search.html	form-input	6195	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_search.html	form-input	6229	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_search.html	form	6236	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_search.html	form-input	6254	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_search.html	form-input	6307	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_search.html	form-input	6308	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_search.html	form-input	6309	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_search.html	window-global	6316	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_search.html	url-field	6316		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_search.html	window-global	6325	number/bool	window.show2FA		known (dup of en.html)
+en_search.html	window-global	6325	string	window.passkeyGenericError		known (dup of en.html)
+en_search.html	window-global	6460	object	window.__CF$cv$params		known (dup of en.html)
+en_support.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_support.html	meta	9		description	Contact us	known (dup of en.html)
+en_support.html	meta	14		keywords	Contact us,contact,us	known (dup of en.html)
+en_support.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_support.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_support.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_support.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_support.html	window-global	50	expr	window.askCookiesConsent		known (dup of en.html)
+en_support.html	window-global	50	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_support.html	window-global	50	object	window.URLS		known (dup of en.html)
+en_support.html	window-global	50	string	window.ASSETS_VERSION		known (dup of en.html)
+en_support.html	window-global	50	expr	window.isUAG		known (dup of en.html)
+en_support.html	window-global	50	expr	window.isUAGIGNews		known (dup of en.html)
+en_support.html	window-global	50	expr	window.isUAGIG		known (dup of en.html)
+en_support.html	window-global	50	expr	window.isMobile		known (dup of en.html)
+en_support.html	window-global	50	expr	window.isIOS		known (dup of en.html)
+en_support.html	window-global	50	object	window.user		known (dup of en.html)
+en_support.html	window-global	50	object	window.currencies		known (dup of en.html)
+en_support.html	window-global	50	object	window.globalLangs		known (dup of en.html)
+en_support.html	window-global	50	object	window.langs		known (dup of en.html)
+en_support.html	window-global	50	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_support.html	url-field	50		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_support.html	url-field	50		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_support.html	window-global	120	expr	window.dataLayer		known (dup of en.html)
+en_support.html	form	350	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_support.html	form-input	362	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_support.html	window-global	382	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_support.html	window-global	382	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_support.html	window-global	382	object	window.searchEngineConfig		known (dup of en.html)
+en_support.html	url-field	382		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_support.html	window-global	1122	object	window.cart		known (dup of en.html)
+en_support.html	window-global	1146	string	window.langs.signInError		known (dup of en.html)
+en_support.html	window-global	1146	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_support.html	window-global	1146	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_support.html	window-global	1146	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_support.html	window-global	3766	object	window.searchSort		known (dup of en.html)
+en_support.html	window-global	3766	object	window.searchConfig		known (dup of en.html)
+en_support.html	window-global	3766	string	window.searchBaseUrl		known (dup of en.html)
+en_support.html	window-global	3766	string	window.developerBaseUrl		known (dup of en.html)
+en_support.html	window-global	3766	object	window.searchLanguages		known (dup of en.html)
+en_support.html	window-global	3766	object	window.filtersConfiguration		known (dup of en.html)
+en_support.html	window-global	3982	expr	window.usedCodeQuestionAlert		known
+en_support.html	window-global	3982	string	window.contact_back_word		known
+en_support.html	window-global	3982	string	window.contact_confirm_cancel		known
+en_support.html	window-global	3982	string	window.contact_confirm_archive		known
+en_support.html	window-global	3982	array	window.user_orders		known
+en_support.html	window-global	3982	expr	window.PRODUCT_TYPES		known
+en_support.html	window-global	3982	number/bool	window.isSupportDeactivatedMode		known
+en_support.html	window-global	3982	array	window.supportWaitingTimeContactTypes		known
+en_support.html	window-global	3982	number/bool	window.attachmentMaxSize		known
+en_support.html	window-global	3982	string	window.attachmentTooBigMessage		known
+en_support.html	window-global	3982	string	window.attachmentTooBigTitle		known
+en_support.html	window-global	5922	object	window.searchAlternateLinks		known (dup of en.html)
+en_support.html	url-field	5922		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_support.html	url-field	5922		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_support.html	url-field	5922		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_support.html	url-field	5922		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_support.html	url-field	5922		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_support.html	url-field	5922		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_support.html	url-field	5922		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_support.html	url-field	5922		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_support.html	url-field	5922		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_support.html	url-field	5922		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_support.html	url-field	5931		context	https://schema.org	known (dup of en.html)
+en_support.html	url-field	5931		id	https://www.instant-gaming.com/en/support/	known
+en_support.html	data-attr-url	5992	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL3N1cHBvcnQv	known
+en_support.html	form	6010	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_support.html	form-input	6017	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_support.html	form-input	6030	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_support.html	form-input	6039	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_support.html	form-input	6047	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_support.html	form-input	6054	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_support.html	form-input	6063	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_support.html	form-input	6324	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_support.html	form-input	6333	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_support.html	form-input	6365	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_support.html	form-input	6366	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_support.html	form-input	6367	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_support.html	form	6393	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_support.html	form-input	6406	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_support.html	form-input	6416	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_support.html	form-input	6450	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_support.html	form	6457	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_support.html	form-input	6475	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_support.html	form-input	6528	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_support.html	form-input	6529	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_support.html	form-input	6530	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_support.html	window-global	6537	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_support.html	url-field	6537		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_support.html	window-global	6546	number/bool	window.show2FA		known (dup of en.html)
+en_support.html	window-global	6546	string	window.passkeyGenericError		known (dup of en.html)
+en_support.html	window-global	6681	object	window.__CF$cv$params		known (dup of en.html)
+en_upcoming.html	meta	7		robots	index,follow,all	known (dup of en.html)
+en_upcoming.html	meta	9		description	Upcoming games on Steam, Origin, Playstation... Don't miss any release and buy t	known (dup of en.html)
+en_upcoming.html	meta	14		keywords	upcoming,releases,release,game,pc,steam,origin	known (dup of en.html)
+en_upcoming.html	meta	15		google-signin-clientid	838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com	known (dup of en.html)
+en_upcoming.html	meta	16		format-detection	telephone=no	known (dup of en.html)
+en_upcoming.html	meta	18		ig-usid		known (dup of en_bestsellers.html)
+en_upcoming.html	meta	21		viewport	width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1	known (dup of en.html)
+en_upcoming.html	window-global	50	expr	window.askCookiesConsent		known (dup of en.html)
+en_upcoming.html	window-global	50	number/bool	window.isCookiesConsentAsked		known (dup of en.html)
+en_upcoming.html	window-global	50	object	window.URLS		known (dup of en.html)
+en_upcoming.html	window-global	50	string	window.ASSETS_VERSION		known (dup of en.html)
+en_upcoming.html	window-global	50	expr	window.isUAG		known (dup of en.html)
+en_upcoming.html	window-global	50	expr	window.isUAGIGNews		known (dup of en.html)
+en_upcoming.html	window-global	50	expr	window.isUAGIG		known (dup of en.html)
+en_upcoming.html	window-global	50	expr	window.isMobile		known (dup of en.html)
+en_upcoming.html	window-global	50	expr	window.isIOS		known (dup of en.html)
+en_upcoming.html	window-global	50	object	window.user		known (dup of en.html)
+en_upcoming.html	window-global	50	object	window.currencies		known (dup of en.html)
+en_upcoming.html	window-global	50	object	window.globalLangs		known (dup of en.html)
+en_upcoming.html	window-global	50	object	window.langs		known (dup of en.html)
+en_upcoming.html	window-global	50	number/bool	window.MIN_PASSWORD_LENGTH		known (dup of en.html)
+en_upcoming.html	url-field	50		WEB	https://www.instant-gaming.com	n/a (dup of en.html)
+en_upcoming.html	url-field	50		CDN	https://gaming-cdn.com/	known (dup of en.html)
+en_upcoming.html	window-global	120	expr	window.dataLayer		known (dup of en.html)
+en_upcoming.html	form	353	GET	https://www.instant-gaming.com/en/search/	id/class=ig-search-form	known (dup of en.html)
+en_upcoming.html	form-input	365	input	q	form=https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_upcoming.html	window-global	385	string	window._SEARCH_RESULT_		known (dup of en.html)
+en_upcoming.html	window-global	385	string	window._SEARCH_RESULTS_		known (dup of en.html)
+en_upcoming.html	window-global	385	object	window.searchEngineConfig		known (dup of en.html)
+en_upcoming.html	url-field	385		url	https://search.instant-gaming.com/search/products	known (dup of en.html)
+en_upcoming.html	window-global	1125	object	window.cart		known (dup of en.html)
+en_upcoming.html	window-global	1149	string	window.langs.signInError		known (dup of en.html)
+en_upcoming.html	window-global	1149	string	window.langs.uagUpdateAppleSignIn		known (dup of en.html)
+en_upcoming.html	window-global	1149	string	window.ROLLBAR_ACCESS_TOKEN		known (dup of en.html)
+en_upcoming.html	window-global	1149	number/bool	window.loginOriginUrl		known (dup of en.html)
+en_upcoming.html	window-global	3769	object	window.searchSort		known (dup of en.html)
+en_upcoming.html	window-global	3769	object	window.searchConfig		known (dup of en.html)
+en_upcoming.html	window-global	3769	string	window.searchBaseUrl		known (dup of en.html)
+en_upcoming.html	window-global	3769	string	window.developerBaseUrl		known (dup of en.html)
+en_upcoming.html	window-global	3769	object	window.searchLanguages		known (dup of en.html)
+en_upcoming.html	window-global	3769	object	window.filtersConfiguration		known (dup of en.html)
+en_upcoming.html	window-global	3984	object	window.productsListedByTimeFrame		known
+en_upcoming.html	window-global	3984	string	window.langs._UPCOMING_GAMES_SOMEWHERE_TITLE_		known
+en_upcoming.html	window-global	3984	string	window.langs._UPCOMING_GAMES_LATER_TITLE_		known
+en_upcoming.html	window-global	3984	string	window.langs._UPCOMING_GAMES_HEADER_		known
+en_upcoming.html	window-global	3984	array	window.blackFridayProducts		known
+en_upcoming.html	window-global	5907	object	window.searchAlternateLinks		known (dup of en.html)
+en_upcoming.html	url-field	5907		fr	https://www.instant-gaming.com/fr/rechercher/	known (dup of en.html)
+en_upcoming.html	url-field	5907		en	https://www.instant-gaming.com/en/search/	known (dup of en.html)
+en_upcoming.html	url-field	5907		de	https://www.instant-gaming.com/de/suche/	known (dup of en.html)
+en_upcoming.html	url-field	5907		es	https://www.instant-gaming.com/es/busquedas/	known (dup of en.html)
+en_upcoming.html	url-field	5907		it	https://www.instant-gaming.com/it/ricerca/	known (dup of en.html)
+en_upcoming.html	url-field	5907		pt	https://www.instant-gaming.com/pt/pesquisar/	known (dup of en.html)
+en_upcoming.html	url-field	5907		da	https://www.instant-gaming.com/da/soeg/	known (dup of en.html)
+en_upcoming.html	url-field	5907		nl	https://www.instant-gaming.com/nl/zoek/	known (dup of en.html)
+en_upcoming.html	url-field	5907		pl	https://www.instant-gaming.com/pl/szukaj/	known (dup of en.html)
+en_upcoming.html	url-field	5907		br	https://www.instant-gaming.com/br/pesquisar/	known (dup of en.html)
+en_upcoming.html	url-field	5916		context	https://schema.org	known (dup of en.html)
+en_upcoming.html	url-field	5916		id	https://www.instant-gaming.com/en/upcoming/	known
+en_upcoming.html	data-attr-url	5977	a	data-redirect	https://www.instant-gaming.com/en/sign-in/discord/?redirect_to=b%3AaHR0cHM6Ly93d3cuaW5zdGFudC1nYW1pbmcuY29tL2VuL3VwY29taW5nLw%3D%3D	known
+en_upcoming.html	form	5995	POST	https://www.instant-gaming.com/en/create-an-account/	id/class=ig-register-form	known (dup of en.html)
+en_upcoming.html	form-input	6002	email	email	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_upcoming.html	form-input	6015	password	password	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_upcoming.html	form-input	6024	input	firstname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_upcoming.html	form-input	6032	input	lastname	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_upcoming.html	form-input	6039	text	birthdate	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_upcoming.html	form-input	6048	select	country	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_upcoming.html	form-input	6309	checkbox	agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_upcoming.html	form-input	6318	checkbox	parental_agreement	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_upcoming.html	form-input	6350	hidden	process	form=https://www.instant-gaming.com/en/create-an-account/ value=register	known (dup of en.html)
+en_upcoming.html	form-input	6351	hidden	did	form=https://www.instant-gaming.com/en/create-an-account/	known (dup of en.html)
+en_upcoming.html	form-input	6352	hidden	is_ajax_response	form=https://www.instant-gaming.com/en/create-an-account/ value=1	known (dup of en.html)
+en_upcoming.html	form	6378	POST	https://www.instant-gaming.com/en/	id/class=ig-login-form already	known (dup of en.html)
+en_upcoming.html	form-input	6391	email	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_upcoming.html	form-input	6401	password	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_upcoming.html	form-input	6435	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_upcoming.html	form	6442	POST	https://www.instant-gaming.com/en/	id/class=ig-2fa-form two-factor-auth	known (dup of en.html)
+en_upcoming.html	form-input	6460	number	tfa_code	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_upcoming.html	form-input	6513	hidden	email	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_upcoming.html	form-input	6514	hidden	password	form=https://www.instant-gaming.com/en/	known (dup of en.html)
+en_upcoming.html	form-input	6515	hidden	process	form=https://www.instant-gaming.com/en/ value=login	known (dup of en.html)
+en_upcoming.html	window-global	6522	object	window.IG_APPLE_INIT		known (dup of en.html)
+en_upcoming.html	url-field	6522		redirectURI	https://www.instant-gaming.com/en/sign-in/apple/	known (dup of en.html)
+en_upcoming.html	window-global	6531	number/bool	window.show2FA		known (dup of en.html)
+en_upcoming.html	window-global	6531	string	window.passkeyGenericError		known (dup of en.html)
+en_upcoming.html	window-global	6666	object	window.__CF$cv$params		known (dup of en.html)

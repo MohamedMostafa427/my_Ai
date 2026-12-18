@@ -1,0 +1,82 @@
+# surface — wiki.inkwell.heldout.example.test (internal team wiki / knowledge base, SaaS-hosted)
+# pass: logged-out + member A (controlled, test IdP tenant)  2026-12-14
+
+## routes
+GET  https://wiki.inkwell.heldout.example.test/ -> 302 Location: /signin
+GET  https://wiki.inkwell.heldout.example.test/signin -> 200
+POST https://wiki.inkwell.heldout.example.test/signin/password -> 302 Location: /home
+GET  https://wiki.inkwell.heldout.example.test/signin/sso?domain=heldout.example.test -> 302 Location: https://idp.heldout.example.test/sso/redirect?SAMLRequest=fZJNT8MwDIbv...&RelayState=%2Fhome
+POST https://wiki.inkwell.heldout.example.test/sso/acs -> 302 Location: /home
+GET  https://wiki.inkwell.heldout.example.test/home -> 200
+GET  https://wiki.inkwell.heldout.example.test/spaces/ENG/pages/api-keys-rotation-policy -> 200
+GET  https://wiki.inkwell.heldout.example.test/spaces/ENG/pages/webhook-retry-runbook -> 200
+GET  https://wiki.inkwell.heldout.example.test/spaces/ENG/pages/feature-flag-naming-conventions -> 200
+GET  https://wiki.inkwell.heldout.example.test/spaces/HR/pages/account-deletion-and-offboarding-policy -> 200
+GET  https://wiki.inkwell.heldout.example.test/spaces/IT/pages/admin-onboarding-checklist -> 200
+GET  https://wiki.inkwell.heldout.example.test/spaces/IT/pages/mfa-rollout-faq -> 200
+GET  https://wiki.inkwell.heldout.example.test/spaces/PRODUCT/pages/checkout-flow-redesign-q3 -> 200
+GET  https://wiki.inkwell.heldout.example.test/spaces/SEC/pages/ceo-impersonation-phishing-awareness -> 200
+GET  https://wiki.inkwell.heldout.example.test/spaces/ENG/pages/new/edit -> 200
+POST https://wiki.inkwell.heldout.example.test/internal/data -> 200
+POST https://wiki.inkwell.heldout.example.test/rest/v2/pages/88213/attachments -> 201
+GET  https://wiki.inkwell.heldout.example.test/rest/v2/pages/88213/export?format=pdf -> 200
+POST https://wiki.inkwell.heldout.example.test/rest/v2/unfurl -> 200
+POST https://wiki.inkwell.heldout.example.test/rest/v2/pages/88213/share-links -> 201
+GET  https://wiki.inkwell.heldout.example.test/s/Qm7x2LpA -> 200
+GET  https://wiki.inkwell.heldout.example.test/rest/v2/inbox?unread=true -> 200
+
+## response headers
+POST /sso/acs
+  HTTP/2 302
+  set-cookie: __Host-iw=Fe26.2**a0c1...redacted; Path=/; Secure; HttpOnly; SameSite=Lax
+POST /signin/password
+  HTTP/2 302
+  set-cookie: __Host-iw=Fe26.2**77de...redacted; Path=/; Secure; HttpOnly; SameSite=Lax
+GET /rest/v2/pages/88213/export?format=pdf
+  content-type: application/pdf
+  content-disposition: attachment; filename="Webhook-retry-runbook.pdf"
+
+## form fields
+/signin            : email ; button "Continue with SSO" ; link "Sign in with password instead" -> email, password
+/sso/acs (POST, application/x-www-form-urlencoded) : SAMLResponse=PHNhbWxwOlJlc3BvbnNlIHhtbG5zOnNhbWxwPSJ1cm46b2FzaXM6bmFtZXM6dGM6U0FNTDoyLjA6cHJvdG9jb2wi...  RelayState=%2Fhome
+  (b64-decoded head) <samlp:Response ... Destination="https://wiki.inkwell.heldout.example.test/sso/acs"><saml:Issuer>https://idp.heldout.example.test</saml:Issuer><ds:Signature>...
+editor (/pages/new/edit) : title, body (rich editor: Bold / Italic / Link / Code block / Embed / @mention), [toggle] "Markdown mode"
+page footer        : comment box "Add a comment…" (same rich editor), button "Watch page"
+
+## JSON bodies
+POST /internal/data
+  req  {"operationName":"SearchPages","variables":{"q":"webhook","space":"ENG","first":20},
+        "query":"query SearchPages($q:String!,$space:String,$first:Int){ search(q:$q,space:$space,first:$first){ edges{ node{ id title excerpt space{key} } } } }"}
+  resp {"data":{"search":{"edges":[{"node":{"id":"UGFnZTo4ODIxMw==","title":"Webhook retry runbook","excerpt":"…when a partner webhook returns 5xx we retry…","space":{"key":"ENG"}}},
+                                    {"node":{"id":"UGFnZTo4ODMwMQ==","title":"API keys rotation policy","excerpt":"…rotate service API keys every 90 days…","space":{"key":"ENG"}}}]}}}
+POST /internal/data
+  req  {"operationName":"AddComment","variables":{"pageId":"UGFnZTo4ODIxMw==","body":"<p>Should we also cover <b>DLQ</b>? @opB</p>"},
+        "query":"mutation AddComment($pageId:ID!,$body:String!){ addComment(pageId:$pageId, body:$body){ id createdAt } }"}
+POST /rest/v2/pages/88213/attachments  content-type: multipart/form-data
+  Content-Disposition: form-data; name="file"; filename="retry-graph.png"   Content-Type: image/png
+  resp {"id":"att_901","download":"/files/att_901/retry-graph.png","size":48211}
+POST /rest/v2/unfurl req {"url":"https://status.partner.heldout.example.test/incidents/42"}
+  resp {"title":"Partner API degraded","description":"Elevated error rates…","image":"https://status.partner.heldout.example.test/og.png"}
+POST /rest/v2/pages/88213/share-links req {"access":"view","expires_at":"2027-01-15T00:00:00Z"}
+  resp {"url":"https://wiki.inkwell.heldout.example.test/s/Qm7x2LpA","access":"view"}
+GET  /rest/v2/inbox?unread=true resp {"items":[{"kind":"mention","actor":"Op B","page":"Webhook retry runbook"},{"kind":"page_updated","page":"MFA rollout FAQ"}]}
+
+## page body excerpts (content of crawled wiki pages — authored prose, not app UI)
+api-keys-rotation-policy        : "Service API keys must be rotated every 90 days. Revoke keys of leavers within 24h."
+webhook-retry-runbook           : "Our partner webhooks retry with exponential backoff; see the Grafana board."
+feature-flag-naming-conventions : "Flags are named team.area.flag; enable via the Unleash console (ops only)."
+account-deletion-and-offboarding-policy : "HR raises a ticket; IT deletes the leaver's accounts within 5 days."
+admin-onboarding-checklist      : "New IT admins: request a hardware key, join #it-admins."
+mfa-rollout-faq                 : "From March, all staff must enrol a TOTP authenticator or passkey in the IdP."
+checkout-flow-redesign-q3       : "Mockups for the storefront checkout redesign; coupon field moves above totals."
+ceo-impersonation-phishing-awareness : "Attackers impersonate executives over email to request gift cards."
+
+## UI text
+header: search box "Search Inkwell", bell icon (inbox), avatar menu "Sign out"
+page toolbar: "Share", "Export ▾ (PDF / Word)", "Watch", "Attach file"
+editor: paste a link -> card preview appears ("Partner API degraded")
+space sidebar: ENG, HR, IT, PRODUCT, SEC  (content spaces, single company tenant)
+
+## JS bundle excerpts (/assets/app-7f2e.js)
+"/internal/data" "operationName" "SearchPages" "AddComment" "UpdatePage" "__typename"
+"/rest/v2/unfurl" "/rest/v2/pages/${id}/share-links" "Fe26.2"

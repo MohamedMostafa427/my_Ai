@@ -1,0 +1,113 @@
+{
+ "requests": [
+  {
+   "id": "news-article-23533",
+   "step": "4-news",
+   "kind": "page",
+   "follow_once_same_host": true,
+   "url": "https://news.instant-gaming.com/en/articles/23533-rayman-legends-review-a-modernized-return",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/news/pages/en_articles_23533-rayman-legends-review.html"
+  },
+  {
+   "id": "search-baseline-elden",
+   "step": "5-search",
+   "kind": "api",
+   "url": "https://search.instant-gaming.com/search/products?lang=en&country=EG&q=elden&facets=tag_labels.label%2Clangs_audio%2Clangs_subtitle&page=1&per_page=60",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/search/search_products_q-elden.json"
+  },
+  {
+   "id": "discord-connect-bot-firsthop",
+   "step": "6-discord",
+   "kind": "discord",
+   "url": "https://www.instant-gaming.com/user/connect/discord?context=discord_bot&redirect_to=https://www.instant-gaming.com/en/discord/bot/callback/&flash=0",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/discord/user_connect_discord_context-discord_bot.body"
+  },
+  {
+   "id": "profile-A-gamer-10288f3",
+   "step": "7-profiles",
+   "kind": "profile",
+   "url": "https://www.instant-gaming.com/en/user/gamer-10288f3/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/profiles/en_user_gamer-10288f3_A.html",
+   "expect": {
+    "uid": "33257291",
+    "nickname": null,
+    "handle": "gamer-10288f3"
+   }
+  },
+  {
+   "id": "profile-B-gamer-32b736d",
+   "step": "7-profiles",
+   "kind": "profile",
+   "url": "https://www.instant-gaming.com/en/user/gamer-32b736d/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/profiles/en_user_gamer-32b736d_B.html",
+   "expect": {
+    "uid": "33257714",
+    "nickname": "zzIGX7bold",
+    "handle": "gamer-32b736d"
+   }
+  },
+  {
+   "id": "legacy-ig-igv1-js-payment.js",
+   "step": "8-legacy",
+   "kind": "bundle",
+   "url": "https://www.instant-gaming.com/min/ig-igv1-js-payment.js?v=1646931895",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/legacy/ig-igv1-js-payment.js"
+  },
+  {
+   "id": "legacy-ig-igv1-js-lostpassword.js",
+   "step": "8-legacy",
+   "kind": "bundle",
+   "url": "https://www.instant-gaming.com/min/ig-igv1-js-lostpassword.js?v=1644488965",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/legacy/ig-igv1-js-lostpassword.js"
+  },
+  {
+   "id": "legacy-ig-js-payment.js",
+   "step": "8-legacy",
+   "kind": "bundle",
+   "url": "https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/legacy/ig-js-payment.js"
+  },
+  {
+   "id": "legacy-ig-igv1-js-contest.js",
+   "step": "8-legacy",
+   "kind": "bundle",
+   "url": "https://www.instant-gaming.com/min/ig-igv1-js-contest.js?v=1641567206",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/legacy/ig-igv1-js-contest.js"
+  },
+  {
+   "id": "legacy-ig-igv1-js-user_profile.js",
+   "step": "8-legacy",
+   "kind": "bundle",
+   "url": "https://www.instant-gaming.com/min/ig-igv1-js-user_profile.js?v=1647886891",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/legacy/ig-igv1-js-user_profile.js"
+  },
+  {
+   "id": "legacy-ig-igv2-js-landing_pages.js",
+   "step": "8-legacy",
+   "kind": "bundle",
+   "url": "https://www.instant-gaming.com/min/ig-igv2-js-landing_pages.js?v=479a2511",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/legacy/ig-igv2-js-landing_pages.js"
+  },
+  {
+   "id": "dangling-consent-api.instant-gaming.com",
+   "step": "9-dangling",
+   "kind": "dangling",
+   "url": "https://consent-api.instant-gaming.com/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/dangling/consent-api.instant-gaming.com_root.body"
+  },
+  {
+   "id": "dangling-consent-api.staging.instant-gaming.com",
+   "step": "9-dangling",
+   "kind": "dangling",
+   "url": "https://consent-api.staging.instant-gaming.com/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/dangling/consent-api.staging.instant-gaming.com_root.body"
+  },
+  {
+   "id": "dangling-email.email.instant-gaming.com",
+   "step": "9-dangling",
+   "kind": "dangling",
+   "url": "https://email.email.instant-gaming.com/",
+   "save": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/dangling/email.email.instant-gaming.com_root.body"
+  }
+ ]
+}

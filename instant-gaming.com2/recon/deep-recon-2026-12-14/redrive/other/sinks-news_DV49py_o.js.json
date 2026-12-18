@@ -1,0 +1,14 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/DV49py_o.js",
+ "label": "news:DV49py_o.js",
+ "size": 1592,
+ "cats": {
+  "redirect_sink": [
+   {
+    "off": 406,
+    "match": ".assign(",
+    "ctx": "t as h}from\"./qCiR3Eb8.js\";var g={id:`news-search`,class:`search`},_={key:0,class:`icon-loading icon-m`},v={key:1,class:`search-content`},y={key:2,class:`noresult-browse`},b=Object.assign({name:`SearchPage`},{__name:`search`,setup(b){let x=d(),{t:S}=f(),{isSearchLoading:C,hits:w,nbPages:T,page:E,doSearch:D,pushQuery:O,searchQuery:k}=p();return a(()=>x.query,()=>{D(x"
+   }
+  ]
+ }
+}

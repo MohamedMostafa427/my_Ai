@@ -1,0 +1,358 @@
+# supportThread  new=/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/www/js/ig-igv2-js-en-supportThread.js
+# prior=/home/turb0/Targets/instant-gaming.com/recon/live-collect/corpus-2026-08-03/www/www-supportThread.js
+# string-literal set diff: + added in live, - removed vs prior
++  alt="
++  loading="lazy">
++  media="(max-width: 
++ ![uploading, please wait…]()
++ !button.items
++ !isEditorHidden
++ !isEditorHidden && insertedMediaFileNames.length
++ !isReadonly
++ &amp;
++ &gt;
++ &lt;
++ &quot;
++ '+igBuildMarkdownMediaUrl(path,sizes[maxWidth])+'
++ ',guard:function(s){return!s.startsWith('
++ ':'';const classes=className?'markdown-image '+className:'markdown-image';const picture='<picture class=
++ 'toggle' === previewMode
++ (group, groupIndex) in visibleToolbarGroups
++ (segment, index) in variableHighlightSegments
++ (variable, index) in filteredVariables
++ )+fence+
++ )+prefix+
++ ),token.text);return null===html?(token.text||
++ ),token.text,token.className);return null===html?(token.text||
++ ).includes(media.path)).map((media)=>media.fileName);},hasSplitPreview(){return this.hasPreview&&
++ ).map(function(line){return
++ ).replace(/\/$/,
++ ).replace(/\n$/,
++ ).trim().replace(/^\/+/,
++ ):document.execCommand(
++ ):html;},checkbox:function(token){return
++ ):html;}};const linkWithClassExtension={name:
++ );const anchor=selection.trim();if(!variable.isLink||
++ );const fileName=segments.pop();return cdn+
++ );const needsNewline=start>0&&text[start-1]!==
++ );const replacement=(needsNewline?
++ );if(!size){return cdn+
++ );marker.textContent=
++ );return{replacement:stripped.replace(/^\[!(NOTICE|SUCCESS|WARNING|ERROR)\][ \t]*\n?/i,
++ );})){const stripped=lines.map(function(line){return line.replace(/^> ?/,
++ );}).join(
++ );}},
++ );}},underline:{marker:
++ +anchor+
++ +body+
++ +classes+
++ +line;}).join(
++ +linkText+
++ +missing[name].join(
++ +name+
++ +path+
++ +placeholder+
++ +segments.join(
++ +this.parser.parseInline(token.tokens)+
++ +url+
++ +variable.key+
++ ,file:null,previewUrl:
++ ,guard:function(s){return!s.startsWith(
++ ,index:0,position:{top:0,left:0,isAbove:false},},insertedVariableRanges:[],isResolvingVariable:false,isUploadingMedia:false,insertedMedias:[],media:{isModalVisible:false,isUploading:false,error:
++ ,range:{start:0,end:0},},};},computed:{insertedMediaFileNames(){return this.insertedMedias.filter((media)=>(this.value||
++ ,skipLengthCheck:true},
++ ,skipLengthCheck:true},};const MARKDOWN_LINE_PREFIXES={bullet:{detect:/^- /,prefix:function(){return
++ ,validator(value){return[
++ ,},isReadonly:{type:Boolean,default:false,},hasPreview:{type:Boolean,default:true,},previewMode:{type:String,default:
++ ,},},data(){return{isPreviewVisible:this.hasPreview&&
++ .canned-md-editor
++ .repeat(level)+
++ /g,
++ /generated/
++ :1,
++ :2,
++ :3,};const MARKDOWN_ALERTS={
++ :value;const span={key:variable.key,text:text,isEmpty:isEmpty};const selection=String(anchorText||
++ :{marker:
++ ;Object.keys(sizes).forEach(function(maxWidth){sources+=
++ ;const headingRule=/^#{1,6} /;if(selected&&lines.every(function(line){return line.startsWith(prefix);})){return{replacement:lines.map(function(line){return line.slice(prefix.length);}).join(
++ ;const selected=text.substring(start,end);const lines=selected.split(
++ ;mirror.style.height=
++ ;mirror.style.left=
++ ;mirror.style.overflow=
++ ;mirror.style.overflowWrap=
++ ;mirror.style.visibility=
++ ;mirror.style.whiteSpace=
++ ;mirror.style.wordWrap=
++ ;mirror.textContent=textarea.value.substring(0,index);const marker=document.createElement(
++ ;return Object.assign({replacement:prefix+text+
++ ;return{replacement:replacement,selectFrom:replacement.length-
++ ;this.media.file=file;this.media.previewUrl=dataUrl;},removeMediaFile(){this.media.error=
++ ;this.media.file=null;this.media.previewUrl=
++ ;},acceptedMediaFormats(){return this.mediaHandlerDefinition?this.mediaHandlerDefinition.acceptedFormats:
++ ;},canUploadMedia(){return
++ ;},placeholder:
++ ;},selectMediaFile({file,dataUrl}){this.media.error=
++ ;}};const imageWithClassExtension={name:
++ </blockquote>
++ </picture>
++ </u>
++ <blockquote>
++ <img src="
++ <span style="display: block; text-align: 
++ <u>
++ ===this.previewMode&&this.isPreviewVisible;},previewButtonTitle(){if(
++ ===this.previewMode){return this.isPreviewVisible?
++ ===this.previewMode,currentOpenedDropdown:null,variableAutocompletion:{isVisible:false,query:
++ ===this.previewMode;},isEditorHidden(){return this.hasPreview&&
++ > [!
++ ?document.execCommand(
++ Alert box
++ Align center
++ Align left
++ Align right
++ ArrowDown
++ ArrowUp
++ Backspace
++ Bold
++ Bullet list
++ Close
++ Code
++ Code block
++ Could not upload the image, please try again.
++ Could not upload the image.
++ Delete
++ Describe the image
++ ERROR
++ Enter
++ Error
++ Escape
++ Heading
++ Heading 1
++ Heading 2
++ Heading 3
++ Hide preview
++ Inline code
++ Insert
++ Insert image
++ Insert variable
++ Italic
++ Link
++ Markdown variables: missing context parameter(s)\n\n
++ Marked.js is not found!
++ Media upload is unavailable on this page.
++ NOTICE
++ Notice
++ Numbered list
++ Please enter a valid link starting with https://
++ Preview
++ Preview the rendered message
++ Quote
++ SUCCESS
++ Show preview
++ Strikethrough
++ Success
++ Tab
++ URL:
++ Underline
++ Uploading…
++ WARNING
++ Warning
++ Write
++ ['canned-variable-suggestion-item', { active: variableAutocompletion.index === index }]
++ \n\nPlease contact a developer.
++ ],props:{value:{type:String,default:
++ ```
++ absolute
++ acceptedMediaFormats + ' only'
++ acceptedMediaFormats + ' — 2 MB max.'
++ acceptedMediaMimeTypes
++ alert-error
++ alert-notice
++ alert-success
++ alert-warning
++ align
++ align-center
++ align-left
++ align-right
++ backoffice_markdown_media_upload.json
++ bold
++ borderBottomWidth
++ borderLeftWidth
++ borderRightWidth
++ borderTopWidth
++ boxSizing
++ btn btn-outline-secondary
++ btn btn-outline-secondary dropdown-toggle
++ btn btn-primary
++ btn-close
++ btn-group btn-group-sm
++ btn-group btn-group-sm ms-auto
++ bullet
++ button
++ button in group
++ button.dropdown
++ button.dropdown + '-menu'
++ button.icon
++ button.items
++ button.tag
++ button.title
++ canHighlightVariables
++ canShowVariables
++ canShowVariables && !isEditorHidden && variableAutocompletion.isVisible && filteredVariables.length
++ canned-editor-preview
++ canned-md-editor
++ canned-md-toolbar btn-toolbar mb-1
++ canned-preview-label
++ canned-textarea-wrap
++ canned-variable-highlight
++ canned-variable-hint
++ canned-variable-key
++ canned-variable-suggestions
++ click
++ closeMediaModal()
++ code-block
++ code-inline
++ dialog
++ display: block;
++ document
++ dropdown-item
++ dropdown-item canned-variable-item
++ dropdown-menu
++ fa-align-center
++ fa-align-left
++ fa-align-right
++ fa-bold
++ fa-code
++ fa-exclamation-circle
++ fa-heading
++ fa-image
++ fa-italic
++ fa-link
++ fa-list-ol
++ fa-list-ul
++ fa-quote-left
++ fa-strikethrough
++ fa-underline
++ fas
++ file
++ fontFamily
++ fontSize
++ fontStyle
++ fontVariant
++ fontWeight
++ groupIndex
++ handler
++ hasPreview
++ hasSplitPreview ? 'canned-editor-split' : 'canned-editor-single'
++ heading-1
++ heading-2
++ heading-3
++ historyKey
++ image
++ image/
++ imageWithClass
++ index
++ inline
++ input
++ insertVariableFromSuggestion(variable)
++ isDisabled
++ isPreviewVisible
++ isPreviewVisible ? 'fa-eye-slash' : 'fa-eye'
++ isResolvingVariable || isUploadingMedia
++ italic
++ item
++ item in button.items
++ item.tag
++ json
++ letterSpacing
++ lineHeight
++ link
++ link text
++ markdown-inserted-medias text-muted small mt-1 mb-0
++ markdown-media-file
++ markdown-toolbar
++ media.error
++ media.isModalVisible
++ media.isUploading
++ media.isUploading || null === media.file
++ media.previewUrl
++ modal markdown-media-modal show
++ modal-backdrop show markdown-media-backdrop
++ modal-body
++ modal-content
++ modal-dialog
++ modal-footer
++ modal-header
++ modal-title
++ number
++ onInsert(button.tag)
++ onTextareaInput
++ onTextareaKeydown
++ onTextareaPaste
++ onTextareaScroll
++ paddingBottom
++ paddingLeft
++ paddingRight
++ paddingTop
++ placeholder
++ previewButtonTitle
++ px)">
++ quote
++ removeMediaFile
++ resolve-variables
++ rows
++ segment.key ? (segment.isEmpty ? 'is-variable is-empty' : 'is-variable') : null
++ selectFromDropdown(item.tag)
++ selectMediaFile
++ selectVariableFromDropdown(variable)
++ solid
++ strikethrough
++ submit
++ tabSize
++ text
++ text-danger mt-2
++ text-muted
++ textIndent
++ textTransform
++ textarea
++ textareaClasses
++ textareaId
++ toggle
++ toggleDropdown('variables')
++ toggleDropdown(button.dropdown)
++ togglePreview()
++ transparent
++ true
++ underline
++ upload-media
++ uploadMediaFromModal()
++ value
++ variable in variables
++ variable.hint
++ variable.key
++ variableAutocompletion
++ variableAutocompletion.index = index
++ variableAutocompletion.isVisible = false
++ variableHighlight
++ width
++ wordSpacing
++ { 'is-above': variableAutocompletion.position.isAbove }
++ { show: currentOpenedDropdown === 'variables' }
++ { show: currentOpenedDropdown === button.dropdown }
++ { top: variableAutocompletion.position.top + 'px', left: variableAutocompletion.position.left + 'px' }
++ ||tokens[i+1].type===
++ },italic:{marker:
++ },number:{detect:/^\d+\.\s/,prefix:function(i){return(i+1)+
++ },quote:{detect:/^> (?!\[!)/,prefix:function(){return
++ },strikethrough:{marker:
++ },};const MARKDOWN_HEADINGS={
+- );const tokens=parser.lexer(markdown);disableTableParser(tokens,parser);annotateBlankAfterParser(tokens);return parser.parser(tokens).replace(/(?:<br\s*\/?>\s*)+$/i,
+- );};});const linkWithClassExtension={name:
+- )[0].files[0];if(typeof file!==
+- ){formData.append(
+- ;}};[
+- <br>
+- <br><br>
+- blockquote
+- space

@@ -1,0 +1,36 @@
+--- sib-0803/www-blogArticle.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-blogArticle.js (beautified)
+@@ -223,6 +223,9 @@
+         }, isAuthorRemoved() {
+             return this.comment.is_author_removed;
+         }, commentText() {
++            if (this.comment.is_moderator_removed) {
++                return this.$root.defines._NEWSARTICLE_COMMENT_DELETED_BY_MODERATOR_;
++            }
+             return this.isCommentRemoved ? this.$root.defines._NEWSARTICLE_COMMENT_DELETED_ : this.comment.content;
+         }, deleteDefine() {
+             return this.canAdminDisable ? `${this.$root.defines._NEWSARTICLE_COMMENT_DISABLE_ACTION_}(admin)` : this.$root.defines._NEWSARTICLE_COMMENT_REMOVE_ACTION_
+@@ -456,20 +459,9 @@
+             });
+         }, eventRemoveComment(event) {
+             const index = this.comments.findIndex(comment => comment.id === (event.parent_comment_id || event.id));
+-            if (undefined !== event.parent_comment_id && null !== event.parent_comment_id) {
+-                const childIndex = this.comments[index].children.findIndex(child => child.id === event.id);
+-                if (event.is_admin_disable) {
+-                    this.comments[index].children.splice(childIndex, 1);
+-                } else {
+-                    this.comments[index].children[childIndex].is_removed = true;
+-                }
+-            } else {
+-                if (event.is_admin_disable) {
+-                    this.comments.splice(index, 1);
+-                } else {
+-                    this.comments[index].is_removed = true;
+-                }
+-            }
++            const removedComment = (undefined !== event.parent_comment_id && null !== event.parent_comment_id) ? this.comments[index].children.find(child => child.id === event.id) : this.comments[index];
++            removedComment.is_removed = true;
++            removedComment.is_moderator_removed = event.is_admin_disable;
+             this.totalCommentsCount--;
+         }, eventReportComment(event) {
+             const index = this.comments.findIndex(comment => comment.id === (event.parent_comment_id || event.id));

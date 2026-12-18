@@ -1,0 +1,22 @@
+--- sib-0803/www-upcoming_games.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-upcoming_games.js (beautified)
+@@ -165,6 +165,10 @@
+         timeFrame: {
+             type: String,
+             required: true
++        },
++        platformOther: {
++            type: String,
++            required: true
+         }
+     },
+     data() {
+@@ -189,6 +193,8 @@
+                 return this.$options.filters.sprintf(window.langs['_UPCOMING_GAMES_SOMEWHERE_TITLE_'], moment().format("YYYY"));
+             }
+             return moment(this.sortedProductsByAvailableDate[0].avail_date * 1000).format('MMMM YYYY');
++        }, canDisplayPlatformIcon(product) {
++            return !!product.type && this.platformOther !== product.type;
+         }, canDisplayPreorderTag(product) {
+             return product.preorder == 1 && product.avail_date > (Date.now() / 1000);
+         }

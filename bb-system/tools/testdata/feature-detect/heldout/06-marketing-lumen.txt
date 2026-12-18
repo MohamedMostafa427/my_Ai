@@ -1,0 +1,74 @@
+# surface — www.lumen.heldout.example.test (static marketing site, Astro build, CDN-fronted)
+# pass: logged-out crawl only (no app, no accounts exist on this host)  2026-12-14
+
+## routes
+GET https://www.lumen.heldout.example.test/ -> 200
+GET https://www.lumen.heldout.example.test/robots.txt -> 200
+GET https://www.lumen.heldout.example.test/sitemap.xml -> 200
+GET https://www.lumen.heldout.example.test/products -> 200
+GET https://www.lumen.heldout.example.test/products/relay -> 200
+GET https://www.lumen.heldout.example.test/pro -> 200
+GET https://www.lumen.heldout.example.test/docs/webhooks -> 200
+GET https://www.lumen.heldout.example.test/docs/api -> 200
+GET https://www.lumen.heldout.example.test/docs/sso-and-saml -> 200
+GET https://www.lumen.heldout.example.test/blog/export-controls-and-your-supply-chain -> 200
+GET https://www.lumen.heldout.example.test/blog/invite-only-launch-recap -> 200
+GET https://www.lumen.heldout.example.test/blog/admin-tips-for-small-teams -> 200
+GET https://www.lumen.heldout.example.test/blog/why-we-dropped-coupons -> 200
+GET https://www.lumen.heldout.example.test/about -> 200
+GET https://www.lumen.heldout.example.test/careers -> 200
+GET https://www.lumen.heldout.example.test/login -> 404
+GET https://www.lumen.heldout.example.test/api/v1/projects -> 404
+GET https://www.lumen.heldout.example.test/_astro/index.5d1e.js -> 200
+GET https://www.lumen.heldout.example.test/_astro/theme.0b9c.js -> 200
+
+## response headers (GET /)
+HTTP/2 200
+content-type: text/html; charset=utf-8
+cache-control: public, max-age=600, s-maxage=86400
+age: 3121
+x-cache: HIT
+set-cookie: __cf_bm=Qy9x0...redacted; path=/; expires=Mon, 14-Dec-26 10:30:00 GMT; domain=.lumen.heldout.example.test; HttpOnly; Secure; SameSite=None
+(client-set via gtag) _ga=GA1.1.1844…, _ga_7QX2=GS1.1.17…
+x-powered-by: (absent)  server: cdn
+
+## robots.txt
+User-agent: *
+Disallow: /drafts/
+Sitemap: https://www.lumen.heldout.example.test/sitemap.xml
+
+## page text excerpts
+/            : "Lumen Relay moves events between your tools. Book a 30-minute discovery session with our team."
+               nav: Products · Pro Services · Docs · Blog · About · "Contact sales" (mailto:sales@lumen.heldout.example.test)
+/products    : "Products: Lumen Relay, Lumen Relay Edge." buttons: "Contact sales", "Read the docs"
+/pro         : "Lumen Pro Services — implementation help from our engineers. Day rate £950; 5-day package £4,250.
+               Email pro@lumen.heldout.example.test to book." (no plan selector, no buy button, no account)
+/docs/webhooks : (static documentation for the Relay product, which runs on customer infrastructure)
+               "Configure a webhook in your Relay config file:"
+               ```yaml
+               webhooks:
+                 - url: https://hooks.customer.heldout.example.test/relay
+                   events: [message.delivered, message.failed]
+                   secret: ${RELAY_WEBHOOK_SECRET}
+               ```
+               "Each delivery is signed with the X-Lumen-Signature header (HMAC-SHA256)."
+/docs/api    : "Relay exposes a local REST API on port 8088 of your own server:"
+               "GET /api/v1/projects  —  Authorization: Bearer <YOUR_API_KEY>"
+               "Generate an API key with `relay keys create --scopes read`."
+/docs/sso-and-saml : "Relay itself has no login. Put it behind your reverse proxy if you need SSO or SAML."
+/blog/export-controls-and-your-supply-chain : news commentary on government export-control rules for chips
+/blog/invite-only-launch-recap : "Our invite-only launch event drew 200 guests…"
+/blog/admin-tips-for-small-teams : "Five admin chores small teams can automate…"
+/blog/why-we-dropped-coupons : "We stopped running discount codes in 2025…"
+/about       : "Team — Mara Quell, role: Founder & CEO; Dev Okafor, role: Head of Engineering."
+/careers     : "No open roles right now. Email careers@lumen.heldout.example.test."
+
+## structured data (/pro, JSON-LD)
+{"@context":"https://schema.org","@type":"Service","name":"Lumen Pro Services",
+ "offers":[{"@type":"Offer","name":"Day rate","price":"950","priceCurrency":"GBP"},
+           {"@type":"Offer","name":"5-day package","price":"4250","priceCurrency":"GBP"}]}
+
+## JS bundle excerpts
+/_astro/theme.0b9c.js : "localStorage.getItem('theme')" "prefers-color-scheme" "data-theme"
+/_astro/index.5d1e.js : "gtag('config','G-7QX2')" "IntersectionObserver" "copyToClipboard" "codeblock-copy"
+                        "session_start" (GA4 automatic event name)

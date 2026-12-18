@@ -1,0 +1,19 @@
+package com.google.android.gms.internal.measurement;
+
+/* JADX INFO: compiled from: r8-map-id-77eeec36c51623496f03e31b2911a7230b7c895a75907ab14cee8adc2b4a3c83 */
+/* JADX INFO: loaded from: classes.dex */
+public final class zzfm extends zzadp implements zzafd {
+    private zzfm() {
+        throw null;
+    }
+
+    public final zzfm zza(String str) {
+        zzaY();
+        ((zzfn) this.zza).zzk(str);
+        return this;
+    }
+
+    /* synthetic */ zzfm(byte[] bArr) {
+        super(zzfn.zzk);
+    }
+}

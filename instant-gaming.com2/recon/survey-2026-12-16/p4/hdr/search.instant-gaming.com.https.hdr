@@ -1,0 +1,15 @@
+HTTP/2 404 
+date: Wed, 16 Dec 2026 17:55:38 GMT
+content-type: application/json; charset=utf-8
+content-length: 24
+access-control-allow-methods: GET, OPTIONS
+access-control-allow-origin: https://www.instant-gaming.com
+access-control-max-age: 86400
+cache-control: public, max-age=60, s-maxage=10
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: EXPIRED
+vary: accept-encoding
+set-cookie: __cf_bm=0Kslf00NgnXw_ldyUH8Rl528dinzG.A53y_AqB2kH4w-1797443738.433305-1.0.1.1-gqNHBWZcKuM80GggxqSsbArDi.au4juykAPJO0J1YE83L5VPrUg1UQRL9uJ36yW56QgDZGIDGC4U67lAo4lIJFqEnCsiil_IcYlcyBhGk87Q..KtQnIJB4uRfQXmhfjU; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Wed, 16 Dec 2026 18:25:38 GMT
+server: cloudflare
+cf-ray: a6af8f65380acdbb-MRS
+

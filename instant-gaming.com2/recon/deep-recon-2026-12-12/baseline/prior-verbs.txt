@@ -1,0 +1,111 @@
+activate_newsletter	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L36;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+add_friend	js:sib-corpus-2026-08-03/www/www-user_profile.js;js:sib-corpus-2026-08-03/www/www-user_profile.js(switch-case);notes:sib/notes.md:L1353(ctx-group);notes:sib/notes.md:L3569(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+addObject	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+addReaction	js:sib-corpus-2026-08-03/www/www-blogArticle.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+affiliate	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+cancel_preorder	js:sib-corpus-2026-08-03/www/www-historyDetails.js;notes:sib/notes.md:L1178;notes:sib/notes.md:L1178(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+cartAdd	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L36;notes:com2/notes.md:L70(ctx-group);notes:com2/recon/js-2026-12-10/README.md:L20;notes:sib/notes.md:L3407(ctx);(+2 more)
+cartMoveToWishlist	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L36;notes:com2/recon/js-2026-12-10/README.md:L20;notes:sib/notes.md:L3407(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;(+1 more)
+cartUpdateQuantity	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L36;notes:com2/notes.md:L70(ctx-group);notes:com2/recon/js-2026-12-10/README.md:L20;notes:sib/notes.md:L3407(ctx);(+2 more)
+change_rname	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js;js:sib-corpus-2026-08-03/www/www-partnership.js;js:sib-corpus-2026-08-03/www/www-user_profile.js;notes:com2/notes.md:L105(ctx);notes:com2/notes.md:L93;notes:com2/notes.md:L93(ctx);(+2 more)
+changeemail	notes:sib/notes.md:L1278;notes:sib/notes.md:L3320(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+changepass	notes:sib/notes.md:L2497;notes:sib/notes.md:L3320(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+chooseProduct	js:com2-giveaway-2026-12-12/ig-igv2-js-en-giveaway.js
+close	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+confirm_disable_tfa_code	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;notes:com2/notes.md:L36;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+confirm_friend	js:sib-corpus-2026-08-03/www/www-user_profile.js;js:sib-corpus-2026-08-03/www/www-user_profile.js(switch-case);notes:sib/notes.md:L1346(ctx-group);notes:sib/notes.md:L1353(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+confirm_tfa_code	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L37;notes:com2/recon/js-2026-12-10/README.md:L24;notes:com2/recon/js-2026-12-10/README.md:L24(ctx);notes:sib/notes.md:L3169(ctx);(+1 more)
+connect	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+contact	notes:sib/notes.md:L1065;notes:sib/notes.md:L2490;notes:sib/notes.md:L3824;notes:sib/notes.md:L925;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+currentPlayersStats	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+delete	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+delete_account	notes:sib/notes.md:L3320(ctx);notes:sib/notes.md:L3320(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+deleteBillingAddress	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L37;notes:sib/notes.md:L1346(ctx-group);notes:sib/notes.md:L1681(ctx-group);notes:sib/notes.md:L1682(ctx);(+1 more)
+deleteCard	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:com2-js-2026-12-10/www/ig-igv2-js-en-payment.js;js:sib-corpus-2026-08-03/www/www-account.js;js:sib-corpus-2026-08-03/www/www-payment.js;notes:com2/notes.md:L37;notes:sib/notes.md:L1681(ctx-group);(+5 more)
+deletePaypalAgreement	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:com2-js-2026-12-10/www/ig-igv2-js-en-payment.js;js:sib-corpus-2026-08-03/www/www-account.js;js:sib-corpus-2026-08-03/www/www-payment.js;notes:com2/notes.md:L37;notes:sib/notes.md:L1681(ctx-group);(+5 more)
+discord_achievement	js:sib-corpus-2026-08-03/www/www-user_profile.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+dissociateUserFromAccount	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+download	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+downloadGeneratedClicksFiltered	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js;js:sib-corpus-2026-08-03/www/www-partnership.js;notes:com2/notes.md:L227(ctx);notes:sib/notes.md:L2554;notes:sib/notes.md:L2554(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+downloadPartnerInvoice	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js;js:sib-corpus-2026-08-03/www/www-partnership.js;notes:com2/notes.md:L227(ctx);notes:sib/notes.md:L1380;notes:sib/notes.md:L1380(ctx);notes:sib/notes.md:L2554;(+2 more)
+edit_user_data	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L37;notes:com2/recon/js-2026-12-10/README.md:L24(ctx);notes:sib/notes.md:L1461(ctx);notes:sib/notes.md:L2443;(+6 more)
+facebook_achievement	js:sib-corpus-2026-08-03/www/www-user_profile.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+fetch	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+fetchMoreSales	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js;js:sib-corpus-2026-08-03/www/www-partnership.js;notes:com2/notes.md:L164;notes:com2/notes.md:L164(ctx);notes:com2/recon/js-2026-12-10/README.md:L49;notes:sib/notes.md:L1382;(+4 more)
+followIg	js:com2-giveaway-2026-12-12/ig-igv2-js-en-giveaway.js
+followPartner	js:com2-giveaway-2026-12-12/ig-igv2-js-en-giveaway.js
+get_refunds	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+get_social_links	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+get_user_data	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+get_wallet	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+getFriends	js:sib-corpus-2026-08-03/www/www-user_profile.js;notes:sib/notes.md:L1346(ctx);notes:sib/notes.md:L1353(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+getLinkedAccounts	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+getNextBestGames	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+instagram_achievement	js:sib-corpus-2026-08-03/www/www-user_profile.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+loadFeedbacks	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+login	notes:sib/notes.md:L1776;notes:sib/notes.md:L1962;notes:sib/notes.md:L1962(ctx-group);notes:sib/notes.md:L3320(ctx-group);notes:sib/notes.md:L3453;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;(+1 more)
+loginAcp	notes:sib/notes.md:L4029;notes:sib/notes.md:L4029(ctx);notes:sib/notes.md:L557;notes:sib/notes.md:L557(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+logout	notes:sib/notes.md:L2813;notes:sib/notes.md:L3320(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+lostpassword	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+newpassword	notes:sib/notes.md:L3320(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+order_mat	js:sib-corpus-2026-08-03/www/www-historyDetails.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+pagbrasil_card_authorize	js:com2-js-2026-12-10/www/ig-igv2-js-en-payment.js;js:sib-corpus-2026-08-03/www/www-payment.js;notes:com2/recon/js-2026-12-10/README.md:L52;notes:sib/notes.md:L247;notes:sib/notes.md:L247(ctx);notes:sib/notes.md:L258;(+2 more)
+pagbrasil_oauth_token	js:com2-js-2026-12-10/www/ig-igv2-js-en-payment.js;js:sib-corpus-2026-08-03/www/www-payment.js;notes:com2/notes.md:L127(ctx);notes:com2/recon/js-2026-12-10/README.md:L51;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+partialUpdateObject	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+participate	js:com2-giveaway-2026-12-12/ig-igv2-js-en-giveaway.js
+partner_register	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js;js:sib-corpus-2026-08-03/www/www-partnership.js;notes:com2/notes.md:L81(ctx);notes:com2/recon/js-2026-12-10/README.md:L48;notes:com2/recon/js-2026-12-10/README.md:L48(ctx);notes:com2/recon/js-2026-12-10/README.md:L57(ctx);(+4 more)
+partnerPayment	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js;js:sib-corpus-2026-08-03/www/www-partnership.js;notes:com2/notes.md:L81(ctx);notes:com2/recon/js-2026-12-10/README.md:L47;notes:com2/recon/js-2026-12-10/README.md:L57(ctx);notes:sib/notes.md:L1383;(+2 more)
+passkey_delete	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L38;notes:sib/notes.md:L1576(ctx);notes:sib/notes.md:L1681(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;(+1 more)
+passkey_enroll_options	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L38;notes:com2/recon/js-2026-12-10/README.md:L21;notes:sib/notes.md:L3577(ctx);(+1 more)
+passkey_enroll_verify	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L38;notes:com2/recon/js-2026-12-10/README.md:L21;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+passkey_login	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L38;notes:com2/recon/js-2026-12-10/README.md:L21;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+passkey_options	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L38;notes:com2/recon/js-2026-12-10/README.md:L21;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;(+1 more)
+passkey_register_options	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L38;notes:sib/notes.md:L1576(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+passkey_register_verify	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L38;notes:sib/notes.md:L1576(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+pay	notes:sib/notes.md:L3633;notes:sib/notes.md:L434;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+post	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+prelogin	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L38;notes:com2/recon/js-2026-12-10/README.md:L21;notes:sib/notes.md:L1796;(+3 more)
+product	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+refuse_friend	notes:sib/notes.md:L1346(ctx-group);notes:sib/notes.md:L1353(ctx-group)
+register	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+registerFromFacebook	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L39;notes:com2/recon/js-2026-12-10/README.md:L21;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+registerFromGoogle	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L255;notes:com2/notes.md:L255(ctx);notes:com2/notes.md:L39;(+2 more)
+remove-cookie-neon	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+remove_friend	js:sib-corpus-2026-08-03/www/www-user_profile.js;notes:sib/notes.md:L1353(ctx-group);notes:sib/notes.md:L3569(ctx-group);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+report	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L39;notes:com2/recon/js-2026-12-10/README.md:L22;notes:sib/notes.md:L1977;(+5 more)
+resend_tfa_code	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+revolut_saved_card_state	js:com2-js-2026-12-10/www/ig-igv2-js-en-payment.js;notes:com2/recon/js-2026-12-10/README.md:L53
+save_mobile_token	notes:sib/notes.md:L4338;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+saveBillingAddress	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L39;notes:com2/recon/js-2026-12-10/README.md:L24;notes:com2/recon/js-2026-12-10/README.md:L24(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+selectBillingAddress	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L39;notes:com2/notes.md:L70(ctx);notes:sib/notes.md:L1346(ctx-group);notes:sib/notes.md:L1681(ctx);(+1 more)
+set-cookie-neon	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/auth-core.js;js:sib-corpus-2026-08-03/www/www-core.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+setTimeParamToGetGeneratedClicksFiltered	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js(var:selectedProcess);js:sib-corpus-2026-08-03/www/www-partnership.js(var:selectedProcess);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+setTimeParamToGetGeneratedVisitsFiltered	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js(var:selectedProcess);js:sib-corpus-2026-08-03/www/www-partnership.js(var:selectedProcess);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+setTimeParamToGetLastSalesFiltered	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js(var:selectedProcess);js:sib-corpus-2026-08-03/www/www-partnership.js(var:selectedProcess);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+subscribeProductEmail	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+support	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+supportThread	js:sib-corpus-2026-08-03/www/www-supportThread.js;notes:sib/notes.md:L2493;notes:sib/notes.md:L2493(ctx);notes:sib/notes.md:L927;notes:sib/notes.md:L927(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;(+1 more)
+switch	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+switchPartner	js:com2-js-2026-12-10/www/ig-igv2-js-en-partnership.js;js:sib-corpus-2026-08-03/www/www-partnership.js;notes:com2/notes.md:L81(ctx);notes:com2/notes.md:L88;notes:com2/notes.md:L88(ctx);notes:com2/recon/js-2026-12-10/README.md:L46;(+6 more)
+toggle_feedback_ban	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+transfer_money	notes:com2/notes.md:L98(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+twitter_achievement	js:sib-corpus-2026-08-03/www/www-user_profile.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+unsubscribeProductEmail	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+update_avatar	notes:sib/notes.md:L372;notes:sib/notes.md:L372(ctx);notes:sib/notes.md:L3823;notes:sib/notes.md:L3823(ctx);notes:sib/notes.md:L4257;notes:sib/notes.md:L4257(ctx);(+1 more)
+update_communication_settings	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L40;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+update_did	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+update_news_settings	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L40;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+update_nickname	js:com2-giveaway-2026-12-12/ig-igv2-js-en-giveaway.js;notes:com2/notes.md:L40;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+update_profile_settings	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;js:sib-corpus-2026-08-03/www/www-user_profile.js;notes:com2/notes.md:L40;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+update_social_links	notes:sib/notes.md:L382;notes:sib/notes.md:L382(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+update_status	js:com2-js-2026-12-10/www/ig-igv2-js-en-payment.js;js:sib-corpus-2026-08-03/www/www-history.js;js:sib-corpus-2026-08-03/www/www-historyDetails.js;js:sib-corpus-2026-08-03/www/www-payment.js;notes:com2/notes.md:L163;notes:com2/notes.md:L163(ctx);(+8 more)
+update_wishlist_display	js:com2-js-2026-12-10/www/ig-igv2-js-en-wishlist.js;notes:com2/recon/js-2026-12-10/README.md:L54
+update_wishlist_settings	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L40;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt;inv:sib/recon/live-collect/inventory/process-verbs.tsv
+updateObject	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+user_report	js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/www/www-core.js;notes:com2/notes.md:L39;notes:sib/notes.md:L299;notes:sib/notes.md:L299(ctx);notes:sib/notes.md:L366;(+2 more)
+validate_password	js:com2-js-2026-12-10/www/ig-igv2-js-en-account.js;js:sib-corpus-2026-08-03/www/www-account.js;notes:com2/notes.md:L40;notes:sib/notes.md:L1038(ctx);notes:sib/notes.md:L1346(ctx);notes:sib/notes.md:L1762;(+4 more)
+verify_giftcard	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+verify_twitch_follow	js:sib-corpus-2026-08-03/www/www-user_profile.js;notes:sib/notes.md:L2048;notes:sib/notes.md:L2048(ctx);inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+verify_twitch_partner	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+verify_youtube_partner	inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt
+youtube_achievement	js:sib-corpus-2026-08-03/www/www-user_profile.js;inv-mixed:sib/recon/wordlists/ig-process-verbs-observed.txt

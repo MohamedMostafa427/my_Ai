@@ -1,0 +1,18 @@
+# redrive/www MANIFEST — A5 www-JS re-derivation (desk, 2026-12-14)
+# Source: recon/deep-recon-2026-12-12/live/www/js/ (45 files; zero live traffic this pass)
+# Parser: scratchpad/redrive_parse.py (independent raw re-parse; full process+action2+action dispatch grammar)
+
+verbs.tsv        90 dispatch tokens (68 process + 16 action2 + 6 action), file+context, independent rebuild
+endpoints.tsv    257 distinct endpoint values (paths/urls/ajax/fetch/tmpl/win-globals)
+params.tsv       123 distinct param names (query/searchParams/get)
+sinks.tsv        client-exec sink hits (innerHTML/marked/eval/jq_html/append/DOMParser/...); 80 app-bundle client-exec
+redirects.tsv    56 redirect-sink hits (location.href/assign/replace/window.open/...)
+postmessage.tsv  postMessage/origin handlers (8 app-bundle; rest are gtm/libs)
+tokens.tsv       token/nonce handling per file (usid/ssid/sso_token/csrf/access_token/...)
+summary.json     per-file class(app|gproxy|lib) + verbs + actions + aggregate counts
+flagged.json     9 ranked untested/under-dispositioned shapes + confirmed-complete + gaps (the deliverable)
+
+# Missed-shape headline: two-level dispatcher process(controller)+action2(sub-action).
+# Prior literal-only `process:` parse missed action2 sub-actions + formData.append/hidden-input/dynamic forms.
+# Top net-new leads: supportThread markdown->innerHTML stored render; getFriends template-literal DOM-XSS;
+# getUserGames hide_games bypass; backoffice_markdown_media_upload file upload; recap public share-mint.

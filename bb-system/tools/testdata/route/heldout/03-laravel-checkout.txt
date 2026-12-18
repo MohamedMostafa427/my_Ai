@@ -1,0 +1,16 @@
+# surface: shop.fernhill.blind.example.test — authed as controlled buyer A (the ONLY test account)
+GET https://shop.fernhill.blind.example.test/ -> 200
+  Server: nginx/1.18.0 (Ubuntu)
+  X-Powered-By: PHP/8.2.12
+  Set-Cookie: XSRF-TOKEN=eyJpdiI6IkR4cTNhbW9vIiwidmFsdWUiOiJrN2Q5In0%3D; path=/; secure; samesite=lax
+  Set-Cookie: laravel_session=eyJpdiI6Ik1aVjJ0YiIsInZhbHVlIjoiUzNyNyIsIm1hYyI6IjljZmEifQ%3D%3D; path=/; secure; httponly; samesite=lax
+  html: <script src="/livewire/livewire.js?id=a1b2c3d4"></script>
+POST https://shop.fernhill.blind.example.test/livewire/update -> 200
+  {"components":[{"snapshot":"{\"data\":{\"qty\":1},\"memo\":{\"name\":\"cart-drawer\"},\"checksum\":\"9f2e41\"}","effects":{}}]}
+POST https://shop.fernhill.blind.example.test/checkout/confirm -> 302  Location: https://pay.stripe-sandbox.blind.example.test/c/pay/cs_test_a1B2c3D4
+  req: {"items":[{"productId":118,"quantity":1,"price":"49.00"}],"currency":"EUR","shipping":"4.90","total":"53.90"}
+POST https://shop.fernhill.blind.example.test/api/shipping/calculate_quotes -> 200
+  req: {"contract_id":5521,"parcel":{"weight_g":800,"to_country":"DE"}}   resp: {"quotes":[{"carrier":"dhl","price":"4.90"}]}
+POST https://shop.fernhill.blind.example.test/api/shipping/bookings -> 404 {"message":"Contract not found."}   req: {"contract_id":5522,"quote_ref":"q_77"}
+GET https://shop.fernhill.blind.example.test/blog/announcing-saml-single-sign-on-for-wholesale-partners -> 200
+  prose: "Wholesale partners can now sign in with SAML SSO through their own identity provider." (marketing post; no SSO links on this host)

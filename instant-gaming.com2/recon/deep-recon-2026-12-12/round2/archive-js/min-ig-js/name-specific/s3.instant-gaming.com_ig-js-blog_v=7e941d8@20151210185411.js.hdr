@@ -1,0 +1,41 @@
+# wayback id_ fetch: https://web.archive.org/web/20151210185411id_/http://s3.instant-gaming.com/min/ig-js-blog.js?v=7e941d8
+# final: https://web.archive.org/web/20151210185411id_/http://s3.instant-gaming.com/min/ig-js-blog.js?v=7e941d8
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:11:38 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Thu, 10 Dec 2015 18:54:11 GMT
+x-archive-orig-connection: close
+x-archive-orig-expires: Thu, 10 Dec 2015 22:54:11 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-last-modified: Thu, 10 Dec 2015 16:30:14 GMT
+x-archive-orig-etag: W/"pub1449765014;gz"
+x-archive-orig-cache-control: public, max-age=14400
+x-archive-orig-cf-cache-status: MISS
+x-archive-orig-server: cloudflare-nginx
+x-archive-orig-cf-ray: 252b2828016111d7-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Thu, 10 Dec 2015 18:54:11 GMT
+link: <http://s3.instant-gaming.com/min/ig-js-blog.js?v=7e941d8>; rel="original", <https://web.archive.org/web/timemap/link/http://s3.instant-gaming.com/min/ig-js-blog.js?v=7e941d8>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/http://s3.instant-gaming.com/min/ig-js-blog.js?v=7e941d8>; rel="timegate", <https://web.archive.org/web/20151210185411/http://s3.instant-gaming.com/min/ig-js-blog.js?v=7e941d8>; rel="first memento"; datetime="Thu, 10 Dec 2015 18:54:11 GMT", <https://web.archive.org/web/20151210185411/http://s3.instant-gaming.com/min/ig-js-blog.js?v=7e941d8>; rel="memento"; datetime="Thu, 10 Dec 2015 18:54:11 GMT", <https://web.archive.org/web/20151210185411/http://s3.instant-gaming.com/min/ig-js-blog.js?v=7e941d8>; rel="last memento"; datetime="Thu, 10 Dec 2015 18:54:11 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: WIDE-20151210181937-crawl811/WIDE-20151210183244-00368.warc.gz
+server-timing: captures_list;dur=0.618752, exclusion.robots;dur=0.067233, exclusion.robots.policy;dur=0.052907, esindex;dur=0.011328, cdx.remote;dur=210.916626, LoadShardBlock;dur=828.360108, PetaboxLoader3.datanode;dur=532.943162, Locations.resolve;dur=180.204618, load_resource;dur=194.961948
+x-app-server: wwwb-app263-dc8
+x-ts: 200
+x-tr: 1580
+server-timing: TR;dur=0,Tw;dur=827,Tc;dur=13
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

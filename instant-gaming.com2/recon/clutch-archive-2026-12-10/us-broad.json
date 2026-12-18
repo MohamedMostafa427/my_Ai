@@ -1,0 +1,3303 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "steamsigs.divadzu.net"
+        },
+        "page": {
+          "url": "steamsigs.divadzu.net"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "steamsigs.divadzu.net",
+        "apexDomain": "divadzu.net",
+        "time": "2026-12-10T17:51:08.048Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a26114-7833-727d-a703-72b99f95513b",
+        "url": "https://steamsigs.divadzu.net/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 3,
+        "dataLength": 1664780,
+        "encodedDataLength": 796063,
+        "requests": 59
+      },
+      "page": {
+        "country": "DE",
+        "server": "hcdn",
+        "ip": "2a02:4780:45:82b:7cd1:f6c1:2f36:ce02",
+        "apexDomainAgeDays": 3589,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Steam Sigs",
+        "url": "https://steamsigs.divadzu.net/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 2182,
+        "tlsValidFrom": "2026-12-10T15:39:09.000Z",
+        "domain": "steamsigs.divadzu.net",
+        "apexDomain": "divadzu.net",
+        "asnname": "AS-HOSTINGER Hostinger Operations UAB, LT",
+        "asn": "AS47583",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26114-7833-727d-a703-72b99f95513b",
+      "_score": null,
+      "sort": [
+        1796925068048,
+        "01a26114-7833-727d-a703-72b99f95513b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26114-7833-727d-a703-72b99f95513b/",
+      "screenshot": "https://urlscan.io/screenshots/01a26114-7833-727d-a703-72b99f95513b.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/fr"
+        },
+        "page": {
+          "url": "instant-gaming.com/fr"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-12-10T13:14:23.746Z",
+        "uuid": "01a26016-fbc9-7785-b339-c3c10e879aea",
+        "url": "https://www.instant-gaming.com/fr/"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 4,
+        "dataLength": 6440201,
+        "encodedDataLength": 3042200,
+        "requests": 129
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4767,
+        "language": "fr",
+        "mimeType": "text/html",
+        "title": "Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming",
+        "url": "https://www.instant-gaming.com/fr/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 4815,
+        "tlsValidFrom": "2026-12-07T16:38:28.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 201877,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26016-fbc9-7785-b339-c3c10e879aea",
+      "_score": null,
+      "sort": [
+        1796908463746,
+        "01a26016-fbc9-7785-b339-c3c10e879aea"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26016-fbc9-7785-b339-c3c10e879aea/",
+      "screenshot": "https://urlscan.io/screenshots/01a26016-fbc9-7785-b339-c3c10e879aea.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "auth.instant-gaming.com"
+        },
+        "page": {
+          "url": "auth.instant-gaming.com/en"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "auth.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-12-08T13:40:26.846Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a255e2-33b5-74c8-b4a7-040ef3f2134b",
+        "url": "https://auth.instant-gaming.com/"
+      },
+      "stats": {
+        "uniqIPs": 21,
+        "uniqCountries": 4,
+        "dataLength": 7945287,
+        "encodedDataLength": 1906501,
+        "requests": 105
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "same-domain",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4765,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Buy your video games cheaper for PC and consoles - Instant Gaming",
+        "url": "https://auth.instant-gaming.com/en/?showLoginBox=true",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 1069,
+        "tlsValidFrom": "2026-12-08T12:36:14.000Z",
+        "domain": "auth.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a255e2-33b5-74c8-b4a7-040ef3f2134b",
+      "_score": null,
+      "sort": [
+        1796737226846,
+        "01a255e2-33b5-74c8-b4a7-040ef3f2134b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a255e2-33b5-74c8-b4a7-040ef3f2134b/",
+      "screenshot": "https://urlscan.io/screenshots/01a255e2-33b5-74c8-b4a7-040ef3f2134b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com"
+        },
+        "page": {
+          "url": "instant-gaming.com/de"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-12-08T04:05:41.693Z",
+        "uuid": "01a253d3-ea16-734b-8565-3c367dd53794",
+        "url": "https://www.instant-gaming.com/?igr=thebuggedrichie"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 4,
+        "dataLength": 7457114,
+        "encodedDataLength": 4076882,
+        "requests": 133
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "same-domain",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4764,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "Kaufe deine Videospiele für PC und Konsolen günstiger - Instant Gaming!",
+        "url": "https://www.instant-gaming.com/de/?igr=thebuggedrichie",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 4812,
+        "tlsValidFrom": "2026-12-07T16:38:28.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 162706,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a253d3-ea16-734b-8565-3c367dd53794",
+      "_score": null,
+      "sort": [
+        1796702741693,
+        "01a253d3-ea16-734b-8565-3c367dd53794"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a253d3-ea16-734b-8565-3c367dd53794/",
+      "screenshot": "https://urlscan.io/screenshots/01a253d3-ea16-734b-8565-3c367dd53794.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com"
+        },
+        "page": {
+          "url": "instant-gaming.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-12-07T08:56:00.753Z",
+        "uuid": "01a24fb7-6ebe-7639-86b6-23e6d40f10d5",
+        "url": "https://instant-gaming.com/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 1,
+        "dataLength": 1930800,
+        "encodedDataLength": 853590,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4763,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "Nur einen Moment…",
+        "url": "https://instant-gaming.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 54,
+        "domainAgeDays": 4763,
+        "tlsValidFrom": "2026-10-13T14:07:50.000Z",
+        "domain": "instant-gaming.com",
+        "umbrellaRank": 178897,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a24fb7-6ebe-7639-86b6-23e6d40f10d5",
+      "_score": null,
+      "sort": [
+        1796633760753,
+        "01a24fb7-6ebe-7639-86b6-23e6d40f10d5"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24fb7-6ebe-7639-86b6-23e6d40f10d5/",
+      "screenshot": "https://urlscan.io/screenshots/01a24fb7-6ebe-7639-86b6-23e6d40f10d5.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/en/2616-buy-the-legend-of-zelda-breath-of-the-wild-switch-game-nintendo-eshop-europe"
+        },
+        "page": {
+          "url": "instant-gaming.com/en/2616-buy-the-legend-of-zelda-breath-of-the-wild-switch-game-nintendo-eshop-europe"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-12-07T03:03:04.667Z",
+        "uuid": "01a24e74-5010-741d-acc0-89dce5438b8b",
+        "url": "https://www.instant-gaming.com/en/2616-buy-the-legend-of-zelda-breath-of-the-wild-switch-game-nintendo-eshop-europe/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 1,
+        "dataLength": 1982049,
+        "encodedDataLength": 865553,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4763,
+        "mimeType": "text/html",
+        "title": "רק רגע...",
+        "url": "https://www.instant-gaming.com/en/2616-buy-the-legend-of-zelda-breath-of-the-wild-switch-game-nintendo-eshop-europe/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 58,
+        "domainAgeDays": 4811,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 194336,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a24e74-5010-741d-acc0-89dce5438b8b",
+      "_score": null,
+      "sort": [
+        1796612584667,
+        "01a24e74-5010-741d-acc0-89dce5438b8b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24e74-5010-741d-acc0-89dce5438b8b/",
+      "screenshot": "https://urlscan.io/screenshots/01a24e74-5010-741d-acc0-89dce5438b8b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "blizzboygames.net/metal-slug-4-pc-full-espanol"
+        },
+        "page": {
+          "url": "blizzboygames.net/metal-slug-4-pc-full-espanol"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "time": "2026-12-06T03:40:28.258Z",
+        "uuid": "01a24970-311d-73a4-94f7-cec63fd81374",
+        "url": "https://www.blizzboygames.net/metal-slug-4-pc-full-espanol/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 26,
+        "uniqCountries": 5,
+        "dataLength": 12943862,
+        "encodedDataLength": 4502368,
+        "requests": 149
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 4112,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Metal Slug 4 PC Full Español | BlizzBoyGames",
+        "url": "https://www.blizzboygames.net/metal-slug-4-pc-full-espanol/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 2819,
+        "tlsValidFrom": "2026-11-02T16:16:40.000Z",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24970-311d-73a4-94f7-cec63fd81374",
+      "_score": null,
+      "sort": [
+        1796528428258,
+        "01a24970-311d-73a4-94f7-cec63fd81374"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24970-311d-73a4-94f7-cec63fd81374/",
+      "screenshot": "https://urlscan.io/screenshots/01a24970-311d-73a4-94f7-cec63fd81374.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "blizzboygames.net/batman-arkham-asylum-goty-steam-edition-pc-full-espanol"
+        },
+        "page": {
+          "url": "blizzboygames.net/batman-arkham-asylum-goty-steam-edition-pc-full-espanol"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "time": "2026-12-06T03:35:40.609Z",
+        "uuid": "01a2496b-cab6-7051-9dcc-403a9b285183",
+        "url": "https://www.blizzboygames.net/batman-arkham-asylum-goty-steam-edition-pc-full-espanol/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 29,
+        "uniqCountries": 5,
+        "dataLength": 13515304,
+        "encodedDataLength": 4675851,
+        "requests": 153
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 4112,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Batman Arkham Asylum GOTY Steam Edition PC Full Español | BlizzBoyGames",
+        "url": "https://www.blizzboygames.net/batman-arkham-asylum-goty-steam-edition-pc-full-espanol/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 2819,
+        "tlsValidFrom": "2026-11-02T16:16:40.000Z",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2496b-cab6-7051-9dcc-403a9b285183",
+      "_score": null,
+      "sort": [
+        1796528140609,
+        "01a2496b-cab6-7051-9dcc-403a9b285183"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2496b-cab6-7051-9dcc-403a9b285183/",
+      "screenshot": "https://urlscan.io/screenshots/01a2496b-cab6-7051-9dcc-403a9b285183.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "blizzboygames.net/dead-cells-pc-full-espanol"
+        },
+        "page": {
+          "url": "blizzboygames.net/dead-cells-pc-full-espanol"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "time": "2026-12-06T03:29:57.613Z",
+        "uuid": "01a24966-9501-7383-9ab8-9cc516832241",
+        "url": "https://www.blizzboygames.net/dead-cells-pc-full-espanol/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 29,
+        "uniqCountries": 5,
+        "dataLength": 11795733,
+        "encodedDataLength": 4317020,
+        "requests": 136
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 4112,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Descargar Dead Cells PC Full Español | BlizzBoyGames",
+        "url": "https://www.blizzboygames.net/dead-cells-pc-full-espanol/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 2819,
+        "tlsValidFrom": "2026-11-02T16:16:40.000Z",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24966-9501-7383-9ab8-9cc516832241",
+      "_score": null,
+      "sort": [
+        1796527797613,
+        "01a24966-9501-7383-9ab8-9cc516832241"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24966-9501-7383-9ab8-9cc516832241/",
+      "screenshot": "https://urlscan.io/screenshots/01a24966-9501-7383-9ab8-9cc516832241.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "blizzboygames.net/call-of-duty-modern-warfare-4-2026"
+        },
+        "page": {
+          "url": "blizzboygames.net/call-of-duty-modern-warfare-4-2026"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "time": "2026-12-06T03:19:44.256Z",
+        "uuid": "01a2495d-37e9-74e1-a334-f6ed889aea65",
+        "url": "https://www.blizzboygames.net/call-of-duty-modern-warfare-4-2026/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 30,
+        "uniqCountries": 5,
+        "dataLength": 13076275,
+        "encodedDataLength": 4558897,
+        "requests": 154
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 4112,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Call of Duty Modern Warfare 4 (2026) PC Full Español | BlizzBoyGames",
+        "url": "https://www.blizzboygames.net/call-of-duty-modern-warfare-4-2026/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 2819,
+        "tlsValidFrom": "2026-11-02T16:16:40.000Z",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2495d-37e9-74e1-a334-f6ed889aea65",
+      "_score": null,
+      "sort": [
+        1796527184256,
+        "01a2495d-37e9-74e1-a334-f6ed889aea65"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2495d-37e9-74e1-a334-f6ed889aea65/",
+      "screenshot": "https://urlscan.io/screenshots/01a2495d-37e9-74e1-a334-f6ed889aea65.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "stggege.com"
+        },
+        "page": {
+          "url": "stggege.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "stggege.com",
+        "apexDomain": "stggege.com",
+        "time": "2026-12-05T17:38:18.110Z",
+        "uuid": "01a24748-c34e-70be-a799-ea43d3e48852",
+        "url": "https://stggege.com/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 4,
+        "dataLength": 20569468,
+        "encodedDataLength": 10519628,
+        "requests": 99
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "172.67.191.52",
+        "apexDomainAgeDays": 1655,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "STG GEGE - Le hub gaming N°1",
+        "url": "https://stggege.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 1655,
+        "tlsValidFrom": "2026-11-01T20:49:45.000Z",
+        "domain": "stggege.com",
+        "apexDomain": "stggege.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24748-c34e-70be-a799-ea43d3e48852",
+      "_score": null,
+      "sort": [
+        1796492298110,
+        "01a24748-c34e-70be-a799-ea43d3e48852"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24748-c34e-70be-a799-ea43d3e48852/",
+      "screenshot": "https://urlscan.io/screenshots/01a24748-c34e-70be-a799-ea43d3e48852.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "pivigames.blog/jump-force-ultimate-edition-pc-espanol"
+        },
+        "page": {
+          "url": "pivigames.blog/jump-force-ultimate-edition-pc-espanol"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "pivigames.blog",
+        "apexDomain": "pivigames.blog",
+        "time": "2026-12-05T15:10:39.009Z",
+        "uuid": "01a246c1-8298-7646-81d5-a24b233b49fa",
+        "url": "https://pivigames.blog/jump-force-ultimate-edition-pc-espanol/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 31,
+        "uniqCountries": 2,
+        "dataLength": 10364225,
+        "encodedDataLength": 4791531,
+        "requests": 174
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.21.17.80",
+        "apexDomainAgeDays": 3597,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "▷JUMP FORCE ULTIMATE EDITION PC ESPAÑOL v3.01 + ONLINE STEAM | PiviGames",
+        "url": "https://pivigames.blog/jump-force-ultimate-edition-pc-espanol/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 3597,
+        "tlsValidFrom": "2026-11-26T21:05:08.000Z",
+        "domain": "pivigames.blog",
+        "apexDomain": "pivigames.blog",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a246c1-8298-7646-81d5-a24b233b49fa",
+      "_score": null,
+      "sort": [
+        1796483439009,
+        "01a246c1-8298-7646-81d5-a24b233b49fa"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a246c1-8298-7646-81d5-a24b233b49fa/",
+      "screenshot": "https://urlscan.io/screenshots/01a246c1-8298-7646-81d5-a24b233b49fa.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "blizzboygames.net/jump-force-ultimate-edition-pc-full-espanol"
+        },
+        "page": {
+          "url": "blizzboygames.net/jump-force-ultimate-edition-pc-full-espanol"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "time": "2026-12-05T15:06:40.587Z",
+        "uuid": "01a246bd-e7d5-73cf-809d-ebffbbf14c7d",
+        "url": "https://www.blizzboygames.net/jump-force-ultimate-edition-pc-full-espanol/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 27,
+        "uniqCountries": 5,
+        "dataLength": 12981456,
+        "encodedDataLength": 4362559,
+        "requests": 156
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "172.67.211.188",
+        "apexDomainAgeDays": 4111,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Descargar JUMP FORCE Ultimate Edition PC Full Español | BlizzBoyGames",
+        "url": "https://www.blizzboygames.net/jump-force-ultimate-edition-pc-full-espanol/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 32,
+        "domainAgeDays": 2819,
+        "tlsValidFrom": "2026-11-02T16:16:40.000Z",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a246bd-e7d5-73cf-809d-ebffbbf14c7d",
+      "_score": null,
+      "sort": [
+        1796483200587,
+        "01a246bd-e7d5-73cf-809d-ebffbbf14c7d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a246bd-e7d5-73cf-809d-ebffbbf14c7d/",
+      "screenshot": "https://urlscan.io/screenshots/01a246bd-e7d5-73cf-809d-ebffbbf14c7d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "musicworldofjapan.blogspot.de"
+        },
+        "page": {
+          "url": "musicworldofjapan.blogspot.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "musicworldofjapan.blogspot.de",
+        "apexDomain": "blogspot.de",
+        "time": "2026-12-04T16:26:54.657Z",
+        "uuid": "01a241e1-29e6-77bf-a731-ac112d8051bf",
+        "url": "http://musicworldofjapan.blogspot.de/"
+      },
+      "stats": {
+        "uniqIPs": 14,
+        "uniqCountries": 3,
+        "dataLength": 4426968,
+        "encodedDataLength": 2802166,
+        "requests": 110
+      },
+      "page": {
+        "country": "DE",
+        "server": "GSE",
+        "redirected": "off-domain",
+        "ip": "2a00:1450:4001:c13::84",
+        "apexDomainAgeDays": 2815,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "MusicWorldOfJapan",
+        "url": "https://musicworldofjapan.blogspot.com/",
+        "tlsValidDays": 83,
+        "tlsAgeDays": 31,
+        "domainAgeDays": 2815,
+        "tlsValidFrom": "2026-11-03T08:28:12.000Z",
+        "domain": "musicworldofjapan.blogspot.com",
+        "apexDomain": "musicworldofjapan.blogspot.com",
+        "asnname": "GOOGLE - Google LLC, US",
+        "asn": "AS15169",
+        "tlsIssuer": "WE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a241e1-29e6-77bf-a731-ac112d8051bf",
+      "_score": null,
+      "sort": [
+        1796401614657,
+        "01a241e1-29e6-77bf-a731-ac112d8051bf"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a241e1-29e6-77bf-a731-ac112d8051bf/",
+      "screenshot": "https://urlscan.io/screenshots/01a241e1-29e6-77bf-a731-ac112d8051bf.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "der-ls-treffpunkt.de"
+        },
+        "page": {
+          "url": "der-ls-treffpunkt.de"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "der-ls-treffpunkt.de",
+        "apexDomain": "der-ls-treffpunkt.de",
+        "time": "2026-12-04T00:51:26.112Z",
+        "uuid": "01a23e88-b249-7333-ae76-b896e0b09ad9",
+        "url": "http://der-ls-treffpunkt.de/"
+      },
+      "stats": {
+        "uniqIPs": 34,
+        "uniqCountries": 7,
+        "dataLength": 13834692,
+        "encodedDataLength": 8609871,
+        "requests": 228
+      },
+      "page": {
+        "country": "FR",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "92.204.53.94",
+        "apexDomainAgeDays": 3181,
+        "mimeType": "text/html",
+        "title": "Der LS Treffpunkt",
+        "url": "https://der-ls-treffpunkt.de/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 26,
+        "ptr": "mail.astra7082.startdedicated.de",
+        "domainAgeDays": 3181,
+        "tlsValidFrom": "2026-11-07T14:11:02.000Z",
+        "domain": "der-ls-treffpunkt.de",
+        "apexDomain": "der-ls-treffpunkt.de",
+        "asnname": "VELIANET-AS velia.net Internetdienste GmbH, DE",
+        "asn": "AS29066",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23e88-b249-7333-ae76-b896e0b09ad9",
+      "_score": null,
+      "sort": [
+        1796345486112,
+        "01a23e88-b249-7333-ae76-b896e0b09ad9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23e88-b249-7333-ae76-b896e0b09ad9/",
+      "screenshot": "https://urlscan.io/screenshots/01a23e88-b249-7333-ae76-b896e0b09ad9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "der-ls-treffpunkt.de"
+        },
+        "page": {
+          "url": "der-ls-treffpunkt.de"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.der-ls-treffpunkt.de",
+        "apexDomain": "der-ls-treffpunkt.de",
+        "time": "2026-12-04T00:51:15.071Z",
+        "uuid": "01a23e88-9094-77fb-9219-14a710d3b55e",
+        "url": "http://www.der-ls-treffpunkt.de/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 4,
+        "dataLength": 11124731,
+        "encodedDataLength": 7458570,
+        "requests": 123
+      },
+      "page": {
+        "country": "FR",
+        "server": "nginx",
+        "redirected": "sub-domain",
+        "ip": "92.204.53.94",
+        "apexDomainAgeDays": 3181,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "Der LS Treffpunkt",
+        "url": "https://der-ls-treffpunkt.de/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 26,
+        "ptr": "mail.astra7082.startdedicated.de",
+        "domainAgeDays": 3181,
+        "tlsValidFrom": "2026-11-07T14:11:02.000Z",
+        "domain": "der-ls-treffpunkt.de",
+        "apexDomain": "der-ls-treffpunkt.de",
+        "asnname": "VELIANET-AS velia.net Internetdienste GmbH, DE",
+        "asn": "AS29066",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23e88-9094-77fb-9219-14a710d3b55e",
+      "_score": null,
+      "sort": [
+        1796345475071,
+        "01a23e88-9094-77fb-9219-14a710d3b55e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23e88-9094-77fb-9219-14a710d3b55e/",
+      "screenshot": "https://urlscan.io/screenshots/01a23e88-9094-77fb-9219-14a710d3b55e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "news.instant-gaming.com/en/articles/23303-gta-vi-appears-to-have-caused-a-slight-decline-in-steam-s-revenue-this-november"
+        },
+        "page": {
+          "url": "news.instant-gaming.com/en/articles/23303-gta-vi-appears-to-have-caused-a-slight-decline-in-steam-s-revenue-this-november"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "news.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-12-02T23:06:06.284Z",
+        "uuid": "01a23901-e496-73f9-b75e-c2e6898a5890",
+        "url": "https://news.instant-gaming.com/en/articles/23303-gta-vi-appears-to-have-caused-a-slight-decline-in-steam-s-revenue-this-november",
+        "tags": [
+          "youtube"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 1,
+        "dataLength": 1974963,
+        "encodedDataLength": 864905,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4759,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "Nur einen Moment…",
+        "url": "https://news.instant-gaming.com/en/articles/23303-gta-vi-appears-to-have-caused-a-slight-decline-in-steam-s-revenue-this-november",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 52,
+        "domainAgeDays": 1406,
+        "tlsValidFrom": "2026-10-11T01:38:46.000Z",
+        "domain": "news.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a23901-e496-73f9-b75e-c2e6898a5890",
+      "_score": null,
+      "sort": [
+        1796252766284,
+        "01a23901-e496-73f9-b75e-c2e6898a5890"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23901-e496-73f9-b75e-c2e6898a5890/",
+      "screenshot": "https://urlscan.io/screenshots/01a23901-e496-73f9-b75e-c2e6898a5890.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "altertime.es"
+        },
+        "page": {
+          "url": "altertime.es"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "altertime.es",
+        "apexDomain": "altertime.es",
+        "time": "2026-12-02T16:35:20.959Z",
+        "uuid": "01a2379c-2182-77ea-92ac-82d9e8839943",
+        "url": "https://altertime.es/",
+        "tags": [
+          "youtube"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 34,
+        "uniqCountries": 4,
+        "dataLength": 45341517,
+        "encodedDataLength": 27657787,
+        "requests": 427
+      },
+      "page": {
+        "country": "DE",
+        "server": "BunnyCDN-DE1-1082",
+        "ip": "169.150.247.39",
+        "apexDomainAgeDays": 4015,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "AlterTime - Creacion de Contenido",
+        "url": "https://altertime.es/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 24,
+        "ptr": "169-150-247-39.bunnyinfra.net",
+        "domainAgeDays": 4015,
+        "tlsValidFrom": "2026-11-08T08:41:26.000Z",
+        "domain": "altertime.es",
+        "apexDomain": "altertime.es",
+        "asnname": "CDN77 Datacamp Limited, GB",
+        "asn": "AS60068",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2379c-2182-77ea-92ac-82d9e8839943",
+      "_score": null,
+      "sort": [
+        1796229320959,
+        "01a2379c-2182-77ea-92ac-82d9e8839943"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2379c-2182-77ea-92ac-82d9e8839943/",
+      "screenshot": "https://urlscan.io/screenshots/01a2379c-2182-77ea-92ac-82d9e8839943.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "eurogamer.es/la-expansion-gratuita-sea-of-sorrow-para-hollow-knight-silksong-se-lanzara-el-11-de-diciembre"
+        },
+        "page": {
+          "url": "eurogamer.es/la-expansion-gratuita-sea-of-sorrow-para-hollow-knight-silksong-se-lanzara-el-11-de-diciembre"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.eurogamer.es",
+        "apexDomain": "eurogamer.es",
+        "time": "2026-12-01T19:45:09.574Z",
+        "uuid": "01a23323-8c7b-701f-b01b-188b286a222d",
+        "url": "https://www.eurogamer.es/la-expansion-gratuita-sea-of-sorrow-para-hollow-knight-silksong-se-lanzara-el-11-de-diciembre"
+      },
+      "stats": {
+        "uniqIPs": 22,
+        "uniqCountries": 4,
+        "dataLength": 8036945,
+        "encodedDataLength": 2203223,
+        "requests": 69
+      },
+      "page": {
+        "country": "US",
+        "ip": "2a04:4e42:400::311",
+        "apexDomainAgeDays": 3174,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "La expansión gratuita Sea of Sorrow para Hollow Knight Silksong se lanzará el 11 de diciembre | Eurogamer.es",
+        "url": "https://www.eurogamer.es/la-expansion-gratuita-sea-of-sorrow-para-hollow-knight-silksong-se-lanzara-el-11-de-diciembre",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 35,
+        "domainAgeDays": 3556,
+        "tlsValidFrom": "2026-10-27T13:22:12.000Z",
+        "domain": "www.eurogamer.es",
+        "apexDomain": "eurogamer.es",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23323-8c7b-701f-b01b-188b286a222d",
+      "_score": null,
+      "sort": [
+        1796154309574,
+        "01a23323-8c7b-701f-b01b-188b286a222d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23323-8c7b-701f-b01b-188b286a222d/",
+      "screenshot": "https://urlscan.io/screenshots/01a23323-8c7b-701f-b01b-188b286a222d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "pivigames.blog"
+        },
+        "page": {
+          "url": "pivigames.blog"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "pivigames.blog",
+        "apexDomain": "pivigames.blog",
+        "time": "2026-12-01T03:06:15.725Z",
+        "uuid": "01a22f91-168f-753b-aaa0-0173fefb9e6f",
+        "url": "http://pivigames.blog/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 15,
+        "uniqCountries": 4,
+        "dataLength": 5090416,
+        "encodedDataLength": 2842406,
+        "requests": 114
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "172.67.175.78",
+        "apexDomainAgeDays": 3592,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "INICIO | PiviGames",
+        "url": "https://pivigames.blog/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 4,
+        "domainAgeDays": 3592,
+        "tlsValidFrom": "2026-11-26T21:05:08.000Z",
+        "domain": "pivigames.blog",
+        "apexDomain": "pivigames.blog",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a22f91-168f-753b-aaa0-0173fefb9e6f",
+      "_score": null,
+      "sort": [
+        1796094375725,
+        "01a22f91-168f-753b-aaa0-0173fefb9e6f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a22f91-168f-753b-aaa0-0173fefb9e6f/",
+      "screenshot": "https://urlscan.io/screenshots/01a22f91-168f-753b-aaa0-0173fefb9e6f.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com"
+        },
+        "page": {
+          "url": "instant-gaming.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-30T17:53:39.155Z",
+        "source": "links-suspicious",
+        "uuid": "01a22d97-207a-725d-857c-5d80f4e078fc",
+        "url": "https://www.instant-gaming.com/?igr=colinos10"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 1,
+        "dataLength": 994790,
+        "encodedDataLength": 429069,
+        "requests": 9
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4757,
+        "mimeType": "text/html",
+        "title": "רק רגע...",
+        "url": "https://www.instant-gaming.com/?igr=colinos10",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 52,
+        "domainAgeDays": 4805,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 137098,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a22d97-207a-725d-857c-5d80f4e078fc",
+      "_score": null,
+      "sort": [
+        1796061219155,
+        "01a22d97-207a-725d-857c-5d80f4e078fc"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a22d97-207a-725d-857c-5d80f4e078fc/",
+      "screenshot": "https://urlscan.io/screenshots/01a22d97-207a-725d-857c-5d80f4e078fc.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/it"
+        },
+        "page": {
+          "url": "instant-gaming.com/it"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-30T12:00:42.160Z",
+        "uuid": "01a22c53-d293-74c5-aa8e-b6cb1fd47df5",
+        "url": "https://www.instant-gaming.com/it/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 4,
+        "dataLength": 6429455,
+        "encodedDataLength": 3035014,
+        "requests": 132
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4756,
+        "mimeType": "text/html",
+        "title": "Acquista i tuoi videogiochi scontati per PC e console - Instant Gaming",
+        "url": "https://www.instant-gaming.com/it/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 51,
+        "domainAgeDays": 4805,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 137098,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a22c53-d293-74c5-aa8e-b6cb1fd47df5",
+      "_score": null,
+      "sort": [
+        1796040042160,
+        "01a22c53-d293-74c5-aa8e-b6cb1fd47df5"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a22c53-d293-74c5-aa8e-b6cb1fd47df5/",
+      "screenshot": "https://urlscan.io/screenshots/01a22c53-d293-74c5-aa8e-b6cb1fd47df5.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "blizzboygames.net"
+        },
+        "page": {
+          "url": "blizzboygames.net"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "time": "2026-11-29T02:58:10.307Z",
+        "uuid": "01a2253c-f6c1-7172-b58f-88ab77090e3b",
+        "url": "https://www.blizzboygames.net/"
+      },
+      "stats": {
+        "uniqIPs": 18,
+        "uniqCountries": 4,
+        "dataLength": 5258410,
+        "encodedDataLength": 2447364,
+        "requests": 127
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 4105,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "| BlizzBoyGames | Juegos Full y En Español Para PC",
+        "url": "https://www.blizzboygames.net/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 26,
+        "domainAgeDays": 2812,
+        "tlsValidFrom": "2026-11-02T16:16:40.000Z",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2253c-f6c1-7172-b58f-88ab77090e3b",
+      "_score": null,
+      "sort": [
+        1795921090307,
+        "01a2253c-f6c1-7172-b58f-88ab77090e3b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2253c-f6c1-7172-b58f-88ab77090e3b/",
+      "screenshot": "https://urlscan.io/screenshots/01a2253c-f6c1-7172-b58f-88ab77090e3b.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "pivigames.blog"
+        },
+        "page": {
+          "url": "pivigames.blog"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "pivigames.blog",
+        "apexDomain": "pivigames.blog",
+        "time": "2026-11-29T00:29:03.259Z",
+        "uuid": "01a224b4-76e9-7671-b083-24a175c1e184",
+        "url": "https://pivigames.blog/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 3,
+        "dataLength": 4325976,
+        "encodedDataLength": 2450117,
+        "requests": 91
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "172.67.175.78",
+        "apexDomainAgeDays": 3590,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "INICIO | PiviGames",
+        "url": "https://pivigames.blog/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 3590,
+        "tlsValidFrom": "2026-11-26T21:05:08.000Z",
+        "domain": "pivigames.blog",
+        "umbrellaRank": 985725,
+        "apexDomain": "pivigames.blog",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a224b4-76e9-7671-b083-24a175c1e184",
+      "_score": null,
+      "sort": [
+        1795912143259,
+        "01a224b4-76e9-7671-b083-24a175c1e184"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a224b4-76e9-7671-b083-24a175c1e184/",
+      "screenshot": "https://urlscan.io/screenshots/01a224b4-76e9-7671-b083-24a175c1e184.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "compu-pc.com"
+        },
+        "page": {
+          "url": "compu-pc.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "compu-pc.com",
+        "apexDomain": "compu-pc.com",
+        "time": "2026-11-28T01:39:20.149Z",
+        "uuid": "01a21fce-47b6-71fa-9d63-ee1acb0cdfae",
+        "url": "http://compu-pc.com/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 2,
+        "dataLength": 2319660,
+        "encodedDataLength": 1339190,
+        "requests": 41
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx/1.26.3",
+        "redirected": "https-only",
+        "ip": "62.182.192.180",
+        "apexDomainAgeDays": 1094,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Compu-PC - Un sitio para Gamers",
+        "url": "https://compu-pc.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 48,
+        "domainAgeDays": 1094,
+        "tlsValidFrom": "2026-10-10T22:38:57.000Z",
+        "domain": "compu-pc.com",
+        "apexDomain": "compu-pc.com",
+        "asnname": "VEESP-LV-AS SIA VEESP, LV",
+        "asn": "AS42532",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21fce-47b6-71fa-9d63-ee1acb0cdfae",
+      "_score": null,
+      "sort": [
+        1795829960149,
+        "01a21fce-47b6-71fa-9d63-ee1acb0cdfae"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21fce-47b6-71fa-9d63-ee1acb0cdfae/",
+      "screenshot": "https://urlscan.io/screenshots/01a21fce-47b6-71fa-9d63-ee1acb0cdfae.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com"
+        },
+        "page": {
+          "url": "instant-gaming.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-27T23:59:07.108Z",
+        "uuid": "01a21f72-a8d7-772f-b170-1f3db018081e",
+        "url": "http://instant-gaming.com/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 1,
+        "dataLength": 961521,
+        "encodedDataLength": 425452,
+        "requests": 9
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4754,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "Nur einen Moment…",
+        "url": "https://instant-gaming.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 45,
+        "domainAgeDays": 4754,
+        "tlsValidFrom": "2026-10-13T14:07:50.000Z",
+        "domain": "instant-gaming.com",
+        "umbrellaRank": 130979,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a21f72-a8d7-772f-b170-1f3db018081e",
+      "_score": null,
+      "sort": [
+        1795823947108,
+        "01a21f72-a8d7-772f-b170-1f3db018081e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21f72-a8d7-772f-b170-1f3db018081e/",
+      "screenshot": "https://urlscan.io/screenshots/01a21f72-a8d7-772f-b170-1f3db018081e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "sectorpc.es"
+        },
+        "page": {
+          "url": "sectorpc.es"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "sectorpc.es",
+        "apexDomain": "sectorpc.es",
+        "time": "2026-11-27T03:43:47.964Z",
+        "uuid": "01a21b1a-0bae-731f-af51-1cf571c58002",
+        "url": "http://sectorpc.es/"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 3,
+        "dataLength": 1657652,
+        "encodedDataLength": 910244,
+        "requests": 22
+      },
+      "page": {
+        "country": "US",
+        "server": "cloudflare",
+        "redirected": "parent-domain",
+        "ip": "162.159.129.70",
+        "apexDomainAgeDays": 3647,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Todo para tu ordenador, móvil, tablet, videoconsola en Getafe. - Tus informáticos de confianza en Getafe",
+        "url": "https://www.sectorpc.es/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 37,
+        "domainAgeDays": 3647,
+        "tlsValidFrom": "2026-10-20T22:08:12.000Z",
+        "domain": "www.sectorpc.es",
+        "apexDomain": "sectorpc.es",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21b1a-0bae-731f-af51-1cf571c58002",
+      "_score": null,
+      "sort": [
+        1795751027964,
+        "01a21b1a-0bae-731f-af51-1cf571c58002"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21b1a-0bae-731f-af51-1cf571c58002/",
+      "screenshot": "https://urlscan.io/screenshots/01a21b1a-0bae-731f-af51-1cf571c58002.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "jouablesur.fr"
+        },
+        "page": {
+          "url": "jouablesur.fr"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "jouablesur.fr",
+        "apexDomain": "jouablesur.fr",
+        "time": "2026-11-25T06:12:39.912Z",
+        "uuid": "01a21155-1de0-7654-a2a4-155682ea90cc",
+        "url": "https://jouablesur.fr/"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 4,
+        "dataLength": 3979373,
+        "encodedDataLength": 3544260,
+        "requests": 51
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "172.67.145.19",
+        "apexDomainAgeDays": 1,
+        "language": "fr",
+        "mimeType": "text/html",
+        "title": "JouableSur.fr : sur quoi ton jeu est-il jouable ?",
+        "url": "https://jouablesur.fr/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-11-23T21:20:30.000Z",
+        "domain": "jouablesur.fr",
+        "apexDomain": "jouablesur.fr",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21155-1de0-7654-a2a4-155682ea90cc",
+      "_score": null,
+      "sort": [
+        1795587159912,
+        "01a21155-1de0-7654-a2a4-155682ea90cc"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21155-1de0-7654-a2a4-155682ea90cc/",
+      "screenshot": "https://urlscan.io/screenshots/01a21155-1de0-7654-a2a4-155682ea90cc.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "altermmo.pl"
+        },
+        "page": {
+          "url": "altermmo.pl"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.altermmo.pl",
+        "apexDomain": "altermmo.pl",
+        "time": "2026-11-23T19:36:03.213Z",
+        "uuid": "01a209e8-394b-70ab-b6c1-9f2e7243a279",
+        "url": "https://www.altermmo.pl/",
+        "tags": [
+          "youtube"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 3,
+        "dataLength": 12677229,
+        "encodedDataLength": 4149747,
+        "requests": 163
+      },
+      "page": {
+        "country": "PL",
+        "server": "LiteSpeed",
+        "redirected": "sub-domain",
+        "ip": "185.110.51.159",
+        "apexDomainAgeDays": 2818,
+        "language": "pl",
+        "mimeType": "text/html",
+        "title": "AlterMMO – newsy, poradniki i podcasty o grach MMORPG",
+        "url": "https://altermmo.pl/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 10,
+        "ptr": "ceresb.hostido.net.pl",
+        "domainAgeDays": 2818,
+        "tlsValidFrom": "2026-11-12T22:35:13.000Z",
+        "domain": "altermmo.pl",
+        "apexDomain": "altermmo.pl",
+        "asnname": "IQPL-AS IQ PL Sp. z o.o., PL",
+        "asn": "AS47544",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a209e8-394b-70ab-b6c1-9f2e7243a279",
+      "_score": null,
+      "sort": [
+        1795462563213,
+        "01a209e8-394b-70ab-b6c1-9f2e7243a279"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a209e8-394b-70ab-b6c1-9f2e7243a279/",
+      "screenshot": "https://urlscan.io/screenshots/01a209e8-394b-70ab-b6c1-9f2e7243a279.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "gamevania.com.br"
+        },
+        "page": {
+          "url": "gamevania.com.br"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "gamevania.com.br",
+        "apexDomain": "gamevania.com.br",
+        "time": "2026-11-23T05:45:17.786Z",
+        "uuid": "01a206ef-b0c1-7329-9eb5-fa25a4407fdf",
+        "url": "https://gamevania.com.br/"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 2,
+        "dataLength": 4136943,
+        "encodedDataLength": 2052734,
+        "requests": 87
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.21.61.82",
+        "apexDomainAgeDays": 2,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "GameVania - Comparador Oficial de Ofertas & Cupons",
+        "url": "https://gamevania.com.br/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 2,
+        "tlsValidFrom": "2026-11-21T06:29:10.000Z",
+        "domain": "gamevania.com.br",
+        "apexDomain": "gamevania.com.br",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a206ef-b0c1-7329-9eb5-fa25a4407fdf",
+      "_score": null,
+      "sort": [
+        1795412717786,
+        "01a206ef-b0c1-7329-9eb5-fa25a4407fdf"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a206ef-b0c1-7329-9eb5-fa25a4407fdf/",
+      "screenshot": "https://urlscan.io/screenshots/01a206ef-b0c1-7329-9eb5-fa25a4407fdf.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/en"
+        },
+        "page": {
+          "url": "instant-gaming.com/en"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-23T04:55:09.702Z",
+        "uuid": "01a206c1-e888-7776-b2fe-68be82b1bfe3",
+        "url": "https://www.instant-gaming.com/en/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 1,
+        "dataLength": 1935093,
+        "encodedDataLength": 859440,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4749,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Just a moment...",
+        "url": "https://www.instant-gaming.com/en/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 44,
+        "domainAgeDays": 4797,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 113521,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a206c1-e888-7776-b2fe-68be82b1bfe3",
+      "_score": null,
+      "sort": [
+        1795409709702,
+        "01a206c1-e888-7776-b2fe-68be82b1bfe3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a206c1-e888-7776-b2fe-68be82b1bfe3/",
+      "screenshot": "https://urlscan.io/screenshots/01a206c1-e888-7776-b2fe-68be82b1bfe3.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/en"
+        },
+        "page": {
+          "url": "instant-gaming.com/en"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-23T04:52:37.883Z",
+        "uuid": "01a206bf-9745-720e-937c-a00bbbf03784",
+        "url": "https://www.instant-gaming.com/en/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 1,
+        "dataLength": 1937052,
+        "encodedDataLength": 861035,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4749,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Just a moment...",
+        "url": "https://www.instant-gaming.com/en/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 44,
+        "domainAgeDays": 4797,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 113521,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a206bf-9745-720e-937c-a00bbbf03784",
+      "_score": null,
+      "sort": [
+        1795409557883,
+        "01a206bf-9745-720e-937c-a00bbbf03784"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a206bf-9745-720e-937c-a00bbbf03784/",
+      "screenshot": "https://urlscan.io/screenshots/01a206bf-9745-720e-937c-a00bbbf03784.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "altermmo.pl/instant"
+        },
+        "page": {
+          "url": "altermmo.pl/instant"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "altermmo.pl",
+        "apexDomain": "altermmo.pl",
+        "time": "2026-11-22T19:36:11.644Z",
+        "uuid": "01a204c2-034b-7492-858a-bb78f181cbea",
+        "url": "http://altermmo.pl/instant",
+        "tags": [
+          "youtube"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 3,
+        "dataLength": 3878121,
+        "encodedDataLength": 1290581,
+        "requests": 113
+      },
+      "page": {
+        "country": "PL",
+        "server": "LiteSpeed",
+        "redirected": "https-only",
+        "ip": "185.110.51.159",
+        "apexDomainAgeDays": 2817,
+        "language": "pl",
+        "mimeType": "text/html",
+        "title": "Strony nie znaleziono - AlterMMO",
+        "url": "https://altermmo.pl/instant",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 9,
+        "ptr": "ceresb.hostido.net.pl",
+        "domainAgeDays": 2817,
+        "tlsValidFrom": "2026-11-12T22:35:13.000Z",
+        "domain": "altermmo.pl",
+        "apexDomain": "altermmo.pl",
+        "asnname": "IQPL-AS IQ PL Sp. z o.o., PL",
+        "asn": "AS47544",
+        "tlsIssuer": "YE2",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a204c2-034b-7492-858a-bb78f181cbea",
+      "_score": null,
+      "sort": [
+        1795376171644,
+        "01a204c2-034b-7492-858a-bb78f181cbea"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a204c2-034b-7492-858a-bb78f181cbea/",
+      "screenshot": "https://urlscan.io/screenshots/01a204c2-034b-7492-858a-bb78f181cbea.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com"
+        },
+        "page": {
+          "url": "instant-gaming.com/en"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-22T18:23:25.569Z",
+        "uuid": "01a2047f-78f7-73f1-89c0-5610c0b19c90",
+        "url": "https://www.instant-gaming.com/?igr=thebuggedrichie"
+      },
+      "stats": {
+        "uniqIPs": 23,
+        "uniqCountries": 2,
+        "dataLength": 8141199,
+        "encodedDataLength": 3348958,
+        "requests": 156
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "same-domain",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4749,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Buy your video games cheaper for PC and consoles - Instant Gaming",
+        "url": "https://www.instant-gaming.com/en/?igr=thebuggedrichie",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 44,
+        "domainAgeDays": 4797,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 113521,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2047f-78f7-73f1-89c0-5610c0b19c90",
+      "_score": null,
+      "sort": [
+        1795371805569,
+        "01a2047f-78f7-73f1-89c0-5610c0b19c90"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2047f-78f7-73f1-89c0-5610c0b19c90/",
+      "screenshot": "https://urlscan.io/screenshots/01a2047f-78f7-73f1-89c0-5610c0b19c90.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "compu-pc.com"
+        },
+        "page": {
+          "url": "compu-pc.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "compu-pc.com",
+        "apexDomain": "compu-pc.com",
+        "time": "2026-11-22T08:41:29.847Z",
+        "uuid": "01a2026a-cb19-75ef-9df9-f6e816338f14",
+        "url": "http://compu-pc.com/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 2,
+        "dataLength": 2234278,
+        "encodedDataLength": 1245747,
+        "requests": 58
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx/1.26.3",
+        "redirected": "https-only",
+        "ip": "62.182.192.180",
+        "apexDomainAgeDays": 1089,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Compu-PC - Un sitio para Gamers",
+        "url": "https://compu-pc.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 42,
+        "domainAgeDays": 1089,
+        "tlsValidFrom": "2026-10-10T22:38:57.000Z",
+        "domain": "compu-pc.com",
+        "apexDomain": "compu-pc.com",
+        "asnname": "VEESP-LV-AS SIA VEESP, LV",
+        "asn": "AS42532",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2026a-cb19-75ef-9df9-f6e816338f14",
+      "_score": null,
+      "sort": [
+        1795336889847,
+        "01a2026a-cb19-75ef-9df9-f6e816338f14"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2026a-cb19-75ef-9df9-f6e816338f14/",
+      "screenshot": "https://urlscan.io/screenshots/01a2026a-cb19-75ef-9df9-f6e816338f14.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "blizzboygames.net"
+        },
+        "page": {
+          "url": "blizzboygames.net"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "time": "2026-11-22T06:00:29.184Z",
+        "uuid": "01a201d7-4893-755f-a5a9-96c100c06a0b",
+        "url": "http://blizzboygames.net/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 19,
+        "uniqCountries": 5,
+        "dataLength": 5237795,
+        "encodedDataLength": 2485402,
+        "requests": 125
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "parent-domain",
+        "ip": "172.67.211.188",
+        "apexDomainAgeDays": 4098,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "| BlizzBoyGames | Juegos Full y En Español Para PC",
+        "url": "https://www.blizzboygames.net/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 19,
+        "domainAgeDays": 2806,
+        "tlsValidFrom": "2026-11-02T16:16:40.000Z",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a201d7-4893-755f-a5a9-96c100c06a0b",
+      "_score": null,
+      "sort": [
+        1795327229184,
+        "01a201d7-4893-755f-a5a9-96c100c06a0b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a201d7-4893-755f-a5a9-96c100c06a0b/",
+      "screenshot": "https://urlscan.io/screenshots/01a201d7-4893-755f-a5a9-96c100c06a0b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "gametrip.net"
+        },
+        "page": {
+          "url": "gametrip.net"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.gametrip.net",
+        "apexDomain": "gametrip.net",
+        "time": "2026-11-20T23:51:41.950Z",
+        "uuid": "01a1fb5f-3d00-770c-b097-97aa1c6449ad",
+        "url": "http://www.gametrip.net/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 4,
+        "dataLength": 4519764,
+        "encodedDataLength": 1952677,
+        "requests": 71
+      },
+      "page": {
+        "country": "FR",
+        "server": "Apache",
+        "ip": "213.186.33.18",
+        "apexDomainAgeDays": 3851,
+        "language": "fr",
+        "mimeType": "text/html",
+        "title": "GameTrip : Rétrogaming & Jeux Vidéo Oldies",
+        "url": "http://www.gametrip.net/",
+        "ptr": "cluster107.hosting.ovh.net",
+        "domainAgeDays": 3851,
+        "domain": "www.gametrip.net",
+        "apexDomain": "gametrip.net",
+        "asnname": "OVH OVH SAS, FR",
+        "asn": "AS16276",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1fb5f-3d00-770c-b097-97aa1c6449ad",
+      "_score": null,
+      "sort": [
+        1795218701950,
+        "01a1fb5f-3d00-770c-b097-97aa1c6449ad"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1fb5f-3d00-770c-b097-97aa1c6449ad/",
+      "screenshot": "https://urlscan.io/screenshots/01a1fb5f-3d00-770c-b097-97aa1c6449ad.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "animeintravel.altervista.org"
+        },
+        "page": {
+          "url": "animeintravel.altervista.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "animeintravel.altervista.org",
+        "apexDomain": "animeintravel.altervista.org",
+        "time": "2026-11-20T22:36:05.654Z",
+        "uuid": "01a1fb1a-25a0-73c6-b613-82c23f2ba973",
+        "url": "http://animeintravel.altervista.org/"
+      },
+      "stats": {
+        "uniqIPs": 28,
+        "uniqCountries": 6,
+        "dataLength": 24335845,
+        "encodedDataLength": 12460133,
+        "requests": 143
+      },
+      "page": {
+        "country": "DE",
+        "server": "Apache",
+        "redirected": "https-only",
+        "ip": "138.201.201.18",
+        "apexDomainAgeDays": 2440,
+        "language": "it",
+        "mimeType": "text/html",
+        "title": "Anime in Travel - Travel with fun!",
+        "url": "https://animeintravel.altervista.org/",
+        "tlsValidDays": 394,
+        "tlsAgeDays": 366,
+        "ptr": "ns522.altervista.org",
+        "domainAgeDays": 2440,
+        "tlsValidFrom": "2025-11-19T00:00:00.000Z",
+        "domain": "animeintravel.altervista.org",
+        "apexDomain": "animeintravel.altervista.org",
+        "asnname": "HETZNER-AS Hetzner Online GmbH, DE",
+        "asn": "AS24940",
+        "tlsIssuer": "Amazon RSA 2048 M04",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1fb1a-25a0-73c6-b613-82c23f2ba973",
+      "_score": null,
+      "sort": [
+        1795214165654,
+        "01a1fb1a-25a0-73c6-b613-82c23f2ba973"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1fb1a-25a0-73c6-b613-82c23f2ba973/",
+      "screenshot": "https://urlscan.io/screenshots/01a1fb1a-25a0-73c6-b613-82c23f2ba973.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "www-gametrip-net.translate.goog"
+        },
+        "page": {
+          "url": "www-gametrip-net.translate.goog"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www-gametrip-net.translate.goog",
+        "apexDomain": "www-gametrip-net.translate.goog",
+        "time": "2026-11-20T21:18:04.563Z",
+        "uuid": "01a1fad2-b7b0-7429-92d7-0bf5d3f73984",
+        "url": "http://www-gametrip-net.translate.goog/?_x_tr_hl=auto&_x_tr_sl=auto&_x_tr_tl=en"
+      },
+      "stats": {
+        "uniqIPs": 28,
+        "uniqCountries": 5,
+        "dataLength": 7101544,
+        "encodedDataLength": 2859940,
+        "requests": 134
+      },
+      "page": {
+        "country": "US",
+        "server": "ESF",
+        "redirected": "https-only",
+        "ip": "142.251.20.132",
+        "apexDomainAgeDays": 0,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "GameTrip: Retro Gaming & Oldie Video Games",
+        "url": "https://www-gametrip-net.translate.goog/?_x_tr_hl=auto&_x_tr_sl=auto&_x_tr_tl=en",
+        "tlsValidDays": 83,
+        "tlsAgeDays": 17,
+        "ptr": "bx-in-f132.1e100.net",
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-03T08:28:37.000Z",
+        "domain": "www-gametrip-net.translate.goog",
+        "apexDomain": "www-gametrip-net.translate.goog",
+        "asnname": "GOOGLE - Google LLC, US",
+        "asn": "AS15169",
+        "tlsIssuer": "WE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1fad2-b7b0-7429-92d7-0bf5d3f73984",
+      "_score": null,
+      "sort": [
+        1795209484563,
+        "01a1fad2-b7b0-7429-92d7-0bf5d3f73984"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1fad2-b7b0-7429-92d7-0bf5d3f73984/",
+      "screenshot": "https://urlscan.io/screenshots/01a1fad2-b7b0-7429-92d7-0bf5d3f73984.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "raptor65.altervista.org"
+        },
+        "page": {
+          "url": "raptor65.altervista.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "raptor65.altervista.org",
+        "apexDomain": "raptor65.altervista.org",
+        "time": "2026-11-20T17:50:22.494Z",
+        "uuid": "01a1fa14-8c38-7518-87ae-0b36e63ac0af",
+        "url": "http://raptor65.altervista.org/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 3,
+        "dataLength": 1953755,
+        "encodedDataLength": 1936450,
+        "requests": 51
+      },
+      "page": {
+        "country": "DE",
+        "server": "Apache",
+        "redirected": "https-only",
+        "ip": "5.9.67.71",
+        "apexDomainAgeDays": 0,
+        "language": "it",
+        "mimeType": "text/html",
+        "title": "|- Benvenuti sul sito della chimica - - -",
+        "url": "https://raptor65.altervista.org/",
+        "tlsValidDays": 365,
+        "tlsAgeDays": 3725,
+        "ptr": "ns548.altervista.org",
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2016-09-08T12:26:00.000Z",
+        "domain": "raptor65.altervista.org",
+        "apexDomain": "raptor65.altervista.org",
+        "asnname": "HETZNER-AS Hetzner Online GmbH, DE",
+        "asn": "AS24940",
+        "tlsIssuer": "ecc.example.com",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1fa14-8c38-7518-87ae-0b36e63ac0af",
+      "_score": null,
+      "sort": [
+        1795197022494,
+        "01a1fa14-8c38-7518-87ae-0b36e63ac0af"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1fa14-8c38-7518-87ae-0b36e63ac0af/",
+      "screenshot": "https://urlscan.io/screenshots/01a1fa14-8c38-7518-87ae-0b36e63ac0af.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "gametrip.net"
+        },
+        "page": {
+          "url": "gametrip.net"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "gametrip.net",
+        "apexDomain": "gametrip.net",
+        "time": "2026-11-20T14:27:36.043Z",
+        "uuid": "01a1f95a-bdc8-7147-95c5-548159191d00",
+        "url": "http://gametrip.net/"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 4,
+        "dataLength": 4516725,
+        "encodedDataLength": 1951654,
+        "requests": 71
+      },
+      "page": {
+        "country": "FR",
+        "server": "Apache",
+        "redirected": "parent-domain",
+        "ip": "213.186.33.18",
+        "apexDomainAgeDays": 3850,
+        "language": "fr",
+        "mimeType": "text/html",
+        "title": "GameTrip : Rétrogaming & Jeux Vidéo Oldies",
+        "url": "https://www.gametrip.net/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 6,
+        "ptr": "cluster107.hosting.ovh.net",
+        "domainAgeDays": 3850,
+        "tlsValidFrom": "2026-11-14T01:28:37.000Z",
+        "domain": "www.gametrip.net",
+        "apexDomain": "gametrip.net",
+        "asnname": "OVH OVH SAS, FR",
+        "asn": "AS16276",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1f95a-bdc8-7147-95c5-548159191d00",
+      "_score": null,
+      "sort": [
+        1795184856043,
+        "01a1f95a-bdc8-7147-95c5-548159191d00"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1f95a-bdc8-7147-95c5-548159191d00/",
+      "screenshot": "https://urlscan.io/screenshots/01a1f95a-bdc8-7147-95c5-548159191d00.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "logic-sunrise.com"
+        },
+        "page": {
+          "url": "logic-sunrise.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "logic-sunrise.com",
+        "apexDomain": "logic-sunrise.com",
+        "time": "2026-11-19T02:43:10.469Z",
+        "uuid": "01a1f1af-a2c2-7292-8ee9-4a8f614eb48d",
+        "url": "http://logic-sunrise.com/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 3,
+        "dataLength": 1138441,
+        "encodedDataLength": 750450,
+        "requests": 41
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "parent-domain",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 4985,
+        "language": "fr",
+        "mimeType": "text/html",
+        "title": "Logic-Sunrise : actualités, téléchargements, releases, dossiers et tutoriaux",
+        "url": "https://www.logic-sunrise.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 10,
+        "domainAgeDays": 3008,
+        "tlsValidFrom": "2026-11-08T05:38:32.000Z",
+        "domain": "www.logic-sunrise.com",
+        "apexDomain": "logic-sunrise.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1f1af-a2c2-7292-8ee9-4a8f614eb48d",
+      "_score": null,
+      "sort": [
+        1795056190469,
+        "01a1f1af-a2c2-7292-8ee9-4a8f614eb48d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1f1af-a2c2-7292-8ee9-4a8f614eb48d/",
+      "screenshot": "https://urlscan.io/screenshots/01a1f1af-a2c2-7292-8ee9-4a8f614eb48d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "forum.crown-hub.de"
+        },
+        "page": {
+          "url": "forum.crown-hub.de"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "forum.crown-hub.de",
+        "apexDomain": "crown-hub.de",
+        "time": "2026-11-18T07:19:12.440Z",
+        "uuid": "01a1ed85-f5fa-7475-8801-ab8e1447af56",
+        "url": "https://forum.crown-hub.de/"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 3,
+        "dataLength": 3055453,
+        "encodedDataLength": 1320292,
+        "requests": 23
+      },
+      "page": {
+        "country": "DE",
+        "server": "Apache/2.4.71 (Debian)",
+        "ip": "84.252.122.200",
+        "apexDomainAgeDays": 2,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "CROWN HUB",
+        "url": "https://forum.crown-hub.de/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 3,
+        "ptr": "mail.crown-hub.de",
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-14T18:53:46.000Z",
+        "domain": "forum.crown-hub.de",
+        "apexDomain": "crown-hub.de",
+        "asnname": "NUXOA NUXOA GmbH, DE",
+        "asn": "AS51202",
+        "tlsIssuer": "YE1",
+        "status": "503"
+      },
+      "labels": [],
+      "_id": "01a1ed85-f5fa-7475-8801-ab8e1447af56",
+      "_score": null,
+      "sort": [
+        1794986352440,
+        "01a1ed85-f5fa-7475-8801-ab8e1447af56"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1ed85-f5fa-7475-8801-ab8e1447af56/",
+      "screenshot": "https://urlscan.io/screenshots/01a1ed85-f5fa-7475-8801-ab8e1447af56.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com"
+        },
+        "page": {
+          "url": "instant-gaming.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-18T01:25:23.503Z",
+        "uuid": "01a1ec42-1019-74bd-81ec-f0a2655f876c",
+        "url": "http://www.instant-gaming.com/"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 1,
+        "dataLength": 1939954,
+        "encodedDataLength": 851459,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4744,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "Nur einen Moment…",
+        "url": "https://www.instant-gaming.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 39,
+        "domainAgeDays": 4792,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 180641,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a1ec42-1019-74bd-81ec-f0a2655f876c",
+      "_score": null,
+      "sort": [
+        1794965123503,
+        "01a1ec42-1019-74bd-81ec-f0a2655f876c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1ec42-1019-74bd-81ec-f0a2655f876c/",
+      "screenshot": "https://urlscan.io/screenshots/01a1ec42-1019-74bd-81ec-f0a2655f876c.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/en/terms-of-use"
+        },
+        "page": {
+          "url": "instant-gaming.com/en/terms-of-use"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-17T09:22:51.874Z",
+        "uuid": "01a1e8d0-d56c-708c-acbb-a41916802b29",
+        "url": "https://www.instant-gaming.com/en/terms-of-use/"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 1,
+        "dataLength": 1708497,
+        "encodedDataLength": 678435,
+        "requests": 17
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4743,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Just a moment...",
+        "url": "https://www.instant-gaming.com/en/terms-of-use/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 38,
+        "domainAgeDays": 4791,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 180641,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a1e8d0-d56c-708c-acbb-a41916802b29",
+      "_score": null,
+      "sort": [
+        1794907371874,
+        "01a1e8d0-d56c-708c-acbb-a41916802b29"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1e8d0-d56c-708c-acbb-a41916802b29/",
+      "screenshot": "https://urlscan.io/screenshots/01a1e8d0-d56c-708c-acbb-a41916802b29.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/en/terms-of-use"
+        },
+        "page": {
+          "url": "instant-gaming.com/en/terms-of-use"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-17T09:21:58.982Z",
+        "uuid": "01a1e8d0-0804-734f-93cd-105dd1c2a21d",
+        "url": "https://www.instant-gaming.com/en/terms-of-use/?srsltid=AYCX9vIqyD7esGSjkga8EobAWYlcbA9PidtfZIzd_hEJOrCgT_gjum-K"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 1,
+        "dataLength": 1959270,
+        "encodedDataLength": 857195,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4743,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Just a moment...",
+        "url": "https://www.instant-gaming.com/en/terms-of-use/?srsltid=AYCX9vIqyD7esGSjkga8EobAWYlcbA9PidtfZIzd_hEJOrCgT_gjum-K",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 38,
+        "domainAgeDays": 4791,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 180641,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a1e8d0-0804-734f-93cd-105dd1c2a21d",
+      "_score": null,
+      "sort": [
+        1794907318982,
+        "01a1e8d0-0804-734f-93cd-105dd1c2a21d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1e8d0-0804-734f-93cd-105dd1c2a21d/",
+      "screenshot": "https://urlscan.io/screenshots/01a1e8d0-0804-734f-93cd-105dd1c2a21d.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/en/privacy-policy"
+        },
+        "page": {
+          "url": "instant-gaming.com/en/privacy-policy"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-17T09:21:53.166Z",
+        "uuid": "01a1e8cf-e3da-70f5-a6c8-250be4e4bcca",
+        "url": "https://www.instant-gaming.com/en/privacy-policy/?srsltid=AYCX9vLKopAzxgKj2QScjuo8ncrxa7K9lwQQg0SQgC8lrkL1jHgznD0E"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 1,
+        "dataLength": 1925110,
+        "encodedDataLength": 854349,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.5.124",
+        "apexDomainAgeDays": 4743,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Just a moment...",
+        "url": "https://www.instant-gaming.com/en/privacy-policy/?srsltid=AYCX9vLKopAzxgKj2QScjuo8ncrxa7K9lwQQg0SQgC8lrkL1jHgznD0E",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 38,
+        "domainAgeDays": 4791,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 180641,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a1e8cf-e3da-70f5-a6c8-250be4e4bcca",
+      "_score": null,
+      "sort": [
+        1794907313166,
+        "01a1e8cf-e3da-70f5-a6c8-250be4e4bcca"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1e8cf-e3da-70f5-a6c8-250be4e4bcca/",
+      "screenshot": "https://urlscan.io/screenshots/01a1e8cf-e3da-70f5-a6c8-250be4e4bcca.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com"
+        },
+        "page": {
+          "url": "instant-gaming.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-17T09:21:44.597Z",
+        "uuid": "01a1e8cf-cdef-765c-b07a-0800e3ea20d4",
+        "url": "https://www.instant-gaming.com/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 1,
+        "dataLength": 1912377,
+        "encodedDataLength": 851486,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4743,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Just a moment...",
+        "url": "https://www.instant-gaming.com/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 38,
+        "domainAgeDays": 4791,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 180641,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a1e8cf-cdef-765c-b07a-0800e3ea20d4",
+      "_score": null,
+      "sort": [
+        1794907304597,
+        "01a1e8cf-cdef-765c-b07a-0800e3ea20d4"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1e8cf-cdef-765c-b07a-0800e3ea20d4/",
+      "screenshot": "https://urlscan.io/screenshots/01a1e8cf-cdef-765c-b07a-0800e3ea20d4.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/de/giveaway/gtavi"
+        },
+        "page": {
+          "url": "instant-gaming.com/de/giveaway/gtavi"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-16T14:38:12.676Z",
+        "uuid": "01a1e4cb-2031-7205-b4b0-78430a9a47e9",
+        "url": "https://www.instant-gaming.com/de/giveaway/gtavi?igr=GhostWolfGG"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 4,
+        "dataLength": 4529643,
+        "encodedDataLength": 1130993,
+        "requests": 70
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4743,
+        "mimeType": "text/html",
+        "title": "Gewinne Spiele mit unseren Partnern",
+        "url": "https://www.instant-gaming.com/de/giveaway/gtavi?igr=GhostWolfGG",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 37,
+        "domainAgeDays": 4791,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 131873,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1e4cb-2031-7205-b4b0-78430a9a47e9",
+      "_score": null,
+      "sort": [
+        1794839892676,
+        "01a1e4cb-2031-7205-b4b0-78430a9a47e9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1e4cb-2031-7205-b4b0-78430a9a47e9/",
+      "screenshot": "https://urlscan.io/screenshots/01a1e4cb-2031-7205-b4b0-78430a9a47e9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "compu-pc.com"
+        },
+        "page": {
+          "url": "compu-pc.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "compu-pc.com",
+        "apexDomain": "compu-pc.com",
+        "time": "2026-11-16T04:09:09.489Z",
+        "uuid": "01a1e28b-29e4-773a-b62d-f62d02b18624",
+        "url": "https://compu-pc.com/"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 2,
+        "dataLength": 1497220,
+        "encodedDataLength": 1027406,
+        "requests": 36
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx/1.26.3",
+        "ip": "62.182.192.180",
+        "apexDomainAgeDays": 1082,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "Compu-PC - Un sitio para Gamers",
+        "url": "https://compu-pc.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 36,
+        "domainAgeDays": 1082,
+        "tlsValidFrom": "2026-10-10T22:38:57.000Z",
+        "domain": "compu-pc.com",
+        "apexDomain": "compu-pc.com",
+        "asnname": "VEESP-LV-AS SIA VEESP, LV",
+        "asn": "AS42532",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1e28b-29e4-773a-b62d-f62d02b18624",
+      "_score": null,
+      "sort": [
+        1794802149489,
+        "01a1e28b-29e4-773a-b62d-f62d02b18624"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1e28b-29e4-773a-b62d-f62d02b18624/",
+      "screenshot": "https://urlscan.io/screenshots/01a1e28b-29e4-773a-b62d-f62d02b18624.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "discoversponsors.com"
+        },
+        "page": {
+          "url": "discoversponsors.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "discoversponsors.com",
+        "apexDomain": "discoversponsors.com",
+        "time": "2026-11-15T15:06:24.364Z",
+        "uuid": "01a1dfbe-9df9-77ec-b23b-2a5e198fa7e7",
+        "url": "https://discoversponsors.com/"
+      },
+      "stats": {
+        "uniqIPs": 57,
+        "uniqCountries": 6,
+        "dataLength": 10667499,
+        "encodedDataLength": 7981547,
+        "requests": 224
+      },
+      "page": {
+        "country": "FI",
+        "ip": "135.181.200.104",
+        "apexDomainAgeDays": 891,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "DiscoverSponsors: Find YouTube Sponsors",
+        "url": "https://discoversponsors.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 52,
+        "ptr": "static.104.200.181.135.clients.your-server.de",
+        "domainAgeDays": 891,
+        "tlsValidFrom": "2026-09-23T18:35:55.000Z",
+        "domain": "discoversponsors.com",
+        "apexDomain": "discoversponsors.com",
+        "asnname": "HETZNER-AS Hetzner Online GmbH, DE",
+        "asn": "AS24940",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1dfbe-9df9-77ec-b23b-2a5e198fa7e7",
+      "_score": null,
+      "sort": [
+        1794755184364,
+        "01a1dfbe-9df9-77ec-b23b-2a5e198fa7e7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1dfbe-9df9-77ec-b23b-2a5e198fa7e7/",
+      "screenshot": "https://urlscan.io/screenshots/01a1dfbe-9df9-77ec-b23b-2a5e198fa7e7.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "blizzboygames.net"
+        },
+        "page": {
+          "url": "blizzboygames.net"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "time": "2026-11-14T14:21:57.480Z",
+        "uuid": "01a1da6f-93db-7358-a72c-73131b77a51d",
+        "url": "https://www.blizzboygames.net/"
+      },
+      "stats": {
+        "uniqIPs": 18,
+        "uniqCountries": 5,
+        "dataLength": 5305505,
+        "encodedDataLength": 2516630,
+        "requests": 121
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 4090,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "| BlizzBoyGames | Juegos Full y En Español Para PC",
+        "url": "https://www.blizzboygames.net/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 11,
+        "domainAgeDays": 2798,
+        "tlsValidFrom": "2026-11-02T16:16:40.000Z",
+        "domain": "www.blizzboygames.net",
+        "apexDomain": "blizzboygames.net",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1da6f-93db-7358-a72c-73131b77a51d",
+      "_score": null,
+      "sort": [
+        1794666117480,
+        "01a1da6f-93db-7358-a72c-73131b77a51d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1da6f-93db-7358-a72c-73131b77a51d/",
+      "screenshot": "https://urlscan.io/screenshots/01a1da6f-93db-7358-a72c-73131b77a51d.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "gtasupport-info.pages.dev"
+        },
+        "page": {
+          "url": "gtasupport-info.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "gtasupport-info.pages.dev",
+        "apexDomain": "gtasupport-info.pages.dev",
+        "time": "2026-11-14T11:41:38.133Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a1d9dc-cdfd-7516-b908-2e9bac2b89c3",
+        "url": "https://gtasupport-info.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 31,
+        "uniqCountries": 5,
+        "dataLength": 7828248,
+        "encodedDataLength": 7016483,
+        "requests": 55
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "2606:4700:310c::ac42:2f92",
+        "apexDomainAgeDays": 887,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "GTA Support",
+        "url": "https://gtasupport-info.pages.dev/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 887,
+        "tlsValidFrom": "2026-11-12T06:48:59.000Z",
+        "domain": "gtasupport-info.pages.dev",
+        "apexDomain": "gtasupport-info.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1d9dc-cdfd-7516-b908-2e9bac2b89c3",
+      "_score": null,
+      "sort": [
+        1794656498133,
+        "01a1d9dc-cdfd-7516-b908-2e9bac2b89c3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1d9dc-cdfd-7516-b908-2e9bac2b89c3/",
+      "screenshot": "https://urlscan.io/screenshots/01a1d9dc-cdfd-7516-b908-2e9bac2b89c3.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "news.instant-gaming.com/en/articles/4807-a-former-rockstar-developer-tells-an-anecdote-about-the-size-of-the-moon-in-ps2-gtas"
+        },
+        "page": {
+          "url": "news.instant-gaming.com/en/articles/4807-a-former-rockstar-developer-tells-an-anecdote-about-the-size-of-the-moon-in-ps2-gtas"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "news.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-14T00:35:55.745Z",
+        "uuid": "01a1d77b-5a5a-741a-a2a6-3b550e1755c0",
+        "url": "https://news.instant-gaming.com/en/articles/4807-a-former-rockstar-developer-tells-an-anecdote-about-the-size-of-the-moon-in-ps2-gtas",
+        "tags": [
+          "youtube"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 3,
+        "dataLength": 2079501,
+        "encodedDataLength": 906869,
+        "requests": 72
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4740,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "A former Rockstar developer tells an anecdote about the size of the Moon in PS2 GTAs - IG News",
+        "url": "https://news.instant-gaming.com/en/articles/4807-a-former-rockstar-developer-tells-an-anecdote-about-the-size-of-the-moon-in-ps2-gtas",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 1387,
+        "tlsValidFrom": "2026-10-11T01:38:46.000Z",
+        "domain": "news.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1d77b-5a5a-741a-a2a6-3b550e1755c0",
+      "_score": null,
+      "sort": [
+        1794616555745,
+        "01a1d77b-5a5a-741a-a2a6-3b550e1755c0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1d77b-5a5a-741a-a2a6-3b550e1755c0/",
+      "screenshot": "https://urlscan.io/screenshots/01a1d77b-5a5a-741a-a2a6-3b550e1755c0.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/pl"
+        },
+        "page": {
+          "url": "instant-gaming.com/pl"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-13T22:35:57.125Z",
+        "uuid": "01a1d70d-6e5a-743b-bd4b-55ce980838cb",
+        "url": "https://www.instant-gaming.com/pl/?igr=NadinWins",
+        "tags": [
+          "youtube"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 1,
+        "dataLength": 1966146,
+        "encodedDataLength": 864894,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4740,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "Nur einen Moment…",
+        "url": "https://www.instant-gaming.com/pl/?igr=NadinWins",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 35,
+        "domainAgeDays": 4788,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 135858,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a1d70d-6e5a-743b-bd4b-55ce980838cb",
+      "_score": null,
+      "sort": [
+        1794609357125,
+        "01a1d70d-6e5a-743b-bd4b-55ce980838cb"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1d70d-6e5a-743b-bd4b-55ce980838cb/",
+      "screenshot": "https://urlscan.io/screenshots/01a1d70d-6e5a-743b-bd4b-55ce980838cb.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com"
+        },
+        "page": {
+          "url": "instant-gaming.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-12T22:06:01.317Z",
+        "uuid": "01a1d1cb-baab-7796-adf8-8d1f3834a3c0",
+        "url": "https://www.instant-gaming.com/?igr=DerAndre1991",
+        "tags": [
+          "youtube"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 1,
+        "dataLength": 1912136,
+        "encodedDataLength": 848478,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4739,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "Nur einen Moment…",
+        "url": "https://www.instant-gaming.com/?igr=DerAndre1991",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 34,
+        "domainAgeDays": 4787,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 135858,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a1d1cb-baab-7796-adf8-8d1f3834a3c0",
+      "_score": null,
+      "sort": [
+        1794521161317,
+        "01a1d1cb-baab-7796-adf8-8d1f3834a3c0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1d1cb-baab-7796-adf8-8d1f3834a3c0/",
+      "screenshot": "https://urlscan.io/screenshots/01a1d1cb-baab-7796-adf8-8d1f3834a3c0.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/fr"
+        },
+        "page": {
+          "url": "instant-gaming.com/fr"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-12T19:17:19.838Z",
+        "uuid": "01a1d131-4f67-767f-afb3-5d336c6b7e46",
+        "url": "https://www.instant-gaming.com/fr/?gamer-ccc2934&msclkid=3eeca26a82ac131694a6c89c92c344a1&utm_source=bing&utm_medium=cpc&utm_campaign=%5BFR%5D%20-%20SN%20-%20Brand%20-%20%5BAll%5D&utm_term=instantgaming&utm_content=Instant%20gaming%20-%20%20Phrase"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 4,
+        "dataLength": 6309213,
+        "encodedDataLength": 2946988,
+        "requests": 127
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4739,
+        "language": "fr",
+        "mimeType": "text/html",
+        "title": "Achetez vos jeux vidéo moins cher sur PC et consoles - Instant Gaming",
+        "url": "https://www.instant-gaming.com/fr/?gamer-ccc2934&msclkid=3eeca26a82ac131694a6c89c92c344a1&utm_source=bing&utm_medium=cpc&utm_campaign=%5BFR%5D%20-%20SN%20-%20Brand%20-%20%5BAll%5D&utm_term=instantgaming&utm_content=Instant%20gaming%20-%20%20Phrase",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 34,
+        "domainAgeDays": 4787,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 135858,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a1d131-4f67-767f-afb3-5d336c6b7e46",
+      "_score": null,
+      "sort": [
+        1794511039838,
+        "01a1d131-4f67-767f-afb3-5d336c6b7e46"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1d131-4f67-767f-afb3-5d336c6b7e46/",
+      "screenshot": "https://urlscan.io/screenshots/01a1d131-4f67-767f-afb3-5d336c6b7e46.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "instant-gaming.com/es"
+        },
+        "page": {
+          "url": "instant-gaming.com/es"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.instant-gaming.com",
+        "apexDomain": "instant-gaming.com",
+        "time": "2026-11-11T22:06:00.528Z",
+        "uuid": "01a1cca5-5cdd-773e-b832-fd9a70785652",
+        "url": "https://www.instant-gaming.com/es/?igr=lunainerte",
+        "tags": [
+          "youtube"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 1,
+        "dataLength": 1954602,
+        "encodedDataLength": 848796,
+        "requests": 19
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "104.18.4.124",
+        "apexDomainAgeDays": 4738,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "Nur einen Moment…",
+        "url": "https://www.instant-gaming.com/es/?igr=lunainerte",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 4786,
+        "tlsValidFrom": "2026-10-09T15:59:42.000Z",
+        "domain": "www.instant-gaming.com",
+        "umbrellaRank": 173653,
+        "apexDomain": "instant-gaming.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a1cca5-5cdd-773e-b832-fd9a70785652",
+      "_score": null,
+      "sort": [
+        1794434760528,
+        "01a1cca5-5cdd-773e-b832-fd9a70785652"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a1cca5-5cdd-773e-b832-fd9a70785652/",
+      "screenshot": "https://urlscan.io/screenshots/01a1cca5-5cdd-773e-b832-fd9a70785652.png"
+    }
+  ],
+  "total": 58,
+  "took": 209,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

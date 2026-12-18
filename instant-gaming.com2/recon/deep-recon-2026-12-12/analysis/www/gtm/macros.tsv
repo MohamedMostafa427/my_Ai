@@ -1,0 +1,96 @@
+idx	function	name	key_fields
+0	__e	""	{}
+1	__v	"abt_reco26"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "abt_reco26"}
+2	__v	"abt_reco_cart_side_panel_v2"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "abt_reco_cart_side_panel_v2"}
+3	__v	"ecommerce.items"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.items"}
+4	__v	"currency"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "currency"}
+5	__v	"ecommerce.totalCurrencyValue"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.totalCurrencyValue"}
+6	__v	"ecommerce.currency"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.currency"}
+7	__v	"ecommerce.coupon"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.coupon"}
+8	__v	"ecommerce.purchase.actionField.id"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.actionField.id"}
+9	__v	"ecommerce.purchase.actionField.affiliation"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.actionField.affiliation"}
+10	__v	"ecommerce.purchase.actionField.revenue"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.actionField.revenue"}
+11	__v	"ecommerce.purchase.actionField.tax"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.actionField.tax"}
+12	__v	"ecommerce.purchase.actionField.shipping"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.actionField.shipping"}
+13	__v	"ecommerce.purchase.actionField.currency"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.actionField.currency"}
+14	__v	"ecommerce.purchase.actionField.coupon"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.actionField.coupon"}
+15	__v	"ecommerce.list_items"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.list_items"}
+16	__v	"ecommerce.item_list_name"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.item_list_name"}
+17	__v	"ecommerce.detail.products"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.detail.products"}
+18	__jsm	""	{}
+19	__v	"ecommerce.payment_type"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.payment_type"}
+20	__v	"email"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "email"}
+21	__awec	""	{"vtp_mode": "MANUAL", "vtp_email": ["macro", 20], "vtp_isAutoCollectPiiEnabledFlag": true}
+22	__u	""	{"vtp_enableMultiQueryKeys": false, "vtp_enableIgnoreEmptyQueryParam": false}
+23	__v	"method"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "method"}
+24	__v	"customerStatus"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "customerStatus"}
+25	__v	"dlEventCategory"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "dlEventCategory"}
+26	__v	"dlEventLabel"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "dlEventLabel"}
+27	__v	"dlEventAction"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "dlEventAction"}
+28	__v	"consentAnalyticsCookies"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "consentAnalyticsCookies"}
+29	__v	"consentMarketingCookies"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "consentMarketingCookies"}
+30	__v	"gtm.triggers"	{"vtp_name": "gtm.triggers", "vtp_dataLayerVersion": 2, "vtp_setDefaultValue": true, "vtp_defaultValue": ""}
+31	__v	"gtm.scrollThreshold"	{"vtp_name": "gtm.scrollThreshold", "vtp_dataLayerVersion": 1}
+32	__v	"ecommerce.detail.products.0.id"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.detail.products.0.id"}
+33	__v	"ecommerce.detail.products.0.name"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.detail.products.0.name"}
+34	__v	"ecommerce.detail.products.0.category"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.detail.products.0.category"}
+35	__v	"ecommerce.detail.products.0.price"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.detail.products.0.price"}
+36	__v	"ecommerce.items.0.item_id"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.items.0.item_id"}
+37	__v	"ecommerce.totalCurrencyMinorUnitsValue"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.totalCurrencyMinorUnitsValue"}
+38	__u	"PATH"	{"vtp_component": "PATH", "vtp_enableMultiQueryKeys": false, "vtp_enableIgnoreEmptyQueryParam": false}
+39	__u	"QUERY"	{"vtp_component": "QUERY", "vtp_queryKey": "q", "vtp_enableMultiQueryKeys": false, "vtp_enableIgnoreEmptyQueryParam": false}
+40	__v	"ecommerce.itemsValue"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.itemsValue"}
+41	__v	"ecommerce.purchase.products"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.products"}
+42	__jsm	""	{}
+43	__v	"ecommerce.purchase.actionField.status"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.actionField.status"}
+44	__jsm	""	{}
+45	__c	""	{"vtp_value": "UA-32010245-2"}
+46	__e	""	{}
+47	__smm	""	{"vtp_setDefaultValue": false, "vtp_input": ["macro", 46], "vtp_map": ["list", ["map", "key", "eeCheckoutStep1", "value", "Checkout Step 1"], ["map", "key", "eeCheckoutStep2", "value", "Checkout Step 2"]]}
+48	__u	"QUERY"	{"vtp_component": "QUERY", "vtp_queryKey": "r_url", "vtp_enableMultiQueryKeys": false, "vtp_enableIgnoreEmptyQueryParam": false}
+49	__jsm	""	{}
+50	__v	"ecommerce.checkout.products"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.checkout.products"}
+51	__jsm	""	{}
+52	__jsm	""	{}
+53	__v	"dlSocialNetwork"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "dlSocialNetwork"}
+54	__v	"dlSocialAction"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "dlSocialAction"}
+55	__v	"dlSocialTarget"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "dlSocialTarget"}
+56	__jsm	""	{}
+57	__jsm	""	{}
+58	__v	"userId"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "userId"}
+59	__v	"loginType"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "loginType"}
+60	__v	"hEmail"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "hEmail"}
+61	__remm	""	{"vtp_setDefaultValue": true, "vtp_input": ["macro", 38], "vtp_fullMatch": true, "vtp_replaceAfterMatch": true, "vtp_defaultValue": "other", "vtp_ignoreCase": true, "vtp_map": ["list", ["map", "key", "^\\/?(fr|en|de|es|it|no|pl|pt|ru|sv|da)\\/(jeux|games|juegos|spiele|giochi|spill|spil|jogos|spel|gr...
+62	__remm	""	{"vtp_setDefaultValue": false, "vtp_input": ["macro", 38], "vtp_fullMatch": true, "vtp_replaceAfterMatch": true, "vtp_ignoreCase": true, "vtp_map": ["list", ["map", "key", "^\\/(fr|en|de|es|it|no|pl|pt|ru|sv|da)\\/([0-9]+)-.*\\/?", "value", ["macro", 18]], ["map", "key", "^\\/(fr|en|de|es|it|no|pl|p...
+63	__remm	""	{"vtp_setDefaultValue": false, "vtp_input": ["macro", 38], "vtp_fullMatch": true, "vtp_replaceAfterMatch": true, "vtp_ignoreCase": true, "vtp_map": ["list", ["map", "key", "^\\/(fr|en|de|es|it|no|pl|pt|ru|sv|da)\\/([0-9]+)-.*\\/?", "value", ["macro", 49]], ["map", "key", "^\\/(fr|en|de|es|it|no|pl|p...
+64	__v	"ecommerce.promoClick.promotions[0].id"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.promoClick.promotions[0].id"}
+65	__u	"URL"	{"vtp_component": "URL", "vtp_enableMultiQueryKeys": false, "vtp_enableIgnoreEmptyQueryParam": false}
+66	__f	"URL"	{"vtp_component": "URL"}
+67	__remm	""	{"vtp_setDefaultValue": true, "vtp_input": ["macro", 65], "vtp_fullMatch": true, "vtp_replaceAfterMatch": true, "vtp_ignoreCase": true, "vtp_defaultValue": ["macro", 66], "vtp_map": ["list", ["map", "key", "^.*r_url=.*$", "value", ["macro", 48]]]}
+68	__v	"abtest_dpp"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": true, "vtp_defaultValue": "0", "vtp_name": "abtest_dpp"}
+69	__v	"abtest_billingaddress"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": true, "vtp_defaultValue": "0", "vtp_name": "abtest_billingaddress"}
+70	__gas	""	{"vtp_cookieDomain": "auto", "vtp_doubleClick": false, "vtp_setTrackerName": false, "vtp_useDebugVersion": false, "vtp_useHashAutoLink": false, "vtp_decorateFormsAutoLink": false, "vtp_enableLinkId": false, "vtp_enableEcommerce": false, "vtp_trackingId": "UA-32010245-2", "vtp_enableRecaptchaOption":...
+71	__v	"currency"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "currency"}
+72	__v	"cookiesConsentValue"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "cookiesConsentValue"}
+73	__v	"ecommerce.totalEuroValue"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.totalEuroValue"}
+74	__v	"ecommerce.purchase.actionField.revenueEur"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.purchase.actionField.revenueEur"}
+75	__v	"ecommerce.cart.items"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.cart.items"}
+76	__v	"ecommerce.cart.totalPrice"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.cart.totalPrice"}
+77	__v	"ecommerce.cart.totalPriceEuro"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.cart.totalPriceEuro"}
+78	__v	"ecommerce.itemsValueEuro"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.itemsValueEuro"}
+79	__v	"ecommerce.items.0.currency"	{"vtp_dataLayerVersion": 2, "vtp_setDefaultValue": false, "vtp_name": "ecommerce.items.0.currency"}
+80	__u	"HOST"	{"vtp_component": "HOST", "vtp_enableMultiQueryKeys": false, "vtp_enableIgnoreEmptyQueryParam": false}
+81	__v	"gtm.element"	{"vtp_name": "gtm.element", "vtp_dataLayerVersion": 1}
+82	__v	"gtm.elementClasses"	{"vtp_name": "gtm.elementClasses", "vtp_dataLayerVersion": 1}
+83	__v	"gtm.elementId"	{"vtp_name": "gtm.elementId", "vtp_dataLayerVersion": 1}
+84	__v	"gtm.elementTarget"	{"vtp_name": "gtm.elementTarget", "vtp_dataLayerVersion": 1}
+85	__v	"gtm.elementUrl"	{"vtp_name": "gtm.elementUrl", "vtp_dataLayerVersion": 1}
+86	__aev	""	{"vtp_varType": "TEXT"}
+87	__v	"gtm.element"	{"vtp_name": "gtm.element", "vtp_dataLayerVersion": 1}
+88	__v	"gtm.elementClasses"	{"vtp_name": "gtm.elementClasses", "vtp_dataLayerVersion": 1}
+89	__v	"gtm.elementId"	{"vtp_name": "gtm.elementId", "vtp_dataLayerVersion": 1}
+90	__v	"gtm.elementTarget"	{"vtp_name": "gtm.elementTarget", "vtp_dataLayerVersion": 1}
+91	__v	"gtm.elementUrl"	{"vtp_name": "gtm.elementUrl", "vtp_dataLayerVersion": 1}
+92	__aev	""	{"vtp_varType": "TEXT"}
+93	__v	"gtm.scrollUnits"	{"vtp_name": "gtm.scrollUnits", "vtp_dataLayerVersion": 1}
+94	__v	"gtm.scrollDirection"	{"vtp_name": "gtm.scrollDirection", "vtp_dataLayerVersion": 1}

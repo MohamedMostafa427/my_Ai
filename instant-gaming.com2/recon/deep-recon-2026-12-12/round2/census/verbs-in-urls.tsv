@@ -1,0 +1,12 @@
+param	value	urls	statuses	in_prior	hosts	example_url
+action	product	6	301:6	yes(verb-list)	www.instant-gaming.com	https://www.instant-gaming.com/en/?action=product&prod_id=259
+action	category	3	200:3	n/a	www.instant-gaming.com	https://www.instant-gaming.com/en/?action=category&company_type=developer&steam_path=limbic-entertainment&version=2
+action	redirect_product	3	302:3	n/a	www.instant-gaming.com	http://www.instant-gaming.com/en/?action=redirect_product&prod_id=186
+action	search	3	200:3	n/a	www.instant-gaming.com	https://www.instant-gaming.com/en/?action=search
+action	wishlist	3	404:3	n/a	www.instant-gaming.com	https://www.instant-gaming.com/en/?action=wishlist
+action2	weekly_promotions_unsubscribe	11	200:8,302:3	NO	www.instant-gaming.com	https://www.instant-gaming.com/de/?showLoginBox=true&redirect=https%3A%2F%2Fwww.instant-gaming.com%2Fde%2Fmein-konto%2F%3Faction2%3Dweekly_promotions_unsubscribe
+action2	fetchUpcomingProducts	9	200:9	yes	www.instant-gaming.com	https://www.instant-gaming.com/it/in-arrivo/?action2=fetchUpcomingProducts&shouldFetchReleasedProducts=false&breakPoint=next_month
+action2	newsletter_unsubscribe	9	302:9	NO	www.instant-gaming.com	https://www.instant-gaming.com/en/?action2=newsletter_unsubscribe&email=[REDACTED-EMAIL]&uSid=[REDACTED]
+action2	abandoned_cart_unsubscribe	2	200:2	NO	www.instant-gaming.com	https://www.instant-gaming.com/en/?showLoginBox=true&afterLogin=1&redirect=https%3A%2F%2Fwww.instant-gaming.com%2Fen%2Fmy-account%2F%3Faction2%3Dabandoned_cart_unsubscribe%26utm_source%3Demail%26utm_medium%3Dtransactional%26utm_campaign%3Dabandoned_cart
+page	search	6	200:6	n/a	www.instant-gaming.com	https://www.instant-gaming.com/fr/rechercher/?page=search&tags%5B0%5D=compatible+steam+deck
+process	newpassword	6	302:6	yes	www.instant-gaming.com	https://www.instant-gaming.com/de/passwort-vergessen/?process=newpassword

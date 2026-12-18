@@ -1,0 +1,6 @@
+# SYNTHETIC dev — admin host behind Basic auth (admin.r6.example.test)
+GET https://admin.r6.example.test/ -> 401   WWW-Authenticate: Basic realm="Tomcat Manager Application"
+GET https://admin.r6.example.test/manager/html -> 401
+GET https://admin.r6.example.test/ipn/paypal -> 200 "IPN received"
+GET https://admin.r6.example.test/export_step2.xhtml -> 401
+OPTIONS https://admin.r6.example.test/manager/text -> 200   Allow: GET, HEAD, POST, PUT, DELETE, OPTIONS

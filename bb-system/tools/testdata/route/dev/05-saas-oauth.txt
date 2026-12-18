@@ -1,0 +1,8 @@
+# SYNTHETIC dev — SaaS with OAuth login + passkeys (app.r5.example.test)
+GET https://app.r5.example.test/login?next_url=/dashboard -> 200 "Log in with Google" "Sign in with a passkey"
+GET https://accounts.r5.example.test/oauth/authorize?response_type=code&client_id=r5&redirect_uri=https://app.r5.example.test/auth/callback&state=xyz -> 302
+GET https://app.r5.example.test/auth/callback?code=abc&state=xyz -> 302 Location: /dashboard
+POST https://app.r5.example.test/api/me/accounts {"email":"a@r5.example.test","password":"..."} -> 200
+POST https://app.r5.example.test/api/webauthn/options -> 200 {"rpId":"r5.example.test","challenge":"..."}
+const u = new URL(next, location.origin).pathname; location.href = u;
+Set-Cookie: r5_session=...; Secure; HttpOnly

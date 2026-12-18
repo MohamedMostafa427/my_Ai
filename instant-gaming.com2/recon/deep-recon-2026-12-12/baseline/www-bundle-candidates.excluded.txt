@@ -1,0 +1,17 @@
+main	7774
+no-.js-terminator	77
+probe-suffix:.swp.body	12
+probe-suffix:.map	10
+probe-suffix:.bak.body	10
+probe-suffix:.old.body	6
+probe-suffix:.save.body	6
+probe-suffix:_.body	6
+probe-suffix:.orig.body	6
+probe-suffix:.swp	6
+probe-sentinel:zzqq9911	3
+probe-suffix:.bak	3
+probe-suffix:.orig	3
+probe-suffix:.save	3
+probe-suffix:.old	3
+probe-sentinel:zzq9nonexistent	2
+probe-sentinel:%2e%2e%2f%2e%2e%2fetc%2fpasswd	2

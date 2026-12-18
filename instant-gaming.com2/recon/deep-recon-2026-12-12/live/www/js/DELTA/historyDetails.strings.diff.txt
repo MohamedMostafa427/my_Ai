@@ -1,0 +1,6 @@
+# historyDetails  new=/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/www/js/ig-igv2-js-en-historyDetails.js
+# prior=/home/turb0/Targets/instant-gaming.com/recon/live-collect/corpus-2026-08-03/www/www-historyDetails.js
+# string-literal set diff: + added in live, - removed vs prior
++ Nintendo eShop
++ _MY_ORDERS_DETAILS_HEADER_TITLE_WAITING_RESTOCK_
++ totalCurrencyMinorUnitsValue

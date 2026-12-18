@@ -1,0 +1,218 @@
+{
+ "subfinder": {
+  "instant-gaming.com": {
+   "ok": true,
+   "detail": "41 names; stderr 0B",
+   "names": 41
+  },
+  "igstaff.com": {
+   "ok": true,
+   "detail": "18 names; stderr 0B",
+   "names": 18
+  },
+  "ig.team": {
+   "ok": true,
+   "detail": "21 names; stderr 0B",
+   "names": 21
+  },
+  "gaming-cdn.com": {
+   "ok": true,
+   "detail": "6 names; stderr 0B",
+   "names": 6
+  },
+  "fb-analytics.com": {
+   "ok": true,
+   "detail": "2 names; stderr 0B",
+   "names": 2
+  }
+ },
+ "crtsh": {
+  "instant-gaming.com": {
+   "ok": true,
+   "detail": "json rows=244",
+   "names": 1
+  },
+  "igstaff.com": {
+   "ok": true,
+   "detail": "json rows=317",
+   "names": 13
+  },
+  "ig.team": {
+   "ok": true,
+   "detail": "json rows=1081",
+   "names": 19
+  },
+  "gaming-cdn.com": {
+   "ok": true,
+   "detail": "json rows=316",
+   "names": 2
+  },
+  "fb-analytics.com": {
+   "ok": true,
+   "detail": "json rows=299",
+   "names": 3
+  }
+ },
+ "crtsh-psql": {
+  "instant-gaming.com": {
+   "ok": true,
+   "detail": "33 identity rows",
+   "names": 30
+  },
+  "igstaff.com": {
+   "ok": true,
+   "detail": "15 identity rows",
+   "names": 13
+  },
+  "ig.team": {
+   "ok": true,
+   "detail": "21 identity rows",
+   "names": 19
+  },
+  "gaming-cdn.com": {
+   "ok": true,
+   "detail": "7 identity rows",
+   "names": 6
+  },
+  "fb-analytics.com": {
+   "ok": true,
+   "detail": "4 identity rows",
+   "names": 3
+  }
+ },
+ "certspotter": {
+  "instant-gaming.com": {
+   "ok": true,
+   "detail": "pages_ok=3/3 ",
+   "names": 20
+  },
+  "igstaff.com": {
+   "ok": true,
+   "detail": "pages_ok=2/2 ",
+   "names": 7
+  },
+  "ig.team": {
+   "ok": true,
+   "detail": "pages_ok=2/2 ",
+   "names": 4
+  },
+  "gaming-cdn.com": {
+   "ok": true,
+   "detail": "pages_ok=2/2 ",
+   "names": 3
+  },
+  "fb-analytics.com": {
+   "ok": true,
+   "detail": "pages_ok=1/2 certspotter-fb-analytics.com-p2.json: {'code': 'rate_limited', 'message': 'You have exceeded your domain search quota for the SSLMate CT Search API. Please try again later, or authenticate with an A",
+   "names": 1
+  }
+ },
+ "hackertarget": {
+  "instant-gaming.com": {
+   "ok": true,
+   "detail": "20 lines",
+   "names": 20
+  },
+  "igstaff.com": {
+   "ok": true,
+   "detail": "5 lines",
+   "names": 5
+  },
+  "ig.team": {
+   "ok": true,
+   "detail": "4 lines",
+   "names": 4
+  },
+  "gaming-cdn.com": {
+   "ok": true,
+   "detail": "1 lines",
+   "names": 1
+  },
+  "fb-analytics.com": {
+   "ok": true,
+   "detail": "1 lines",
+   "names": 1
+  }
+ },
+ "anubis": {
+  "instant-gaming.com": {
+   "ok": true,
+   "detail": "anubis-anubisdb: 0 entries",
+   "names": 0
+  },
+  "igstaff.com": {
+   "ok": true,
+   "detail": "anubis-anubisdb: 0 entries",
+   "names": 0
+  },
+  "ig.team": {
+   "ok": true,
+   "detail": "anubis-anubisdb: 0 entries",
+   "names": 0
+  },
+  "gaming-cdn.com": {
+   "ok": true,
+   "detail": "anubis-anubisdb: 0 entries",
+   "names": 0
+  },
+  "fb-analytics.com": {
+   "ok": true,
+   "detail": "anubis-anubisdb: 0 entries",
+   "names": 0
+  }
+ },
+ "rapiddns": {
+  "instant-gaming.com": {
+   "ok": true,
+   "detail": "97509B html",
+   "names": 11
+  },
+  "igstaff.com": {
+   "ok": true,
+   "detail": "54329B html",
+   "names": 3
+  },
+  "ig.team": {
+   "ok": true,
+   "detail": "72163B html",
+   "names": 8
+  },
+  "gaming-cdn.com": {
+   "ok": true,
+   "detail": "70208B html",
+   "names": 4
+  },
+  "fb-analytics.com": {
+   "ok": true,
+   "detail": "45787B html",
+   "names": 2
+  }
+ },
+ "urlscan": {
+  "instant-gaming.com": {
+   "ok": true,
+   "detail": "pages_ok=1/1 total=61 ",
+   "names": 5
+  },
+  "igstaff.com": {
+   "ok": true,
+   "detail": "pages_ok=1/1 total=0 ",
+   "names": 0
+  },
+  "ig.team": {
+   "ok": true,
+   "detail": "pages_ok=1/1 total=0 ",
+   "names": 0
+  },
+  "gaming-cdn.com": {
+   "ok": true,
+   "detail": "pages_ok=1/1 total=69 ",
+   "names": 4
+  },
+  "fb-analytics.com": {
+   "ok": true,
+   "detail": "pages_ok=1/1 total=1 ",
+   "names": 2
+  }
+ }
+}

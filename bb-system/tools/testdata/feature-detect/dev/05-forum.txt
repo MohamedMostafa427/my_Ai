@@ -1,0 +1,10 @@
+# SYNTHETIC dev surface — community forum (forum.dev.example.test)
+GET https://forum.dev.example.test/signup -> 200 form: username,email,password
+POST https://forum.dev.example.test/session {"login":"a","password":"..."} -> 200
+Set-Cookie: _forum_session=...; HttpOnly
+POST https://forum.dev.example.test/posts {"raw":"**markdown** body","topic_id":12}   Markdown editor with preview
+POST https://forum.dev.example.test/uploads multipart/form-data; filename="cat.png"
+GET https://forum.dev.example.test/u/alice -> 200 profile page
+PUT https://forum.dev.example.test/u/alice.json {"bio_raw":"hi","name":"Alice"}
+GET https://forum.dev.example.test/notifications -> 200 bell feed
+GET https://forum.dev.example.test/admin -> 302 /login   (staff console)

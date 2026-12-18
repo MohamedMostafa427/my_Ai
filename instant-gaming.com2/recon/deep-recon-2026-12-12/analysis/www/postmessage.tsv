@@ -1,0 +1,20 @@
+file	line	role	origin_check	category	detail
+beautified/ig-igv2-js-en-discordBot.js	468	sender	targetOrigin=h.protocol + "//" + h.host	app	receiver=s | msg=t + "" | targetOrigin=h.protocol + "//" + h.host
+beautified/ig-igv2-js-en-discordBot.js	3631	sender	targetOrigin="*"	app	receiver=.videoObj && (this.videoObj.url ? this.$el.querySelector("iframe").contentWindow | msg='{"event":"command","func":"playVideo","args":""}' | targetOrigin="*"
+beautified/ig-igv2-js-en-discordBot.js	3634	sender	targetOrigin="*"	app	receiver=.videoObj && (this.videoObj.url ? this.$el.querySelector("iframe").contentWindow | msg='{"event":"command","func":"pauseVideo","args":""}' | targetOrigin="*"
+beautified/ig-igv2-js-en-discordBot.js	483	listener	NONE-in-2.5KB	app	onmessage = _, i = c(o.postMessage, o, 1)) : s.addEventListener && "function" == typeof postMessage && !s.importScripts && h && "file:" !== h.protocol && !a(C) ? (i = C, s.addEventListener("message", _, !1)) : i = x in l("script") ? functio
+beautified/ig-igv2-js-en-discordBot.js	483	listener	NONE-in-2.5KB	app	addEventListener("message", _, !1)) : i = x in l("script") ? function(t) { u.appendChild(l("script"))[x] = function() { u.removeChild(this), w(t) } } : function(t) {
+beautified/ig-igv2-js-en.js	3117	sender	targetOrigin='*'	app	receiver=iframe.contentWindow | msg=JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }) | targetOrigin='*'
+beautified/ig-igv2-js-en.js	8024	sender	targetOrigin=<none>	app	receiver=window.webkit.messageHandlers.IGABridge | msg=message | targetOrigin=<none>
+inline/beautified/f5f6e824e6b3.js	1251	listener	NONE-in-2.5KB	inline-nr	addEventListener("message", t => { "string" == typeof t.data ? .type && t.data.type.startsWith(k) && (0, S.p)("iframe-message", [t], void 0, "IFRAME", e.ee) }), e.runtime.configured = !0) } var j
+beautified/obh8___service_worker_66u0_sw.js	1415	sender	targetOrigin=<none>	gtm	receiver=b | msg=f | targetOrigin=<none>
+beautified/obh8___service_worker_66u0_sw.js	1409	listener	NONE-in-2.5KB	gtm	addEventListener("message", a => { var b = a.source; if (b) { var c = a.data, d = new Promise(e => { this.h.K(c, f => { b.postMe
+beautified/obh8_gtm.js	19172	sender	targetOrigin="*"	gtm	receiver=a.H | msg=(h.__tcfapiCall = { command: b, version: 2, callId: g, parameter: d }, h) | targetOrigin="*"
+beautified/obh8_gtm.js	21870	sender	targetOrigin=<none>	gtm	receiver=d ? (d | msg={ type: 1, command: a } | targetOrigin=<none>
+beautified/obh8_gtm.js	27304	sender	targetOrigin="*"	gtm	receiver=a.H | msg=e.Qj(c, f) | targetOrigin="*"
+beautified/obh8_gtm.js	28342	sender	targetOrigin=<none>	gtm	receiver=if (OH(a.messageHandlers)) return a.messageHandlers.CWVWebViewMessage | msg={ command: b, payload: c } | targetOrigin=<none>
+beautified/obh8_gtm.js	28347	sender	targetOrigin=<none>	gtm	receiver=return d ? (d | msg=c | targetOrigin=<none>
+beautified/obh8_gtm.js	28424	sender	targetOrigin=e.value	gtm	receiver=for (; !e.done; e = d.next()) b.opener | msg={ action: "gcl_setup" } | targetOrigin=e.value
+beautified/obh8_gtm.js	31623	sender	targetOrigin=a.origin	gtm	receiver=(e = b.X) == null || e | msg=d | targetOrigin=a.origin
+beautified/obh8_gtm.js	31605	listener	n.origin === a.origin	gtm	addEventListener("message", function(n) { n.origin === a.origin && c.N.pq(n.data) }); c.initialize() }) };
+beautified/tools_twitch-js-2.0.0.b42.js	2201	listener	NONE-in-2.5KB	vendor	onmessage = n._handleMessage.bind(n), n._ws.onerror = n._handleError.bind(n), n._ws.onclose = n._handleClose.bind(n), n._queueAuthenticate = n._options.isVerified ? new er({ intervalCap: 200, interval

@@ -1,0 +1,6 @@
+item	builds	first..last	in_current_r1	note
+route table (index/articles-id/categories-slug/search/stories/guidelines/privacy/terms x6 locales)	10 entries May..Oct-02	2026-05-17..2026-10-02	yes (news-routes.tsv)	route table moved out of the entry chunk after Oct-02 (current entry lacks it) - not a removal
+reviews___{lang} (/en/reviews,/fr/tests,/es/resenas,/it/recensioni,/de|pt/reviews)	7 entries Jul-20..Oct-02	2026-07-20..2026-10-02	yes (news-routes.tsv reviews row)	known
+nuxt:chunk-reload-crawler, nuxt:island-link-navigation plugins	3 entries	2026-09-17..2026-10-02	n/a	Nuxt upgrade only
+sso_token / authentication/login|logout / api/ / localStorage / credentials:	all 12 archived entries	2026-05..2026-12	0 hits in every entry (old and current)	SSO + API live in lazy chunks/PHP; archived entries carry no auth code -> no auth diff observable
+"/_nuxt/builds/meta/instant-gaming.json (buildId ""instant-gaming"", ts 2026-01-07)"	builds-meta	2026-01-07	prior-endpoints (1 hit)	known

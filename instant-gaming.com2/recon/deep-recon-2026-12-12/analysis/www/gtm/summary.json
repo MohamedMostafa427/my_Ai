@@ -1,0 +1,38 @@
+{
+ "version": "101",
+ "macros": 95,
+ "tags": 68,
+ "predicates": 25,
+ "rules": 23,
+ "tag_functions": {
+  "__html": 13,
+  "__baut": 3,
+  "__paused": 4,
+  "__googtag": 1,
+  "__gaawe": 16,
+  "__awct": 6,
+  "__gclidw": 1,
+  "__cvt_6054797_157": 2,
+  "__cvt_6054797_209": 1,
+  "__cvt_PBZB3": 1,
+  "__cvt_5D4TS": 3,
+  "__cvt_PBGZL": 5,
+  "__cvt_MRQN8": 5,
+  "__cvt_NS4HN": 5,
+  "__cl": 1,
+  "__sdl": 1
+ },
+ "macro_functions": {
+  "__e": 2,
+  "__v": 68,
+  "__jsm": 8,
+  "__awec": 1,
+  "__u": 6,
+  "__c": 1,
+  "__smm": 1,
+  "__remm": 4,
+  "__f": 1,
+  "__gas": 1,
+  "__aev": 2
+ }
+}

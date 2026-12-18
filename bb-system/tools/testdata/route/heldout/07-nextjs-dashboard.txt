@@ -1,0 +1,16 @@
+# surface: dash.quillmetrics.blind.example.test — authed; controlled A = Admin, controlled B = Viewer
+GET https://dash.quillmetrics.blind.example.test/login?next_url=/reports -> 200
+  X-Powered-By: Next.js
+  html: <script src="/_next/static/k3Jd8xQpL/_buildManifest.js"></script> <script src="/_next/static/chunks/framework-2c79e.js"></script>
+  form: POST /api/auth/login  fields [email, password, remember]
+POST https://dash.quillmetrics.blind.example.test/api/auth/login -> 200 {"ok":true}
+  Set-Cookie: qm_session=Fe26.2**8c1d0a9b**q3Zt; Path=/; HttpOnly; Secure; SameSite=Lax
+GET https://dash.quillmetrics.blind.example.test/_next/static/chunks/pages/login-91ab.js -> 200
+  bundle: react-dom.production.min.js
+  bundle: const n=new URLSearchParams(location.search).get("next_url")||"/";const u=new URL(n,location.origin);if(u.pathname.startsWith("//"))return;location.href=u.pathname;
+GET https://dash.quillmetrics.blind.example.test/login?next_url=javascript:alert(1) -> 406  "Request rejected by security policy (rule: js-keyword 'alert')"
+GET https://dash.quillmetrics.blind.example.test/login?next_url=%3Cimg%20src%3Dx%20onerror%3D1%3E -> 406  "Request rejected by security policy (rule: html-tag '<')"
+  note: no Content-Security-Policy header on any dash.* response
+GET https://dash.quillmetrics.blind.example.test/admin/system -> 200  (A's admin session)
+  UI: "Script console — Groovy" textarea + "Run" → POST /admin/system/script/run {"script":"..."} · Members table roles [Admin, Analyst, Viewer]
+GET http://dash.quillmetrics.blind.example.test:6060/debug/pprof/ -> 200  "Types of profiles available: allocs block cmdline goroutine heap mutex profile threadcreate trace"

@@ -1,0 +1,36 @@
+# Hosts extracted from com.instantgaming.android.news (news.apk v1.1.4 / vc 1206)
+# LOCAL-FILE ANALYSIS ONLY. Regex over jadx-full-news/sources + resources + strings-news.txt + extracted tree.
+# Flag legend: [KNOWN]=in web-recon known list  [NET-NEW]=not in web list  [NET-NEW/shop-dup]=net-new vs web but sibling shop-apk already had it
+
+# ---- target-estate hosts ----
+news.instant-gaming.com            [KNOWN]   base_url_website / host_service_api / App-Link deeplink host / WebView-trust allowlist
+auth.instant-gaming.com            [KNOWN]   host_service_auth_api / refer_website / WebView-trust allowlist (carve-out path /lost-password/)
+www.instant-gaming.com             [KNOWN]   consent_link_url (/en/privacy-policy/)
+auth.staging.instant-gaming.com    [NET-NEW]  <<< news-APK-UNIQUE (absent from shop apk). In the in-app WebView host-trust
+                                             allowlist (a/p.java b()) ALONGSIDE production auth host => a page served from this
+                                             staging host receives the "IGABridge" JS bridge (drives native Google/FB login +
+                                             page-chosen redirect_url, sets user_id/usid, native share). See staged_probe.
+gaming-cdn.com                     [KNOWN]   article cover images: https://gaming-cdn.com/images/news/articles/{id}/cover/470x282/{seoName}-{coverFilename}.jpg
+                                             (net-new PATH shape /images/news/articles/ on a known host)
+
+# ---- Firebase project hosts (project_id=instant-gaming) ----
+instant-gaming.firebaseio.com      [NET-NEW/shop-dup]  firebase_database_url (RTDB)
+instant-gaming.appspot.com         [NET-NEW/shop-dup]  google_storage_bucket (GCS/Firebase Storage)
+# derived (NOT literally in binary; implied by project_id) — staged, not asserted present:
+#   instant-gaming.firebaseapp.com  (Firebase Auth/hosting)
+#   instant-gaming.web.app          (Firebase hosting)
+
+# ---- third-party hosts referenced in WebView URL policy (a/p.java) — NOT target estate ----
+appleid.apple.com      (Apple OAuth authorize)
+discord.com            (OAuth: discord.com/api/oauth2/authorize, /oauth2/authorize, /login)
+oauth.facebook.com     (FB OAuth host check)
+x.com                  (Twitter/X host check)
+
+# ---- DNS resolution (resolver traffic only; NO HTTP sent to target) 2026-12-10 ----
+auth.staging.instant-gaming.com -> 104.18.4.124 104.18.5.124   (LIVE; Cloudflare — SAME front as prod auth/news)
+auth.instant-gaming.com         -> 104.18.4.124 104.18.5.124   (baseline)
+news.instant-gaming.com         -> 104.18.4.124 104.18.5.124   (baseline)
+instant-gaming.firebaseio.com   -> 34.120.160.131 35.190.39.113 34.120.206.254 35.201.97.85 (Google/RTDB)
+instant-gaming.appspot.com      -> 142.251.36.212 (Google)
+instant-gaming.firebaseapp.com  -> 199.36.158.100 (Firebase Hosting anycast)   [derived, resolves]
+instant-gaming.web.app          -> 199.36.158.100 (Firebase Hosting anycast)   [derived, resolves]

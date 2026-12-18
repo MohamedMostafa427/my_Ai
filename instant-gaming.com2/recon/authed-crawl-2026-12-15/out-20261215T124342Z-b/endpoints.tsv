@@ -1,0 +1,23 @@
+method	host	route	statuses	mimes	count	scope
+GET	gaming-cdn.com	/images/marketing/banners/{id}/homepage/en/1000x350/homepage-en.jpg	200	image/jpeg	2	in
+GET	gaming-cdn.com	/images/marketing/banners/{id}/homepage/en/1920x620/homepage-en.jpg	200	image/jpeg	2	in
+GET	gaming-cdn.com	/images/products/{id}/250x143/{id}-cover.jpg	200	image/jpeg	1	in
+GET	gaming-cdn.com	/themes/igv2/modules/footer/images/android.svg	200	image/svg+xml	1	in
+GET	gaming-cdn.com	/themes/igv2/modules/footer/images/apple.svg	200	image/svg+xml	1	in
+GET	tk.instant-gaming.com	/p/v.gif	200	image/gif	3	in
+GET	tk.instant-gaming.com	/t/i.gif	200	image/gif	9	in
+GET	tk.instant-gaming.com	/t/s.gif	200	image/gif	1	in
+GET	www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js	200	application/javascript	1	in
+GET	www.instant-gaming.com	/cdn-cgi/challenge-platform/scripts/jsd/main.js	302		1	in
+GET	www.instant-gaming.com	/en/	200	text/html	1	in
+GET	www.instant-gaming.com	/en/my-orders/	200	application/pdf,text/html	3	in
+GET	www.instant-gaming.com	/en/my-orders/{id}/	404	text/html	1	in
+GET	www.instant-gaming.com	/en/support/	200	text/html	1	in
+GET	www.instant-gaming.com	/en/{token}/	200	text/html	1	in
+GET	www.instant-gaming.com	/min/ig-igv2-js-en-history.js	200	application/x-javascript	1	in
+GET	www.instant-gaming.com	/obh8/	304	application/javascript	1	in
+GET	www.instant-gaming.com	/obh8/{token}	200	application/javascript	1	in
+POST	www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.{hex}:1797334516:ShxL4p4nPsX8Yr1-P0VSkvzXBYJjG5Xr5zTTWA4jNOQ/{hex}	200	text/plain	1	in
+POST	www.instant-gaming.com	/en/my-orders/{id}/	200,404	application/json,text/html	6	in
+POST	www.instant-gaming.com	/en/my-orders/{id}/reveal/	200	application/json	1	in
+POST	www.instant-gaming.com	/obh8/ag/g/c	204	text/plain	6	in

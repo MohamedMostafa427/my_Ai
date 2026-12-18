@@ -1,0 +1,558 @@
+{
+  "generated_counts": [
+    {
+      "lens": "go-stdlib",
+      "n": 10
+    },
+    {
+      "lens": "api-twin",
+      "n": 11
+    },
+    {
+      "lens": "edge-cache",
+      "n": 7
+    },
+    {
+      "lens": "authed-ready",
+      "n": 16
+    },
+    {
+      "lens": "installer-acq",
+      "n": 9
+    }
+  ],
+  "synth": {
+    "ranked_kept": [
+      {
+        "rank": 1,
+        "title": "Channel SQLi on GET /v1/updates/check: keyword-free concatenation-identity differential (BLOCKED lane, refined; merges edge-cache E3 + api-twin A11 v1-part; baseline doubles as Lane-0)",
+        "lane": "creds-free / access-restore (FIRST FIRE)",
+        "probes": [
+          "P0 Lane-0 + baseline: GET /v1/updates/check?version=1.0.0&platform=windows&channel=stable -> expect 200 ~140B {\"channel\":\"stable\",\"update_available\":false,\"mandatory\":false,\"current_version_status\":\"ok\",\"checked_at\":...} WITH x-railway-request-id + x-hikari-trace. If CF 403 5668B with no Railway headers -> STOP (still blocked).",
+          "P1 negative control: GET /v1/updates/check?version=1.0.0&platform=windows&channel=canary -> expect 404 113B {\"error\":{\"code\":\"unknown_channel\",\"message\":\"Unknown update channel.\",...}} (matches on-disk fire5/ch_canary)",
+          "P2 adjacent-literal concat (PostgreSQL needs the newline, MySQL accepts it): GET /v1/updates/check?version=1.0.0&platform=windows&channel=sta%27%0A%27ble",
+          "P3 pipe concat (PostgreSQL/SQLite): GET /v1/updates/check?version=1.0.0&platform=windows&channel=sta%27%7C%7C%27ble",
+          "P4 (only if P2 and P3 are both 404): quote parity GET /v1/updates/check?version=1.0.0&platform=windows&channel=stable%27",
+          "P5 OPTIONAL DB-reach discriminator, handled-error single shot (skip if the operator wants zero 5xx): GET /v1/updates/check?version=1.0.0&platform=windows&channel=stable%00"
+        ],
+        "oracle": "CONFIRMED = P2 or P3 returns 200 with the resolved-channel echo \"channel\":\"stable\" while P1 (canary) is 404 unknown_channel. That means the literal was closed and re-concatenated server-side. Corroboration: P4 -> 500 / non-envelope body vs 404. REFUTED = P2, P3, P4 all byte-identical 404 113B unknown_channel, OR 422 validation_failed naming channel (a metacharacter-rejecting validator sits in front of the lookup = structurally blocked). BLOCKED-not-refuted = any Cloudflare HTML 403 or a missing x-railway-request-id on a probe; stop, do not iterate encodings. P5: 404 unknown_channel = Go-side map/switch allowlist (injection impossible, close lane); 5xx = value is bound into PostgreSQL (PG rejects NUL in text, SQLSTATE 22021). That closes injection if P2/P3 are negative but records the value as DB-bound.",
+        "prerequisite": "CF access restored for the testing source (IG allowlist via the support form, cite Ray IDs a68d0da38997e22c-MRS / a687c9339bd09818-MRS). No credentials.",
+        "ev_rationale": "Not refuted because: it is on the BLOCKED-BY-CONTROL list, and the CF block landed before any payload reached Go (sqli-channel-2026-12-11/RESULTS.md fired only benign baselines; round-1 fire5 sent only canary/internal/beta/dev, no metacharacters). On disk, round-1 gives a clean binary oracle: beta/dev -> 200 resolved to \"stable\"; canary/internal -> 404 unknown_channel. That is a lookup-style 404, not a validator 422 like platform. So a concatenation identity answers in 2 GETs with no time-based or keyword payloads, which avoids the OR 1=1 / '-- ' keyword rule that confounded round 2 (the edge-cache matrix's PG_SLEEP/CASE/SELECT arms are dropped). The prior for concatenation is low (~3%: validator tags plus parameterized code/q elsewhere). It is still the only unreached creds-free lane with a direct Critical ceiling, and the DB behind it holds invite codes and store-backed opaque tokens.",
+        "expected_ceiling": "Critical if confirmed: unauthenticated SQLi into the DB holding accounts, invite codes and opaque session tokens, reported at the demonstrated boolean read only. Otherwise a clean negative that closes the last BLOCKED lane.",
+        "escalation": "On confirm: ONE benign scalar boolean using the same identity to fingerprint the DBMS for severity, then STOP. For PG: channel=sta'||left('ble',3*(length(version())>0)::int)||' -> 200 if true / 404 if false. Never read users / invitations / token tables (third-party data). Hand the replay to an independent validator.",
+        "floor_notes": "GET only, \u22646 requests, \u22654s pacing (the app 429 limiter is real and the sibling session shares the origin budget). No PG_SLEEP/time-based, no stacked queries, no OR/--/UNION keywords. No UA/TLS/IP changes. Stop on the first 429 or CF block."
+      },
+      {
+        "rank": 2,
+        "title": "Strict-decoder struct-field census on /v1/auth/signup + /v1/auth/login, plus a PATCH /v1/me decode-before-auth ordering check (authed lens H9, creds-free half)",
+        "lane": "creds-free / access-restore",
+        "probes": [
+          "B1 signup baseline: POST /v1/auth/signup  Content-Type: application/json  {\"email\":\"<mailtm-A>\",\"password\":\"<pw>\",\"display_name\":\"bbA\",\"device\":{\"app_version\":\"1.0.0\",\"arch\":\"x64\",\"installation_id\":\"<uuid4>\",\"name\":\"bb-a\",\"platform\":\"windows\"}} -> expect 403 169B invitation_required",
+          "S1..S6 = B1 + ONE extra key per shot: \"is_admin\":true | \"role\":\"admin\" | \"beta\":true | \"email_verified\":true | \"invited_by\":\"x\" | \"referral_code\":\"x\"",
+          "B2 login baseline: POST /v1/auth/login {\"email\":\"<mailtm-A>\",\"password\":\"<pw>\",\"device\":{...same...}} -> expect 401 125B invalid_credentials (A was never persisted; gate-rejected signups persist nothing)",
+          "L1..L6 = B2 + ONE extra key per shot: \"code\":\"000000\" | \"otp\":\"000000\" | \"mfa_code\":\"000000\" | \"remember_me\":true | \"id_token\":\"x\" | \"device_token\":\"x\"",
+          "O1 ordering: PATCH /v1/me  (NO Authorization)  Content-Type: application/json  {\"zz_census\":1} -> 401 115B missing_token (auth runs first, close) vs 400 136B invalid_json (decoder runs before auth -> re-run S1..S6 against PATCH /v1/me unauthenticated)"
+        ],
+        "oracle": "Unknown key -> 400 136B invalid_json. DisallowUnknownFields is on and the message ('Request body is not valid JSON for this endpoint.') never names the field, so the status flip is the oracle. Known key with matching type -> the baseline is unchanged (403 invitation_required / 401 invalid_credentials) or a 422 naming that key. Re-fire any flip once for determinism. FINDING-LEAD: a signup key moves 403 -> 201/200 or to a different gate code (gate bypass via a bound field), or a login key yields a 422/2xx exposing an MFA/OAuth/device branch. TRAP: a KNOWN field sent with the wrong JSON type also returns 400, so use natural types (bool for is_*/verified/beta, string otherwise).",
+        "prerequisite": "CF access restored. Operator-owned mail.tm mailbox A. No invite code needed.",
+        "ev_rationale": "Not refuted because: the refuted set covers only invite-code synonyms (code/invitation_code -> 400), {\"provider\":\"discord\"} on login/signup, and mass-assign on /check+/download. Privileged and alternate-branch fields on signup and login were never probed. On disk the order is decode -> validate -> gate (gate-bypass/su-code 400, 0b-signup 422, 0bc-signup-complete 403), so every added key is a single-variable existence test, 15 requests total. The prior of a gate-satisfying field is low (Go DTOs are usually separate), but a hit is master-key class (a code-free controlled account). The login census maps the hidden 2FA/OAuth branch used by the desktop app, which is the current biggest blind spot.",
+        "expected_ceiling": "The census alone is Info. A signup field honored by the gate is High/Critical-enabling (code-free mint, then the whole authed cascade). Login fields are recon for the authed rows.",
+        "escalation": "If a field exists, fire ONE value-variation shot (e.g. beta:true) to see whether 403 flips. On 201, STOP at the mint (controlled mailbox) and hand to the validator. Run the PATCH /v1/me unauth census only if O1 returns 400.",
+        "floor_notes": "Curated 12 keys + 2 baselines + 1 ordering probe, not a wordlist. Pace \u22654s (the 429 retry-after ~4s tripped before). Operator-owned mailbox only, and the same credentials every shot, so this is not credential guessing."
+      },
+      {
+        "rank": 3,
+        "title": "Zero-traffic third-party corpora for the Clutch installer / CLI build / Discord client_id (malware sandboxes + package registries; merges installer-acq I7 + I8)",
+        "lane": "creds-free / OSINT, fireable NOW (zero target traffic)",
+        "probes": [
+          "VirusTotal (operator key): domain relations for clutch.instant-gaming.com and gaming-cdn.com (communicating_files, referrer_files, downloaded_files, urls). If VTI is licensed: itw:\"clutch.instant-gaming.com\" ; name:*clutch* type:peexe fs:2026-07-01+ ; signature:\"<IG legal entity>\" type:peexe",
+          "Hybrid-Analysis / tria.ge / ANY.RUN public search: domain/host clutch.instant-gaming.com",
+          "urlscan.io: domain:clutch.instant-gaming.com (check the Files tab); page.domain:gaming-cdn.com AND filename:*clutch*; passive search for cached discord.com/oauth2/authorize URLs whose redirect_uri references clutch",
+          "Package registries, because the device enum includes platform:\"cli\" (on-disk 0b-signup 422): winget-pkgs path:manifests (clutch.instant-gaming.com / Instant Gaming publisher), Chocolatey, Scoop buckets, npm/PyPI/crates.io/pkg.go.dev packages calling clutch.instant-gaming.com, MS Store listing",
+          "Discord App Directory: 'Clutch' by Instant Gaming -> application ID (= OAuth client_id) + listed URLs"
+        ],
+        "oracle": "Any one of these is a strategic unlock: a PE/MSI/MSIX/CLI artifact whose network IOCs or strings contain clutch.instant-gaming.com (reject scanned web pages that merely mention it), an in-the-wild download URL (host/path/filename convention), or a Discord application record / cached authorize URL tying a client_id and redirect_uri to clutch.",
+        "prerequisite": "None. Uses the operator's own third-party accounts. Zero target traffic.",
+        "ev_rationale": "Not refuted because: the round-2/4 OSINT ledger covered GitHub, gist, pastebin, leak corpora and passive DNS only. Malware-sandbox file relations, package registries, the CLI angle and the Discord directory were never queried. This is the only lane fireable while the CF block persists. The hit rate for a closed beta is low (~5-10%), but a binary or client_id unlocks the OAuth exchange route, passkey routes, share-mint, updater and clutch:// handler (rows 11, 14, 18) without IG's help.",
+        "expected_ceiling": "Not a finding by itself. Strategic unlock for the High/Critical authed and client-side rows.",
+        "escalation": "Binary -> static analysis in an isolated offline VM (route table, client_id/redirect_uri, PKCE/state, updater signature check, deep-link handler) -> feeds rows 11/14/18. Never run it against the live backend except later as a controlled account.",
+        "floor_notes": "Zero target traffic, read-only searches, no contact with testers or IG staff. Any third-party invite code, token or email found (urlscan keeps URL fragments such as /invite#CODE) is a borrowed credential: do NOT use it, record one redacted note. Report embedded secrets and never reuse them. Confirm desktop-client scope before reporting client-side issues."
+      },
+      {
+        "rank": 4,
+        "title": "Paginated CT + Wayback CDX: clutch-era download host / archived installer or old electron-updater feed (installer-acq I9)",
+        "lane": "creds-free / OSINT, fireable NOW",
+        "probes": [
+          "certspotter instant-gaming.com (include_subdomains, expand=dns_names). The saved pull recon/active-recon-2026-12-10/subs/certspotter-instant-gaming.com.json has EXACTLY 100 rows = page cap (verified). Paginate with after=<last id> until exhausted, filter not_before >= 2026-07-01, diff against known subs",
+          "crt.sh JSON: %.instant-gaming.com and %.gaming-cdn.com (exclude=expired), grep (dl|download|get|release|update|install|cdn|static|files|clutch)",
+          "Wayback CDX: url=gaming-cdn.com/*&matchType=domain&fl=original,mimetype,timestamp&collapse=urlkey, filtered locally for .exe|.msi|.msix|.appinstaller|.nupkg|.yml|.json|.xml or 'clutch'",
+          "Wayback CDX: url=clutch.instant-gaming.com/*&fl=original,mimetype,timestamp,statuscode (old-stack /files/*, /updates/latest.yml, /download, /api/* captured before the Dec rebuild) and url=www.instant-gaming.com/*clutch*",
+          "Save raw output under recon/installer-acq-<date>/{ct,cdx}/"
+        ],
+        "oracle": "Hit: a net-new hostname issued >= 2026-07-01 with download/release semantics, or an archived installer/manifest/latest.yml URL, especially a pre-rebuild old-stack electron-updater feed or a /files/ artifact. Any new host goes through a scope check and then becomes a staged single-GET liveness candidate.",
+        "prerequisite": "None (public CT/archive APIs; a certspotter key is optional). Zero target traffic.",
+        "ev_rationale": "Not refuted because: two verified gaps in completed work. The CT pull is page-capped at 100 rows (on disk). Wayback was never reached (archive.org outage in round 2), and gaming-cdn.com never had a CDX/gau pass. An archived old Electron build would give the historical client (client_id lineage, deep-link scheme, API grammar) even though the new client differs.",
+        "expected_ceiling": "Info alone. Strategic unlock if an installer or feed was archived.",
+        "escalation": "Archived binary -> offline static analysis (as in row 3). New in-scope host -> single liveness GET with operator approval.",
+        "floor_notes": "Zero target traffic. Any new host must pass the scope check before even one request. Vendor-operated hosts get gaming-cdn-style gentle handling."
+      },
+      {
+        "rank": 5,
+        "title": "405 Allow-header census on the still-unmapped routes: write-verb discovery (merges go-stdlib G3 + api-twin A6)",
+        "lane": "creds-free / access-restore",
+        "probes": [
+          "OPTIONS /v1/me/settings",
+          "OPTIONS /v1/notifications",
+          "OPTIONS /v1/updates/releases",
+          "OPTIONS /api/games/search",
+          "Already mapped on disk, do NOT re-fire: /v1/me = GET, PATCH (deep-hunt/cors-me-preflight.hdr); /v1/shares/{t} = GET; /events and /reports = POST; /v1/invitations/check and /download = POST; /v1/updates/check = GET (rehunt D5); /v1/auth/login|refresh|logout = POST; /v1/auth/providers = GET"
+        ],
+        "oracle": "405 134B {\"error\":{\"code\":\"method_not_allowed\",...}} plus the allow: header. Lead = any write verb. PATCH/PUT/POST/DELETE on /v1/notifications matters because that reader is installation_id-keyed and bearer-less, so a write twin may be too. PATCH/PUT on /v1/me/settings is a mass-assign target for row 17. These Allow lists are app-generated and omit HEAD, so read them literally.",
+        "prerequisite": "CF access restored.",
+        "ev_rationale": "Not refuted because: no Allow data exists for these four routes. The oracle is proven on disk: the /v1/me preflight revealed an unadvertised PATCH profile-write handler that no lens knew about. Four OPTIONS requests, no body, no state change. Pure recon that sharpens rows 17 and 22.",
+        "expected_ceiling": "Info (verb map). Feeds the authed write-surface rows.",
+        "escalation": "Write verb on /v1/notifications -> ONE no-bearer write against a FRESH self-generated installation_id only, to learn whether writes are bearer-less. Write verb on /v1/me/settings -> add it to the row-17 census.",
+        "floor_notes": "OPTIONS only. No write verb is fired in this row."
+      },
+      {
+        "rank": 6,
+        "title": "Legacy-compat + installer-delivery route census: old Go update-server and Fastify routes, plus {wildcard} download/invitation readers (merges installer-acq I1)",
+        "lane": "creds-free / access-restore",
+        "probes": [
+          "GET /admin/releases (old Go update-server answered 401 'Missing X-Upload-Secret header')",
+          "GET /files/zz0 (old nginx artifact store)",
+          "GET /download   and   GET /download/verify (405 if a POST-only route survived)",
+          "GET /covers/t_thumb/zz0.jpg (old Fastify IGDB redirector)",
+          "GET /auth/health (old clutch-server #4)",
+          "GET /v1/invitations/zz0   (typed invitation_not_found = a GET-by-code reader exists)",
+          "GET /v1/invitations/zz0/download   (405 if a POST {code}-wildcard route exists)",
+          "GET /v1/downloads/zz0   and   GET /v1/updates/releases/zz0"
+        ],
+        "oracle": "ABSENT = the generic route-miss: 404, 100B, application/json {\"error\":{\"code\":\"not_found\",\"message\":\"Route not found.\",\"request_id\":<24hex>}}. NOT the 19B 'page not found' text, which only occurs under /pages/assets/. EXISTS = anything else: a 401/403 naming a secret header, 405 + Allow, a typed 4xx (invitation_not_found / download_not_found / invalid_signature / link_expired / release_not_found), or a 3xx Location (record the storage host, do not follow binaries). Note: *.jpg/*.txt paths carry the app's long public Cache-Control even on route-miss (robots.txt precedent), so judge by the body, not the headers.",
+        "prerequisite": "CF access restored.",
+        "ev_rationale": "Not refuted because: these old-stack root routes have no on-disk probe against the rebuilt host and none are in the 364k dirsearch wordlist. Only the updater-feed family (rehunt B3: /v1/updates/*, /updates/latest.yml, /RELEASES, /appcast.xml) and bare collections (/v1/download, /v1/releases[/latest]) are dead, and {wildcard}-only readers are invisible to bare probes. /api/games/search surviving the rebuild as an old-Fastify compat shim makes other ported routes plausible. The prior is still low (~8-10%: OVH -> Railway rewrite).",
+        "expected_ceiling": "Info (route grammar / storage host) by default. High if /admin/releases survived and its static-secret check fails open on a read-only GET.",
+        "escalation": "If /admin/releases returns a missing-secret 401: ONE read-only GET /admin/releases with the header present but empty ('X-Upload-Secret:'). This tests an unset-env \"\"==\"\" fail-open. A 200 release list proves the gate bypass read-only -> STOP. Any publish/write is a reference-only (\u26d4) step and is never fired. A storage host from a 3xx gets HEAD only.",
+        "floor_notes": "11 hand-picked GETs with dummy tokens. Never guess real codes or tokens. Never follow into a binary. Never fire a write verb at a release/publish route."
+      },
+      {
+        "rank": 7,
+        "title": "Change-watch: release table + version-targeted broadcast notifications (the first publish leaks the installer URL code-free; installer-acq I4 extended)",
+        "lane": "creds-free / access-restore (low-frequency monitor)",
+        "probes": [
+          "\u22641x/day: GET /v1/updates/releases",
+          "\u22641x/day: GET /v1/updates/check?version=0.0.1&platform=windows&channel=stable",
+          "\u22641x/day: GET /v1/notifications?app_version=0.0.1&installation_id=<ONE fixed self-generated UUIDv4>",
+          "Diff against the on-disk baselines: clutch-rehunt-2026-12-10/B/B3_releases.body {\"releases\":[]}, clutch-invite-2026-12-10/fire4/uv_001.body (update_available:false), clutch-auth-surface-2026-12-11/fire/L3-notif-valid.body {\"notifications\":[],\"unread\":0}. Log the date and size to hunt-memory."
+        ],
+        "oracle": "Hit = releases[] becomes non-empty, update_available becomes true, new keys appear (url / download_url / sha256 / signature / notes), or a broadcast notification appears (e.g. an update/maintenance notice with a link). That gives the installer host and filename. Also record whether a signature or hash field is present; its absence supports the CWE-494 lane.",
+        "prerequisite": "CF access restored. Daily cadence.",
+        "ev_rationale": "Not refuted because: 'release table empty / channel confusion benign' was a point-in-time result (2026-12-10). These endpoints are unauthenticated by design, so the first beta publish or broadcast discloses installer metadata without a code. 3 requests a day is negligible origin budget.",
+        "expected_ceiling": "Info (release metadata). Strategic unlock (installer -> rows 3/18).",
+        "escalation": "URL appears -> HEAD only and record the host. Pull the binary only for offline static analysis.",
+        "floor_notes": "\u22643 requests a day, proxied, default client, one fixed self-owned installation_id, no enumeration. Never fire while the CF block is active."
+      },
+      {
+        "rank": 8,
+        "title": "Passkey / app-association well-known files (round-7 Lane B + installer-acq I5)",
+        "lane": "creds-free / access-restore",
+        "probes": [
+          "GET /.well-known/apple-app-site-association",
+          "GET /.well-known/assetlinks.json",
+          "GET /.well-known/webauthn",
+          "GET /.well-known/passkey-endpoints",
+          "(skip /.well-known/security.txt: already route-miss on 2026-12-10, active-recon api-probe/raw)"
+        ],
+        "oracle": "Hit = 200 JSON instead of the 100B route-miss: AASA webcredentials/applinks (TeamID.bundleID + path map), assetlinks package_name + cert sha256, webauthn origins[] (other web origins sharing the RP ID, i.e. a possibly unknown web client host), or passkey-endpoints enroll/manage URLs.",
+        "prerequisite": "CF access restored.",
+        "ev_rationale": "Not refuted because: none of these four paths is on disk or in the wordlist. passkey:true (providers) and macos in the platform enum make an association file plausible. But windows is the only platform /v1/updates/check accepts today (the others 422 'is not supported'), so the prior is low (~5-10%). Four GETs.",
+        "expected_ceiling": "Info (pivot: bundle/package ID, extra origins).",
+        "escalation": "New origin from origins[] -> scope check -> single liveness GET. Bundle/package ID -> OSINT in row 3.",
+        "floor_notes": "Static GETs only."
+      },
+      {
+        "rank": 9,
+        "title": "gaming-cdn.com surgical updater-manifest derivation (in-scope other host), HOLD until IG replies (installer-acq I6)",
+        "lane": "creds-free / in-scope-other-host (conditional)",
+        "probes": [
+          "P0 liveness: GET one known-existing gaming-cdn.com asset copied verbatim from the recon corpus. If the CF 'you have been blocked' page returns, STOP and log blocked-by-control",
+          "P1 absent baseline: GET https://gaming-cdn.com/clutch/zz0-absent.yml (record status, Content-Type, size, cf-cache-status)",
+          "\u22646 more: GET /clutch/RELEASES ; GET /clutch/releases.win.json ; GET /clutch/latest.yml ; GET /clutch/Clutch.appinstaller ; GET /clutch/latest.json ; HEAD /clutch/Clutch-win-Setup.exe"
+        ],
+        "oracle": "Hit = differs from the P1 absent baseline AND parses as a feed format: a Squirrel RELEASES line (40-hex SHA1 + .nupkg + size), Velopack JSON Assets[], electron-builder YAML (version/files/sha512), AppInstaller XML Uri=, or Tauri JSON version/platforms. Alternatively, a HEAD with application/x-msdownload or octet-stream and a large Content-Length.",
+        "prerequisite": "An IG reply/allowlist that explicitly covers gaming-cdn.com (ask in the same support ticket) + operator approval.",
+        "ev_rationale": "Not refuted because: every manifest probe so far hit clutch.instant-gaming.com only. gaming-cdn.com was never probed for clutch artifacts and is a plausible {url} host. However, this is filename guessing with a low prior (a code-gated download is more likely a signed object-store URL), and firing at another IG zone while IG's WAF blocks this source could read as routing around the block. HOLD.",
+        "expected_ceiling": "Low standalone (pre-release build disclosure). Strategic unlock if a manifest or installer is found.",
+        "escalation": "Manifest -> installer URL -> HEAD -> offline static analysis (row 3).",
+        "floor_notes": "\u22648 requests at \u22653s pacing. HEAD for binaries. No recursion, no wordlist. Never use gaming-cdn's edge or a Host trick to reach clutch (domain fronting = barred). Archive the support-ticket ID before any submission."
+      },
+      {
+        "rank": 10,
+        "title": "Opaque-token lifecycle (T-0006): refresh/access type confusion, rotation without revocation, survival after logout / password change / recovery",
+        "lane": "authed-ready (minted controlled account)",
+        "probes": [
+          "L0: POST /v1/auth/login (account A) -> save access_A1 + refresh_A1; GET /v1/me with Bearer access_A1 -> 200 baseline",
+          "L1 type confusion: GET /v1/me with Bearer <refresh_A1> ; POST /v1/auth/refresh {\"refresh_token\":\"<access_A1>\"}",
+          "L2 rotation: POST /v1/auth/refresh {\"refresh_token\":\"<refresh_A1>\"} -> A2 pair; after \u22654s reuse refresh_A1; then GET /v1/me with old access_A1",
+          "L3 logout: POST /v1/auth/logout (Bearer access_A2) -> 204; then GET /v1/me with access_A2, and POST /v1/auth/refresh with refresh_A2",
+          "L4: if the L2 reuse succeeded, check whether the whole token family was killed (GET /v1/me with access_A2)",
+          "L5: from session S2 change A's password (PATCH /v1/me is the confirmed write verb, or the app's route); then S1 access -> GET /v1/me and S1 refresh -> /v1/auth/refresh",
+          "L6: after a successful /v1/auth/recovery redeem for A, check whether pre-existing S1 still works"
+        ],
+        "oracle": "Each arm is binary. 200 or a new token pair where 401 invalid_token (116B) or 401 invalid_refresh_token (125B) is correct = defect present. Negative control: a garbage bearer -> 116B.",
+        "prerequisite": "A minted controlled account (needs a legitimately obtained invite code).",
+        "ev_rationale": "Not refuted because: only forgery against garbage tokens was refuted (tokens are opaque and store-backed). No real issued token has ever been exercised. With store-backed tokens, revocation is a per-row decision that is commonly missed on rotation and password change. About 10 requests on one account, the highest-probability authed bug class.",
+        "expected_ceiling": "Medium (CWE-613 persistence) standalone. High when chained with a token-theft primitive (rows 13/18).",
+        "escalation": "Chain with any token-theft row to demonstrate persistence the victim cannot evict.",
+        "floor_notes": "Account A only, one shot per arm, \u22654s pacing, no loops."
+      },
+      {
+        "rank": 11,
+        "title": "Discord OAuth exchange on clutch: state/PKCE binding, account-link CSRF, and whether Discord signup skips invitation_required (authed H5 + T-0011 flow asymmetry)",
+        "lane": "authed-ready (needs-invite-code -> desktop app)",
+        "probes": [
+          "D0 desk: extract from the app the Discord client_id, the redirect_uri (loopback / clutch://), the clutch exchange route + body, and whether PKCE code_challenge and state are generated",
+          "D1: normal Discord login as controlled A; replay a FRESH code with code_verifier removed, then altered (one field per shot)",
+          "D2: start the link flow as B (authed); substitute the code from A_discord (operator-owned), first with B's state kept, then with state removed",
+          "D3: POST the exchange with Bearer <B_access> + a code minted for A_discord; then 'Login with Discord' as A_discord -> GET /v1/me id",
+          "D4 gate: Discord sign-in with a fresh operator-owned Discord account that has no clutch account and NO invite code -> is an account minted?"
+        ],
+        "oracle": "D2/D3: A_discord login returns tokens whose /v1/me id = B (cross-account link, ATO class). D4: account created without invite_code (beta-gate bypass on the SSO flow). D1: exchange succeeds without a valid verifier (PKCE not enforced; supporting only). Refute: 400 invalid_state / invalid_grant on every substitution, and invitation_required on D4.",
+        "prerequisite": "Invite code (to get the installer/app) + operator-owned Discord accounts.",
+        "ev_rationale": "Not refuted because: only web route guesses were refuted (20+ 404s). The real in-app exchange has never been seen. Sibling engagement finding-03 (IG www Discord OAuth missing state) is a same-org precedent that raises the prior. Discord is the only live SSO (providers on disk). D4 is the untested T-0011 master-key variant; the gate was proven server-side only on local signup.",
+        "expected_ceiling": "High-Critical (cross-account link / ATO of a controlled account). Medium for an SSO-flow beta-gate bypass. Low for missing PKCE alone (public desktop client).",
+        "escalation": "On D2/D3, demonstrate the takeover of controlled B only, then stop.",
+        "floor_notes": "Operator-owned Discord accounts only. Only the clutch exchange route is fired; discord.com is used normally and never attacked."
+      },
+      {
+        "rank": 12,
+        "title": "Share lane: token structure/entropy + unauth share-object over-fetch + revocation enforcement (merges authed H10 + H11)",
+        "lane": "authed-ready (needs own share token)",
+        "probes": [
+          "S0: mint 3 shares as A, with B minting 1 between A's 2nd and 3rd; record the exact mint times",
+          "S1 desk: decode the token format (ULID timestamp prefix / UUID version nibble / hashids alphabet / nanoid length) and estimate the random bits",
+          "S2 (ONLY if \u2264~20 unknown bits): derive ONE candidate for B's token -> single GET /v1/shares/{candidate}",
+          "O1: unauth GET /v1/shares/{A_token} -> save the raw body; diff its keys against what share.js uses (look for owner email / user_id / installation_id / discord_id)",
+          "O2: A revokes/deletes the share; GET /v1/shares/{A_token} after 4s and again after 60s. This tests in-process caching only: every saved API response is cf-cache-status DYNAMIC, so CF does not cache API JSON"
+        ],
+        "oracle": "S2 candidate -> 200 with B's clip metadata = predictable tokens. O1 owner PII or installation_id in the unauth JSON = over-fetch (installation_id chains to row 22). O2 200 after revoke = revocation not enforced. Refute: \u226564 random bits (decided at the desk, S2 not fired), 404 share_not_found right after revoke, display-only fields.",
+        "prerequisite": "A self-minted share token (desktop app -> invite code).",
+        "ev_rationale": "Not refuted because: only junk tokens were ever sent (uniform 404 share_not_found for every shape). Token-first validation is the ONLY authz on share content (on disk), so token quality and reader payload decide the lane. Go handlers that marshal joined owner structs make over-fetch moderately likely.",
+        "expected_ceiling": "High (unauth read of others' clips + uploader metadata) if tokens are predictable. Low-Medium for over-fetch or failed revocation.",
+        "escalation": "Over-fetched installation_id -> row 22. Predictable token -> one foreign read of controlled B only, then stop.",
+        "floor_notes": "Own and controlled-B shares only. ONE derived fetch, never a sweep. On a third-party record, take one redacted sample and stop."
+      },
+      {
+        "rank": 13,
+        "title": "Share report 'reason' -> stored/blind injection into the moderation consumer (web panel, chat webhook or mail; authed H12)",
+        "lane": "authed-ready (needs own share token)",
+        "probes": [
+          "B1: POST /v1/shares/{A_token}/reports {\"category\":\"<enum from the share-page form>\",\"reason\":\"bbA1 <img src=https://<operator-OOB>/c1.png>\"} (passive fetch marker, no script)",
+          "B1b (separate report): {\"category\":\"<enum>\",\"reason\":\"bbA1b https://<operator-OOB>/c1b\"} (bare link, to detect Discord/Slack/mail unfurl bots)",
+          "B2 (only if B1 calls back from a non-operator UA): an external script src to the operator OOB that logs ONLY document.location.origin + document.title",
+          "B3: inspect the raw report-submit response for any echo of reason"
+        ],
+        "oracle": "OOB hit on c1 with a Referer/Origin of an IG staff/admin host, or a distinct UA/IP = HTML rendered in another trust context. B2 confirms script execution and its origin. A Discordbot/Slackbot/mail-scanner UA on c1b = reports are forwarded to a chat/mail channel (a delivery-channel fact, not XSS). No callback within the review window = UNREACHED, not refuted.",
+        "prerequisite": "A self-minted share token + program confirmation that blind XSS against staff tooling is in scope.",
+        "ev_rationale": "Not refuted because: the free-text sink is confirmed (share.js; 405 Allow: POST on /reports) but has never been fired, since no valid token has been held. The consumer is unknown. A Go html/template-rendered panel would autoescape (lower prior), so the image marker cheaply discriminates the rendering context.",
+        "expected_ceiling": "High (stored XSS in a staff/moderation context, at the demonstrated origin). Info if only a chat unfurl is observed.",
+        "escalation": "Origin/title proof only. Never steal or replay staff sessions.",
+        "floor_notes": "Benign markers. One report per variant (reports cost staff time). No @everyone/@here or mass-mention payloads. Exfiltrate origin/title only."
+      },
+      {
+        "rank": 14,
+        "title": "Passkey: enrolment without step-up (T-0014) + WebAuthn ceremony not bound to the initiating user (T-0013) (authed H4)",
+        "lane": "authed-ready (minted A+B; passkey routes from the app)",
+        "probes": [
+          "P0 desk: harvest the passkey register/login begin/finish routes and shapes from the app. The web guesses /v1/auth/passkey, /v1/auth/passkey/challenge, /v1/auth/passkey/register and /v1/auth/webauthn/register are all route-miss, so the real names must come from the binary",
+          "P1: with Bearer A ONLY (no password), run begin -> finish with an operator-owned software authenticator; then log in as A with the passkey alone",
+          "P2: A begin -> ceremony CA; B begin -> CB; A sends finish with A's bearer + CB's ceremony id + an attestation over B's challenge -> check B's passkey list and try passkey login -> /v1/me",
+          "P3: compare with whether change-password demands current_password (asymmetry tell)"
+        ],
+        "oracle": "P2: the credential appears on B, or passkey login yields /v1/me = B, from A's bearer = cross-user credential injection (ATO of controlled B). P1: passkey attached with no password ever supplied = missing step-up (Low standalone).",
+        "prerequisite": "Minted A+B + app-derived routes.",
+        "ev_rationale": "Not refuted because: only creds-free 404 path guesses exist, and the authed ceremony has never been reached. passkey:true is on disk. go-webauthn SessionData keyed by a client-supplied ceremony id is a known misuse pattern. P2 is Critical if present, with a low-moderate prior.",
+        "expected_ceiling": "Critical (P2). Low (P1 alone). High (P1 + token theft).",
+        "escalation": "P2 -> stop at the proof on controlled B.",
+        "floor_notes": "A/B only. Never delete original credentials (the make-permanent rung is reference-only)."
+      },
+      {
+        "rank": 15,
+        "title": "Recovery-token lifecycle: single-use, survival after regeneration / password change, structure (authed H3)",
+        "lane": "authed-ready (minted account)",
+        "probes": [
+          "R0: find where recovery tokens/codes are issued (signup 201 body, /v1/me/settings JSON, app route)",
+          "R1: POST /v1/auth/recovery {\"token\":\"<A_code1>\",\"device\":{...installation_id X1}} -> 200; after \u22654s, the same code with installation_id X2",
+          "R2: regenerate A's codes, then redeem one OLD code",
+          "R3: change A's password, then redeem an unused pre-change code",
+          "R4 desk: compare 2-3 codes of A and 2 of B for timestamp/sequence structure; fire ONE derived candidate for B only if structured"
+        ],
+        "oracle": "Second redeem 200 / old code 200 after regeneration or password change / derived candidate -> a session whose /v1/me = B. On-disk negative control: 422 {\"token\":\"is invalid\"}.",
+        "prerequisite": "Minted A+B.",
+        "ev_rationale": "Not refuted because: only junk tokens were tested (422 'is invalid'), and the lane was marked circular/blocked. Recovery redeems by token alone (no email field, on disk), so a recovery token is a bearer-equivalent credential whose lifecycle has never been exercised.",
+        "expected_ceiling": "High (persistence that survives remediation). Critical if the R4 cross-account derivation lands.",
+        "escalation": "Prove on controlled B only.",
+        "floor_notes": "Own codes only. ONE derived candidate, never enumeration."
+      },
+      {
+        "rank": 16,
+        "title": "Valid-code /v1/invitations/check over-fetch + invite email-binding enforcement (authed H8; the first 1-request fire when a code arrives)",
+        "lane": "authed-ready (needs-invite-code)",
+        "probes": [
+          "I1: POST /v1/invitations/check {\"code\":\"<C>\"} -> save the raw wire body; diff its keys against invite.js, which reads only valid + email_bound",
+          "I2 (only if email_bound:true): POST /v1/auth/signup with invite_code=C and a DIFFERENT controlled mailbox",
+          "I3 (only if I2 is enforced; stop at the first success): the bound email with case flipped / +tag / trailing space, controlled mailboxes only"
+        ],
+        "oracle": "I1: extra keys (bound email, inviter id/email, expiry, max_uses) in the unauth response = over-fetch. If the data is a third party's (e.g. an IG staff inviter), capture ONE redacted record and STOP. I2/I3: 201 with a mismatched or normalized email = binding not enforced.",
+        "prerequisite": "A legitimately obtained invite code.",
+        "ev_rationale": "Not refuted because: /check has only ever seen junk codes (valid:false). invite.js proves a server-side email_bound flag exists, and the handler likely marshals the whole invitation struct. This is the cheapest authed probe (1 request).",
+        "expected_ceiling": "Low-Medium (PII over-fetch keyed on a secret code; invite hijack still needs a leaked code).",
+        "escalation": "Over-fetch -> report with one redacted record.",
+        "floor_notes": "At most one redacted third-party record. Controlled mailboxes only."
+      },
+      {
+        "rank": 17,
+        "title": "PATCH /v1/me (write handler confirmed by Allow on disk): privileged-field mass-assign + email change without re-auth (merges authed H15 + H9-F10)",
+        "lane": "authed-ready (minted account)",
+        "probes": [
+          "F1: as A, PATCH /v1/me with ONE extra key per shot (\"is_admin\":true | \"role\":\"admin\" | \"beta\":true | \"email_verified\":true | \"plan\":\"x\") -> 400 = unknown. For any accepted key, re-GET /v1/me for persistence and test whether any guarded behavior honors it",
+          "F2: PATCH /v1/me {\"email\":\"<A_alt mailbox>\"} with no current-password field; check both mail.tm inboxes; POST /v1/auth/login with the new email BEFORE clicking any verification link",
+          "F3: PATCH /v1/me {\"display_name\":\"bbA<b>m</b>\"} and note every surface that renders display_name (share page, invite mail, app UI) for row 18 C3"
+        ],
+        "oracle": "A privileged key that persists AND changes authorization = mass-assign. New email applied with no current_password and no verification, and login succeeds = missing step-up (ATO precondition). Refute: 400 on every privileged key; 422 current_password required; email stays pending until verified.",
+        "prerequisite": "Minted account.",
+        "ev_rationale": "Not refuted because: no profile/settings mutation has ever been reached (only unauth 401s). The route is confirmed rather than guessed: on-disk OPTIONS /v1/me returned allow: GET, PATCH. The strict decoder makes the census cheap and conclusive.",
+        "expected_ceiling": "Low standalone (missing step-up). Medium-High if a privileged field is honored. High when chained with token theft.",
+        "escalation": "Chain F2 with any token-theft primitive.",
+        "floor_notes": "Own account and mailboxes only."
+      },
+      {
+        "rank": 18,
+        "title": "Desktop client: clutch:// deep-link argument injection / openExternal / renderer XSS from peer strings / updater signature (authed H13)",
+        "lane": "authed-ready (installer via invite code or row 3) + scope gate",
+        "probes": [
+          "C0 desk: framework fingerprint (resources/app.asar = Electron; WebView2 + Rust = Tauri; .NET/MSIX), using the arch enum x64|arm64|x86 and platform cli as hints; extract the route table, client_id, updater pubkey/endpoint and deep-link handler",
+          "C1 desk: Electron webPreferences (nodeIntegration / contextIsolation / sandbox), shell.openExternal scheme allow-lists, second-instance/open-url argv parsing; for Tauri, the allowlist, shell.open scope and deep-link plugin",
+          "C2 local, on the operator's own machine only: launch clutch://<verb> with argument-injection strings (--inspect=9229 / --gpu-launcher=calc) and a file:// or UNC target passed to openExternal",
+          "C3: A sets display_name to the benign marker '<img src=x data-bbA2>' via PATCH /v1/me; B views A in any in-app surface; inspect B's renderer DOM for an element vs text",
+          "C4: once the update manifest is non-empty, is it signed and verified? Is the installer Authenticode-signed and fetched https-only?"
+        ],
+        "oracle": "C2: the argument reaches a child process (Procmon/strace on the operator box) = deep-link injection. C3: the marker renders as an element AND C1 shows nodeIntegration or a shell IPC = stored XSS -> RCE across controlled accounts. C4: an unsigned/unverified update path is supporting only, not a finding without an attacker delivery path.",
+        "prerequisite": "The installer + written confirmation that the desktop client is in scope. IG VDP scope lists apex/subdomains/public APIs/mobile apps; desktop is not listed.",
+        "ev_rationale": "Not refuted because: the binary has never been obtained, and the web invite.js/share.js DOM-XSS refutation does not cover the app renderer. Strong CVE precedent (Origin CVE-2019-12828, Epic CVE-2018-17707, Overwolf CVE-2021-33501). Gated twice: installer + scope.",
+        "expected_ceiling": "Critical (1-click / zero-click RCE across controlled installs) if in scope and shown end-to-end.",
+        "escalation": "Benign calc/marker only, on the operator's own machines.",
+        "floor_notes": "Local machine only. Benign proof. Report embedded secrets and never reuse them."
+      },
+      {
+        "rank": 19,
+        "title": "Device/session management IDOR: path id without an owner predicate (authed H14)",
+        "lane": "authed-ready (minted A+B; routes from the app)",
+        "probes": [
+          "V0: as A, list own devices/sessions via the app's route. /v1/me/devices and /v1/me/sessions were never probed; /v1/device, /v1/devices, /v1/users, /v1/users/me are route-miss in dirsearch",
+          "V1: GET <device route>/{B_dev_id} with Bearer A",
+          "V2: revoke <device route>/{B_dev_id} with Bearer A; then B calls GET /v1/me",
+          "V3: any per-user profile reader with Bearer A and unauthenticated; diff fields against B's own /v1/me"
+        ],
+        "oracle": "B's device object returned to A / B's token flips to 401 invalid_token after A's revoke / B's private fields returned to A. Refute: 404/403 for a foreign id while the own id returns 200.",
+        "prerequisite": "Minted A+B + app-derived routes.",
+        "ev_rationale": "Not refuted because: device-bound auth (installation_id in signup/recovery/notifications) implies a device list that has never been reached. /v1/user/* was only ever a Cloudflare zone rule, never an app route.",
+        "expected_ceiling": "Medium (cross-user device metadata / forced logout). High if V3 leaks email.",
+        "escalation": "One foreign id per endpoint, then stop.",
+        "floor_notes": "The revoke rung targets controlled B only."
+      },
+      {
+        "rank": 20,
+        "title": "Pre-account-takeover: unverified local signup merged by a later Discord login with the same email (authed H6)",
+        "lane": "authed-ready (needs-invite-code + operator Discord)",
+        "probes": [
+          "X0: with a valid code, sign up email=<B_mailbox> with a password the operator knows; check B's inbox for any verification mail and whether login works before verifying",
+          "X1: B_discord (operator-owned, verified email = B_mailbox) uses 'Login with Discord' in the app",
+          "X2: POST /v1/auth/login {email:B_mailbox, password} + GET /v1/me -> same user id as X1? Discord connected?"
+        ],
+        "oracle": "X1 lands in the same user id X0 created, with no merge prompt, and X2's password session still works = pre-ATO. Refute: a distinct account, a 'log in to link' error, or verification required before the email is trusted.",
+        "prerequisite": "Invite code + operator Discord account.",
+        "ev_rationale": "Not refuted because: signup was only probed for the invite gate. Identity merge between local and Discord accounts has never been tested.",
+        "expected_ceiling": "High, with the precondition (victim later uses Discord with the same email) recorded separately from the impact.",
+        "escalation": "Stop at the proof on operator identities.",
+        "floor_notes": "Both identities operator-owned. Consumes one invite."
+      },
+      {
+        "rank": 21,
+        "title": "Single-use invite code redeemed twice via a 2-request signup race (authed H7)",
+        "lane": "authed-ready (needs-invite-code)",
+        "probes": [
+          "Q0: confirm single-use semantics (/check fields or IG's statement)",
+          "Q1: exactly TWO POST /v1/auth/signup with the same invite_code=<C>, sent as a single-packet parallel group: email=<A_mailbox> and email=<B_mailbox>, distinct installation_ids",
+          "Q2: POST /v1/invitations/check {\"code\":\"<C>\"} -> reason; then log in as A and B and call GET /v1/me"
+        ],
+        "oracle": "Both 201 and both sessions valid from one single-use code. Refute: one 201 + one 403 invitation_invalid.",
+        "prerequisite": "An invite code with known single-use semantics. Fire only if IG supplies >1 code or confirms single-use.",
+        "ev_rationale": "Not refuted because: the refuted order-of-ops test used NO valid code. A concurrent double-redeem of a valid code has never been tried.",
+        "expected_ceiling": "Low-Medium (closed-beta quota bypass).",
+        "escalation": "None beyond the proof.",
+        "floor_notes": "Exactly 2 requests, one shot, own mailboxes. This is a race, not volume."
+      },
+      {
+        "rank": 22,
+        "title": "/v1/notifications cross-installation read: installation_id as a bearer-less capability (authed H1)",
+        "lane": "authed-ready (minted A+B)",
+        "probes": [
+          "SETUP: mint B with a chosen installation_id B_IID and give B \u22651 notification; baseline GET /v1/notifications?app_version=1.0.0&installation_id=<B_IID> with Bearer B -> unread\u22651",
+          "P1: the same request with NO Authorization header",
+          "P2: the same request with Bearer A + B_IID",
+          "P3 IID-leak census: grep the raw GET /v1/shares/{B_token} (row 12 O1), the valid /check body (row 16) and /v1/me for B_IID or device objects"
+        ],
+        "oracle": "P1/P2 return B's notification ids/bodies with no B credential. Refute: an empty list or 401/403 without B's bearer.",
+        "prerequisite": "Minted A+B.",
+        "ev_rationale": "Not refuted because: on disk an unauth GET with a fresh UUID returns 200 {notifications:[],unread:0}, so the reader is installation_id-keyed rather than bearer-keyed. Cross-user keying with a real owner has never been tested. Impact hinges on an IID leak (row 12 O1).",
+        "expected_ceiling": "Medium (High if the IID leaks via the share object).",
+        "escalation": "Stop at one redacted record.",
+        "floor_notes": "Own IIDs only. Never guess or enumerate UUIDs."
+      }
+    ],
+    "killed": [
+      {
+        "title": "go-stdlib: ARCH-DISAMBIGUATION //-prefix vs middleware ordering probe",
+        "reason": "Re-derivation of on-disk evidence. The // collapse is an APP-emitted 307: the body is exactly Go http.Redirect HTML (36B + len(Location): 50B for /evil.example/, 52B for /v1/evil.example) and it carries the app's x-request-id (deep-hunt/cr-proto-rel, cr-midpath). It is issued before routing, so no handler ever runs on an unclean path. Dot-segments are normalized at CF; %2f%2f -> 100B route-miss (cr-enc-slash)."
+      },
+      {
+        "title": "go-stdlib TOP / round-7 runsheet Lane A: /api/* parallel router missing invite/auth middleware",
+        "reason": "Refuted on disk. The 364k-entry dirsearch GET scan ran to the end of the list, with no CF blocks or 429s (all 370 403s are /v[12]/user/* or *_log). It covered /api/auth/signup (wordlist line 61315), /api/me (336), /api/v1/me (3047), /api/auth/{login,refresh,logout,providers}, /api/notifications and /api/games/1, all generic route-miss. The same dispatcher answered GET on POST-only routes with 405 134B in that scan (/v1/auth/login|refresh|logout) and printed distinct-size 404s (104B game_not_found), so these paths have no handler for any method. /api holds one old-Fastify compat route (games/search)."
+      },
+      {
+        "title": "go-stdlib: HEAD auto-serve skips auth on /v1/me",
+        "reason": "Batch D5 on disk: HEAD on a GET route (/v1/updates/check) -> 200 with no body, so HEAD dispatches into the same GET handler chain the auth middleware wraps. Allow lists are app-generated. Prior is near zero, and it would spend origin budget the sibling session shares."
+      },
+      {
+        "title": "go-stdlib: trailing-slash subtree twin handlers",
+        "reason": "dirsearch covered /v1/me/ (wordlist line 117900) -> route-miss. The app's clean-path redirect keeps trailing slashes and routes exactly, and no subtree handler is evidenced anywhere."
+      },
+      {
+        "title": "go-stdlib: wildcard %2F segment-boundary confusion (Go 1.22 escaped-path matching)",
+        "reason": "Go-1.22 ServeMux semantics are not established. The 404/405/redirect layer is a custom app dispatcher: Allow omits HEAD and the redirect is 307 with JSON bodies, whereas stock ServeMux 1.22/1.24/1.25 adds HEAD (routing_tree.go:223) and redirects 301 (server.go:2529/2545/2554), checked against local Go source. Captured values feed exact-match lookups that return uniform share_not_found/game_not_found for every malformed shape (on disk). There is no sub-dispatch, so the ceiling is nil."
+      },
+      {
+        "title": "go-stdlib: body-parser Content-Type fallback (form/multipart/CT-string variants)",
+        "reason": "Re-walk of Batch D. D1 sent form, multipart, text/plain and no CT -> 415. Dirsearch POST got 415 on signup/login/refresh/recovery without a JSON CT. CT-string variants (charset/case) only select the same strict json decoder; there is no second parser to reach."
+      },
+      {
+        "title": "go-stdlib: CONNECT-method path-clean bypass",
+        "reason": "Cloudflare does not proxy CONNECT to origins, and the ServeMux CONNECT branch is not established behind a custom dispatcher. Reachability is near zero."
+      },
+      {
+        "title": "go-stdlib: chunked bare-LF request smuggling (CVE-2025-22871)",
+        "reason": "The Go version is unestablished: the '1.22' proof was a 405/Allow shape that stock ServeMux does not emit. CF terminates and re-frames request bodies, so malformed chunk framing never reaches Railway/Go. Railway's shared anycast edge multiplexes third-party tenants, so any desync probe risks other customers' requests (floor)."
+      },
+      {
+        "title": "go-stdlib: StripPrefix nested-mux 301 fingerprint on /api",
+        "reason": "Answered on disk. /api//x gets the same app-level 307 as /v1 (dirsearch), /api/ root is route-miss (wordlist line 69), and /api/../v1/me collapses under CF URL normalization. /api/games/search is an exact route on the same dispatcher."
+      },
+      {
+        "title": "api-twin A1: /api/auth/signup invite-gate skip",
+        "reason": "Refuted by dirsearch: GET /api/auth/signup (wordlist line 61315) -> generic route-miss, while POST-only routes answer GET with 405 134B in the same scan. No handler exists for any method."
+      },
+      {
+        "title": "api-twin A2: /api/me auth-middleware skip",
+        "reason": "/api/me (336), /api/users/me (731) and /api/v1/me (3047) are all route-miss in dirsearch."
+      },
+      {
+        "title": "api-twin A3: /api/v1/* double-prefix mount",
+        "reason": "/api/v1/me, /api/v1/notifications (3606) and /api/v1/auth/providers (66330) are route-miss, so there is no /api/v1 re-mount of the v1 handler set."
+      },
+      {
+        "title": "api-twin A4: unauth share-MINT on /api",
+        "reason": "/api/shares (116630), /api/recordings (72242) and /api/clips (24004) are route-miss for all methods."
+      },
+      {
+        "title": "api-twin A5: /api relaxes the strict JSON decoder",
+        "reason": "No /api write route exists to test. The only /api route is GET /api/games/search, which takes no body."
+      },
+      {
+        "title": "api-twin A7: CORS divergence on the /api router",
+        "reason": "/api/me does not exist. /api/games/search serves public IGDB data, and auth is Bearer-only with no ambient cookie, so the ceiling is nil even if an origin were reflected."
+      },
+      {
+        "title": "api-twin A8: /api providers/invitations over-fetch",
+        "reason": "/api/auth/providers (1978) is route-miss. Invitations are a new-stack concept under /v1, while /api only shims the old Fastify search."
+      },
+      {
+        "title": "api-twin A9: /api/notifications unauth read",
+        "reason": "/api/notifications (2291) and /api/v1/notifications are route-miss."
+      },
+      {
+        "title": "api-twin A10: /api/* route census",
+        "reason": "Already covered. /api/{health,status,version,ping,healthz,games/1,updates/check,auth/login,auth/refresh,auth/logout,assets,assets/,config,settings,session,account,profile,user,users} and /api/ are route-miss in dirsearch. /api, /api/health and /api/v1 were route-miss in active-recon 2026-12-10."
+      },
+      {
+        "title": "api-twin A11 (the /api part): channel injection on the /api updates twin",
+        "reason": "/api/updates/check (1212) is route-miss. The real /v1 channel lane is kept as rank 1."
+      },
+      {
+        "title": "edge-cache: Web Cache Deception on /v1/me via suffix/delimiter",
+        "reason": "Auth is Bearer-only, so a victim's browser never attaches credentials to a crafted URL; WCD needs ambient credentials. Exact routing makes suffixed paths route-miss. Every saved API JSON response is cf-cache-status DYNAMIC (never stored); CF only caches static-extension assets."
+      },
+      {
+        "title": "edge-cache: unkeyed X-Forwarded-Host cache poisoning / installer {url} host override",
+        "reason": "API JSON is DYNAMIC on disk (e.g. 162x 404, 42x 200, and 30x 'public, max-age=3600' are all DYNAMIC), so nothing is stored to poison. Game JSON absolute URLs are hardcoded images.igdb.com/igdb.com, not host-derived. The installer {url} comes from a POST + no-store + DYNAMIC response, and an attacker cannot set headers on a victim's request, so the effect is self-only."
+      },
+      {
+        "title": "edge-cache: /api cache-rule + auth/invite differential",
+        "reason": "Duplicate of the /api kills (dirsearch route-miss). /api/games/search is DYNAMIC like every API route."
+      },
+      {
+        "title": "edge-cache: Railway shared-anycast Host / X-Forwarded-Host tenant routing confusion",
+        "reason": "It targets Railway tenant routing, i.e. other customers or *.up.railway.app / *.railway.internal, which are not in scope. While a source-keyed CF block is active it amounts to routing around the zone. The staging env-switch host is outside single-host scope."
+      },
+      {
+        "title": "edge-cache: T-0009 decode-mismatch on /v1/user/* and *_log 403s",
+        "reason": "These CF zone rules shield paths with no Go route behind them: /v1/user, /v1/users and /v1/users/me are route-miss in dirsearch. T-0009 is already refuted on this CF zone (www decodes before matching), and T-0012 403-bypass was impact-nil on the sibling engagement."
+      },
+      {
+        "title": "edge-cache: CF <-> Railway/Go desync (CL.TE / TE.CL / h2 downgrade)",
+        "reason": "Same as the bare-LF kill: CF re-frames bodies, shared-edge contamination would hit third-party tenants (floor), and reachability is near zero."
+      },
+      {
+        "title": "authed H16: /api twin honours revoked or foreign bearers",
+        "reason": "No /api route consumes a bearer: /api/me, /api/v1/me and /api/users/me are route-miss."
+      },
+      {
+        "title": "installer-acq I2: /api installer/release readers",
+        "reason": "/api/releases (18095), /api/releases/latest (47980), /api/download (6367), /api/downloads (7679) and /api/updates/check are all route-miss in dirsearch."
+      },
+      {
+        "title": "installer-acq I3: read the /v1/status body as an installer pointer",
+        "reason": "The 208B response matches the size of the 5-component status map the server already renders at /status (accounts/api/game_database/sharing/updates, active-recon raw), leaving no room for URL/version fields. Not a lane. Its body can be captured for free during Lane-0 if wanted."
+      },
+      {
+        "title": "Round-7 runsheet Lane C: ops/debug (/metrics, /health, /version, /version.json, /.env ...)",
+        "reason": "On disk (active-recon-2026-12-10/live/api-probe/raw): /metrics, /health, /version, /api/health and /.well-known/security.txt are route-miss. /debug/vars and /debug/pprof are dead (round 3). /healthz and /readyz are already known. The residual (/livez etc.) has negligible value."
+      },
+      {
+        "title": "Round-7 runsheet Lane D: realtime / WS / SSE handshakes",
+        "reason": "dirsearch: /v1/ws (13119), /v1/realtime, /v1/stream, /v1/subscribe and /v1/events (57) are route-miss for all methods; a GET-registered WS route would answer a plain GET with 400, not route-miss. Notifications are poll-based (an unread counter), so no realtime channel is implied."
+      },
+      {
+        "title": "Round-7 runsheet Lane E: alt-version /v2/me, /v0/me, /v1.1/me",
+        "reason": "/v2/me (5312) and /v2/ (75) are route-miss. /v1/user/* and /v2/user/* are CF zone rules, not app routes. GET /v1/notifications is already characterized (422 / 200)."
+      },
+      {
+        "title": "Round-7 runsheet Lane F: content-type parser-diff on the /api twin",
+        "reason": "It is conditional on a softer /api twin, which does not exist. The /v1 parser diff was closed by Batch D."
+      }
+    ],
+    "completeness_gaps": [
+      "HIGHEST-EV NON-TECHNICAL ACTION (not covered by any lens): in the same IG support-form ticket that asks for allowlisting (Ray IDs a68d0da38997e22c-MRS, a687c9339bd09818-MRS), also ask for (a) a beta invite code or two test accounts for authorized VDP testing, (b) written scope confirmation for the Clutch desktop client and gaming-cdn.com, (c) a testing header / allowlist, and (d) whether the block is intentional. One legitimate code removes the prerequisite of all 13 authed rows (10-22) at once.",
+      "ORACLE CORRECTION for every staged runsheet: the generic route-miss is 404, 100B application/json {\"error\":{\"code\":\"not_found\",\"message\":\"Route not found.\",...}}. The 19B 'page not found' text exists ONLY under /pages/assets/ (FileServer). Lens oracles that read '19B = route absent' for /api or /v1 must be rewritten. 405 = 134B JSON method_not_allowed with an app-generated Allow (no HEAD). // -> app-level 307.",
+      "FINGERPRINT CORRECTION: the 'Go 1.22 ServeMux' version claim is unsupported. Stock ServeMux (checked in local Go 1.22, 1.24 and 1.25 source) lists HEAD in Allow and redirects 301; the target omits HEAD, redirects 307, and returns JSON bodies, so it uses a custom dispatcher. Go net/http itself is confirmed (dirList + FileServer 404), but the version is unknown. Strike version-pinned CVE reasoning and ServeMux-only tricks.",
+      "DIRSEARCH COVERAGE LEDGER (saves origin budget): the GET scan reached the end of /home/turb0/apiroutes.txt (364,056 lines; last outputs at lines 363k-364k) with no CF blocks or 429s. Before staging ANY new path, grep that wordlist: a listed path absent from the output = route-miss for every method, since POST-only routes show as 405 there.",
+      "Account-enumeration ordering (needs one controlled registered account, not covered): POST /v1/auth/signup without a code using A's REGISTERED email -> email_taken/409 vs 403 invitation_required. If the uniqueness check runs before the gate, that is an unauth enumeration oracle. Also login wrong-password timing, registered vs unregistered, \u22643 paired trials. Severity Low.",
+      "Share business logic (needs an own token): replay of POST /v1/shares/{token}/events {\"type\":\"view\"} for view-count inflation (share.js gates it client-side only), handful of requests max. Severity Low.",
+      "Client-supplied X-Request-Id adoption: one benign request with 'X-Request-Id: bbcanary0001'. If it echoes into the response x-request-id/request_id, staff log/trace tooling trusts client IDs (log forging). Low prior and low ceiling, but one request closes it.",
+      "PASSIVE OBSERVATION ONLY, DO NOT EXERCISE: static-extension paths get 'Cache-Control: public, max-age=2678400' even on 404 (robots.txt route-miss; /pages/assets/<missing>.js cached at CF, cf-cache-status MISS). That is a cached-404 / CPDoS-class hardening note. DoS = floor-barred; report-only if at all.",
+      "/api/games/search echoes {\"limit\":20,\"offset\":0,\"total\":0}, i.e. it binds pagination that /v1 ignores. The data is public IGDB, so the impact is nil and large limits are availability-adjacent (barred). Spend no budget here.",
+      "Write-back after firing ranks 1-2: record dispositions in hunt-memory + MEMORY.md (route-miss kills above count as on-disk refutations; channel lane result closes the last BLOCKED item). Arsenal T-0009 / T-0012 stay refuted / impact-nil here and are not to be re-fired."
+    ],
+    "top_recommendation": "The instant CF access is restored (IG allowlist), fire rank 1 as one paced sequence of 4-5 GETs. First, GET /v1/updates/check?version=1.0.0&platform=windows&channel=stable as a combined Lane-0 liveness check and baseline; it must return 200 {\"channel\":\"stable\",...} with x-railway-request-id, and a CF 403 means STOP. Second, channel=canary as the control, expecting 404 113B unknown_channel. Third and fourth, the keyword-free concatenation identities channel=sta%27%0A%27ble and channel=sta%27%7C%7C%27ble. A 200 echoing \"channel\":\"stable\" on either means server-side SQL string concatenation: an unauthenticated SQLi into the DB that holds invite codes and opaque tokens. In that case, prove one benign boolean, STOP, and hand to the validator. Byte-identical 404 unknown_channel (or a 422 naming channel) refutes it and closes the last BLOCKED lane cleanly. Rank 2 (the strict-decoder field census) follows next. Meanwhile, with zero target traffic: add an invite-code / test-account request plus desktop-client and gaming-cdn scope confirmation to the IG support ticket, and run the rank 3 and 4 OSINT sweeps now."
+  }
+}

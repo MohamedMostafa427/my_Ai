@@ -1,0 +1,100 @@
+{
+ "url": "https://tk.instant-gaming.com/50326/tag_50326_1.js",
+ "fetched_utc": "2026-12-12T16:36:34.409Z",
+ "response": {
+  ":status": "200",
+  "server": "nginx",
+  "content-length": "32598",
+  "last-modified": "Wed, 19 Aug 2026 13:46:27 GMT",
+  "etag": "\"6a85b3b3-7f56\"",
+  "cache-control": "public, max-age=86400",
+  "content-security-policy": "script-src 'none'; object-src 'none';  base-uri 'none';  require-trusted-types-for 'script'"
+ },
+ "current": {
+  "bytes": 32598,
+  "sha256": "d497af27ae0061dd06a632330ae37bbc621a9c174d3450468c1f7393a44c178e",
+  "literal_@js:_count": 0,
+  "literal_@dlv:_count": 28,
+  "eval(_count": 3,
+  "_noeaq_refs": 4,
+  "evaluator_signature": "function y(t,i)",
+  "case_js": "case\"js\":return i?\"\":eval(e.replace(f(\"([^\\\\w$]|^)this(\\",
+  "initProduct_hu": "function hu(){return o(-1)&&(br(o(0),!0),lr(o(1),!0),vr(o(2),!0),pr(o(3),!0)),c}",
+  "product_setter_calls": [
+   "br(o(0),!0)",
+   "lr(o(1),!0)",
+   "pr(o(3),!0)",
+   "vr(o(2),!0)"
+  ],
+  "product_setters_pass_raw_flag_!0": true,
+  "stored_var_serializer": "function wi(n){return dr(\"^[^_]\",function(n){return y(n,!0)}",
+  "serializer_passes_i_true": true,
+  "residual_single_arg_y_calls": 2,
+  "param_readers": {
+   "wiz_product": 1,
+   "esv_product": 1,
+   "utm_product": 1
+  },
+  "leading_BOM": true
+ },
+ "prior_2026-08-03": {
+  "bytes": 32498,
+  "sha256": "812201878f85a73777efa295402ec80967a8410d2bbd6ebe2e0ed2ab03f6a807",
+  "literal_@js:_count": 0,
+  "literal_@dlv:_count": 28,
+  "eval(_count": 3,
+  "_noeaq_refs": 4,
+  "evaluator_signature": "function y(t)",
+  "case_js": "case\"js\":return eval(i.replace(e(\"([^\\\\w$]|^)this(\\\\W|$)",
+  "initProduct_hu": "function hu(){return o(-1)&&(br(o(0)),lr(o(1)),vr(o(2)),pr(o(3))),c}",
+  "product_setter_calls": [
+   "br(o(0))",
+   "lr(o(1))",
+   "pr(o(3))",
+   "vr(o(2))"
+  ],
+  "product_setters_pass_raw_flag_!0": false,
+  "stored_var_serializer": "function wi(n){return dr(\"^[^_]\",function(n){return y(n)}",
+  "serializer_passes_i_true": false,
+  "residual_single_arg_y_calls": 3,
+  "param_readers": {
+   "wiz_product": 1,
+   "esv_product": 1,
+   "utm_product": 1
+  },
+  "leading_BOM": true,
+  "path": "/home/turb0/Targets/instant-gaming.com/recon/live-collect/corpus-2026-08-03/other/tk-wizaly-tag.js",
+  "last_modified": "not recorded (no .hdr kept in sibling corpus)"
+ },
+ "prior_2026-09-06_cdp_capture": {
+  "bytes": 32595,
+  "sha256": "e933a6ba43a9fed41bb1b13c8ffa3864728088fe5d6ab98fc3ead7b7465a2ded",
+  "literal_@js:_count": 0,
+  "literal_@dlv:_count": 28,
+  "eval(_count": 3,
+  "_noeaq_refs": 4,
+  "evaluator_signature": "function y(t,i)",
+  "case_js": "case\"js\":return i?\"\":eval(e.replace(f(\"([^\\\\w$]|^)this(\\",
+  "initProduct_hu": "function hu(){return o(-1)&&(br(o(0),!0),lr(o(1),!0),vr(o(2),!0),pr(o(3),!0)),c}",
+  "product_setter_calls": [
+   "br(o(0),!0)",
+   "lr(o(1),!0)",
+   "pr(o(3),!0)",
+   "vr(o(2),!0)"
+  ],
+  "product_setters_pass_raw_flag_!0": true,
+  "stored_var_serializer": "function wi(n){return dr(\"^[^_]\",function(n){return y(n,!0)}",
+  "serializer_passes_i_true": true,
+  "residual_single_arg_y_calls": 2,
+  "param_readers": {
+   "wiz_product": 1,
+   "esv_product": 1,
+   "utm_product": 1
+  },
+  "leading_BOM": false,
+  "path": "/home/turb0/Targets/instant-gaming.com/recon/srcreview-2026-09-07/raw/tk__50326__tag_50326_1.js~2.js"
+ },
+ "verdict_static": "PATCHED build still deployed (T-0005 kill markers present): initProduct setters pass !0 (raw store), stored-var serializer calls y(n,!0), evaluator is y(t,i) with case js gated by i; 0 literal '@js:' in config. The eval sink itself still exists (case js -> eval when i falsy); 2 residual single-arg y(n) calls inside the condition evaluator (config-sourced) - desk observable only, no exploit attempted.",
+ "vs_2026-08-03": "changed",
+ "vs_2026-09-06": "identical except a leading UTF-8 BOM (EF BB BF, +3 B) - the CDP capture stripped it"
+}

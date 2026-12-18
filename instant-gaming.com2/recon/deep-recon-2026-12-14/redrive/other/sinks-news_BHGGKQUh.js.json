@@ -1,0 +1,33 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/BHGGKQUh.js",
+ "label": "news:BHGGKQUh.js",
+ "size": 1464,
+ "cats": {
+  "redirect_sink": [
+   {
+    "off": 388,
+    "match": ".assign(",
+    "ctx": " as g}from\"./qCiR3Eb8.js\";var _={id:`news-reviews`,class:`search`},v={key:0,class:`icon-loading icon-m`},y={key:1,class:`search-content`},b={key:2,class:`noresult-browse`},x=Object.assign({name:`ReviewsPage`},{__name:`reviews`,setup(x){let S=d(),{t:C}=p(),{getAPIUrl:w}=m(),T=t([]),E=t(null),D=t(1),O=t(!1);o(()=>S.query.page,()=>{k(S.query.page)}),l(()=>{let e=`page`"
+   }
+  ],
+  "cspt_gadget": [
+   {
+    "off": 828,
+    "match": ".content",
+    "ctx": "(e!==null&&e>0?e:1)});async function k(e){if(O.value)return!1;O.value=!0;let t=`reviews`;e!==1&&(t+=`?page=${e}`),await f(w(t),`$vuKOx7PUIh`).then(t=>{let{data:n}=t;T.value=n.value.content.reviews,E.value=n.value.content.totalPageCount,D.value=parseInt(e),O.value=!1})}return(t,o)=>{let l=h,d=g;return s(),e(`div`,_,[i(O)?(s(),e(`div`,v)):u(``,!0),!i(O)&&i(T).length>0"
+   },
+   {
+    "off": 860,
+    "match": ".content",
+    "ctx": "tion k(e){if(O.value)return!1;O.value=!0;let t=`reviews`;e!==1&&(t+=`?page=${e}`),await f(w(t),`$vuKOx7PUIh`).then(t=>{let{data:n}=t;T.value=n.value.content.reviews,E.value=n.value.content.totalPageCount,D.value=parseInt(e),O.value=!1})}return(t,o)=>{let l=h,d=g;return s(),e(`div`,_,[i(O)?(s(),e(`div`,v)):u(``,!0),!i(O)&&i(T).length>0?(s(),e(`div`,y,[n(l,{hits:i(T),"
+   }
+  ],
+  "url_scheme": [
+   {
+    "off": 803,
+    "match": "data:",
+    "ctx": "eInt(S.query.page):null;k(e!==null&&e>0?e:1)});async function k(e){if(O.value)return!1;O.value=!0;let t=`reviews`;e!==1&&(t+=`?page=${e}`),await f(w(t),`$vuKOx7PUIh`).then(t=>{let{data:n}=t;T.value=n.value.content.reviews,E.value=n.value.content.totalPageCount,D.value=parseInt(e),O.value=!1})}return(t,o)=>{let l=h,d=g;return s(),e(`div`,_,[i(O)?(s(),e(`div`,v)):u"
+   }
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+file	verb	context
+ig-igv2-js-en-account.js	edit_user_data	url:window.location.href,method:'POST',data:{process:'edit_user_data',field:db_field,value:new_val,usid:$('meta[name=ig-usid]').attr('conte
+ig-igv2-js-en-account.js	activate_newsletter	({url:window.location.href,type:'POST',data:{process:'activate_newsletter',status:status,usid:$('meta[name=ig-usid]').attr('content')},dataType:
+ig-igv2-js-en-account.js	update_communication_settings	({url:window.location.href,type:'POST',data:{process:'update_communication_settings',settings:settings,usid:$('meta[name=ig-usid]').attr('content')},dataT
+ig-igv2-js-en-account.js	update_wishlist_settings	({url:window.location.href,type:'POST',data:{process:'update_wishlist_settings',usid:$('meta[name=ig-usid]').attr('content'),settings:settings},dataT
+ig-igv2-js-en-account.js	update_news_settings	({url:window.location.href,type:'POST',data:{process:'update_news_settings',usid:$('meta[name=ig-usid]').attr('content'),name:$this.attr('name'),
+ig-igv2-js-en-account.js	deleteCard	({type:'POST',url:window.location.href,data:{process:'deleteCard',user_card:$user_card_row.data('token'),type:$user_card_row.data('type
+ig-igv2-js-en-account.js	deletePaypalAgreement	({type:'POST',url:window.location.href,data:{process:'deletePaypalAgreement',agreement_id:$agreement_row.data('agreement-id'),usid:$('meta[name=ig
+ig-igv2-js-en-account.js	update_profile_settings	ion.href,method:'POST',dataType:'JSON',data:{process:'update_profile_settings',setting:$this.attr('name'),value:$this.is(':checked')?0:1,usid:$('met
+ig-igv2-js-en-account.js	selectBillingAddress	ax({url:window.accountHref,type:'POST',data:{process:'selectBillingAddress',address_id:addressObject.id,usid:self.getUsid()},dataType:'JSON'}).do
+ig-igv2-js-en-account.js	saveBillingAddress	ax({url:window.accountHref,type:'POST',data:{process:'saveBillingAddress',current_address:self.current_address,usid:self.getUsid()},dataType:'J
+ig-igv2-js-en-account.js	deleteBillingAddress	ax({url:window.accountHref,type:'POST',data:{process:'deleteBillingAddress',address_id:addressObject.id,usid:self.getUsid()},dataType:'JSON'}).do
+ig-igv2-js-en-account.js	validate_password	ax({url:window.accountHref,type:'POST',data:{process:'validate_password',password:this.password,third_part_app:this.thirdPartApp,usid:this.get
+ig-igv2-js-en-account.js	confirm_tfa_code	ax({url:window.accountHref,type:'POST',data:{process:'confirm_tfa_code',tfa_code:this.tfa_code,usid:this.getUsid()},dataType:'JSON'}).done((d
+ig-igv2-js-en-account.js	confirm_disable_tfa_code	ax({url:window.accountHref,type:'POST',data:{process:'confirm_disable_tfa_code',tfa_code:this.tfa_code,usid:this.getUsid()},dataType:'JSON'}).done((d
+ig-igv2-js-en-account.js	passkey_register_options	ccountHref,type:'POST',dataType:'JSON',data:{process:'passkey_register_options',usid:this.getUsid()}});if(!optionsResponse||!optionsResponse.success)
+ig-igv2-js-en-account.js	passkey_register_verify	ccountHref,type:'POST',dataType:'JSON',data:{process:'passkey_register_verify',usid:this.getUsid(),credential:JSON.stringify(credential.toJSON())}})
+ig-igv2-js-en-account.js	passkey_delete	ccountHref,type:'POST',dataType:'JSON',data:{process:'passkey_delete',id:passkey.id,usid:this.getUsid()}}).done((data)=>{if(data&&data.succ
+ig-igv2-js-en-blogArticle.js	addReaction	thname}reactions/`,data:{usid:this.getUsid(),process:'addReaction',reaction:this.selectedUserEmoji===emojiName?null:emojiName},dataType:
+ig-igv2-js-en-feedback.js	action:loadFeedbacks	({type:"POST",url:window.location.href,data:{action:'loadFeedbacks',start:start,usid:$('meta[name=ig-usid]').attr('content')},dataType:"J
+ig-igv2-js-en-feedback.js	action:delete_feedback_admin	({url:window.location.href,type:'POST',data:{action:'delete_feedback_admin',feedback_id:$feedback.data('feedbackid'),usid:$('meta[name=ig-usid]')
+ig-igv2-js-en-giveaway.js	update_nickname	ickname){$.ajax({url:window.accountUrl,data:{process:'update_nickname',nickname:this.nickname,usid:this.getUsid()},type:'POST',dataType:'JSO
+ig-igv2-js-en-giveaway.js	participate	pathname,method:'POST',dataType:'JSON',data:{process:'participate',usid:this.getUsid()}}).done((data)=>{if(data.success){this.isParticip
+ig-igv2-js-en-giveaway.js	chooseProduct	ion.href,method:'POST',dataType:'JSON',data:{process:'chooseProduct',productId:this.$refs['giveawayProductId'].value,usid:this.getUsid()}}
+ig-igv2-js-en-giveaway.js	followIg	TERNARY url:window.location.href,method:'POST',data:{process:isIgMode?'followIg':'followPartner',participationId:this.$root.participationId,networkName:networkName,us
+ig-igv2-js-en-giveaway.js	followPartner	TERNARY url:window.location.href,method:'POST',data:{process:isIgMode?'followIg':'followPartner',participationId:this.$root.participationId,networkName:networkName,us
+ig-igv2-js-en-history.js	update_status	w.location.pathname+order.order_id+'/',data:{process:'update_status',current_statuses:order.status,usid:self.getUsid()},type:'POST',dataTy
+ig-igv2-js-en-historyDetails.js	cancel_preorder	=this;$.ajax({url:window.location.href,data:{process:'cancel_preorder',refundReason:self.isCustomReason?self.form.customReason:self.form.rea
+ig-igv2-js-en-historyDetails.js	update_status	Count;$.ajax({url:window.location.href,data:{process:'update_status',current_statuses:self.order.status,usid:self.getUsid()},type:'POST',d
+ig-igv2-js-en-historyDetails.js	order_mat	({type:'POST',url:window.location.href,data:{process:'order_mat',order_id:this.order.order_id,usid:this.getUsid()},dataType:'JSON',suc
+ig-igv2-js-en-home.js	action2:delete_review_admin	({url:window.location.href,type:'POST',data:{action2:'delete_review_admin',review_id:reviewId,usid:$('meta[name=ig-usid]').attr('content')},data
+ig-igv2-js-en-home.js	action:delete_feedback_admin	({url:window.location.href,type:'POST',data:{action:'delete_feedback_admin',feedback_id:$feedback.data('feedbackid'),usid:$('meta[name=ig-usid]')
+ig-igv2-js-en-partnership.js	fetchMoreSales	({type:'POST',url:window.location.href,data:{process:'fetchMoreSales',lastOrderId:Math.min(...this.mainOrderIds),usid:this.getUsid()},dataT
+ig-igv2-js-en-partnership.js	switchPartner	({url:window.location.href,type:'POST',data:{process:'switchPartner',userId:newValue,usid:this.getUsid()},dataType:'JSON'}).done((data)=>{
+ig-igv2-js-en-partnership.js	partner_register	({url:window.location.href,type:'POST',data:{process:'partner_register',form:this.form,usid:this.getUsid()},dataType:'JSON'}).done((data)=>{i
+ig-igv2-js-en-partnership.js	partnerPayment	nderHiddenInputs(){return this.isSubmitting?{process:'partnerPayment',amount:this.amount,method:this.choosenMethod,account:this.methods[thi
+ig-igv2-js-en-partnership.js	downloadGeneratedClicksFiltered	w.location.origin+window.location.pathname +'?process=downloadGeneratedClicksFiltered&timeParam='+this.selectedTimeFilterForGeneratedClicks;} return false;
+ig-igv2-js-en-partnership.js	downloadPartnerInvoice	ow.location.origin+window.location.pathname+'?process=downloadPartnerInvoice&paymentId='+paymentId+'&v='+new Date().getTime();},getInvoiceShortNam
+ig-igv2-js-en-partnership.js	change_rname	action'),type:'POST',data:$form.serialize()+"&process=change_rname",dataType:'JSON',success:function(data){$submitButton.removeClass('di
+ig-igv2-js-en-partnership.js	setTimeParamToGetLastSalesFiltered	';if(buttonName=='select-last-sales-filter'){selectedProcess='setTimeParamToGetLastSalesFiltered';selectedTimeFilter=self.selectedTimeFilterForSales;}else if(buttonNam
+ig-igv2-js-en-partnership.js	setTimeParamToGetGeneratedVisitsFiltered	uttonName=='select-generated-visits-filter'){selectedProcess='setTimeParamToGetGeneratedVisitsFiltered';selectedTimeFilter=self.selectedTimeFilterForGeneratedVisits;}else if
+ig-igv2-js-en-partnership.js	setTimeParamToGetGeneratedClicksFiltered	uttonName=='select-generated-clicks-filter'){selectedProcess='setTimeParamToGetGeneratedClicksFiltered';selectedTimeFilter=self.selectedTimeFilterForGeneratedClicks;} $.ajax
+ig-igv2-js-en-payment.js	update_status	storyListingUrl+this.order.orderId+'/',data:{process:'update_status',current_statuses:String(this.order.orderStatus),usid:$('meta[name=ig-
+ig-igv2-js-en-payment.js	pagbrasil_oauth_token	({type:'POST',url:window.location.href,data:{process:'pagbrasil_oauth_token',usid:$('meta[name=ig-usid]').attr('content'),},dataType:'JSON',}).don
+ig-igv2-js-en-payment.js	pagbrasil_card_authorize	({type:'POST',url:window.location.href,data:{process:'pagbrasil_card_authorize',order_id:this.order.order_id,usid:$('meta[name=ig-usid]').attr('conte
+ig-igv2-js-en-payment.js	deleteCard	ax({type:'POST',url:window.accountHref,data:{process:'deleteCard',user_card:userCard.token,type:userCard.type,usid:this.getUsid()},data
+ig-igv2-js-en-payment.js	revolut_saved_card_state	l;},fetchSavedCardState(guardId){const data={process:'revolut_saved_card_state',order_id:this.savedCard.orderId,usid:this.getUsid()};this.sendSavedCa
+ig-igv2-js-en-payment.js	deletePaypalAgreement	({type:'POST',url:window.location.href,data:{process:'deletePaypalAgreement',agreement_id:agreementId,usid:this.getUsid()},dataType:'json'}).done(
+ig-igv2-js-en-product.js	action2:submit_review	rn false;} let postData={usid:this.getUsid(),action2:'submit_review',prod_id:this.product.prod_id,note_global:this.isPositive?100:20,revie
+ig-igv2-js-en-product.js	action2:review_vote	({type:'POST',url:window.location.href,data:{action2:'review_vote',review_id:review.id,vote:isPositive?'up':'down',usid:this.getUsid()},
+ig-igv2-js-en-product.js	action2:review_load_more	return false;} this.isLoading=true;let data={action2:'review_load_more',page:this.getPagination(canReset),initialOffset:this.initialOffset};i
+ig-igv2-js-en-product.js	action2:delete_review_admin	view){$.ajax({url:window.location.href,data:{action2:'delete_review_admin',review_id:review.id,usid:this.getUsid()},type:'POST',dataType:'json'}
+ig-igv2-js-en-product.js	action2:productFeedback	();} return;} $.ajax({data:{action:'product',action2:'productFeedback',start:offset,lang:this.lang,prod_id:this.productId},type:'POST',dataT
+ig-igv2-js-en-product.js	action2:delete_feedback_admin	lse;} $.ajax({url:window.location.href,data:{action2:'delete_feedback_admin',feedback_id:id,offset:offset,usid:$('meta[name=ig-usid]').attr('conte
+ig-igv2-js-en-product.js	action2:addToWishlist	({type:'POST',url:window.location.href,data:{action2:'addToWishlist',prod_id:$this.data('prodid'),usid:data.usid,dataType:'JSON'}}).done(f
+ig-igv2-js-en-product.js	action:product	allback){callback();} return;} $.ajax({data:{action:'product',action2:'productFeedback',start:offset,lang:this.lang,prod_id:this.pr
+ig-igv2-js-en-product.js	action2:subscribeProductEmail	HIDDEN alreadyok');$this.html(`<input type="hidden" name="action2" value="subscribeProductEmail"/><input type="submit" class="button" value="${ data.message }"/>`);}
+ig-igv2-js-en-product.js	action2:unsubscribeProductEmail	HIDDEN ">${data.message}</span><input type="hidden" name="action2" value="unsubscribeProductEmail"/>`);}}}) return false;});$('.notifstock').on('click',function(event)
+ig-igv2-js-en-reviewPage.js	action2:review_load_more	({type:'POST',url:window.location.href,data:{action2:'review_load_more',page:nextPage,usid:this.getUsid(),},dataType:'json',success:(data)=>{
+ig-igv2-js-en-reviewPage.js	action2:delete_review_admin	({url:window.location.href,type:'POST',data:{action2:'delete_review_admin',review_id:reviewId,usid:$('meta[name=ig-usid]').attr('content')},data
+ig-igv2-js-en-supportThread.js	supportThread	window.location.pathname,method:'POST',data:{process:'supportThread',action2:'archive',thread_id:this.supportThread.thread_id,usid:this.ge
+ig-igv2-js-en-supportThread.js	action2:archive	,method:'POST',data:{process:'supportThread',action2:'archive',thread_id:this.supportThread.thread_id,usid:this.getUsid()},dataType:
+ig-igv2-js-en-supportThread.js	action2:checkReply	,method:'POST',data:{process:'supportThread',action2:'checkReply',thread_id:this.supportThread.thread_id,last_message_date:this.lastLoa
+ig-igv2-js-en-supportThread.js	action2:getReplies	,method:'POST',data:{process:'supportThread',action2:'getReplies',thread_id:this.supportThread.thread_id,last_message_date:this.lastLoa
+ig-igv2-js-en-supportThread.js	action2:sendReply	APPEND ta.append('process','supportThread');formData.append('action2','sendReply');formData.append('post',this.$refs['postField'].value);formData.appen
+ig-igv2-js-en-supportThread.js	action2:rateThread	APPEND ta.append('process','supportThread');formData.append('action2','rateThread');formData.append('post',ratingPost);formData.append('type',supportThr
+ig-igv2-js-en-topsales.js	action:getNextBestGames	({url:window.location.href,type:'POST',data:{action:'getNextBestGames',page:pageNumber,usid:$('meta[name=ig-usid]').attr('content')},dataTyp
+ig-igv2-js-en-upcoming_games.js	action2:fetchUpcomingProducts	adingFuture=!this.isScrollingToTop;let data={action2:'fetchUpcomingProducts',shouldFetchReleasedProducts:this.isScrollingToTop,breakPoint:this.isS
+ig-igv2-js-en-userFriends.js	confirm_friend	({url:$this.attr('href'),method:'POST',data:{process:'confirm_friend',friend:$this.data('friend-user-id'),usid:$('meta[name=ig-usid]').attr
+ig-igv2-js-en-userFriends.js	refuse_friend	({url:$this.attr('href'),method:'POST',data:{process:'refuse_friend',friend:$this.data('friend-user-id'),usid:$('meta[name=ig-usid]').attr
+ig-igv2-js-en-userFriends.js	getUserGames	window.location.pathname,method:'POST',data:{process:'getUserGames',page:page+1,usid:$('meta[name=ig-usid]').attr('content')},dataType:'J
+ig-igv2-js-en-userFriends.js	getFriends	({url:$this.attr('href'),method:'POST',data:{process:'getFriends',page:page+1,usid:$('meta[name=ig-usid]').attr('content')},dataType:'J
+ig-igv2-js-en-userFriends.js	remove_friend	-friends-confirm')){return false;} let data={process:'remove_friend',usid:$('meta[name=ig-usid]').attr('content')} if($this.hasClass('add-
+ig-igv2-js-en-userFriends.js	add_friend	ent')} if($this.hasClass('add-friend')){data.process='add_friend';}else if($this.hasClass('ig-profile-friends-confirm')){data.process='
+ig-igv2-js-en-userFriends.js	update_profile_settings	url:window.location.href,method:'POST',data:{process:"update_profile_settings",setting:$this.attr('name'),value:$this.is(':checked')?0:1,usid:$('met
+ig-igv2-js-en-userFriends.js	verify_twitch_follow	indow.user.lang+'/user/me',type:'POST',data:{process:'verify_twitch_follow',user_id:user_response.data[0].id,twitch_token:twitchToken,channel_id:
+ig-igv2-js-en-userFriends.js	facebook_achievement	).match(/\d+/g)[0]);let achievements=[{id:12,process:'facebook_achievement',url:'https://www.facebook.com/'+window.facebook_page},{id:13,process:
+ig-igv2-js-en-userFriends.js	twitter_achievement	.facebook.com/'+window.facebook_page},{id:13,process:'twitter_achievement',url:'https://x.com/'+window.twitter_page},{id:29,process:'youtube_ach
+ig-igv2-js-en-userFriends.js	youtube_achievement	'https://x.com/'+window.twitter_page},{id:29,process:'youtube_achievement',url:'https://www.youtube.com/'+window.youtube_channel},{id:30,process
+ig-igv2-js-en-userFriends.js	instagram_achievement	youtube.com/'+window.youtube_channel},{id:30,process:'instagram_achievement',url:'https://www.instagram.com/'+window.instagram_page+'/'},{id:31,pr
+ig-igv2-js-en-userFriends.js	discord_achievement	gram.com/'+window.instagram_page+'/'},{id:31,process:'discord_achievement',url:window.discord_channel}];let currentAchievement=achievements.find
+ig-igv2-js-en-userFriends.js	toggle_feedback_ban	url:window.location.href,method:'POST',data:{process:'toggle_feedback_ban',usid:$('meta[name=ig-usid]').attr('content')},dataType:'JSON',success
+ig-igv2-js-en-userFriends.js	change_rname	T',data:$(this).closest('form').serialize()+"&process=change_rname",dataType:'json',success:function(res){if(res.error){$('.ig-customize
+ig-igv2-js-en-userFriends.js	process:<dyn>	DYN {usid:$('meta[name=ig-usid]').attr('content'),process:currentAchievement.process},dataType:'JSON'}).done(function(){window.location.reload();});},2000
+ig-igv2-js-en-user_profile.js	getUserGames	window.location.pathname,method:'POST',data:{process:'getUserGames',page:page+1,usid:$('meta[name=ig-usid]').attr('content')},dataType:'J
+ig-igv2-js-en-user_profile.js	getFriends	({url:$this.attr('href'),method:'POST',data:{process:'getFriends',page:page+1,usid:$('meta[name=ig-usid]').attr('content')},dataType:'J
+ig-igv2-js-en-user_profile.js	remove_friend	-friends-confirm')){return false;} let data={process:'remove_friend',usid:$('meta[name=ig-usid]').attr('content')} if($this.hasClass('add-
+ig-igv2-js-en-user_profile.js	add_friend	ent')} if($this.hasClass('add-friend')){data.process='add_friend';}else if($this.hasClass('ig-profile-friends-confirm')){data.process='
+ig-igv2-js-en-user_profile.js	confirm_friend	hasClass('ig-profile-friends-confirm')){data.process='confirm_friend';data.friend=$this.data('friend-user-id');} $.ajax({url:window.locatio
+ig-igv2-js-en-user_profile.js	update_profile_settings	url:window.location.href,method:'POST',data:{process:"update_profile_settings",setting:$this.attr('name'),value:$this.is(':checked')?0:1,usid:$('met
+ig-igv2-js-en-user_profile.js	verify_twitch_follow	indow.user.lang+'/user/me',type:'POST',data:{process:'verify_twitch_follow',user_id:user_response.data[0].id,twitch_token:twitchToken,channel_id:
+ig-igv2-js-en-user_profile.js	facebook_achievement	).match(/\d+/g)[0]);let achievements=[{id:12,process:'facebook_achievement',url:'https://www.facebook.com/'+window.facebook_page},{id:13,process:
+ig-igv2-js-en-user_profile.js	twitter_achievement	.facebook.com/'+window.facebook_page},{id:13,process:'twitter_achievement',url:'https://x.com/'+window.twitter_page},{id:29,process:'youtube_ach
+ig-igv2-js-en-user_profile.js	youtube_achievement	'https://x.com/'+window.twitter_page},{id:29,process:'youtube_achievement',url:'https://www.youtube.com/'+window.youtube_channel},{id:30,process
+ig-igv2-js-en-user_profile.js	instagram_achievement	youtube.com/'+window.youtube_channel},{id:30,process:'instagram_achievement',url:'https://www.instagram.com/'+window.instagram_page+'/'},{id:31,pr
+ig-igv2-js-en-user_profile.js	discord_achievement	gram.com/'+window.instagram_page+'/'},{id:31,process:'discord_achievement',url:window.discord_channel}];let currentAchievement=achievements.find
+ig-igv2-js-en-user_profile.js	toggle_feedback_ban	url:window.location.href,method:'POST',data:{process:'toggle_feedback_ban',usid:$('meta[name=ig-usid]').attr('content')},dataType:'JSON',success
+ig-igv2-js-en-user_profile.js	change_rname	T',data:$(this).closest('form').serialize()+"&process=change_rname",dataType:'json',success:function(res){if(res.error){$('.ig-customize
+ig-igv2-js-en-user_profile.js	process:<dyn>	DYN {usid:$('meta[name=ig-usid]').attr('content'),process:currentAchievement.process},dataType:'JSON'}).done(function(){window.location.reload();});},2000
+ig-igv2-js-en-wishlist.js	update_wishlist_display	laySettings(viewType){const displaySettings={process:'update_wishlist_display',usid:$('meta[name=ig-usid]').attr('content'),sort:$sortBySelect.val()
+ig-igv2-js-en-wishlist.js	action2:removeFromWishlist	hlistItem.find('a.cover').attr('href'),data:{action2:'removeFromWishlist',prod_id:$wishlistItem.data('prodid'),usid:$('meta[name=ig-usid]').att
+ig-igv2-js-en.js	report	({url:window.location.href,type:'POST',data:{process:'report',type:$item.data('type'),id:$item.data('id'),usid:$('meta[name=ig-usid
+ig-igv2-js-en.js	cartAdd	EMS){this.isLoading=true;} this._doCartAjax({process:'cartAdd',productId:productId,isFromWishlist:isFromWishlist?1:0,addedAt:addedAt
+ig-igv2-js-en.js	cartUpdateQuantity	e;} item.quantity=quantity;this._doCartAjax({process:'cartUpdateQuantity',productId:item.product_id,quantity:quantity,recomputeRecommendedItems
+ig-igv2-js-en.js	cartMoveToWishlist	shlist(productId,callback){this._doCartAjax({process:'cartMoveToWishlist',productId:productId,},callback);},canDisplayItemDiscount(item){return
+ig-igv2-js-en.js	registerFromFacebook	se.authResponse){let user={action:'register',process:'registerFromFacebook',usid:$('meta[name=ig-usid]').attr('content')};getNonce().then(nonce=>
+ig-igv2-js-en.js	registerFromGoogle	{'X-IG-NONCE':nonce},data:{action:'register',process:'registerFromGoogle',access_token:response.access_token,did:(window.bxgraph&&window.bxgrap
+ig-igv2-js-en.js	prelogin	usid:$('meta[name=ig-usid]').attr('content'),process:'prelogin'},dataType:'json',success:function(response){if(response.success==fals
+ig-igv2-js-en.js	passkey_options	ostUrl(),method:'POST',dataType:'JSON',data:{process:'passkey_options',usid:this.getUsid()}});if(!optionsResponse||!optionsResponse.success)
+ig-igv2-js-en.js	passkey_login	ostUrl(),method:'POST',dataType:'JSON',data:{process:'passkey_login',usid:this.getUsid(),credential:JSON.stringify(this.serializeCredentia
+ig-igv2-js-en.js	passkey_enroll_options	nrollUrl,method:'POST',dataType:'JSON',data:{process:'passkey_enroll_options',usid:this.getUsid()}});if(!optionsResponse||!optionsResponse.success)
+ig-igv2-js-en.js	passkey_enroll_verify	nrollUrl,method:'POST',dataType:'JSON',data:{process:'passkey_enroll_verify',usid:this.getUsid(),credential:JSON.stringify(this.serializeCredentia
+ig-igv2-js-en.js	user_report	user.lang+'/user/feedback',type:'POST',data:{process:'user_report',is_positive:this.userReport.isPositive,message:this.userReport.messag
+ig-igv2-js-en.js	set-cookie-neon	TERNARY n+'/'+window.user.lang+'/',type:'POST',data:{process:$body.hasClass('neon')?'set-cookie-neon':'remove-cookie-neon',usid:$('meta[name=ig-usid]').attr('content')},dataType:'JSON'});retur
+ig-igv2-js-en.js	remove-cookie-neon	TERNARY n+'/'+window.user.lang+'/',type:'POST',data:{process:$body.hasClass('neon')?'set-cookie-neon':'remove-cookie-neon',usid:$('meta[name=ig-usid]').attr('content')},dataType:'JSON'});retur
+ig-igv2-js-en.js	action:register	esponse){if(response.authResponse){let user={action:'register',process:'registerFromFacebook',usid:$('meta[name=ig-usid]').attr('con
+obh8_gtm.js	action:gcl_setup	b.webkit);b.webkit=c}function QH(a,b){var c={action:"gcl_setup"};if(OH(a.messageHandlers))return a.messageHandlers.CWVWebViewMessage.
+obh8_loader_id-empty.js	action:gcl_setup	b.webkit);b.webkit=c}function QH(a,b){var c={action:"gcl_setup"};if(OH(a.messageHandlers))return a.messageHandlers.CWVWebViewMessage.

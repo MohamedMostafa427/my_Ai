@@ -1,0 +1,153 @@
+--- sib-0803/www-product.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-product.js (beautified)
+@@ -920,11 +920,11 @@
+                     duration: 200,
+                     times: 3
+                 });
+-            }
+-            window.scrollTo({
+-                top: this.$el.offsetTop,
+-                behavior: 'smooth'
+-            });
++                window.scrollTo({
++                    top: this.$el.offsetTop,
++                    behavior: 'smooth'
++                });
++            }
+         }
+         this.isMounted = true;
+     }
+@@ -1075,8 +1075,9 @@
+         }
+     }
+ });
++window.productAboutModal = null;
+ $(function() {
+-    new Vue({
++    window.productAboutModal = new Vue({
+         el: '#product-about-modal',
+         name: 'ProductAboutModal',
+         delimiters: ['%%', '%%'],
+@@ -1150,6 +1151,9 @@
+                 this.showAllCountries();
+             }, reset() {
+                 this.showAllCountries();
++            }, openCountrySelector() {
++                $.fancybox.close();
++                window.openLanguagesFooter();
+             }, setActiveLetter(letter) {
+                 if (this.activeLetter === letter) {
+                     this.showAllCountries();
+@@ -1187,8 +1191,17 @@
+         data() {
+             return {
+                 product: window.productModel,
+-                lang: window.user.lang
+-            }
++                lang: window.user.lang,
++                ageRatingsByCountry: window.productAgeRatingsByCountry,
++                userRegion: $.cookie('user_region'),
++                geoipCountryCode: $('meta[name=ig-usid]').length ? window.user.countryCode : null,
++            }
++        },
++        computed: {
++            ageRating() {
++                const countryCode = (this.userRegion || this.geoipCountryCode || '').toUpperCase();
++                return this.ageRatingsByCountry[countryCode] || null;
++            },
+         },
+         methods: {
+             copyLink(event) {
+@@ -1207,7 +1220,10 @@
+                     animationDuration: 0,
+                     touch: false,
+                     autoFocus: false,
+-                    hash: false
++                    hash: false,
++                    afterClose: () => {
++                        window.productAboutModal.reset();
++                    }
+                 });
+             }, openLanguagesModal() {
+                 $.fancybox.open({
+@@ -1224,6 +1240,9 @@
+             }
+         },
+         mounted() {
++            document.addEventListener('getDataLayer', () => {
++                this.geoipCountryCode = window.user.countryCode;
++            });
+             if ('#live' === window.location.hash) {
+                 window.scrollTo({
+                     top: document.getElementById('ig-product-live').offsetTop + 100,
+@@ -1346,7 +1365,7 @@
+     });
+     $('.moretags').click(function(e) {
+         e.preventDefault();
+-        $(this).closest('.users-tags').toggleClass('showall');
++        $(this).closest('.tags-container').toggleClass('showall');
+     });
+     if ($('.listing-news').length > 0) {
+         $('.tag-time').each(function() {
+@@ -1444,7 +1463,7 @@
+             });
+             return false;
+         }
+-        const action = $this.hasClass('wishlist-added') ? 'removeFromWishlist' : 'addToWishlist';
++        const action = $this.hasClass('selected') ? 'removeFromWishlist' : 'addToWishlist';
+         $.ajax({
+             type: 'POST',
+             url: window.location.href,
+@@ -1459,7 +1478,7 @@
+                 alert(data.error);
+                 return false;
+             } else if (action == 'addToWishlist') {
+-                $this.addClass('wishlist-added').attr('data-hint', $this.data('text-remove'));
++                $this.addClass('selected').attr('data-hint', $this.data('text-remove'));
+                 if (typeof data.appReviewEventType !== 'undefined' && data.appReviewEventType !== '') {
+                     postMessageToAppHandler({
+                         'type': 'ask_review',
+@@ -1478,7 +1497,7 @@
+                     });
+                 }
+             } else {
+-                $this.removeClass('wishlist-added').attr('data-hint', $this.data('text-add'));
++                $this.removeClass('selected').attr('data-hint', $this.data('text-add'));
+                 if (window.dataLayer) {
+                     window.dataLayer.push({
+                         'event': 'GAEvent',
+@@ -1544,18 +1563,22 @@
+             $option = $this.find('option[value="' + $this.val() + '"]');
+         window.location = $option.data('href');
+     });
+-    $('[data-fancybox="gallery"]').fancybox({
+-        loop: true,
+-        arrows: false,
+-        infobar: false,
+-        buttons: ['fullScreen', 'close', ],
+-        animationDuration: 0,
+-        thumbs: {
+-            autoStart: true,
+-            axis: 'x'
+-        },
+-        baseClass: 'fancybox-images',
+-        slideClass: 'fancybox-image-container',
++    $(document).on('click', '[data-fancybox="gallery"]', function(event) {
++        event.preventDefault();
++        const $gallery = $('[data-fancybox="gallery"]');
++        $.fancybox.open($gallery, {
++            loop: true,
++            arrows: false,
++            infobar: false,
++            buttons: ['fullScreen', 'close', ],
++            animationDuration: 0,
++            thumbs: {
++                autoStart: true,
++                axis: 'x'
++            },
++            baseClass: 'fancybox-images',
++            slideClass: 'fancybox-image-container',
++        }, $gallery.index(this));
+     });
+ 
+     function toggleLoaderIcon($this, isLoaderHidden) {

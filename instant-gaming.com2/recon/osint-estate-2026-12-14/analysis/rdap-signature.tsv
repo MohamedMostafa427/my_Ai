@@ -1,0 +1,15 @@
+domain	status_http	ldhName	registrar	registrant_org	registrant_email	reg_country	registration	expiration	nameservers	dns_status
+instant-gaming.com	200	INSTANT-GAMING.COM	GoDaddy.com, LLC				2005-12-09T20:26:16Z	2027-12-02T11:59:59Z	bob.ns.cloudflare.com;gail.ns.cloudflare.com	
+gaming-cdn.com	200	GAMING-CDN.COM	GoDaddy.com, LLC				2016-10-03T16:31:23Z	2029-12-02T11:59:59Z	bob.ns.cloudflare.com;gail.ns.cloudflare.com	
+fb-analytics.com	200	FB-ANALYTICS.COM	GoDaddy.com, LLC				2013-09-18T10:27:14Z	2029-12-02T11:59:59Z	bob.ns.cloudflare.com;gail.ns.cloudflare.com	
+igstaff.com	200	IGSTAFF.COM	GoDaddy.com, LLC				2025-09-17T09:48:23Z	2027-09-17T09:48:23Z	bob.ns.cloudflare.com;gail.ns.cloudflare.com	
+ig.team	200	ig.team	GoDaddy.com, LLC				2016-10-03T16:55:56.987Z	2028-10-03T16:55:56.987Z	bob.ns.cloudflare.com;gail.ns.cloudflare.com	
+press-start.com	200	PRESS-START.COM	GoDaddy.com, LLC				2003-11-23T00:24:28Z	2029-12-02T11:59:59Z	bob.ns.cloudflare.com;gail.ns.cloudflare.com	
+transactial.com	None									
+instant-gaming.fr	200	instant-gaming.fr	TLD Registrar Solutions Ltd	Ano Nymous			2024-06-22T10:07:06.600305Z	2027-06-22T10:07:06.580081Z	ns1.o2switch.net;ns2.o2switch.net	
+abonnement-xbox-live.com	200	ABONNEMENT-XBOX-LIVE.COM	GoDaddy.com, LLC				2009-10-12T16:42:22Z	2027-12-02T11:59:59Z	bob.ns.cloudflare.com;gail.ns.cloudflare.com	
+instant-gaming.gg	404									
+dlcompare.fr	200	dlcompare.fr	EURODNS S.A.	Ano Nymous			2011-04-06T17:20:37Z	2032-06-03T22:07:25Z	crystal.ns.cloudflare.com;karl.ns.cloudflare.com	
+allkeyshop.com	200	ALLKEYSHOP.COM	OVH sas				2012-01-19T19:28:12Z	2027-01-19T19:28:12Z	dns100.ovh.net;ns100.ovh.net	
+logic-sunrise.com	200	LOGIC-SUNRISE.COM	GoDaddy.com, LLC				2006-05-22T17:47:36Z	2029-12-31T11:59:59Z	bob.ns.cloudflare.com;gail.ns.cloudflare.com	
+blizzboygames.net	200	BLIZZBOYGAMES.NET	PDR Ltd. d/b/a PublicDomainRegistry.com				2014-05-28T00:34:12Z	2027-05-28T00:34:12Z	graham.ns.cloudflare.com;zoe.ns.cloudflare.com	

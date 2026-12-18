@@ -1,0 +1,202 @@
+{
+  "lane": "authpack",
+  "generated_utc": "2026-12-13",
+  "accounts": {
+    "A": {"uid": "33257291", "handle": "gamer-10288f3", "role": "attacker/own-profile", "creds_ref": "execution/.ig-accounts.json (NOT present at that path on disk 2026-12-13 - operator must confirm store location)"},
+    "B": {"uid": "33257714", "handle": "gamer-32b736d", "role": "victim/second-controlled"}
+  },
+  "global_preconditions": [
+    "Chrome->Burp routing fixed and self-checked (ROUTE step) - http://burp/ renders in the test browser",
+    "All authenticated traffic through Burp 127.0.0.1:8080; no blind traffic",
+    "Login/register/lost-password use reCAPTCHA => human logs in; never bypass/skip the captcha token",
+    "Controlled accounts A+B only; never reuse sibling-engagement sessions or passkey keys",
+    "Operator fires every request; stop at the oracle; one redacted record then stop on any third-party PII"
+  ],
+  "login_groups": {
+    "LOGGED_OUT": ["ROUTE", "TD1", "TD2", "TL1", "AL1(if verify-device mail is for a logged-out flow)", "A2-06-viewerC(logged-out getLinks)"],
+    "LOGIN_A": ["P1", "A2-06-setup(A sets links+private)", "D1", "D2", "D3", "CRAWL-A", "getUserGames/hide_games(BLOCKED)"],
+    "LOGIN_B": ["A2-06-viewerB(getLinks from B)", "A2-05(BLOCKED unless B owns delivered order)", "CRAWL-B"]
+  },
+  "tests": [
+    {
+      "id": "ROUTE",
+      "item": 1,
+      "auth": "none",
+      "preconditions": ["Burp listening 127.0.0.1:8080"],
+      "action_a": "Relaunch main Chrome with --proxy-server=http://127.0.0.1:8080 (Claude-in-Chrome extension keeps working)",
+      "action_b": "OR separate profile: google-chrome --user-data-dir=$HOME/.ig-burp-chrome --proxy-server=http://127.0.0.1:8080 ; import Burp CA from http://burp/cert",
+      "single_variable": "n/a (environment setup)",
+      "self_check": "navigate http://burp/ -> Burp welcome page renders (not a connection error)",
+      "stop_rule": "If http://burp/ does not render, do NOT start any authenticated test; fix routing first",
+      "evidence": "screenshot of http://burp/ rendering; one proxied request visible in Burp HTTP history"
+    },
+    {
+      "id": "TD1",
+      "item": 7,
+      "auth": "none (desk, zero traffic)",
+      "preconditions": ["own A activation/register mail /c/ link available in own mailbox"],
+      "request": "Local decode only: base64url-decode the email.email.instant-gaming.com/c/<blob> path -> zlib inflate -> parse form -> read l= and token; split activation token into header[0:2]offset + [2:4]length + body + base62 marker",
+      "single_variable": "n/a",
+      "vulnerable_signal": "activation token carries the same splice header+per-account base62 marker as A reset hash (TD2) and the 1-year auto cookie => cross-class marker contamination",
+      "safe_signal": "no header/marker structure (different generator) => close TD1",
+      "stop_rule": "own mailbox only; never print the token (mask to first2/last2 or sha256)",
+      "evidence": "recon/.../round3-desk/authpack/td1-token-structure.txt (offsets+lengths only, token value masked)"
+    },
+    {
+      "id": "TD2",
+      "item": 7,
+      "auth": "none (desk, zero traffic)",
+      "preconditions": ["own A reset token from own mailbox (from TL1's fresh reset, or a prior own reset mail)"],
+      "request": "Local decompose of own A reset token: header digits, marker offset; compare marker to A auto-cookie marker and TD1 activation marker",
+      "single_variable": "n/a",
+      "vulnerable_signal": "structure matches sibling PRIORS 1.3 (header=[0:2]offset+[2:4]length, hex body, per-account marker) on the 2026-12 build",
+      "safe_signal": "structure changed from sibling build => re-evaluate TL1 before firing",
+      "stop_rule": "own mailbox only; token value masked",
+      "evidence": "recon/.../round3-desk/authpack/td2-token-structure.txt (offsets only, masked)"
+    },
+    {
+      "id": "TL1",
+      "item": 7,
+      "auth": "controlled A, LOGGED OUT",
+      "preconditions": ["TD2 confirms splice structure first", "human solves reCAPTCHA on lost-password", "reset budget is IP-keyed 3/hour SHARED with sibling engagement - confirm budget before firing"],
+      "request": "1) Human requests fresh reset for A (reCAPTCHA). 2) Operator GET https://www.instant-gaming.com/en/lost-password/<uidA>-<token-with-ONE-hex-char-changed-OUTSIDE-the-marker-window>.<epoch>/",
+      "single_variable": "one hex character of the token body, outside the per-account marker window",
+      "vulnerable_signal": "302 -> /en/lost-password/?process=newpassword (accepted) => server validates only header+marker, not the hex body (sibling T1)",
+      "safe_signal": "302 -> /en/ (rejected)",
+      "stop_rule": "burns 1 of 3/hr IP-keyed resets (shared budget); NEVER complete a password change; stop at the 302 oracle",
+      "evidence": "baseline (unmodified link 302) + modified-link 302 raw resp + HAR; token masked"
+    },
+    {
+      "id": "P1",
+      "item": 2,
+      "auth": "controlled A, LOGGED IN (operator browser via Burp)",
+      "preconditions": ["ROUTE done", "human solves the Cloudflare managed challenge on /{lang}/user/<slug>/ - NEVER automate/bot-evade it"],
+      "request": "GET https://www.instant-gaming.com/en/user/gamer-10288f3/ (own A) in the operator browser; let human pass the CF managed challenge",
+      "single_variable": "n/a (surface capture / baseline)",
+      "vulnerable_signal": "capture SSR games section, hide_games behaviour, and whether .profile-feedback-ban renders for a non-staff viewer (later: B viewing A)",
+      "safe_signal": "n/a (inventory step; feeds A2-06 and getUserGames)",
+      "stop_rule": "inventory only; never fire state-changing controls; getUserGames privacy check stays an operator decision",
+      "evidence": "SSR HTML + response headers saved; screenshot of rendered profile; note hide_games default state"
+    },
+    {
+      "id": "A2-06-setup",
+      "item": 3,
+      "auth": "controlled A, LOGGED IN",
+      "preconditions": ["A logged in"],
+      "request": "Via A's profile settings UI (operator action, not a staged fire): set Discord link + Origin link, and set the MOST PRIVATE visibility setting (update_profile_settings)",
+      "single_variable": "n/a (prep state for A2-06 query)",
+      "vulnerable_signal": "n/a (sets the hidden values the getLinks twin may leak)",
+      "safe_signal": "n/a",
+      "stop_rule": "only sets A's OWN profile fields; this is state A controls",
+      "evidence": "note the values set (Discord/Origin URLs) and the chosen privacy setting"
+    },
+    {
+      "id": "A2-06",
+      "item": 3,
+      "auth": "controlled B logged in, AND one logged-out client",
+      "preconditions": ["A2-06-setup done (A's links set + hidden)", "B logged in with own usid; logged-out client has its own usid"],
+      "request": "POST https://www.instant-gaming.com/en/user/gamer-10288f3/ (A's handle) body process=getLinks&usid=<viewer's own usid> - once from B, once logged-out",
+      "single_variable": "the dormant verb process=getLinks (vs the rendered profile which hides the links)",
+      "vulnerable_signal": "response JSON data.links contains A's origin_url / discord_url even though A set them private => dormant handler ignores update_profile_settings visibility (Low: hidden-handle disclosure)",
+      "safe_signal": "handler absent/404, empty links, or respects visibility (no hidden fields) => refuted",
+      "stop_rule": "one request per viewer; diff against A's rendered profile; stop at oracle",
+      "evidence": "A's rendered profile (links hidden) + B getLinks resp + logged-out getLinks resp raw; before/after diff"
+    },
+    {
+      "id": "D1",
+      "item": 6,
+      "auth": "controlled A, LOGGED IN",
+      "preconditions": ["A logged in via Burp", "logged-out first hop already captured (round2)"],
+      "request": "GET https://www.instant-gaming.com/user/connect/discord?context=discord_bot&redirect_to=https://igqa-r2.invalid/x&flash=0",
+      "single_variable": "redirect_to host = https://igqa-r2.invalid/x (off-host, .invalid => no third-party traffic generated)",
+      "vulnerable_signal": "302 to discord.com authorize - record client_id, redirect_uri (hardcoded?), state presence/length/charset, whether redirect_to is echoed in state or authorize URL",
+      "safe_signal": "IG rejects the off-host redirect_to before leaving (error / same-origin fallback) => kill",
+      "stop_rule": "1 request; .invalid host so no real third-party traffic",
+      "evidence": "302 Location raw + decoded authorize URL params (client_id, redirect_uri, state)"
+    },
+    {
+      "id": "D2",
+      "item": 6,
+      "auth": "controlled A + operator-owned Discord account",
+      "preconditions": ["D1 shows redirect_to echoed/surviving", "operator owns the Discord account used for consent"],
+      "request": "Continue D1: approve the Discord consent (DO NOT add any guild), then read the IG callback response Location",
+      "single_variable": "post-OAuth landing (redirect_to honoured after consent?)",
+      "vulnerable_signal": "IG callback 302 Location: https://igqa-r2.invalid/x (off-host honoured after OAuth) => open redirect, ceiling Low",
+      "safe_signal": "Location falls back to a same-origin path or errors",
+      "stop_rule": "consent ONCE; NEVER DELETE /{lang}/discord/bot/guilds/{id}/ on a guild you do not own; never add a guild",
+      "evidence": "IG callback 302 Location raw + HAR; screenshot of consent screen (no guild added)"
+    },
+    {
+      "id": "D3",
+      "item": 6,
+      "auth": "as D2",
+      "preconditions": ["D2 shows a validator exists (only then)"],
+      "request": "Repeat D1-D2 with redirect_to=//igqa-r2.invalid/x and redirect_to=https://www.instant-gaming.com.igqa-r2.invalid/ (arsenal T-0015 parser-variant family)",
+      "single_variable": "redirect_to parser variant (protocol-relative; suffix-confusion host)",
+      "vulnerable_signal": "either variant reaches the .invalid host",
+      "safe_signal": "both stay same-origin",
+      "stop_rule": "only if D2 shows a validator exists; never add a guild",
+      "evidence": "callback Location per variant raw"
+    },
+    {
+      "id": "A2-05",
+      "item": 5,
+      "auth": "controlled A (attacker) + B (victim)",
+      "preconditions": ["BLOCKED: B must own ONE delivered order; a purchase needs EXPLICIT operator approval and the operator enters payment details (no payment abuse); do not fire until B owns a delivered order"],
+      "request": "From A: GET https://www.instant-gaming.com/en/my-orders/<B-orderId>/reveal-image/?i=true&k=<k in the format B's own page uses>. Baseline: A on A's OWN order.",
+      "single_variable": "the order id (B's order) and its k value vs A's own order",
+      "vulnerable_signal": "A receives the game-key image for B's order (per-object action subpath served without the ownership filter, arsenal M-0002) => cross-account game-key disclosure (High)",
+      "safe_signal": "same 404/302 as the parent my-orders family (ownership enforced) => kill. Note: sibling closed /reveal/, /giftcard/, /activate/ with ownership checks (lower prior)",
+      "stop_rule": "ONE object; stop at oracle; revealing a key voids its refund - operator must accept that on A's own baseline order",
+      "evidence": "A-on-A baseline resp + A-on-B modified resp raw + HAR; redact any real key image"
+    },
+    {
+      "id": "getUserGames-hide_games",
+      "item": 4,
+      "auth": "controlled A/B",
+      "preconditions": ["BLOCKED: neither A nor B owns a game; a purchase needs explicit operator approval and the operator enters payment details"],
+      "request": "(When a game is owned) POST /en/user/<handle>/ process=getUserGames with page increment, vs the hide_games setting; check whether getUserGames returns games a hidden profile should not expose",
+      "single_variable": "getUserGames verb vs hide_games=true profile setting",
+      "vulnerable_signal": "getUserGames returns owned-games list for a profile with hide_games enabled (privacy bypass)",
+      "safe_signal": "getUserGames respects hide_games / returns empty",
+      "stop_rule": "BLOCKED until a game is owned; IDOR class was dropped - keep as operator decision",
+      "evidence": "deferred"
+    },
+    {
+      "id": "AL1",
+      "item": 8,
+      "auth": "controlled A or B, NATURAL flow only",
+      "preconditions": ["wait for a NATURAL own new-device verification mail (do NOT force logins to generate it)"],
+      "request": "On the next own new-device verification mail: click the verify-device link in the operator browser via Burp; note 200 vs 302; then GET the link once more",
+      "single_variable": "n/a (observe landing behaviour + token lifetime)",
+      "vulnerable_signal": "link renders 200 at /en/verify-device/<uid>-<hex32>/ AND the token string appears in requests to tk.instant-gaming.com (Wizaly url=), GA collect (page_location) or bam.nr-data.net; second GET still valid => token leaked to third parties + reusable (finding-41 class, Info/Low)",
+      "safe_signal": "302 to a tokenless URL before any third-party script runs, OR token single-use => kill",
+      "stop_rule": "no extra logins to force the mail; search Burp history only; token value masked",
+      "evidence": "verify-device response (200/302) + Burp history filter for the token string in tk/GA/NR requests; second-GET result"
+    },
+    {
+      "id": "CRAWL-A",
+      "item": 9,
+      "auth": "controlled A, LOGGED IN",
+      "preconditions": ["ROUTE done", "A logged in", "follow methodology/AUTH-CRAWL.md A1-A9 safe-click discipline"],
+      "request": "Interactive browser surface-harvest as role A: walk every route/view/state, capture routes, endpoints+params, response-security-headers, bundles+lazy chunks, source maps, client-side-exec sinks, API schema, files, client-state. RECORD state-changing controls, NEVER actuate them.",
+      "single_variable": "n/a (inventory)",
+      "vulnerable_signal": "n/a (produces observables/leads, never findings)",
+      "safe_signal": "n/a",
+      "stop_rule": "inventory never exercise; one record then stop on real PII; no native dialogs; proxy on",
+      "evidence": "routes-A.txt, endpoints.tsv, resp-headers.tsv, js-endpoints.txt, client-sinks.txt, schemas/, flags.txt, files.txt, state.json, ids.txt under the crawl output dir"
+    },
+    {
+      "id": "CRAWL-B",
+      "item": 9,
+      "auth": "controlled B, LOGGED IN",
+      "preconditions": ["ROUTE done", "B logged in", "AUTH-CRAWL.md A1-A9"],
+      "request": "Same harvest as role B (second column of the per-role access map; A/B diff for IDOR/BOLA staging)",
+      "single_variable": "n/a",
+      "vulnerable_signal": "n/a (observables)",
+      "safe_signal": "n/a",
+      "stop_rule": "inventory never exercise; one record then stop on real PII",
+      "evidence": "routes-B.txt + the per-role access map A-vs-B delta"
+    }
+  ]
+}

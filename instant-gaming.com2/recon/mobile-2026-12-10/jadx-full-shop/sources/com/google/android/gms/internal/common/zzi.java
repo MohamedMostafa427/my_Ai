@@ -1,0 +1,29 @@
+package com.google.android.gms.internal.common;
+
+/* JADX INFO: compiled from: r8-map-id-77eeec36c51623496f03e31b2911a7230b7c895a75907ab14cee8adc2b4a3c83 */
+/* JADX INFO: loaded from: classes.dex */
+public class zzi {
+    private final Class zza;
+    private final Object zzb;
+
+    private zzi(Class cls, Object obj) {
+        this.zza = cls;
+        this.zzb = obj;
+    }
+
+    public static zzi zzb(Class cls, Object obj) {
+        return new zzi(cls, obj);
+    }
+
+    public final Class zzc() {
+        return this.zza;
+    }
+
+    public final Object zzd() {
+        return this.zzb;
+    }
+
+    /* synthetic */ zzi(Class cls, Object obj, byte[] bArr) {
+        this(cls, obj);
+    }
+}

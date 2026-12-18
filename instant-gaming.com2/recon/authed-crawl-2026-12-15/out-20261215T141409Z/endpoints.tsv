@@ -1,0 +1,26 @@
+method	host	route	statuses	mimes	count	scope
+DELETE	www.instant-gaming.com	/en/blog/{token}/comments/{id}	204		1	in
+GET	tk.instant-gaming.com	/p/v.gif	200	image/gif	3	in
+GET	tk.instant-gaming.com	/t/i.gif	200	image/gif	9	in
+GET	tk.instant-gaming.com	/t/once.gif	200	image/gif	1	in
+GET	tk.instant-gaming.com	/t/s.gif	200	image/gif	1	in
+GET	www.fb-analytics.com	/	200	text/html	1	in
+GET	www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js	200	application/javascript	1	in
+GET	www.instant-gaming.com	/cdn-cgi/challenge-platform/scripts/jsd/main.js	302		1	in
+GET	www.instant-gaming.com	/en/blog/{token}/	200	text/html	1	in
+GET	www.instant-gaming.com	/en/blog/{token}/comments/	200	application/json	5	in
+GET	www.instant-gaming.com	/en/cart/	200	text/html	1	in
+GET	www.instant-gaming.com	/en/my-orders/	200	text/html	3	in
+GET	www.instant-gaming.com	/en/payment/	200	text/html	1	in
+GET	www.instant-gaming.com	/min/ig-igv2-js-en-cartPage.js	200	application/x-javascript	1	in
+GET	www.instant-gaming.com	/min/ig-igv2-js-en-payment.js	200	application/x-javascript	1	in
+GET	www.instant-gaming.com	/obh8/	304	application/javascript	1	in
+GET	www.instant-gaming.com	/obh8/{token}	200	application/javascript	2	in
+GET	www.instant-gaming.com	/themes/assets/store/barlow-regular-italic.woff2	200	font/woff2	1	in
+POST	www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.{hex}:1797341728:YKlROXI1Jw98BUybwUdUieoKgfzvnboqV9K-Y3uA2Og/{hex}	200	text/plain	1	in
+POST	www.instant-gaming.com	/en/blog/{token}/comments/	201	application/json	1	in
+POST	www.instant-gaming.com	/en/cart/	200	application/json	3	in
+POST	www.instant-gaming.com	/en/my-orders/{id}/	200,404	application/json,text/html	7	in
+POST	www.instant-gaming.com	/en/payment/	200	application/json	1	in
+POST	www.instant-gaming.com	/obh8/ag/g/c	204	text/plain	12	in
+POST	www.instant-gaming.com	/obh8/g/measurement/conversion	200	text/html	1	in

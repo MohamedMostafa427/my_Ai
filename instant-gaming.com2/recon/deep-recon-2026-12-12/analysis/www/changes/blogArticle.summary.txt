@@ -1,0 +1,10 @@
+# ig-igv2-js-en-blogArticle.js vs sib-0803/www-blogArticle.js [primary]
+# lines added 6 removed 14; security-keyword lines: +1 -2
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++464: removedComment.is_moderator_removed = event.is_admin_disable;
+
+## REMOVED (security-keyword lines)
+-461: if (event.is_admin_disable) {
+-467: if (event.is_admin_disable) {

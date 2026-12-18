@@ -1,0 +1,10 @@
+host	scheme	http_code	redirect_url	content_type	size	server	cf_ray	time
+ads.instant-gaming.com	https	403		text/html; charset=iso-8859-1	1353	cloudflare	a6af8f552a5ae281-MRS	0.404322
+api.instant-gaming.com	https	403		text/html; charset=UTF-8	5091	cloudflare	a6af8f5d7c9dc570-MRS	0.230672
+search.instant-gaming.com	https	404		application/json; charset=utf-8	24	cloudflare	a6af8f65380acdbb-MRS	0.276842
+node.igstaff.com	https	ERR(rc=28)	-	-	-	-	-	-
+node.igstaff.com	http	302	https://node.igstaff.com:8443/		0	cloudflare	a6af8fd17e51d63e-CDG	0.267131
+o1.n3.instant-gaming.com	https	ERR(rc=28)	-	-	-	-	-	-
+o1.n3.instant-gaming.com	http	ERR(rc=28)	-	-	-	-	-	-
+o1.news.instant-gaming.com	https	ERR(rc=28)	-	-	-	-	-	-
+o1.news.instant-gaming.com	http	ERR(rc=28)	-	-	-	-	-	-

@@ -1,0 +1,6 @@
+ads.instant-gaming.com
+api.instant-gaming.com
+node.igstaff.com
+o1.n3.instant-gaming.com
+o1.news.instant-gaming.com
+search.instant-gaming.com

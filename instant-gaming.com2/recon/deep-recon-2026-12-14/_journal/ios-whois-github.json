@@ -1,0 +1,108 @@
+{
+ "summary": "A3 passive pass (zero IG-host traffic; Apple/whois/viewdns/1.1.1.1/GitHub only). PROBE 1 iOS: pulled the never-before-cataloged iOS catalogue via iTunes/App Store — exactly 2 apps under dev id 1199040134 \"Instant Gaming Ltd\": com.instantgaming.igapp (v11.0.9, Shopping, IG's own) and com.instantgaming.ios.IGNews (v1.0.12, News) which is a WHITE-LABEL build on the Loyal Foundry / NewsFusion platform (privacy->loyal.app, support@newsfusion.com) so its backend is third-party/out-of-named-scope. Both updated 2026-12-03 (same day as the bulk domain renew). iOS BINARY analysis is BLOCKED (ipatool absent; App Store IPA is FairPlay-encrypted, needs Apple-ID auth + a physical device; floor forbids untrusted IPA mirrors). PROBE 2 WHOIS: current whois for instant-gaming.com + press-start.com is fully GDPR-redacted (DBP/GoDaddy, CF bob+gail) and the viewdns whois-HISTORY endpoint is gated (404) -> pre-GDPR EMAIL reverse BLOCKED; but viewdns reverse-whois on registrant-NAME \"instant gaming\" returned a 14-domain brand estate, of which 4 are genuinely net-new and structurally un-findable by the prior TLD-permutation sweep: instant-gaming.mobi, instantgamingfiable.com (both dormant/non-resolving, fiable in a 2023 expired-domains list), and presstart.co + xbox-gift.com (GoDaddy-registered + GoDaddy DNS + GoDaddy parking/forwarding IPs = probable IG defensive holds, currently parked). None hosts a live app surface; all are OUT OF CURRENT SCOPE -> scope-expansion/ownership-gate leads only. PROBE 3 GitHub: one tight pass (servers.instant-gaming.com, the 4 new domains, NewRelic appID 6048502, api_key/secret/token patterns, repo search) = NO IG-owned repo, NO leaked secret, NO net-new endpoint — fully consistent with the prior osint pass's nothing; all hits are aggregator noise or hobbyist scrapers.",
+ "net_new": [
+  {
+   "item": "com.instantgaming.igapp (iOS app \"Instant Gaming\" v11.0.9, trackId 1199040135)",
+   "kind": "asset",
+   "disposition": "blocked",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/lookup-igapp.json",
+   "ceiling": "iOS binary static/dynamic analysis (secrets, pinned certs, in-binary endpoints) — needs Apple-ID auth + physical/jailbroken device to decrypt FairPlay",
+   "note": "IG's own live iOS app, dev id 1199040134, sellerUrl www.instant-gaming.com, released 2017-01-27, updated 2026-12-03, min iOS 15.6. Identifier is net-new (prior mobile recon was Android-only). In scope conceptually; binary unreachable this pass."
+  },
+  {
+   "item": "com.instantgaming.ios.IGNews (iOS app \"Instant Gaming News\" v1.0.12, trackId 6471596011)",
+   "kind": "asset",
+   "disposition": "confirmed-new",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/appstore-ignews.html",
+   "note": "WHITE-LABEL on Loyal Foundry / NewsFusion platform: App Store privacy->https://www.loyal.app/privacy-policy, support->support@newsfusion.com, publisher 'Loyal Foundry, Inc.'. News app data flows through loyal.app/newsfusion.com (third-party, NOT in named scope). Updated 2026-12-03."
+  },
+  {
+   "item": "iOS developer id 1199040134 'Instant Gaming Ltd' (apps.apple.com/us/developer/instant-gaming-ltd/id1199040134)",
+   "kind": "asset",
+   "disposition": "confirmed-new",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/lookup-developer-us.json",
+   "note": "Full catalogue enumerated = exactly the 2 apps above; no hidden/third iOS app."
+  },
+  {
+   "item": "loyal.app / newsfusion.com / 'Loyal Foundry, Inc.'",
+   "kind": "host",
+   "disposition": "confirmed-new",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/appstore-ignews.html",
+   "note": "Vendor platform powering the IG News iOS (and likely Android) app. OUT OF NAMED SCOPE (third-party). Mapping/informational — explains where IG News app data actually goes."
+  },
+  {
+   "item": "xbox-gift.com",
+   "kind": "host",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/viewdns-reverse-ig-domains.tsv",
+   "note": "Reverse-whois registrant-name 'instant gaming'. Created 2013-07-20 GoDaddy; 1.1.1.1 NS=domaincontrol.com, A=3.33.130.190,15.197.148.33 (GoDaddy parking/forwarding). Probable IG defensive hold (gift-card/product theme, matches abonnement-xbox estate). Parked, no live app. OUT OF CURRENT SCOPE -> ownership-gate+scope decision."
+  },
+  {
+   "item": "presstart.co",
+   "kind": "host",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/viewdns-reverse-ig-domains.tsv",
+   "note": "Reverse-whois registrant-name 'instant gaming'. Created 2011-02-13 GoDaddy; same GoDaddy parking/forwarding IPs as xbox-gift.com. No-hyphen press-start variant, probable IG defensive hold. Parked, no live app. OUT OF CURRENT SCOPE."
+  },
+  {
+   "item": "instantgamingfiable.com",
+   "kind": "host",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/viewdns-reverse-ig-domains.tsv",
+   "note": "Reverse-whois registrant-name 'instant gaming'. Created 2022-07-12 Namecheap; does NOT resolve (no NS/A) and appears in a GitHub 2023-09 expired-domains list -> likely lapsed/dropped. 'fiable'=FR reliable (reputation/SEO landing). Watch for re-registration/takeover. OUT OF CURRENT SCOPE."
+  },
+  {
+   "item": "instant-gaming.mobi",
+   "kind": "host",
+   "disposition": "dormant",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/viewdns-reverse-ig-domains.tsv",
+   "note": "Reverse-whois registrant-name 'instant gaming'. Created 2017-12-08, registrar DANESCO TRADING LTD (Cyprus reseller — only estate member not GoDaddy/Namecheap); does NOT resolve (no NS/A). Dormant/undelegated. OUT OF CURRENT SCOPE."
+  }
+ ],
+ "confirmed_complete": [
+  "iOS app catalogue fully enumerated: iTunes search (US+FR) + developer-id lookup all agree on exactly 2 apps under 'Instant Gaming Ltd' (id 1199040134); no hidden third iOS app. Core metadata (bundleId/version/seller/trackViewUrl/dev-site) captured for both.",
+  "Current whois pulled for both instant-gaming.com and press-start.com; both fully GDPR-redacted (Domains By Proxy/GoDaddy, Cloudflare bob+gail NS) — no registrant email exposed, corroborates common management (expiries 2027-12-02 / 2029-12-02).",
+  "viewdns reverse-whois on registrant-name 'instant gaming' retrieved + parsed the full 14-domain estate; every candidate deduped against recon/osint-estate-2026-12-14/brand-sweep.tsv + deep-recon-2026-12-12 + project memory.",
+  "GitHub pass clean and dedup-consistent with the 2026-12-14 osint pass: 11 code/repo queries (incl. the 4 new domains, servers.instant-gaming.com, NewRelic appID 6048502, api_key/secret/token patterns) yielded no IG-owned repo, no leaked secret, no net-new endpoint; the one community 'instantgaming-api' repo is a public-site scraper."
+ ],
+ "counts": {
+  "ios_apps": 2,
+  "ios_developer_ids": 1,
+  "ios_binary_analyzed": 0,
+  "reverse_whois_domains_total": 14,
+  "reverse_whois_net_new": 4,
+  "net_new_vendor_mappings": 1,
+  "github_queries": 11,
+  "github_net_new_assets": 0,
+  "github_secrets_found": 0,
+  "net_new_items_total": 8,
+  "ig_host_requests": 0
+ },
+ "gaps": [
+  "iOS BINARY ANALYSIS BLOCKED (the iOS blocker the task flagged): ipatool not installed; App Store IPA is FairPlay-encrypted and requires Apple-ID authentication + a physical/jailbroken iOS device to decrypt; floor forbids downloading untrusted IPA mirrors. So in-binary secrets, pinned certs, and private endpoints of com.instantgaming.igapp remain unreached — unlike the Android APKs (recon/mobile-2026-12-10/). Needs an operator-provided Apple ID + device to close.",
+  "WHOIS-HISTORY / pre-GDPR registrant EMAIL BLOCKED: viewdns.info whoishistory endpoint returned HTTP 404 (free-tier gated) and no whoxy/securitytrails key is available, so reverse-whois by EMAIL was not possible — only registrant-NAME reverse worked. A paid whois-history/reverse-email source (whoxy, SecurityTrails, DomainTools) would likely extend the estate and surface the actual registrant address.",
+  "The 4 net-new domains were only resolved via public resolver (NS/A ownership signal) — deliberately NOT fingerprinted/probed further because they are OUT OF CURRENT SCOPE and 2 of 4 do not resolve. Their purpose/content is inferred (parked/defensive), not observed. Operator ownership-gate + a scope-expansion decision needed before any of them can be tested.",
+  "viewdns reported '15 domains' but only 14 distinct parsed from the table (the 15th is a duplicate/self-count artifact in the HTML) — minor, raw page saved for re-check at whois/viewdns-reverse-ig.html.",
+  "App Store 'App Privacy' data-collection labels were scanned for third-party SDK/domain names but the page exposes only data-type categories, not vendor hostnames; apparent 'adjust'/'segment' hits were confirmed false positives (release-notes/marketing copy)."
+ ],
+ "raw_persisted": [
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/MANIFEST.md",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/lookup-igapp.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/lookup-ignews.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/lookup-developer-us.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/search-us.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/search-fr.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/appstore-igapp.html",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/appstore-ignews.html",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/current-instant-gaming.com.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/current-press-start.com.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/viewdns-reverse-ig.html",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/viewdns-reverse-ig-domains.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/viewdns-history-ig.html",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/ownership-gate-dns.txt",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/github/repos-instant-gaming.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/github/servers-ig.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/github/nr-6048502.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/github/unofficial-api-dump.txt"
+ ]
+}

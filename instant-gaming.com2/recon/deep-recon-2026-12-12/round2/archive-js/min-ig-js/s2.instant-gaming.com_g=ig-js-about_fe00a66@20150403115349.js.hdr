@@ -1,0 +1,40 @@
+# wayback id_ fetch: https://web.archive.org/web/20150403115349id_/http://s2.instant-gaming.com/min/g=ig-js-about&fe00a66
+# final: https://web.archive.org/web/20150403115349id_/http://s2.instant-gaming.com/min/g=ig-js-about&fe00a66
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:09:26 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Fri, 03 Apr 2015 11:53:49 GMT
+x-archive-orig-connection: close
+x-archive-orig-expires: Fri, 03 Apr 2015 12:23:49 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-last-modified: Thu, 02 Apr 2015 13:22:01 GMT
+x-archive-orig-etag: W/"pub1427980921;gz"
+x-archive-orig-cache-control: max-age=1800
+x-archive-orig-server: cloudflare-nginx
+x-archive-orig-cf-ray: 1d14934196e8071f-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Fri, 03 Apr 2015 11:53:49 GMT
+link: <http://s2.instant-gaming.com/min/g=ig-js-about&fe00a66>; rel="original", <https://web.archive.org/web/timemap/link/http://s2.instant-gaming.com/min/g=ig-js-about&fe00a66>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/http://s2.instant-gaming.com/min/g=ig-js-about&fe00a66>; rel="timegate", <https://web.archive.org/web/20150403115349/http://s2.instant-gaming.com/min/g=ig-js-about&fe00a66>; rel="first memento"; datetime="Fri, 03 Apr 2015 11:53:49 GMT", <https://web.archive.org/web/20150403115349/http://s2.instant-gaming.com/min/g=ig-js-about&fe00a66>; rel="memento"; datetime="Fri, 03 Apr 2015 11:53:49 GMT", <https://web.archive.org/web/20150403115349/http://s2.instant-gaming.com/min/g=ig-js-about&fe00a66>; rel="last memento"; datetime="Fri, 03 Apr 2015 11:53:49 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: WIDE-20150403110223-crawl800/WIDE-20150403112852-05302.warc.gz
+server-timing: captures_list;dur=0.458172, exclusion.robots;dur=0.046367, exclusion.robots.policy;dur=0.034471, esindex;dur=0.007710, cdx.remote;dur=9.520962, LoadShardBlock;dur=1470.683675, Locations.resolve;dur=422.547102, PetaboxLoader3.datanode;dur=1147.118211, load_resource;dur=330.717289
+x-app-server: wwwb-app206-dc6
+x-ts: 200
+x-tr: 1833
+server-timing: TR;dur=0,Tw;dur=438,Tc;dur=7
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

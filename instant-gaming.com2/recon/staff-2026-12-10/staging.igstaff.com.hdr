@@ -1,0 +1,10 @@
+HTTP/2 403 
+date: Thu, 10 Dec 2026 09:37:58 GMT
+content-type: text/html; charset=iso-8859-1
+server: cloudflare
+set-cookie: ig_pid=a888dfb9ddca4b1e; path=/
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4l%2ByHNQcmNC%2Bx5920j3OfUbTcWIkrraxzs5hyIlUbtq8%2BuRnCIzEJQ6pKsDVAL6aDcMq5X8rsqBlsyE7ZhqFTetJf7SW8jy0UTuQ654U2dBdTg%2F2INYUS%2BUVNObZDE4i7MNavak%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a67b4624487fb159-ZRH
+

@@ -1,0 +1,8 @@
+item	value	same_origin	evidence	confidence
+getAPIUrl builder	`${r()}${T()}/${apiBase}/${e}`	yes	beautified/news_DXb2zgSG.js:2332	observed
+r() getNewsDomain(false)	https://${window.location.host} (= https://news.instant-gaming.com, no lang appended when arg falsy)	yes	beautified/news_DXb2zgSG.js:2185-2190	observed
+T() lang path	/${lang}  e.g. /en	n/a	beautified/news_DXb2zgSG.js:2360-2362	observed
+apiBase	api	n/a	analysis/other/config.tsv (inline/news_en_06...js)	observed
+resolved API base	https://news.instant-gaming.com/{lang}/api/<path>	yes	DXb2zgSG.js:2332 + config.tsv	observed
+ofetch baseURL on $fetch wrapper	none (request is absolute URL built by getAPIUrl)	n/a	beautified/news_DXb2zgSG.js:219 (baseURL branch skipped when absent)	inferred
+dot-segment resolver	native browser URL parser (fetch(absoluteString)); ofetch does not touch request when no baseURL/options.query	n/a	DXb2zgSG.js:219	inferred

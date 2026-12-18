@@ -1,0 +1,97 @@
+01net.instant-gaming.com [NOERROR] (no A/CNAME)
+admin.igstaff.com [NXDOMAIN] (no A/CNAME)
+ads.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+airflow2.ig.team [NXDOMAIN] (no A/CNAME)
+airflow.igstaff.com [NXDOMAIN] (no A/CNAME)
+airflow.ig.team [NXDOMAIN] (no A/CNAME)
+airflow-old.ig.team [NXDOMAIN] (no A/CNAME)
+api.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+auth.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+auth.staging.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+bastien-26032024.instant-gaming.com [NOERROR] (no A/CNAME)
+battleroyal.igstaff.com [NXDOMAIN] (no A/CNAME)
+cc.igstaff.com [NXDOMAIN] (no A/CNAME)
+cc.ig.team [NXDOMAIN] (no A/CNAME)
+cftest.staging.igstaff.com [A] 172.67.74.124;104.26.6.4;104.26.7.4
+clutch.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+consent-api.instant-gaming.com [A] 192.178.203.121
+consent-api.instant-gaming.com [CNAME] ghs.googlehosted.com
+consent-api.staging.instant-gaming.com [A] 192.178.202.121
+consent-api.staging.instant-gaming.com [CNAME] ghs.googlehosted.com
+divi-25032024.instant-gaming.com [NOERROR] (no A/CNAME)
+divi-network-tmp.instant-gaming.com [NOERROR] (no A/CNAME)
+dmarc.instant-gaming.com [NOERROR] (no A/CNAME)
+email.email.instant-gaming.com [A] 34.102.239.211
+email.email.instant-gaming.com [CNAME] mailgun.org
+emailing.instant-gaming.com [NOERROR] (no A/CNAME)
+email.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+email.news.instant-gaming.com [A] 34.110.180.34
+email.news.instant-gaming.com [CNAME] mailgun.org
+email.n.instant-gaming.com [A] 34.110.180.34
+email.n.instant-gaming.com [CNAME] mailgun.org
+email.test-email.instant-gaming.com [A] 34.110.180.34
+email.test-email.instant-gaming.com [CNAME] mailgun.org
+etcwmg.instant-gaming.com [NOERROR] (no A/CNAME)
+fps.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+gitlab.ig.team [A] 193.19.211.29
+gitlab-registry.ig.team [A] 193.19.211.29
+gitlab-registry.ig.team [CNAME] gitlab.ig.team
+ig-httpd.ig.ig-prod.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+int.igstaff.com [NXDOMAIN] (no A/CNAME)
+local.instant-gaming.com [NOERROR] (no A/CNAME)
+metabase23.ig.team [NXDOMAIN] (no A/CNAME)
+metabase2.ig.team [NXDOMAIN] (no A/CNAME)
+metabase.igstaff.com [A] 104.26.7.4;104.26.6.4;172.67.74.124
+metabase.ig.team [NXDOMAIN] (no A/CNAME)
+metabase-old.ig.team [NXDOMAIN] (no A/CNAME)
+m.igstaff.com [NXDOMAIN] (no A/CNAME)
+mlflow.igstaff.com [NXDOMAIN] (no A/CNAME)
+n2.instant-gaming.com [NOERROR] (no A/CNAME)
+n3.instant-gaming.com [NOERROR] (no A/CNAME)
+n8n.igstaff.com [NXDOMAIN] (no A/CNAME)
+n8n.ig.team [NXDOMAIN] (no A/CNAME)
+news.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+n.instant-gaming.com [NOERROR] (no A/CNAME)
+node.igstaff.com [A] 104.26.6.4;172.67.74.124;104.26.7.4
+node.ig.team [A] 172.67.72.167;104.26.9.213;104.26.8.213
+node-staging.igstaff.com [A] 172.67.74.124;104.26.7.4;104.26.6.4
+node-staging.ig.team [NXDOMAIN] (no A/CNAME)
+o1.n3.instant-gaming.com [A] 167.89.51.161
+o1.news.instant-gaming.com [A] 167.89.51.161
+prod.ig.team [NXDOMAIN] (no A/CNAME)
+prometheus.prod.ig.team [NXDOMAIN] (no A/CNAME)
+prometheus.staging.ig.team [NXDOMAIN] (no A/CNAME)
+rancher2.igstaff.com [NXDOMAIN] (no A/CNAME)
+rancher2.ig.team [NXDOMAIN] (no A/CNAME)
+rancher.ig.team [NXDOMAIN] (no A/CNAME)
+s1.gaming-cdn.com [NXDOMAIN] (no A/CNAME)
+s1.instant-gaming.com [NOERROR] (no A/CNAME)
+s2.gaming-cdn.com [NXDOMAIN] (no A/CNAME)
+s2.instant-gaming.com [NOERROR] (no A/CNAME)
+s3.gaming-cdn.com [NXDOMAIN] (no A/CNAME)
+s3.instant-gaming.com [NOERROR] (no A/CNAME)
+search.instant-gaming.com [A] 104.18.5.124;104.18.4.124
+server.instant-gaming.com [NOERROR] (no A/CNAME)
+servers.instant-gaming.com [NOERROR] (no A/CNAME)
+staart.igstaff.com [NXDOMAIN] (no A/CNAME)
+staging.fb-analytics.com [A] 172.67.161.19;104.21.90.200
+staging.gaming-cdn.com [NOERROR] (no A/CNAME)
+staging.igstaff.com [A] 104.26.6.4;172.67.74.124;104.26.7.4
+staging.ig.team [NXDOMAIN] (no A/CNAME)
+staging.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+staging-news.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+staging.news.instant-gaming.com [NOERROR] (no A/CNAME)
+tk.instant-gaming.com [A] 15.188.0.5;15.224.97.64
+tk.instant-gaming.com [CNAME] tk-instant-gaming-com.wizaly.net
+track.instant-gaming.com [NOERROR] (no A/CNAME)
+ufo.instant-gaming.com [NOERROR] (no A/CNAME)
+whw.igstaff.com [NXDOMAIN] (no A/CNAME)
+wildcard.staging.gaming-cdn.com [A] 104.18.15.72;104.18.14.72
+wildcard.staging.ig.team [NXDOMAIN] (no A/CNAME)
+wildcard.staging.instant-gaming.com [A] 104.18.4.124;104.18.5.124
+ww45.igstaff.com [NXDOMAIN] (no A/CNAME)
+www.fb-analytics.com [A] 104.21.90.200;172.67.161.19
+www.gaming-cdn.com [A] 104.18.15.72;104.18.14.72
+www.igstaff.com [NXDOMAIN] (no A/CNAME)
+www.ig.team [NXDOMAIN] (no A/CNAME)
+www.instant-gaming.com [A] 104.18.5.124;104.18.4.124

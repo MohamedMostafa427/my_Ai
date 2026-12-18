@@ -1,0 +1,20 @@
+[
+ {
+  "family": "tk-debug",
+  "item": "tk.instant-gaming.com/50326/_debug.js",
+  "n_captures": 31,
+  "newest_any_ts": "20261119201030",
+  "newest_any_status": "404",
+  "first_ts": "20260110021903",
+  "status_counts": {
+   "404": 31
+  },
+  "n_200": 0,
+  "n_200_digests": 0,
+  "newest_200_ts": "",
+  "newest_200_digest": "",
+  "newest_200_original": "",
+  "skipped": [],
+  "result": "NO-200"
+ }
+]

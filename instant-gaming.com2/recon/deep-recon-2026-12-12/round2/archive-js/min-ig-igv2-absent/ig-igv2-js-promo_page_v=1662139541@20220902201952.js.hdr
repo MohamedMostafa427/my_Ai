@@ -1,0 +1,43 @@
+# wayback id_ fetch: https://web.archive.org/web/20220902201952id_/https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541
+# final: https://web.archive.org/web/20220902201952id_/https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:12:12 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Fri, 02 Sep 2022 20:19:52 GMT
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: keep-alive
+x-archive-orig-expires: Fri, 02 Sep 2022 20:49:52 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-cache-control: max-age=2678400
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Fri, 02 Sep 2022 17:25:02 GMT
+x-archive-orig-etag: W/"pub1662139502;gz"
+x-archive-orig-cf-cache-status: MISS
+x-archive-orig-server: cloudflare
+x-archive-orig-cf-ray: 7448f16cfb4d163a-DME
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Fri, 02 Sep 2022 20:19:52 GMT
+link: <https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541>; rel="original", <https://web.archive.org/web/timemap/link/https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541>; rel="timegate", <https://web.archive.org/web/20220902201952/https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541>; rel="first memento"; datetime="Fri, 02 Sep 2022 20:19:52 GMT", <https://web.archive.org/web/20220902201952/https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541>; rel="memento"; datetime="Fri, 02 Sep 2022 20:19:52 GMT", <https://web.archive.org/web/20220902201952/https://www.instant-gaming.com/min/ig-igv2-js-promo_page.js?v=1662139541>; rel="last memento"; datetime="Fri, 02 Sep 2022 20:19:52 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: archiveteam_urls_20220902202042_370d1d71/urls_20220902202042_370d1d71.1650286618.megawarc.warc.zst
+server-timing: captures_list;dur=0.482314, exclusion.robots;dur=0.061592, exclusion.robots.policy;dur=0.050224, esindex;dur=0.008034, cdx.remote;dur=7.197568, LoadShardBlock;dur=173.415402, PetaboxLoader3.datanode;dur=251.266746, load_resource;dur=510.172891, Locations.resolve;dur=275.090611, loaddict;dur=143.665002
+x-app-server: wwwb-app241-dc8
+x-ts: 200
+x-tr: 709
+server-timing: TR;dur=0,Tw;dur=393,Tc;dur=2
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

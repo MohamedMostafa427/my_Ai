@@ -1,0 +1,56 @@
+# srv-03 — layer map. Unauth curl --path-as-is, no cookies, >=2 s apart.
+### M1
+PUT /en/blog/23568-the-highest-rated-video-games-of-2026/comments/1 HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+Content-Length: 0
+
+### M2
+OPTIONS /en/blog/23568-the-highest-rated-video-games-of-2026/comments/ HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+
+### M3
+PUT /en/ HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+Content-Length: 0
+
+### M4 (curl -X TRACE only)
+TRACE /en/ HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+
+### M5
+GET /themes/igv2/js%2fvue.min.js HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+
+### M6
+GET /server-status HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+
+### M7
+GET /server-info HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+
+### M8
+GET /icons/README HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+
+### M9 (8500 x 'a')
+GET /robots.txt HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+X-Igqa-Pad: {{8500_x_a}}
+
+### M10
+GET /%0d%0aX-Igqa-Crlf:%20{{N10}} HTTP/1.1
+Host: www.instant-gaming.com
+User-Agent: {{UA}}
+
+### cleanup
+# none (read-only / rejected methods; M1 PUT is rejected by Apache before PHP — proven T1-5)

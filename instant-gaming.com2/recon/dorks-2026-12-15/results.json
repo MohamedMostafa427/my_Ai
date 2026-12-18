@@ -1,0 +1,90 @@
+{
+  "pass": "dorks-2026-12-15",
+  "mode": "passive-only (search-engine snippets + third-party pages; no IG-owned host requested)",
+  "engine_note": "WebSearch backend ignores site:/ext:/intitle:/inurl:/OR operators (it returned www.instant-gaming.com hits for -site:www, and off-domain hits for site:igstaff.com / site:ig.team / site:gaming-cdn.com / site:postman.com / site:pastebin.com). So a 'no hit' from this backend is a WEAK negative, not proof of absence in the Google/Bing index.",
+  "queries": [
+    {"id": "Q01", "family": "apex-non-www", "query": "site:instant-gaming.com -site:www.instant-gaming.com",
+     "hits": [
+       {"url": "https://www.instant-gaming.com/en/docs/bugbounty/", "snippet": "Bug Bounty program limited to public scopes: Instant-Gaming.com and every subdomain publicly discoverable; Public APIs; mobile apps", "note": "known; www not excluded by engine"},
+       {"url": "https://www.instant-gaming.com/en/l/toty25", "snippet": "(title only)", "note": "landing page /en/l/<slug>"},
+       {"url": "https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne", "snippet": "extension helps detect best offers as you browse", "note": "known (linked from www)"},
+       {"url": "https://semrush.com/website/instant-gaming.com/overview", "snippet": "traffic stats", "note": "noise"}
+     ], "net_new": []},
+    {"id": "Q02", "family": "docs-pages", "query": "site:instant-gaming.com inurl:docs api",
+     "hits": [
+       {"url": "https://www.instant-gaming.com/en/docs/bugbounty/", "snippet": "Public APIs listed in scope"},
+       {"url": "https://www.instant-gaming.com/es/docs/bugbounty/", "snippet": "same, ES"}
+     ], "net_new": [], "note": "no /docs/api, /docs/guidelines or /docs/banners page indexed in this backend"},
+    {"id": "Q03", "family": "ext:env|log|sql|bak|conf|yml", "query": "site:instant-gaming.com ext:env OR ext:log OR ext:sql OR ext:bak OR ext:conf OR ext:yml",
+     "status": "NOT EXECUTED - search tool declined the query", "hits": []},
+    {"id": "Q04", "family": "ext:pdf|xls|xlsx|doc|docx", "query": "site:instant-gaming.com ext:pdf OR ext:xls OR ext:xlsx OR ext:doc OR ext:docx",
+     "hits": [{"url": "https://www.instant-gaming.com/fr/1858-acheter-cle-nintendo-dragon-quest-viii-journey-of-the-cursed-king-3ds/?igr=tests", "snippet": "product page", "note": "noise"}],
+     "net_new": [], "note": "only HTML pages returned; no document files indexed"},
+    {"id": "Q05", "family": "intitle:index of", "query": "site:instant-gaming.com intitle:\"index of\"",
+     "hits": [
+       {"url": "https://www.instant-gaming.com/en/241-test-f1-2013/?igr=tests", "snippet": "engine flagged indexed text as containing XSS test payloads", "note": "user-generated content carrying other researchers' payloads; not a directory listing"}
+     ], "net_new": []},
+    {"id": "Q06", "family": "api-docs", "query": "site:instant-gaming.com inurl:swagger OR inurl:openapi OR inurl:api-docs OR inurl:graphql",
+     "hits": [
+       {"url": "https://api.apify.com/v2/acts/a59EnO0urIaVn51TQ/builds/VSpdbL9KPItAS3EiE/openapi.json", "snippet": "OpenAPI of third-party 'Instant Gaming Scraper' actor (unofficial)"},
+       {"url": "https://api.apify.com/v2/acts/a59EnO0urIaVn51TQ/builds/yM7xgFTfi4QvdYm5t/openapi.json", "snippet": "same"}
+     ], "net_new": [], "note": "no swagger/openapi/graphql on any IG apex indexed"},
+    {"id": "Q07", "family": "admin/debug inurl", "query": "site:instant-gaming.com inurl:backoffice OR inurl:admin OR inurl:phpinfo OR inurl:debug OR inurl:obsidian OR inurl:ufo",
+     "status": "NOT EXECUTED - search tool declined the query", "hits": []},
+    {"id": "Q08", "family": "apex igstaff.com", "query": "site:igstaff.com", "hits": [], "note": "operator ignored; all hits unrelated staffing firms"},
+    {"id": "Q09", "family": "apex ig.team", "query": "site:ig.team", "hits": [], "note": "operator ignored; all hits esports 'IG' teams"},
+    {"id": "Q10", "family": "apex gaming-cdn.com", "query": "site:gaming-cdn.com", "hits": [], "note": "operator ignored; generic gaming-CDN vendors"},
+    {"id": "Q11", "family": "apex igstaff.com", "query": "\"igstaff.com\"", "hits": [], "note": "no page mentions the domain"},
+    {"id": "Q12", "family": "apex gaming-cdn.com", "query": "\"gaming-cdn.com\" instant gaming", "hits": [], "note": "no page ties the string"},
+    {"id": "Q13", "family": "apex ig.team", "query": "\"ig.team\" instant gaming",
+     "hits": [{"url": "https://instant-gaming.com/user/Tokyo22", "snippet": "public user profile", "note": "known /user/<handle> surface; individual not profiled"}], "net_new": []},
+    {"id": "Q14", "family": "keys/partner api", "query": "\"instant-gaming\" \"partner api\" OR \"affiliate api\" OR \"api key\"",
+     "hits": [
+       {"url": "https://www.instant-gaming.com/da/fortrolighedspolitik/", "snippet": "privacy policy: personal data processed to perform partnership agreement; partner billing info"},
+       {"url": "https://ui.awin.com/merchant-profile/131686", "snippet": "(title only) - Awin merchant profile; merchant identity not confirmed from snippet"}
+     ], "net_new": ["awin merchant-profile 131686 (unverified owner)"]},
+    {"id": "Q15", "family": "docs-pages", "query": "instant-gaming.com \"docs/api\"",
+     "hits": [{"url": "https://www.instant-gaming.com/en/1307-test-chromagun/?igr=tests", "snippet": "product page", "note": "noise"}], "net_new": []},
+    {"id": "Q16", "family": "docs-pages", "query": "instant-gaming.com docs guidelines banners partner affiliate",
+     "hits": [
+       {"url": "https://www.cuelinks.com/campaigns/instant-gaming-affiliate-program", "snippet": "Instant-Gaming affiliate campaign; media: Text Link, Banner; 'This Campaign has been paused by the advertiser'"},
+       {"url": "https://ui.awin.com/merchant-profile-terms/124146/brand", "snippet": "(title only) - Awin merchant terms; owner unverified"}
+     ], "net_new": ["cuelinks campaign (affiliate-network footprint)"]},
+    {"id": "Q17", "family": "docs-pages", "query": "instant gaming affiliate program API product feed igr partner documentation",
+     "hits": [
+       {"url": "https://shopper.com/partnerships/instant-gaming-com-affiliate-program", "snippet": "aggregator listing of IG affiliate program"},
+       {"url": "https://www.instant-gaming.com/en/discord/bot/", "snippet": "Discord bot page: affiliate links and purchase alerts tied to them", "note": "known surface"}
+     ], "net_new": []},
+    {"id": "Q18", "family": "postman", "query": "site:postman.com instant-gaming", "hits": [], "note": "operator ignored; no postman.com IG collection"},
+    {"id": "Q19", "family": "postman", "query": "postman \"instant-gaming.com\" collection", "hits": [], "note": "only PlayFab/GameLift/IDCGames collections"},
+    {"id": "Q20", "family": "postman", "query": "\"X-IG-NONCE\" OR \"X-IG-Download-Token\"", "hits": [], "note": "only Instagram X-IG-* headers (X-IG-App-ID etc.) - unrelated; IG-custom headers not public anywhere indexed"},
+    {"id": "Q21", "family": "postman", "query": "site:postman.com igstaff", "hits": [], "note": "generic Postman docs only"},
+    {"id": "Q22", "family": "postman", "query": "WebFetch https://www.postman.com/search?q=instant-gaming&scope=public&type=all", "hits": [], "note": "JS-only shell, no server-rendered results - INCONCLUSIVE (needs browser on postman.com, third-party host)"},
+    {"id": "Q23", "family": "postman", "query": "postman.com workspace \"instant gaming\" OR \"instantgaming\" api requests", "hits": [], "note": "none"},
+    {"id": "Q24", "family": "swaggerhub", "query": "swaggerhub instant-gaming OR \"instant gaming\" api", "hits": [], "note": "only Apify scraper spec + unrelated SwaggerHub game APIs (devgram, scill)"},
+    {"id": "Q25", "family": "rapidapi", "query": "rapidapi \"instant gaming\" api", "hits": [], "note": "no IG listing"},
+    {"id": "Q26", "family": "apis.guru", "query": "apis.guru instant-gaming", "hits": [], "note": "none"},
+    {"id": "Q27", "family": "apis.guru", "query": "WebFetch https://api.apis.guru/v2/providers.json grep instant|igstaff|ig.team|gaming-cdn", "hits": [], "note": "no provider match (clean negative, authoritative list)"},
+    {"id": "Q28", "family": "paste", "query": "site:pastebin.com instant-gaming.com", "hits": [], "note": "operator ignored; engine flagged indexed IG/review pages containing 'javascript:prompt(1)' strings (UGC researcher payloads)"},
+    {"id": "Q29", "family": "paste", "query": "site:gist.github.com instant-gaming.com",
+     "hits": [{"url": "https://github.com/instgame", "snippet": "(title only) GitHub account 'instgame'", "note": "ownership unknown; likely unrelated"}], "net_new": []},
+    {"id": "Q30", "family": "paste", "query": "\"partners-files\" instant-gaming",
+     "hits": [{"url": "https://news.instant-gaming.com/en/articles/15475-instant-gaming-and-nexus-mods-have-become-partners", "snippet": "IG integrated into Nexus Mods: per-game insert to purchase at best price + banners for latest releases", "note": "not opened (IG host); snippet only"}],
+     "net_new": ["Nexus Mods partner integration (per-game purchase insert/widget)"]},
+    {"id": "Q31", "family": "paste", "query": "site:jsfiddle.net OR site:codepen.io instant-gaming.com", "hits": [], "note": "none"},
+    {"id": "Q32", "family": "api-paths", "query": "\"instant-gaming.com/api\" OR \"instant-gaming.com/en/api\" OR \"instant-gaming.com/feed\"", "hits": [], "note": "none"},
+    {"id": "Q33", "family": "paste/widget", "query": "instant gaming partner widget embed nexus mods igr script",
+     "hits": [{"url": "https://extscope.org/extension/lbnoedlobifdhbpjkcfhcbdcjhampmne", "snippet": "extension injects IG price/deal widget on other sites"}], "net_new": []},
+    {"id": "Q34", "family": "bucket", "query": "\"com.instant-gaming\" s3 bucket", "hits": [], "note": "no public reference to com.instant-gaming.* bucket names"},
+    {"id": "Q35", "family": "apex igstaff.com", "query": "\"igstaff\" instant gaming", "hits": [], "note": "none"},
+    {"id": "Q36", "family": "paste", "query": "pastebin \"igstaff.com\" OR \"ig.team\" OR \"gaming-cdn.com\"",
+     "hits": [{"url": "https://any.run/report/39c9d296d67de48a1f471a60e0b0ebe7c4fd684979761e8fa081d23992698ff8/0160bab7-ec47-417f-8f4a-1615c39dfc1b", "snippet": "ANY.RUN sandbox task, submitted URL https://ig.team:7000, 2023-04-01 16:33 UTC, verdict label 'Malicious activity' but 'No malicious indicators' / 'No threats detected'; firefox 'Connects to unusual port'; no contacted IPs/HTTP/cert listed"}],
+     "net_new": ["ig.team:7000 (historical, 2023-04-01) - a non-standard-port service on the ig.team apex"]}
+  ],
+  "third_party_fetches": [
+    {"url": "https://apify.com/parseforge/instant-gaming-scraper", "extract": "only IG path referenced: /en/search/?query=<q>; claims 'official site has no public API'"},
+    {"url": "https://api.apis.guru/v2/providers.json", "extract": "no IG provider"},
+    {"url": "https://www.postman.com/search?q=instant-gaming&scope=public&type=all", "extract": "JS shell only"},
+    {"url": "https://any.run/report/39c9d296d67de48a1f471a60e0b0ebe7c4fd684979761e8fa081d23992698ff8/0160bab7-ec47-417f-8f4a-1615c39dfc1b", "extract": "see Q36"}
+  ]
+}

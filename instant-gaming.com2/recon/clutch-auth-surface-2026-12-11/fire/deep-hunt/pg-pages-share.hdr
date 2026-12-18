@@ -1,0 +1,24 @@
+HTTP/1.1 200 Connection established
+
+HTTP/1.1 404 Not Found
+Date: Fri, 11 Dec 2026 17:27:27 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 100
+Connection: keep-alive
+Cache-Control: no-store
+content-security-policy: default-src 'none'; frame-ancestors 'none'
+cross-origin-resource-policy: same-site
+referrer-policy: no-referrer
+Server: cloudflare
+strict-transport-security: max-age=63072000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-railway-request-id: 6rmXi4KWQayANOb7s_GTAg
+x-request-id: e1bec8a8e4c8061f3181db1a
+x-hikari-trace: cdg1.e9jw
+x-railway-edge: cdg1
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=HwleXdyEUhx4zouwDf99pNqLG8wA76bMWof1Yi3Xfy4-1797010047.6755714-1.0.1.1-b_.0c8i0xJMCWwh1BtWlMJtW2kmALuc_x6AoR8F2s5SN3B0M_9AFd.mbL9tKLiickyUgfv5h6MdNO7n6H4kbxx6wyC8Mv1bdzYmNaj8f5Jyzvh4jhgDQQzEl4VfdMJM3; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Fri, 11 Dec 2026 17:57:27 GMT
+CF-RAY: a686333df8dc83cc-MRS
+alt-svc: h3=":443"; ma=86400
+

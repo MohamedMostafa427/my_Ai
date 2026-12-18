@@ -1,0 +1,24 @@
+HTTP/1.1 200 Connection established
+
+HTTP/1.1 307 Temporary Redirect
+Date: Fri, 11 Dec 2026 17:30:16 GMT
+Content-Type: text/html; charset=utf-8
+Connection: keep-alive
+content-security-policy: default-src 'none'; frame-ancestors 'none'
+cross-origin-resource-policy: same-site
+location: /evil.example/
+referrer-policy: no-referrer
+Server: cloudflare
+strict-transport-security: max-age=63072000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-railway-request-id: 0MY-rxgQRsaAUjmIEuroCg
+x-request-id: 0cc9db6ed3811bf205042fa1
+x-hikari-trace: cdg1.e9jw
+x-railway-edge: cdg1
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=981QaxJ5hqtrRAsxzM0oae.I7QrYEcsMqmHUXFBEvC4-1797010216.3072338-1.0.1.1-popCRP.DcWOwy5_iX3yAfCra.zI2MuZecnKBsjb2nPVQAANo51C3mjYjKwkRsjQZiiriTAqGKmalydquWuHj.w1zuzizje2IiGz_J5dyOTUAiFcYdMqtXVItTKvkRclw; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Fri, 11 Dec 2026 18:00:16 GMT
+CF-RAY: a686375beea04821-MRS
+alt-svc: h3=":443"; ma=86400
+content-length: 50
+

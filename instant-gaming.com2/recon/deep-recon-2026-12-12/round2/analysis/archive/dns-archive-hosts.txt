@@ -1,0 +1,119 @@
+servers.instant-gaming.com	A	status=NOERROR 
+servers.instant-gaming.com	AAAA	status=NOERROR 
+servers.instant-gaming.com	CNAME	status=NOERROR 
+servers.instant-gaming.com	TXT	status=NOERROR servers.instant-gaming.com. 300	IN	TXT	"v=spf1 -all" 
+servers.instant-gaming.com	NS	status=NOERROR 
+servers.instant-gaming.com	MX	status=NOERROR 
+divi.instant-gaming.com	A	status=NOERROR 
+divi.instant-gaming.com	AAAA	status=NOERROR 
+divi.instant-gaming.com	CNAME	status=NOERROR 
+divi.instant-gaming.com	TXT	status=NOERROR 
+divi.instant-gaming.com	NS	status=NOERROR 
+divi.instant-gaming.com	MX	status=NOERROR 
+ts.instant-gaming.com	A	status=NOERROR 
+ts.instant-gaming.com	AAAA	status=NOERROR 
+ts.instant-gaming.com	CNAME	status=NOERROR 
+ts.instant-gaming.com	TXT	status=NOERROR 
+ts.instant-gaming.com	NS	status=NOERROR 
+ts.instant-gaming.com	MX	status=NOERROR 
+instant-gaming.gg	A	status=SERVFAIL 
+instant-gaming.gg	AAAA	status=SERVFAIL 
+instant-gaming.gg	CNAME	status=SERVFAIL 
+instant-gaming.gg	TXT	status=SERVFAIL 
+instant-gaming.gg	NS	status=SERVFAIL 
+instant-gaming.gg	MX	status=SERVFAIL 
+www.instant-gaming.gg	A	status=SERVFAIL 
+www.instant-gaming.gg	AAAA	status=SERVFAIL 
+www.instant-gaming.gg	CNAME	status=SERVFAIL 
+www.instant-gaming.gg	TXT	status=SERVFAIL 
+www.instant-gaming.gg	NS	status=SERVFAIL 
+www.instant-gaming.gg	MX	status=SERVFAIL 
+instantgaming.coreapi.xrealm.cloud	A	status=NOERROR instantgaming.coreapi.xrealm.cloud. 300	IN A	104.26.12.132 instantgaming.coreapi.xrealm.cloud. 300	IN A	172.67.73.143 instantgaming.coreapi.xrealm.cloud. 300	IN A	104.26.13.132 
+instantgaming.coreapi.xrealm.cloud	AAAA	status=NOERROR instantgaming.coreapi.xrealm.cloud. 300	IN AAAA	2606:4700:20::681a:c84 instantgaming.coreapi.xrealm.cloud. 300	IN AAAA	2606:4700:20::681a:d84 instantgaming.coreapi.xrealm.cloud. 300	IN AAAA	2606:4700:20::ac43:498f 
+instantgaming.coreapi.xrealm.cloud	CNAME	status=NOERROR 
+instantgaming.coreapi.xrealm.cloud	TXT	status=NOERROR 
+instantgaming.coreapi.xrealm.cloud	NS	status=NOERROR 
+instantgaming.coreapi.xrealm.cloud	MX	status=NOERROR 
+coreapi.xrealm.cloud	A	status=NOERROR coreapi.xrealm.cloud.	300	IN	A	172.67.73.143 coreapi.xrealm.cloud.	300	IN	A	104.26.12.132 coreapi.xrealm.cloud.	300	IN	A	104.26.13.132 
+coreapi.xrealm.cloud	AAAA	status=NOERROR coreapi.xrealm.cloud.	300	IN	AAAA	2606:4700:20::681a:d84 coreapi.xrealm.cloud.	300	IN	AAAA	2606:4700:20::681a:c84 coreapi.xrealm.cloud.	300	IN	AAAA	2606:4700:20::ac43:498f 
+coreapi.xrealm.cloud	CNAME	status=NOERROR 
+coreapi.xrealm.cloud	TXT	status=NOERROR 
+coreapi.xrealm.cloud	NS	status=NOERROR 
+coreapi.xrealm.cloud	MX	status=NOERROR 
+xrealm.cloud	A	status=NOERROR 
+xrealm.cloud	AAAA	status=NOERROR 
+xrealm.cloud	CNAME	status=NOERROR 
+xrealm.cloud	TXT	status=NOERROR xrealm.cloud.		3600	IN	TXT	"google-site-verification=BFuvt567RD5XcZJtwADfdIQ8Zklr-Ti_i7V5139qFko" xrealm.cloud.		3600	IN	TXT	"v=spf1 include:_spf.google.com ~all" 
+xrealm.cloud	NS	status=NOERROR xrealm.cloud.		86400	IN	NS	ingrid.ns.cloudflare.com. xrealm.cloud.		86400	IN	NS	zeus.ns.cloudflare.com. 
+xrealm.cloud	MX	status=NOERROR xrealm.cloud.		3600	IN	MX	1 aspmx.l.google.com. xrealm.cloud.		3600	IN	MX	10 alt3.aspmx.l.google.com. xrealm.cloud.		3600	IN	MX	10 alt4.aspmx.l.google.com. xrealm.cloud.		3600	IN	MX	5 alt1.aspmx.l.google.com. xrealm.cloud.		3600	IN	MX	5 alt2.aspmx.l.google.com. 
+pockethost.app	A	status=NOERROR pockethost.app.		300	IN	A	172.67.204.63 pockethost.app.		300	IN	A	104.21.85.93 
+pockethost.app	AAAA	status=NOERROR pockethost.app.		300	IN	AAAA	2606:4700:3030::6815:555d pockethost.app.		300	IN	AAAA	2606:4700:3035::ac43:cc3f 
+pockethost.app	CNAME	status=NOERROR 
+pockethost.app	TXT	status=NOERROR pockethost.app.		300	IN	TXT	"google-site-verification=0laYxs-2tZXoOKRd2LM_avjBmJp9NtNHvwhoLr5ev7w" pockethost.app.		300	IN	TXT	"google-site-verification=RUnkJq8QRAfiss2rt5pQZNR3u0LbIM5W9QEmrJRt0F0" pockethost.app.		300	IN	TXT	"google-site-verification=YUkvEHnImr4byvpjVct-u7hnyfxRs8ZbeasejfLdj4U" pockethost.app.		300	IN	TXT	"klaviyo-site-verification=TgJquN" pockethost.app.		300	IN	TXT	"openai-domain-verification=dv-nayEfw7il1go48Sop1S2cWBc" pockethost.app.		300	IN	TXT	"paddle-verification=6b5f894d" pockethost.app.		300	IN	TXT	"v=spf1 include:_spf.mx.cloudflare.net include:_spf.google.com include:amazonses.com ~all" pockethost.app.		300	IN	TXT	"zone-ownership-verification-4d97d74525eaf2405fe9dc9a7ea2b8cdff7201a821f1ca89a5b2d7bb772cccfb" 
+pockethost.app	NS	status=NOERROR pockethost.app.		86400	IN	NS	brenda.ns.cloudflare.com. pockethost.app.		86400	IN	NS	lloyd.ns.cloudflare.com. 
+pockethost.app	MX	status=NOERROR pockethost.app.		3600	IN	MX	1 aspmx.l.google.com. pockethost.app.		3600	IN	MX	10 alt3.aspmx.l.google.com. pockethost.app.		3600	IN	MX	10 alt4.aspmx.l.google.com. pockethost.app.		3600	IN	MX	5 alt1.aspmx.l.google.com. pockethost.app.		3600	IN	MX	5 alt2.aspmx.l.google.com. 
+cdn.assets.pockethost.app	A	status=NOERROR cdn.assets.pockethost.app. 300	IN	CNAME	d1akrmm48re1hp.cloudfront.net. d1akrmm48re1hp.cloudfront.net. 60 IN	A	3.174.255.46 d1akrmm48re1hp.cloudfront.net. 60 IN	A	3.174.255.56 d1akrmm48re1hp.cloudfront.net. 60 IN	A	3.174.255.106 d1akrmm48re1hp.cloudfront.net. 60 IN	A	3.174.255.32 
+cdn.assets.pockethost.app	AAAA	status=NOERROR cdn.assets.pockethost.app. 300	IN	CNAME	d1akrmm48re1hp.cloudfront.net. d1akrmm48re1hp.cloudfront.net. 60 IN	AAAA	2600:9000:2912:1400:1b:32b6:8340:93a1 d1akrmm48re1hp.cloudfront.net. 60 IN	AAAA	2600:9000:2912:be00:1b:32b6:8340:93a1 d1akrmm48re1hp.cloudfront.net. 60 IN	AAAA	2600:9000:2912:fe00:1b:32b6:8340:93a1 d1akrmm48re1hp.cloudfront.net. 60 IN	AAAA	2600:9000:2912:800:1b:32b6:8340:93a1 d1akrmm48re1hp.cloudfront.net. 60 IN	AAAA	2600:9000:2912:1800:1b:32b6:8340:93a1 d1akrmm48re1hp.cloudfront.net. 60 IN	AAAA	2600:9000:2912:4e00:1b:32b6:8340:93a1 d1akrmm48re1hp.cloudfront.net. 60 IN	AAAA	2600:9000:2912:2c00:1b:32b6:8340:93a1 d1akrmm48re1hp.cloudfront.net. 60 IN	AAAA	2600:9000:2912:6000:1b:32b6:8340:93a1 
+cdn.assets.pockethost.app	CNAME	status=NOERROR cdn.assets.pockethost.app. 300	IN	CNAME	d1akrmm48re1hp.cloudfront.net. 
+cdn.assets.pockethost.app	TXT	status=NOERROR cdn.assets.pockethost.app. 300	IN	CNAME	d1akrmm48re1hp.cloudfront.net. 
+cdn.assets.pockethost.app	NS	status=NOERROR cdn.assets.pockethost.app. 300	IN	CNAME	d1akrmm48re1hp.cloudfront.net. d1akrmm48re1hp.cloudfront.net. 172800 IN NS	ns-1269.awsdns-30.org. d1akrmm48re1hp.cloudfront.net. 172800 IN NS	ns-1631.awsdns-11.co.uk. d1akrmm48re1hp.cloudfront.net. 172800 IN NS	ns-443.awsdns-55.com. d1akrmm48re1hp.cloudfront.net. 172800 IN NS	ns-982.awsdns-58.net. 
+cdn.assets.pockethost.app	MX	status=NOERROR cdn.assets.pockethost.app. 300	IN	CNAME	d1akrmm48re1hp.cloudfront.net. 
+sentry.pockethost.app	A	status=NOERROR sentry.pockethost.app.	300	IN	A	172.67.204.63 sentry.pockethost.app.	300	IN	A	104.21.85.93 
+sentry.pockethost.app	AAAA	status=NOERROR sentry.pockethost.app.	300	IN	AAAA	2606:4700:3035::ac43:cc3f sentry.pockethost.app.	300	IN	AAAA	2606:4700:3030::6815:555d 
+sentry.pockethost.app	CNAME	status=NOERROR 
+sentry.pockethost.app	TXT	status=NOERROR 
+sentry.pockethost.app	NS	status=NOERROR 
+sentry.pockethost.app	MX	status=NOERROR 
+pockethostapp.onfastspring.com	A	status=NOERROR pockethostapp.onfastspring.com.	60 IN	A	3.214.16.50 pockethostapp.onfastspring.com.	60 IN	A	52.73.114.97 
+pockethostapp.onfastspring.com	AAAA	status=NOERROR 
+pockethostapp.onfastspring.com	CNAME	status=NOERROR 
+pockethostapp.onfastspring.com	TXT	status=NOERROR 
+pockethostapp.onfastspring.com	NS	status=NOERROR 
+pockethostapp.onfastspring.com	MX	status=NOERROR 
+## instant-gaming.gg via 8.8.8.8
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 58992
+; EDE: 23 (Network Error): ([199.247.154.53] rcode=REFUSED for instant-gaming.gg/a)
+; EDE: 23 (Network Error): ([199.247.153.53] rcode=REFUSED for instant-gaming.gg/a)
+; EDE: 23 (Network Error): ([199.247.155.53] rcode=REFUSED for instant-gaming.gg/a)
+; EDE: 23 (Network Error): ([199.247.152.53] rcode=REFUSED for instant-gaming.gg/a)
+; EDE: 22 (No Reachable Authority): (At delegation instant-gaming.gg for instant-gaming.gg/a)
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 52016
+; EDE: 23 (Network Error): ([199.247.154.53] rcode=REFUSED for instant-gaming.gg/ns)
+; EDE: 23 (Network Error): ([199.247.153.53] rcode=REFUSED for instant-gaming.gg/ns)
+; EDE: 23 (Network Error): ([199.247.152.53] rcode=REFUSED for instant-gaming.gg/ns)
+; EDE: 23 (Network Error): ([199.247.155.53] rcode=REFUSED for instant-gaming.gg/ns)
+; EDE: 22 (No Reachable Authority): (At delegation instant-gaming.gg for instant-gaming.gg/ns)
+## .gg TLD delegation for instant-gaming.gg
+tld_ns=c.ci-servers.org.
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 6875
+;; WARNING: recursion requested but not available
+instant-gaming.gg.	86400	IN	NS	ns1.dnsimple.com.
+instant-gaming.gg.	86400	IN	NS	ns3.dnsimple.com.
+instant-gaming.gg.	86400	IN	NS	ns2.dnsimple-edge.net.
+instant-gaming.gg.	86400	IN	NS	ns4.dnsimple-edge.org.
+## *.instant-gaming.gg samples
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 51486
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 36529
+## direct SOA queries to delegated NS (instant-gaming.gg), 2026-12-12T21:03:44Z
+-- @ns1.dnsimple.com
+;; ->>HEADER<<- opcode: QUERY, status: REFUSED, id: 28394
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+-- @ns2.dnsimple-edge.net
+;; ->>HEADER<<- opcode: QUERY, status: REFUSED, id: 540
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+-- @ns3.dnsimple.com
+;; ->>HEADER<<- opcode: QUERY, status: REFUSED, id: 9305
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+-- @ns4.dnsimple-edge.org
+;; ->>HEADER<<- opcode: QUERY, status: REFUSED, id: 2375
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+; EDNS: version: 0, flags:; udp: 1232
+-- DS at parent
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 22179
+gg.			86400	IN	SOA	c.ci-servers.org. dnsmaster.channelisles.net. 2026123568 21600 3600 2592000 86400
+-- control: a random .gg label (expect NXDOMAIN at parent)
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 19835
+gg.			86400	IN	SOA	c.ci-servers.org. dnsmaster.channelisles.net. 2026123568 21600 3600 2592000 86400

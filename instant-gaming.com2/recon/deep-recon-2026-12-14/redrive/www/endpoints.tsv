@@ -1,0 +1,498 @@
+file	kind	value	context
+api_banner_partner_loader.js	ajax_url	destinationUrl	ontent:localizedData.cta_content||'Discover',url:destinationUrl,image:`${this.config.domain}/${localizedData.image}`||`${this.config.
+api_banner_partner_loader.js	tmpl	);}}} if(!localizedData){if(this.config.debug){console.error('[IGBanner] No banner data available');} return null;} let 	
+api_banner_partner_loader.js	tmpl	${this.config.domain}/${localizedData.image}	
+api_banner_partner_loader.js	tmpl	${this.config.domain}/themes/igv2/images/banner/default.jpg	
+api_banner_partner_loader.js	tmpl	<div class="ig-dynamic-banner-logo"></div><div class="ig-dynamic-banner-text"><div class="ig-dynamic-banner-title">${con	
+api_banner_partner_loader.js	url	https://www.instant-gaming.com	
+api_banner_partner_loader.js	url	https://www.instant-gaming.com/api/banner/partner/style.css	
+api_banner_partner_loader.js	url	https://www.instant-gaming.com	
+ig-igv2-js-en-account.js	ajax_url	window.location.href	val=$this.val();if(new_val!=old_val){$.ajax({url:window.location.href,method:'POST',data:{process:'edit_user_data',field:db_field,value:new
+ig-igv2-js-en-account.js	ajax_url	window.location.href	nput[name=newsletter]').val()==1?0:1;$.ajax({url:window.location.href,type:'POST',data:{process:'activate_newsletter',status:status,usid:$(
+ig-igv2-js-en-account.js	ajax_url	window.location.href	tings[name]=$this.is(':checked')?1:0;$.ajax({url:window.location.href,type:'POST',data:{process:'update_communication_settings',settings:se
+ig-igv2-js-en-account.js	ajax_url	window.location.href	ngs[name]=$(this).is(':checked')?1:0;$.ajax({url:window.location.href,type:'POST',data:{process:'update_wishlist_settings',usid:$('meta[nam
+ig-igv2-js-en-account.js	ajax_url	window.location.href	.change(function(){let $this=$(this);$.ajax({url:window.location.href,type:'POST',data:{process:'update_news_settings',usid:$('meta[name=ig
+ig-igv2-js-en-account.js	ajax_url	window.location.href	('name')]=$(this).is(':checked')?1:0;$.ajax({url:window.location.href,method:'POST',data:{process:'update_communication_settings','settings
+ig-igv2-js-en-account.js	ajax_url	window.location.href	ow=$(this).closest('tr');$.ajax({type:'POST',url:window.location.href,data:{process:'deleteCard',user_card:$user_card_row.data('token'),typ
+ig-igv2-js-en-account.js	ajax_url	window.location.href	is).closest(".card-row");$.ajax({type:'POST',url:window.location.href,data:{process:'deletePaypalAgreement',agreement_id:$agreement_row.dat
+ig-igv2-js-en-account.js	ajax_url	window.location.href	ubmit(function(){const $this=$(this);$.ajax({url:window.location.href,method:'post',data:$this.serialize(),dataType:'json',success:function
+ig-igv2-js-en-account.js	ajax_url	window.location.href	tainer .error').removeClass('error');$.ajax({url:window.location.href,method:'POST',data:$this.serialize(),dataType:'JSON',success:function
+ig-igv2-js-en-account.js	ajax_url	window.location.href	hange(function(){const $this=$(this);$.ajax({url:window.location.href,method:'POST',dataType:'JSON',data:{process:'update_profile_settings'
+ig-igv2-js-en-account.js	ajax_url	$form.attr('action')	alse;} $submit.prop('disabled',true);$.ajax({url:$form.attr('action'),method:'POST',dataType:'JSON',data:$form.serialize()}).done(function(
+ig-igv2-js-en-account.js	ajax_url	window.accountHref	dress(addressObject){const self=this;$.ajax({url:window.accountHref,type:'POST',data:{process:'selectBillingAddress',address_id:addressOb
+ig-igv2-js-en-account.js	ajax_url	window.accountHref	ror();return false;} const self=this;$.ajax({url:window.accountHref,type:'POST',data:{process:'saveBillingAddress',current_address:self.c
+ig-igv2-js-en-account.js	ajax_url	window.accountHref	RM_)){return false;} const self=this;$.ajax({url:window.accountHref,type:'POST',data:{process:'deleteBillingAddress',address_id:addressOb
+ig-igv2-js-en-account.js	ajax_url	window.accountHref	d(accessToken=null,appleSource=null){$.ajax({url:window.accountHref,type:'POST',data:{process:'validate_password',password:this.password,
+ig-igv2-js-en-account.js	ajax_url	window.accountHref	dPartApp)});}}}});},confirmTfaCode(){$.ajax({url:window.accountHref,type:'POST',data:{process:'confirm_tfa_code',tfa_code:this.tfa_code,u
+ig-igv2-js-en-account.js	ajax_url	window.accountHref	r=true;}});},confirmDisableTfaCode(){$.ajax({url:window.accountHref,type:'POST',data:{process:'confirm_disable_tfa_code',tfa_code:this.tf
+ig-igv2-js-en-account.js	ajax_url	window.accountHref	true;try{const optionsResponse=await $.ajax({url:window.accountHref,type:'POST',dataType:'JSON',data:{process:'passkey_register_options',
+ig-igv2-js-en-account.js	ajax_url	window.accountHref	{return;} const verifyResponse=await $.ajax({url:window.accountHref,type:'POST',dataType:'JSON',data:{process:'passkey_register_verify',u
+ig-igv2-js-en-account.js	ajax_url	window.accountHref	sage:this.lang.cancel,onConfirm:()=>{$.ajax({url:window.accountHref,type:'POST',dataType:'JSON',data:{process:'passkey_delete',id:passkey
+ig-igv2-js-en-account.js	win_global	accountHref	is;$.ajax({url:window.accountHref,type:'POST',data:{proces
+ig-igv2-js-en-account.js	win_global	accountHref	is;$.ajax({url:window.accountHref,type:'POST',data:{proces
+ig-igv2-js-en-account.js	win_global	accountHref	is;$.ajax({url:window.accountHref,type:'POST',data:{proces
+ig-igv2-js-en-account.js	win_global	accountHref	l){$.ajax({url:window.accountHref,type:'POST',data:{proces
+ig-igv2-js-en-account.js	win_global	accountHref	(){$.ajax({url:window.accountHref,type:'POST',data:{proces
+ig-igv2-js-en-account.js	win_global	accountHref	(){$.ajax({url:window.accountHref,type:'POST',data:{proces
+ig-igv2-js-en-account.js	win_global	accountHref	it $.ajax({url:window.accountHref,type:'POST',dataType:'JS
+ig-igv2-js-en-account.js	win_global	accountHref	it $.ajax({url:window.accountHref,type:'POST',dataType:'JS
+ig-igv2-js-en-account.js	win_global	accountHref	=>{$.ajax({url:window.accountHref,type:'POST',dataType:'JS
+ig-igv2-js-en-account.js	url	http://jquery.org/license	
+ig-igv2-js-en-account.js	url	https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js	
+ig-igv2-js-en-blogArticle.js	ajax_url	`${window.location.origin	vote?'upvote':'downvote';$.ajax({type:'POST',url:`${window.location.origin}${window.location.pathname}comments/${this.commentId}/votes`,data:{vo
+ig-igv2-js-en-blogArticle.js	ajax_url	`${window.location.origin	FIRM_)){return false;} $.ajax({type:'DELETE',url:`${window.location.origin}${window.location.pathname}comments/${this.comment.id}`,data:{isAdmin
+ig-igv2-js-en-blogArticle.js	ajax_url	`${window.location.origin	EPORT_)){return false;} $.ajax({type:'PATCH',url:`${window.location.origin}${window.location.pathname}comments/${this.comment.id}/report`,data:{
+ig-igv2-js-en-blogArticle.js	ajax_url	`${window.location.origin	s.loadMore();},loadMore(){$.ajax({type:'GET',url:`${window.location.origin}${window.location.pathname}comments/`,dataType:'JSON',}).done((data)=
+ig-igv2-js-en-blogArticle.js	ajax_url	`${window.location.origin	},eventSaveComment(body){$.ajax({type:'POST',url:`${window.location.origin}${window.location.pathname}comments/`,data:{...body,usid:this.getUsid
+ig-igv2-js-en-blogArticle.js	ajax_url	`${window.location.origin	} this.isSubmitting=true;$.ajax({type:'POST',url:`${window.location.origin}${window.location.pathname}reactions/`,data:{usid:this.getUsid(),proc
+ig-igv2-js-en-blogArticle.js	ajax_url	url	navigator.share({title:this.blogArticleTitle,url:url});}else{if(window.isUAG&&!window.isIOS){return;} navigator.clipboard.
+ig-igv2-js-en-blogArticle.js	tmpl	):this.$root.defines._NEWSARTICLE_COMMENT_INPUT_PLACEHOLDER_},remainingChar(){if(null===this.textField){return 0;} retur	
+ig-igv2-js-en-blogArticle.js	tmpl	;}},resetTextareaHeight(){if(this.$refs.textAreaRef){const $textAreaRef=this.isShowingByDefault?this.$refs.textAreaRef:t	
+ig-igv2-js-en-blogArticle.js	tmpl	${window.location.origin}${window.location.pathname}comments/${this.comment.id}	
+ig-igv2-js-en-blogArticle.js	tmpl	${window.location.origin}${window.location.pathname}comments/${this.comment.id}/report	
+ig-igv2-js-en-blogArticle.js	tmpl	${window.location.origin}${window.location.pathname}comments/	
+ig-igv2-js-en-blogArticle.js	tmpl	${window.location.origin}${window.location.pathname}comments/	
+ig-igv2-js-en-blogArticle.js	tmpl	${window.location.origin}${window.location.pathname}reactions/	
+ig-igv2-js-en-contact.js	path	/themes/igv2/modules/contact/images/tile-	="article-icon"><img src="/themes/igv2/modules/contact/images/tile-'+article.icon+'.svg" clas
+ig-igv2-js-en-contact.js	ajax_url	window.location.href	.hasClass('only-header')){$.ajax({type:'GET',url:window.location.href,data:{parent_article_id:art_id},dataType:'JSON',success:function(data
+ig-igv2-js-en-contact.js	ajax_url	window.location.href	upportParentStack.push(0);$.ajax({type:'GET',url:window.location.href,data:{article_id:art_id,parent_article_id:parent_id},dataType:'JSON',
+ig-igv2-js-en-discordBot.js	path	/./	unction(t){var e=/./;try{"/./"[t](e)}catch(n){try{retur
+ig-igv2-js-en-discordBot.js	path	/themes/igv2/modules/discordBot/images/header-1.png	.isMobile,slides:[{image:'/themes/igv2/modules/discordBot/images/header-1.png',title:window.discordBot.
+ig-igv2-js-en-discordBot.js	path	/themes/igv2/modules/discordBot/images/header-2.png	ESCRIPTION_NEWS_},{image:'/themes/igv2/modules/discordBot/images/header-2.png',title:window.discordBot.
+ig-igv2-js-en-discordBot.js	path	/themes/igv2/modules/discordBot/images/header-3.png	IATION_PURCHASE_},{image:'/themes/igv2/modules/discordBot/images/header-3.png',title:window.discordBot.
+ig-igv2-js-en-discordBot.js	path	/themes/igv2/modules/discordBot/images/header-4.png	IPTION_CAMPAIGN_},{image:'/themes/igv2/modules/discordBot/images/header-4.png',title:window.discordBot.
+ig-igv2-js-en-discordBot.js	ajax_url	""	function(){if(!this.video)return null;var t={url:"",alt:"",props:{controls:!0}};return"object"===m(this.video)?t=Object.a
+ig-igv2-js-en-discordBot.js	ajax_url	sprintf('/%s/discord/bot/me/'	s.hasValidToken){this.isLoading=true;$.ajax({url:sprintf('/%s/discord/bot/me/',window.user.lang),data:{usid:this.getUsid()},method:'POST',type:'json
+ig-igv2-js-en-discordBot.js	ajax_url	sprintf('/%s/discord/bot/guilds/%s/'	tCallback);},removeFromServer(guild){$.ajax({url:sprintf('/%s/discord/bot/guilds/%s/',window.user.lang,guild.id),data:{usid:this.getUsid()},method:'DELETE'
+ig-igv2-js-en-discordBot.js	tmpl	]|\d{1,2}|<[^>]*>)/g,a=/\$([$&'	
+ig-igv2-js-en-discordConnect.js	path	/me	$.ajax({url:this.baseUrl+'/me',data:{usid:this.getUsid(
+ig-igv2-js-en-discordConnect.js	ajax_url	this.baseUrl+'/me'	ogged){this.isLoading=false;return;} $.ajax({url:this.baseUrl+'/me',data:{usid:this.getUsid(),},method:'POST',type:'json',success:(data)=
+ig-igv2-js-en-discordConnect.js	win_global	baseUrl	:false,baseUrl:window.baseUrl,user:null,discordCountry
+ig-igv2-js-en-feedback.js	ajax_url	window.location.href	g-feedback-start').val();$.ajax({type:"POST",url:window.location.href,data:{action:'loadFeedbacks',start:start,usid:$('meta[name=ig-usid]')
+ig-igv2-js-en-feedback.js	ajax_url	window.location.href	ion(){let $feedback=$(this).parent();$.ajax({url:window.location.href,type:'POST',data:{action:'delete_feedback_admin',feedback_id:$feedbac
+ig-igv2-js-en-giveaway.js	ajax_url	ajax	ax=$.extend({},$.fn.typeahead.defaults.ajax,{url:ajax});}else{this.ajax=$.extend({},$.fn.typeahead.defaults.ajax,ajax);} if
+ig-igv2-js-en-giveaway.js	ajax_url	null	me',val:'id',itemSelected:function(){},ajax:{url:null,timeout:300,method:'post',triggerLength:3,loadingClass:null,displayFi
+ig-igv2-js-en-giveaway.js	ajax_url	window.accountUrl	tion(event){if(null!==this.nickname){$.ajax({url:window.accountUrl,data:{process:'update_nickname',nickname:this.nickname,usid:this.getU
+ig-igv2-js-en-giveaway.js	ajax_url	window.accountUrl	 formData=new FormData(event.target);$.ajax({url:window.accountUrl,type:'POST',dataType:'JSON',data:formData,enctype:'multipart/form-dat
+ig-igv2-js-en-giveaway.js	ajax_url	window.location.href	rPush[networkName],'isLoading',true);$.ajax({url:window.location.href,method:'POST',data:{process:isIgMode?'followIg':'followPartner',parti
+ig-igv2-js-en-giveaway.js	ajax_url	window.location.origin+window.location.pathname	 this.isParticipationSubmitting=true;$.ajax({url:window.location.origin+window.location.pathname,method:'POST',dataType:'JSON',data:{process:'participate',usid:this.g
+ig-igv2-js-en-giveaway.js	ajax_url	window.location.href	);return false;} this.isLoading=true;$.ajax({url:window.location.href,method:'POST',dataType:'JSON',data:{process:'chooseProduct',productId
+ig-igv2-js-en-giveaway.js	win_global	accountUrl	e){$.ajax({url:window.accountUrl,data:{process:'update_ni
+ig-igv2-js-en-giveaway.js	win_global	accountUrl	t);$.ajax({url:window.accountUrl,type:'POST',dataType:'JS
+ig-igv2-js-en-history.js	ajax_url	window.location.origin+window.location.pathname+order.order_id+'/'	w()/1000){continue;} needUpdate=true;$.ajax({url:window.location.origin+window.location.pathname+order.order_id+'/',data:{process:'update_status',current_statuses:order.status,usid:self
+ig-igv2-js-en-historyDetails.js	path	/activate/	eylessActivationEndpoint='/activate/';return orderUrl+keylessA
+ig-igv2-js-en-historyDetails.js	path	/reveal/	onst revealOrderEndpoint='/reveal/';this.revealTimeout=setTi
+ig-igv2-js-en-historyDetails.js	ajax_url	window.location.href	rm.isSubmitting=true;const self=this;$.ajax({url:window.location.href,data:{process:'cancel_preorder',refundReason:self.isCustomReason?self
+ig-igv2-js-en-historyDetails.js	ajax_url	orderUrl+revealOrderEndpoint	);} window.location.reload();},5000);$.ajax({url:orderUrl+revealOrderEndpoint,data:{hash:self.getUsid()},type:'POST',dataType:'JSON',async:isAsync,
+ig-igv2-js-en-historyDetails.js	ajax_url	window.location.href	++self.updateInterval.iterationCount;$.ajax({url:window.location.href,data:{process:'update_status',current_statuses:self.order.status,usid
+ig-igv2-js-en-historyDetails.js	ajax_url	$form.attr('action')	onst $form=$(event.target),self=this;$.ajax({url:$form.attr('action'),data:$form.serialize(),type:'POST',dataType:'json',success:function(d
+ig-igv2-js-en-historyDetails.js	ajax_url	window.location.href	 false;} const self=this;$.ajax({type:'POST',url:window.location.href,data:{process:'order_mat',order_id:this.order.order_id,usid:this.getU
+ig-igv2-js-en-historyDetails.js	win_global	historyListingUrl	const orderUrl=window.historyListingUrl+this.order.order_id;cons
+ig-igv2-js-en-historyDetails.js	win_global	historyListingUrl	const orderUrl=window.historyListingUrl+self.order.order_id;cons
+ig-igv2-js-en-home.js	ajax_url	window.location.href	ion(){let $feedback=$(this).parent();$.ajax({url:window.location.href,type:'POST',data:{action:'delete_feedback_admin',feedback_id:$feedbac
+ig-igv2-js-en-home.js	ajax_url	window.location.href	ar reviewId=$review.data('reviewid');$.ajax({url:window.location.href,type:'POST',data:{action2:'delete_review_admin',review_id:reviewId,us
+ig-igv2-js-en-lostpassword.js	ajax_url	$form.attr('action')	alse;} $button.attr('disabled',true);$.post({url:$form.attr('action'),data:$form.serialize(),dataType:'json'}).done(function(response){$but
+ig-igv2-js-en-lostpassword.js	url	https://www.google.com/recaptcha/api.js?onload=onRecaptchaCallbackLostPassword&render=explicit	
+ig-igv2-js-en-partnership.js	ajax_url	window.location.href	se;} this.isLoading=true;$.ajax({type:'POST',url:window.location.href,data:{process:'fetchMoreSales',lastOrderId:Math.min(...this.mainOrder
+ig-igv2-js-en-partnership.js	ajax_url	window.location.href	dValue||newValue==oldValue){return;} $.ajax({url:window.location.href,type:'POST',data:{process:'switchPartner',userId:newValue,usid:this.g
+ig-igv2-js-en-partnership.js	ajax_url	window.location.href	lectedTimeFilterForGeneratedClicks;} $.ajax({url:window.location.href,type:'POST',data:{process:selectedProcess,selectedTimeFilter:selected
+ig-igv2-js-en-partnership.js	ajax_url	window.location.href	n field.name==='country';})[0].value;$.ajax({url:window.location.href,type:'POST',data:{process:'partner_register',form:this.form,usid:this
+ig-igv2-js-en-partnership.js	ajax_url	$form.attr('action')	s.form.isSubmitting=true;$.ajax({type:'POST',url:$form.attr('action'),data:$form.serialize(),dataType:'JSON',success:function(data){if(data
+ig-igv2-js-en-partnership.js	ajax_url	$form.attr('action')	} $submitButton.addClass('disabled');$.ajax({url:$form.attr('action'),type:'POST',data:$form.serialize()+"&process=change_rname",dataType:'
+ig-igv2-js-en-partnership.js	url	https://www.chartjs.org	
+ig-igv2-js-en-payment.js	path	/errorCorrectLevel:	s block @ typeNumber:"+a+"/errorCorrectLevel:"+b);for(var d=c.length/3,
+ig-igv2-js-en-payment.js	ajax_url	window.location.href	se;} this.isLoading=true;$.ajax({type:'POST',url:window.location.href,data:$('#buy-card-form').serialize(),dataType:'JSON',}).done((data)=>
+ig-igv2-js-en-payment.js	ajax_url	window.historyListingUrl+this.order.orderId+'/'	.order.updateInterval.iterationCount;$.ajax({url:window.historyListingUrl+this.order.orderId+'/',data:{process:'update_status',current_statuses:String(this.order.orde
+ig-igv2-js-en-payment.js	ajax_url	window.location.href	se;} this.isLoading=true;$.ajax({type:'POST',url:window.location.href,data:$('#buy-card-form').serialize(),dataType:'JSON',}).done((data)=>
+ig-igv2-js-en-payment.js	ajax_url	window.historyListingUrl+this.order.orderId+'/'	.order.updateInterval.iterationCount;$.ajax({url:window.historyListingUrl+this.order.orderId+'/',data:{process:'update_status',current_statuses:String(this.order.orde
+ig-igv2-js-en-payment.js	ajax_url	window.location.href	,modal:true,buttons:[]});$.ajax({type:'POST',url:window.location.href,data:$('#buy-card-form').serialize(),dataType:'JSON',}).done((data)=>
+ig-igv2-js-en-payment.js	ajax_url	window.location.href	derData){setTimeout(()=>{$.ajax({type:'POST',url:window.location.href,data:{process:'pagbrasil_oauth_token',usid:$('meta[name=ig-usid]').at
+ig-igv2-js-en-payment.js	ajax_url	window.location.href	zed(eci,version,ccBrand){$.ajax({type:'POST',url:window.location.href,data:{process:'pagbrasil_card_authorize',order_id:this.order.order_id
+ig-igv2-js-en-payment.js	ajax_url	window.accountHref	OR_MESSAGE_INTERNAL_});};$.ajax({type:'POST',url:window.accountHref,data:{process:'deleteCard',user_card:userCard.token,type:userCard.typ
+ig-igv2-js-en-payment.js	ajax_url	window.location.href	this.savedCard.chargeXhr=$.ajax({type:'POST',url:window.location.href,data:data,dataType:'JSON'});this.savedCard.chargeXhr.always(()=>{this
+ig-igv2-js-en-payment.js	ajax_url	window.location.href	LETION_)){return false;} $.ajax({type:'POST',url:window.location.href,data:{process:'deletePaypalAgreement',agreement_id:agreementId,usid:t
+ig-igv2-js-en-payment.js	ajax_url	$(this).attr('href')	nput[type=radio]').val();$.ajax({type:'POST',url:$(this).attr('href'),data:{process:'deleteCard',user_card:user_card,type:'hipay',usid:$('m
+ig-igv2-js-en-payment.js	win_global	historyListingUrl	nt;$.ajax({url:window.historyListingUrl+this.order.orderId+'/',d
+ig-igv2-js-en-payment.js	win_global	historyListingUrl	nt;$.ajax({url:window.historyListingUrl+this.order.orderId+'/',d
+ig-igv2-js-en-payment.js	win_global	accountHref	ype:'POST',url:window.accountHref,data:{process:'deleteCar
+ig-igv2-js-en-payment.js	win_global	historyListingUrl	d.fallbackUrl||window.historyListingUrl;},fetchSavedCardState(gu
+ig-igv2-js-en-payment.js	url	http://www.w3.org/2000/svg	
+ig-igv2-js-en-payment.js	url	http://www.w3.org/2000/xmlns/	
+ig-igv2-js-en-payment.js	url	http://www.w3.org/1999/xlink	
+ig-igv2-js-en-payment.js	url	http://www.w3.org/1999/xlink	
+ig-igv2-js-en-payment.js	url	https://c.paypal.com/da/r/fb.js	
+ig-igv2-js-en-payment.js	url	http://jquery.org/license	
+ig-igv2-js-en-product.js	ajax_url	window.location.href	anSubmit){return false;} $.ajax({type:'POST',url:window.location.href,data:$(this.$refs.form).serialize(),dataType:'json'}).done(function(d
+ig-igv2-js-en-product.js	ajax_url	window.location.href	ds:this.negativeReviews};$.ajax({type:'POST',url:window.location.href,data:postData,dataType:'JSON'}).done(function(data){if(data.success){
+ig-igv2-js-en-product.js	ajax_url	window.location.href	(review)){return false;} $.ajax({type:'POST',url:window.location.href,data:{action2:'review_vote',review_id:review.id,vote:isPositive?'up':
+ig-igv2-js-en-product.js	ajax_url	window.location.href	map(review=>review.id);} $.ajax({type:'POST',url:window.location.href,data:data,dataType:'json',success:(data)=>{if(canReset){Vue.set(this,
+ig-igv2-js-en-product.js	ajax_url	window.location.href	e');return false;});},remove(review){$.ajax({url:window.location.href,data:{action2:'delete_review_admin',review_id:review.id,usid:this.get
+ig-igv2-js-en-product.js	ajax_url	window.location.href	erPage;if(-1===index){return false;} $.ajax({url:window.location.href,data:{action2:'delete_feedback_admin',feedback_id:id,offset:offset,us
+ig-igv2-js-en-product.js	ajax_url	$this.attr('action')	a('is-product-preorder');$.ajax({type:'POST',url:$this.attr('action'),data:{action2:$this.find('input[name="action2"]').val(),isProductPreo
+ig-igv2-js-en-product.js	ajax_url	url	gator.canShare){navigator.share({title:title,url:url});}else{if(window.isUAG&&!window.isIOS){postMessageToAppHandler({type
+ig-igv2-js-en-product.js	ajax_url	url	ndler({type:'native_share',data:{title:title,url:url}});return;} const $productShareCopied=$('#product-share-copied');navi
+ig-igv2-js-en-product.js	ajax_url	window.location.href	wRegister(function(data){$.ajax({type:'POST',url:window.location.href,data:{action2:'addToWishlist',prod_id:$this.data('prodid'),usid:data.
+ig-igv2-js-en-product.js	ajax_url	window.location.href	ishlist':'addToWishlist';$.ajax({type:'POST',url:window.location.href,data:{action2:action,prod_id:$this.data('prodid'),usid:$('meta[name=i
+ig-igv2-js-en-product.js	tmpl	<input type="hidden" name="action2" value="subscribeProductEmail"/><input type="submit" class="button" value="${ data.me	
+ig-igv2-js-en-product.js	tmpl	<span class="will-be-notified">${data.message}</span><input type="hidden" name="action2" value="unsubscribeProductEmail"	
+ig-igv2-js-en-product.js	url	https://github.com/paulcollett/vue-masonry-css	
+ig-igv2-js-en-recap.js	fetch	this.share.endpoint	{return this.shareUrl;} const response=await fetch(this.share.endpoint,{method:'POST',headers:{'X-Requested-With':'XMLHttpRequest'},body:new
+ig-igv2-js-en-recap.js	tmpl	;};const wrap=(text,maxWidth)=>{const lines=[];text.replace(/ ([%€$£!?:;»])/g,' $1').split(/[ \t\n]+/).filter(Boolean).f	
+ig-igv2-js-en-recap.js	tmpl	;};const fit=(text,{font,max,min,maxWidth,maxLines=1,spacing=0})=>{for(let size=max;size>=min;size-=2){setFont(font,size	
+ig-igv2-js-en-recap.js	tmpl	};},playerClass(){return{paused:this.isPaused};},openingClass(){return{'is-playing':this.isOpeningPlaying,'is-leaving':t	
+ig-igv2-js-en-register.js	ajax_url	$form.attr('action')	etNonce().then(nonce=>{$.ajax({method:'POST',url:$form.attr('action'),data:$form.serialize(),dataType:'json',headers:{'X-IG-NONCE':nonce},s
+ig-igv2-js-en-reviewPage.js	ajax_url	window.location.href	e=this.pagination.page+1;$.ajax({type:'POST',url:window.location.href,data:{action2:'review_load_more',page:nextPage,usid:this.getUsid(),},
+ig-igv2-js-en-reviewPage.js	ajax_url	window.location.href	ar reviewId=$review.data('reviewid');$.ajax({url:window.location.href,type:'POST',data:{action2:'delete_review_admin',review_id:reviewId,us
+ig-igv2-js-en-reviewPage.js	url	https://github.com/paulcollett/vue-masonry-css	
+ig-igv2-js-en-supportThread.js	path	/images/	'');if(!size){return cdn+'/images/'+path;} const segments=pa
+ig-igv2-js-en-supportThread.js	path	/generated/	ges/'+segments.join('/')+'/generated/'+size+'/'+fileName;} func
+ig-igv2-js-en-supportThread.js	ajax_url	Routing.generate('backoffice_markdown_media_upload.json')	andler',request.handler);$.ajax({type:'POST',url:Routing.generate('backoffice_markdown_media_upload.json'),data:formData,dataType:'json',processData:false,contentType:false,suc
+ig-igv2-js-en-supportThread.js	ajax_url	window.location.pathname	rmData.append('usid',this.getUsid());$.ajax({url:window.location.pathname,method:'POST',enctype:'multipart/form-data',data:formData,processData
+ig-igv2-js-en-supportThread.js	ajax_url	window.location.pathname	rmData.append('usid',this.getUsid());$.ajax({url:window.location.pathname,method:'POST',enctype:'multipart/form-data',data:formData,processData
+ig-igv2-js-en-supportThread.js	ajax_url	window.location.pathname	oneWeekAgo.getTime();},closeThread(){$.ajax({url:window.location.pathname,method:'POST',data:{process:'supportThread',action2:'archive',thread_
+ig-igv2-js-en-supportThread.js	ajax_url	window.location.pathname	s.replyCheckIntervalId=null;return;} $.ajax({url:window.location.pathname,method:'POST',data:{process:'supportThread',action2:'checkReply',thre
+ig-igv2-js-en-supportThread.js	ajax_url	window.location.pathname	this.intervalTimeout);},getReplies(){$.ajax({url:window.location.pathname,method:'POST',data:{process:'supportThread',action2:'getReplies',thre
+ig-igv2-js-en-supportThread.js	tmpl	');}},'align-left':{marker:'=left=',skipLengthCheck:true},'align-center':{marker:'=center=',skipLengthCheck:true},'align	
+ig-igv2-js-en-supportThread.js	tmpl	';if(selected.startsWith(fence)&&selected.endsWith(fence)&&selected.length>fence.length*2){const inner=selected.slice(fe	
+ig-igv2-js-en-supportThread.js	win_global	archiveUrl	urn{archiveUrl:window.archiveUrl,attachmentMaxSize:window
+ig-igv2-js-en-supportThread.js	win_global	orderUrl	Rated,orderUrl:window.orderUrl,selectedRating:window.cu
+ig-igv2-js-en-topsales.js	ajax_url	window.location.href	ading icon-loading icon-xs"></div>');$.ajax({url:window.location.href,type:'POST',data:{action:'getNextBestGames',page:pageNumber,usid:$('m
+ig-igv2-js-en-upcoming_games.js	ajax_url	window.location.href	this.breakPoints.future,};$.ajax({type:'GET',url:window.location.href,data:data,dataType:'json',success:(data)=>{if('success'in data&&data.
+ig-igv2-js-en-userFriends.js	path	/themes/igv2/images/avatar2.svg	rc="${friend.avatar}"src="/themes/igv2/images/avatar2.svg"onload="lazyLoadImage(thi
+ig-igv2-js-en-userFriends.js	path	/tools/twitch_oauth_callback.php	//'+window.location.host+'/tools/twitch_oauth_callback.php',scope:'user:edit:follows
+ig-igv2-js-en-userFriends.js	path	/user/me	url:'/'+window.user.lang+'/user/me',type:'POST',data:{proces
+ig-igv2-js-en-userFriends.js	path	/tools/twitch-js-2.0.0.b42.js	t/javascript';script.src="/tools/twitch-js-2.0.0.b42.js";}else{callback();}} $('.
+ig-igv2-js-en-userFriends.js	ajax_url	$this.attr('href')	).click(function(){let $this=$(this);$.ajax({url:$this.attr('href'),method:'POST',data:{process:'confirm_friend',friend:$this.data('frien
+ig-igv2-js-en-userFriends.js	ajax_url	$this.attr('href')	).click(function(){let $this=$(this);$.ajax({url:$this.attr('href'),method:'POST',data:{process:'refuse_friend',friend:$this.data('friend
+ig-igv2-js-en-userFriends.js	ajax_url	window.location.pathname	this.data('page');if(!page){page=1;} $.ajax({url:window.location.pathname,method:'POST',data:{process:'getUserGames',page:page+1,usid:$('meta[n
+ig-igv2-js-en-userFriends.js	ajax_url	$this.attr('href')	this.data('page');if(!page){page=1;} $.ajax({url:$this.attr('href'),method:'POST',data:{process:'getFriends',page:page+1,usid:$('meta[nam
+ig-igv2-js-en-userFriends.js	ajax_url	window.location.href	riend=$this.data('friend-user-id');} $.ajax({url:window.location.href,method:'POST',data:data,dataType:'JSON',success:function(response){if
+ig-igv2-js-en-userFriends.js	ajax_url	window.location.href	.change(function(){let $this=$(this);$.ajax({url:window.location.href,method:'POST',data:{process:"update_profile_settings",setting:$this.a
+ig-igv2-js-en-userFriends.js	ajax_url	$('.ig-logged-link-credits').prop('href')	hasClass('disabled')){return false;} $.ajax({url:$('.ig-logged-link-credits').prop('href'),type:'POST',data:$(this).closest('form').serialize()+"&process=change
+ig-igv2-js-en-userFriends.js	ajax_url	'/'+window.user.lang+'/user/me'	al>0&&follow_response.data.length>0){$.ajax({url:'/'+window.user.lang+'/user/me',type:'POST',data:{process:'verify_twitch_follow',user_id:user_respons
+ig-igv2-js-en-userFriends.js	ajax_url	'https://www.facebook.com/'+window.facebook_page	ments=[{id:12,process:'facebook_achievement',url:'https://www.facebook.com/'+window.facebook_page},{id:13,process:'twitter_achievement',url:'https://x.com/'+window.twi
+ig-igv2-js-en-userFriends.js	ajax_url	'https://x.com/'+window.twitter_page	k_page},{id:13,process:'twitter_achievement',url:'https://x.com/'+window.twitter_page},{id:29,process:'youtube_achievement',url:'https://www.youtube.com/'+
+ig-igv2-js-en-userFriends.js	ajax_url	'https://www.youtube.com/'+window.youtube_channel	r_page},{id:29,process:'youtube_achievement',url:'https://www.youtube.com/'+window.youtube_channel},{id:30,process:'instagram_achievement',url:'https://www.instagram.co
+ig-igv2-js-en-userFriends.js	ajax_url	'https://www.instagram.com/'+window.instagram_page+'/'	nnel},{id:30,process:'instagram_achievement',url:'https://www.instagram.com/'+window.instagram_page+'/'},{id:31,process:'discord_achievement',url:window.discord_channel}];le
+ig-igv2-js-en-userFriends.js	ajax_url	window.discord_channel	ge+'/'},{id:31,process:'discord_achievement',url:window.discord_channel}];let currentAchievement=achievements.find((achievement)=>{return ach
+ig-igv2-js-en-userFriends.js	ajax_url	window.location.href	hievement.url);setTimeout(function(){$.ajax({url:window.location.href,method:'POST',data:{usid:$('meta[name=ig-usid]').attr('content'),proc
+ig-igv2-js-en-userFriends.js	ajax_url	window.location.href	BAN_LANG.cancel,onConfirm:function(){$.ajax({url:window.location.href,method:'POST',data:{process:'toggle_feedback_ban',usid:$('meta[name=i
+ig-igv2-js-en-userFriends.js	tmpl	<a class="avatar"href="${friend.profile_url}"><img class="ig-avatar"data-src="${friend.avatar}"src="/themes/igv2/images/	
+ig-igv2-js-en-userFriends.js	tmpl	<span class="name">${friend.nickname}</span>	
+ig-igv2-js-en-userFriends.js	tmpl	<span class="points">${window.achievmentsLevelDefine}${friend.uap}</span>	
+ig-igv2-js-en-userFriends.js	tmpl	<span class="barline ${barlineColor}"><span class="filler"style="width:${friend.uap}%"></span></span>	
+ig-igv2-js-en-userFriends.js	tmpl	<div class="nickname">${$nickname}${$points}${$barline}</div>	
+ig-igv2-js-en-userFriends.js	tmpl	<div class="item ig-profile-avatar-friends-container">${$imageContainer}${$nicknameContainer}</div>	
+ig-igv2-js-en-userFriends.js	url	https://id.twitch.tv/oauth2/authorize?	
+ig-igv2-js-en-userFriends.js	url	https://twitch.tv/	
+ig-igv2-js-en-userFriends.js	url	https://www.instant-gaming.com/discord/	
+ig-igv2-js-en-userFriends.js	url	https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/	
+ig-igv2-js-en-userFriends.js	url	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne	
+ig-igv2-js-en-userFriends.js	url	https://news.instant-gaming.com/	
+ig-igv2-js-en-userFriends.js	url	https://www.facebook.com/	
+ig-igv2-js-en-userFriends.js	url	https://x.com/	
+ig-igv2-js-en-userFriends.js	url	https://www.youtube.com/	
+ig-igv2-js-en-userFriends.js	url	https://www.instagram.com/	
+ig-igv2-js-en-user_profile.js	path	/themes/igv2/images/avatar2.svg	rc="${friend.avatar}"src="/themes/igv2/images/avatar2.svg"onload="lazyLoadImage(thi
+ig-igv2-js-en-user_profile.js	path	/tools/twitch_oauth_callback.php	//'+window.location.host+'/tools/twitch_oauth_callback.php',scope:'user:edit:follows
+ig-igv2-js-en-user_profile.js	path	/user/me	url:'/'+window.user.lang+'/user/me',type:'POST',data:{proces
+ig-igv2-js-en-user_profile.js	path	/tools/twitch-js-2.0.0.b42.js	t/javascript';script.src="/tools/twitch-js-2.0.0.b42.js";}else{callback();}} $('.
+ig-igv2-js-en-user_profile.js	ajax_url	window.location.pathname	this.data('page');if(!page){page=1;} $.ajax({url:window.location.pathname,method:'POST',data:{process:'getUserGames',page:page+1,usid:$('meta[n
+ig-igv2-js-en-user_profile.js	ajax_url	$this.attr('href')	this.data('page');if(!page){page=1;} $.ajax({url:$this.attr('href'),method:'POST',data:{process:'getFriends',page:page+1,usid:$('meta[nam
+ig-igv2-js-en-user_profile.js	ajax_url	window.location.href	riend=$this.data('friend-user-id');} $.ajax({url:window.location.href,method:'POST',data:data,dataType:'JSON',success:function(response){if
+ig-igv2-js-en-user_profile.js	ajax_url	window.location.href	.change(function(){let $this=$(this);$.ajax({url:window.location.href,method:'POST',data:{process:"update_profile_settings",setting:$this.a
+ig-igv2-js-en-user_profile.js	ajax_url	$('.ig-logged-link-credits').prop('href')	hasClass('disabled')){return false;} $.ajax({url:$('.ig-logged-link-credits').prop('href'),type:'POST',data:$(this).closest('form').serialize()+"&process=change
+ig-igv2-js-en-user_profile.js	ajax_url	'/'+window.user.lang+'/user/me'	al>0&&follow_response.data.length>0){$.ajax({url:'/'+window.user.lang+'/user/me',type:'POST',data:{process:'verify_twitch_follow',user_id:user_respons
+ig-igv2-js-en-user_profile.js	ajax_url	'https://www.facebook.com/'+window.facebook_page	ments=[{id:12,process:'facebook_achievement',url:'https://www.facebook.com/'+window.facebook_page},{id:13,process:'twitter_achievement',url:'https://x.com/'+window.twi
+ig-igv2-js-en-user_profile.js	ajax_url	'https://x.com/'+window.twitter_page	k_page},{id:13,process:'twitter_achievement',url:'https://x.com/'+window.twitter_page},{id:29,process:'youtube_achievement',url:'https://www.youtube.com/'+
+ig-igv2-js-en-user_profile.js	ajax_url	'https://www.youtube.com/'+window.youtube_channel	r_page},{id:29,process:'youtube_achievement',url:'https://www.youtube.com/'+window.youtube_channel},{id:30,process:'instagram_achievement',url:'https://www.instagram.co
+ig-igv2-js-en-user_profile.js	ajax_url	'https://www.instagram.com/'+window.instagram_page+'/'	nnel},{id:30,process:'instagram_achievement',url:'https://www.instagram.com/'+window.instagram_page+'/'},{id:31,process:'discord_achievement',url:window.discord_channel}];le
+ig-igv2-js-en-user_profile.js	ajax_url	window.discord_channel	ge+'/'},{id:31,process:'discord_achievement',url:window.discord_channel}];let currentAchievement=achievements.find((achievement)=>{return ach
+ig-igv2-js-en-user_profile.js	ajax_url	window.location.href	hievement.url);setTimeout(function(){$.ajax({url:window.location.href,method:'POST',data:{usid:$('meta[name=ig-usid]').attr('content'),proc
+ig-igv2-js-en-user_profile.js	ajax_url	window.location.href	BAN_LANG.cancel,onConfirm:function(){$.ajax({url:window.location.href,method:'POST',data:{process:'toggle_feedback_ban',usid:$('meta[name=i
+ig-igv2-js-en-user_profile.js	tmpl	<a class="avatar"href="${friend.profile_url}"><img class="ig-avatar"data-src="${friend.avatar}"src="/themes/igv2/images/	
+ig-igv2-js-en-user_profile.js	tmpl	<span class="name">${friend.nickname}</span>	
+ig-igv2-js-en-user_profile.js	tmpl	<span class="points">${window.achievmentsLevelDefine}${friend.uap}</span>	
+ig-igv2-js-en-user_profile.js	tmpl	<span class="barline ${barlineColor}"><span class="filler"style="width:${friend.uap}%"></span></span>	
+ig-igv2-js-en-user_profile.js	tmpl	<div class="nickname">${$nickname}${$points}${$barline}</div>	
+ig-igv2-js-en-user_profile.js	tmpl	<div class="item ig-profile-avatar-friends-container">${$imageContainer}${$nicknameContainer}</div>	
+ig-igv2-js-en-user_profile.js	url	https://id.twitch.tv/oauth2/authorize?	
+ig-igv2-js-en-user_profile.js	url	https://twitch.tv/	
+ig-igv2-js-en-user_profile.js	url	https://www.instant-gaming.com/discord/	
+ig-igv2-js-en-user_profile.js	url	https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/	
+ig-igv2-js-en-user_profile.js	url	https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne	
+ig-igv2-js-en-user_profile.js	url	https://news.instant-gaming.com/	
+ig-igv2-js-en-user_profile.js	url	https://www.facebook.com/	
+ig-igv2-js-en-user_profile.js	url	https://x.com/	
+ig-igv2-js-en-user_profile.js	url	https://www.youtube.com/	
+ig-igv2-js-en-user_profile.js	url	https://www.instagram.com/	
+ig-igv2-js-en-wishlist.js	ajax_url	window.location.href	ype){displaySettings.view=viewType;} $.ajax({url:window.location.href,type:'POST',data:displaySettings,dataType:'json'}).done(function(res)
+ig-igv2-js-en-wishlist.js	ajax_url	$wishlistItem.find('a.cover').attr('href')	cel,onConfirm:function(){$.ajax({type:'POST',url:$wishlistItem.find('a.cover').attr('href'),data:{action2:'removeFromWishlist',prod_id:$wishlistItem.data('prodid
+ig-igv2-js-en.js	path	/user/	turn'/'+window.user.lang+'/user/'+user.custom_rname;});Vue
+ig-igv2-js-en.js	path	/tools/fancybox3/jquery.fancybox.min.js	on($){const FANCYBOX_URL='/tools/fancybox3/jquery.fancybox.min.js';let loading=null;let pen
+ig-igv2-js-en.js	path	/maxresdefault.jpg	youtube.com/vi/'+videoId+'/maxresdefault.jpg',alt:'Youtube video',load
+ig-igv2-js-en.js	path	/hqdefault.jpg	youtube.com/vi/'+videoId+'/hqdefault.jpg');}});const $play=$('<spa
+ig-igv2-js-en.js	path	/getDataLayer	'+$('html').attr('lang')+'/getDataLayer';if(document.referrer&&do
+ig-igv2-js-en.js	path	/themes/igv2/js/rollbar.js	'undefined'){$.getScript('/themes/igv2/js/rollbar.js').done(callback);}else{ca
+ig-igv2-js-en.js	path	/sign-in/apple/	'+$('html').attr('lang')+'/sign-in/apple/',method:'POST',data:{conf
+ig-igv2-js-en.js	path	//connect.facebook.net/	ement(s);js.id=id;js.src="//connect.facebook.net/"+(window.user&&window.use
+ig-igv2-js-en.js	path	/sdk.js	dow.user.locale:'en_US')+"/sdk.js";fjs.parentNode.insertBef
+ig-igv2-js-en.js	path	/user/feedback	url:'/'+window.user.lang+'/user/feedback',type:'POST',data:{proces
+ig-igv2-js-en.js	path	/errorCorrectLevel:	s block @ typeNumber:"+a+"/errorCorrectLevel:"+b);for(var e=c.length/3,
+ig-igv2-js-en.js	ajax_url	window.location.href	ty":"","opacity":""});return false;} $.ajax({url:window.location.href,type:'POST',data:{process:'report',type:$item.data('type'),id:$item.d
+ig-igv2-js-en.js	ajax_url	window.location.href	id=this.getUsid();return $.ajax({type:'POST',url:window.location.href,data:postData,dataType:'json',success:(data)=>{if(data.success){this.
+ig-igv2-js-en.js	ajax_url	window.location.origin+'/'+window.user.lang+'/'	neon-toggle').toggleClass('checked');$.ajax({url:window.location.origin+'/'+window.user.lang+'/',type:'POST',data:{process:$body.hasClass('neon')?'set-cookie-neon':'r
+ig-igv2-js-en.js	ajax_url	'/'+$('html').attr('lang')+'/sign-in/apple/'	il=prompt(data.need_email);if(email){$.ajax({url:'/'+$('html').attr('lang')+'/sign-in/apple/',method:'POST',data:{confirm_email:email,usid:$('meta[name=ig-usid]').
+ig-igv2-js-en.js	ajax_url	'/'+$('html').attr('lang')+'/sign-in/apple/'	indow.user.isAuthenticated){return;} $.ajax({url:'/'+$('html').attr('lang')+'/sign-in/apple/',method:'POST',data:{usid:$('meta[name=ig-usid]').attr('content'),code
+ig-igv2-js-en.js	ajax_url	$(this).attr('action')	#ig-consent-form').submit(function(){$.ajax({url:$(this).attr('action'),method:'POST',data:$(this).serialize(),dataType:'json',success:functi
+ig-igv2-js-en.js	ajax_url	$form.attr('action')	mitting=true;getNonce().then(nonce=>{$.ajax({url:$form.attr('action'),method:'POST',data:$form.serialize(),dataType:'JSON',headers:{'X-IG-N
+ig-igv2-js-en.js	ajax_url	postUrl	('content')};getNonce().then(nonce=>{$.ajax({url:postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:user,dataType:'json',
+ig-igv2-js-en.js	ajax_url	postUrl	rompt(response.need_email);if(email){$.ajax({url:postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:{action:'register',pr
+ig-igv2-js-en.js	ajax_url	window.gsi.IgParams.postUrl	ccess_token){getNonce().then(nonce=>{$.ajax({url:window.gsi.IgParams.postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:{action:'register',pr
+ig-igv2-js-en.js	ajax_url	'/'+$('html').attr('lang')+'/'	new Promise(function(resolve,reject){$.post({url:'/'+$('html').attr('lang')+'/',data:{usid:$('meta[name=ig-usid]').attr('content'),process:'prelogin'
+ig-igv2-js-en.js	ajax_url	this.getPostUrl()	ler){try{const optionsResponse=await $.ajax({url:this.getPostUrl(),method:'POST',dataType:'JSON',data:{process:'passkey_options',usid:th
+ig-igv2-js-en.js	ajax_url	this.getPostUrl()	},verifyAssertion(credential){return $.ajax({url:this.getPostUrl(),method:'POST',dataType:'JSON',data:{process:'passkey_login',usid:this
+ig-igv2-js-en.js	ajax_url	enrollUrl	in();try{const optionsResponse=await $.ajax({url:enrollUrl,method:'POST',dataType:'JSON',data:{process:'passkey_enroll_options',
+ig-igv2-js-en.js	ajax_url	enrollUrl	{return;} const verifyResponse=await $.ajax({url:enrollUrl,method:'POST',dataType:'JSON',data:{process:'passkey_enroll_verify',u
+ig-igv2-js-en.js	ajax_url	$form.attr('action')	etNonce().then(nonce=>{$.ajax({method:'POST',url:$form.attr('action'),data:$form.serialize(),dataType:'json',headers:{'X-IG-NONCE':nonce},s
+ig-igv2-js-en.js	ajax_url	'/'+window.user.lang+'/user/feedback'	alse});});},submit(){const self=this;$.ajax({url:'/'+window.user.lang+'/user/feedback',type:'POST',data:{process:'user_report',is_positive:this.userReport.i
+ig-igv2-js-en.js	ajax_url	'min_price'	ort.value,filters:{price:{type:'minMax',min:{url:'min_price',field:()=>{let currency=window.user.currency.label;if(!window.user.cu
+ig-igv2-js-en.js	ajax_url	'max_price'	;} return'currency_prices.'+currency;}},max:{url:'max_price',field:()=>{let currency=window.user.currency.label;if(!window.user.cu
+ig-igv2-js-en.js	ajax_url	'from'	ll,max:null}},releaseDate:{type:'date',from:{url:'from',field:()=>{return'release_year';}},to:{url:'to',field:()=>{return'rel
+ig-igv2-js-en.js	ajax_url	'to'	from',field:()=>{return'release_year';}},to:{url:'to',field:()=>{return'release_year';}},value:{from:null,to:null}},...(win
+ig-igv2-js-en.js	ajax_url	'black_friday[]'	Friday?{blackFriday:{type:'list_preferences',url:'black_friday[]',value:{'include':[],'exclude':[]},options:window.filtersConfiguration
+ig-igv2-js-en.js	ajax_url	'preferences[]'	s}}:{}),preferences:{type:'list_preferences',url:'preferences[]',value:{'include':[],'exclude':[]},options:window.filtersConfiguration
+ig-igv2-js-en.js	ajax_url	'platform[]'	ion.preferences.values},devices:{type:'list',url:'platform[]',field:'platforms',value:{'include':[],'exclude':[]},options:window.fi
+ig-igv2-js-en.js	ajax_url	'tags[]'	:true,isNumber:true},searchTags:{type:'list',url:'tags[]',field:window.searchEngineConfig.products.tagLabelFacet,value:{'includ
+ig-igv2-js-en.js	ajax_url	'type[]'	this.searchTagsOptions;}},types:{type:'list',url:'type[]',field:'type',value:{'include':[],'exclude':[]},options:window.filters
+ig-igv2-js-en.js	ajax_url	'product_types[]'	,isOrOperand:true},productTypes:{type:'list',url:'product_types[]',field:'product_type',value:{'include':[],'exclude':[]},options:window
+ig-igv2-js-en.js	ajax_url	'game_modes[]'	ues,isOrOperand:true},gameModes:{type:'list',url:'game_modes[]',field:'game_modes',value:{'include':[],'exclude':[]},options:window.f
+ig-igv2-js-en.js	ajax_url	'steam_reviews[]'	isOrOperand:false},steamReviews:{type:'list',url:'steam_reviews[]',field:'steam_review',value:{'include':[],'exclude':[]},options:window
+ig-igv2-js-en.js	ajax_url	'features[]'	lues,isOrOperand:true},features:{type:'list',url:'features[]',field:'features',value:{'include':[],'exclude':[]},options:window.fil
+ig-igv2-js-en.js	ajax_url	'controllers[]'	,isOrOperand:false},controllers:{type:'list',url:'controllers[]',field:'features',value:{'include':[],'exclude':[]},options:window.fil
+ig-igv2-js-en.js	ajax_url	'steam_deck[]'	es,isOrOperand:false},steamDeck:{type:'list',url:'steam_deck[]',field:'features',value:{'include':[],'exclude':[]},options:window.fil
+ig-igv2-js-en.js	ajax_url	'os[]'	eck.values,isOrOperand:true},os:{type:'list',url:'os[]',field:'platforms',value:{'include':[],'exclude':[]},options:window.fi
+ig-igv2-js-en.js	ajax_url	'lang[]'	e,isNumber:true},language:{type:'list_typed',url:'lang[]',typeFields:{audio:'langs_audio',subtitle:'langs_subtitle'},value:{'in
+ig-igv2-js-en.js	ajax_url	url	k(null,this.cache.get(url));return;} $.ajax({url:url,method:'GET',dataType:'json',success:data=>{this.cache.set(url,data);
+ig-igv2-js-en.js	fetch	this.consentApiUrl	cs:this.settings.analytics?'true':'false'}});fetch(this.consentApiUrl,{method:'POST',mode:'cors',cache:'no-cache',body:new URLSearchParams(
+ig-igv2-js-en.js	fetch	url	;} function fetchContent(url,request){return fetch(url,{credentials:'omit'}).then(response=>{if(!response.ok){throw new Erro
+ig-igv2-js-en.js	tmpl	,'');} return result;});Vue.filter('currency_format_with_symbol',function(string,price){if(string.includes('%s')){string	
+ig-igv2-js-en.js	tmpl	videos/products/${productId}/${size}/${seoName}-preview.webm?v=${timestamp}	
+ig-igv2-js-en.js	tmpl	<div id="alert-popin":class="popinClasses"><div v-if="iconName":class="'icon-' + iconName + ' icon-xxl'"></div><h2 class	
+ig-igv2-js-en.js	tmpl	<div id="confirm-popin" class="popin popin-closing-thread"><div v-if="iconName":class="'icon-' + iconName + ' icon-xxl'"	
+ig-igv2-js-en.js	tmpl	method must be defined in child classes.")},r.prototype.isEnabled=function(){return!this.isDisabled()},r.prototype.isDis	
+ig-igv2-js-en.js	tmpl	option."),this.$selection.on("mousedown",".select2-selection__clear",function(e){s._handleClear(e)}),t.on("keypress",fun	
+ig-igv2-js-en.js	tmpl	method must be defined in child classes.")},s.prototype.bind=function(e,t){},s.prototype.destroy=function(){},s.prototyp	
+ig-igv2-js-en.js	tmpl	key of the response.")),n(e)},function(){"status"in e&&(0===e.status||"0"===e.status)||s.trigger("results:message",{mess	
+ig-igv2-js-en.js	tmpl	and support for the old attribute will be removed in future versions of Select2."),e.attr("ajax--url",u.GetData(e[0],"aj	
+ig-igv2-js-en.js	tmpl	method has been deprecated and will be removed in later Select2 versions. Use $element.val() instead.'),null==e||0===e.l	
+ig-igv2-js-en.js	tmpl	);}} analyzeInteractionData(){const c=this.config.thresholds;const data=this.interactionData;const totalMoves=data.mouse	
+ig-igv2-js-en.js	tmpl	,movesPerSecond.toFixed(2));}} if(totalMoves>1){let distanceCheck=this.analyzeDistances();if(distanceCheck.suspicious){t	
+ig-igv2-js-en.js	tmpl	,variance.toFixed(2));}}} this.log("Behavioral analysis complete. Current suspicion score =",this.suspicionScore);} anal	
+ig-igv2-js-en.js	tmpl	);} log(...args){if(this.config.debug){console.log("[IGBD]",...args);}}} function deepMerge(target,source){if(source==nu	
+ig-igv2-js-en.js	win_global	loginOriginUrl	},redirect_url:window.loginOriginUrl||''});} if(!window.FB){w
+ig-igv2-js-en.js	win_global	loginOriginUrl	},redirect_url:window.loginOriginUrl||''});return true;} if(w
+ig-igv2-js-en.js	win_global	searchBaseUrl	nst searchPath=window.searchBaseUrl;const isCustomUrlPage=wi
+ig-igv2-js-en.js	win_global	searchBaseUrl	,searchBaseUrl:window.searchBaseUrl,developerBaseUrl:window.
+ig-igv2-js-en.js	win_global	developerBaseUrl	veloperBaseUrl:window.developerBaseUrl,languages:window.searchL
+ig-igv2-js-en.js	url	http://momentjs.com/guides/#/warnings/define-locale/	
+ig-igv2-js-en.js	url	http://momentjs.com/guides/#/warnings/js-date/	
+ig-igv2-js-en.js	url	http://momentjs.com/guides/#/warnings/min-max/	
+ig-igv2-js-en.js	url	http://momentjs.com/guides/#/warnings/min-max/	
+ig-igv2-js-en.js	url	http://momentjs.com/guides/#/warnings/add-inverted-param/	
+ig-igv2-js-en.js	url	http://momentjs.com/guides/#/warnings/zone/	
+ig-igv2-js-en.js	url	http://momentjs.com/guides/#/warnings/dst-shifted/	
+ig-igv2-js-en.js	url	https://twitter.com/intent/tweet?	
+ig-igv2-js-en.js	url	https://api.whatsapp.com/	
+ig-igv2-js-en.js	url	https://www.youtube-nocookie.com/embed/	
+ig-igv2-js-en.js	url	https://img.youtube.com/vi/	
+ig-igv2-js-en.js	url	https://img.youtube.com/vi/	
+ig-igv2-js-en.js	url	https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js	
+ig-igv2-js-en.js	url	https://github.com/select2/select2/blob/master/LICENSE.md	
+ig-igv2-js-en.js	url	https://consent-api.instant-gaming.com	
+ig-igv2-js-en.js	url	https://consent-api.staging.instant-gaming.com	
+ig-igv2-js-en.js	url	https://www.google.com/recaptcha/api.js?onload=onRecaptchaCallback&render=explicit	
+ig-igv2-js-en.js	url	https://accounts.google.com/gsi/client	
+ig-igv2-js-en.js	url	https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js	
+ig-igv2-js-en.js	url	http://www.opensource.org/licenses/mit-license.php	
+ig-igv2-js-en.js	url	http://www.gnu.org/licenses/gpl.html	
+ig-igv2-js-en.js	url	http://www.w3.org/2000/svg	
+ig-igv2-js-en.js	url	http://www.w3.org/2000/svg	
+ig-igv2-js-en.js	url	http://www.w3.org/2000/xmlns/	
+ig-igv2-js-en.js	url	http://www.w3.org/1999/xlink	
+ig-igv2-js-en.js	url	http://www.w3.org/2000/svg	
+ig-igv2-js-en.js	url	http://www.w3.org/2000/svg	
+ig-igv2-js-en.js	url	http://www.w3.org/2000/svg	
+ig-igv2-js-en.js	url	http://www.w3.org/2000/svg	
+ig-igv2-js-en.js	url	http://www.w3.org/1999/xlink	
+ig-igv2-js-en.js	url	http://www.w3.org/1999/xlink	
+ig-igv2-js-en.js	url	http://www.w3.org/1999/xlink	
+ig-igv2-js-en.js	url	http://www.w3.org/2000/svg	
+ig-igv2-js-en.js	url	http://www.w3.org/2000/svg	
+ig-igv2-js-en.js	url	http://www.w3.org/1999/xlink	
+obh8___service_worker_66u0_sw.js	path	/_/service_worker	f=d.pathname,g=f.indexOf("/_/service_worker"),k=g!==-1?f.substring(0,
+obh8___service_worker_66u0_sw.js	path	/g/collect	(!(e.pathname.startsWith("/g/collect")||k&&e.pathname.startsWi
+obh8___service_worker_66u0_sw.js	tmpl	);};var Sa=function(a){switch(a){case 1:return new Ra(new Y("SHA-256"),1);case 3:return new Ra(new Y("SHA-512"),3)}},Ka=	
+obh8___service_worker_66u0_sw.js	tmpl	);}var g=La(b,d,e,f,c);return k=>h(function*(){if(!g)throw new t("Context has already been used");var l=g;g=null;var q=y	
+obh8___service_worker_66u0_sw.js	tmpl	)}var e=Va(c.encryptionKeyString||""),f=new Ya(e,a.g.btoa),g=pb(a,a.g.performance.now(),(e==null?void 0:e.id)||"undefine	
+obh8_gtm.js	path	/obh8/	0Qa5ObeQB1GgJiOQ==","18":"/obh8/","19":"dataLayer","20":""
+obh8_gtm.js	path	/as	ww.googleadservices.com":"/as","https://pagead2.googles
+obh8_gtm.js	path	/gs	2.googlesyndication.com":"/gs"},Yj=["/as/d/ccm/conversi
+obh8_gtm.js	path	/as/d/ccm/conversion	dication.com":"/gs"},Yj=["/as/d/ccm/conversion","/g/d/ccm/conversion","/
+obh8_gtm.js	path	/g/d/ccm/conversion	=["/as/d/ccm/conversion","/g/d/ccm/conversion","/gs/ccm/conversion","/d
+obh8_gtm.js	path	/gs/ccm/conversion	n","/g/d/ccm/conversion","/gs/ccm/conversion","/d/ccm/form-data"],Zj="
+obh8_gtm.js	path	/d/ccm/form-data	on","/gs/ccm/conversion","/d/ccm/form-data"],Zj="/gtm.js /gtm/js /gt
+obh8_gtm.js	path	/analytics.js	ak()||Rf(50))return ck(a,"/analytics.js")}function ek(a){return a
+obh8_gtm.js	path	/_/service_worker/	athname;return b.indexOf("/_/service_worker/")!==-1&&ac(b,"/sw_iframe.
+obh8_gtm.js	path	/sw_iframe.html	ice_worker/")!==-1&&ac(b,"/sw_iframe.html")}catch(c){return!1}}func
+obh8_gtm.js	path	/ccm/conversion	ww.googleadservices.com","/ccm/conversion","/as/d"),pk[60]=ok("page
+obh8_gtm.js	path	/as/d	s.com","/ccm/conversion","/as/d"),pk[60]=ok("pagead2.goog
+obh8_gtm.js	path	/g/d	e.com","/ccm/conversion","/g/d"),pk);var rk={},sk=(rk[5]
+obh8_gtm.js	path	/pagead/conversion	ww.googleadservices.com","/pagead/conversion"),rk[6]=ok("pagead2.googl
+obh8_gtm.js	path	/pagead/1p-conversion	k[8]=ok("www.google.com","/pagead/1p-conversion"),rk[66]=ok("www.google.c
+obh8_gtm.js	path	/pagead/uconversion	[66]=ok("www.google.com","/pagead/uconversion"),rk[63]=ok("www.googlead
+obh8_gtm.js	path	/measurement/enhanced	[76]=ok("www.google.com","/measurement/enhanced","/d"),rk[74]=function(){
+obh8_gtm.js	path	/as/p/c	=function(){return bk()+ "/as/p/c"},rk);var tk={},uk=(tk[45
+obh8_gtm.js	path	/ccm/collect	[45]=ok("www.google.com","/ccm/collect"),tk[46]=ok("pagead2.goog
+obh8_gtm.js	path	/ccm/s/collect	=ok("ad.doubleclick.net","/ccm/s/collect"),tk[58]=ok("www.google.c
+obh8_gtm.js	path	/pagead/set_partitioned_cookie	[58]=ok("www.google.com","/pagead/set_partitioned_cookie"),tk[57]=ok("www.googlead
+obh8_gtm.js	path	/pagead/viewthroughconversion	leads.g.doubleclick.net","/pagead/viewthroughconversion"),vk[68]=ok("www.google.c
+obh8_gtm.js	path	/rmkt/collect	[68]=ok("www.google.com","/rmkt/collect"),vk);var xk={},yk=(xk[11
+obh8_gtm.js	path	/pagead/form-data	[11]=ok("www.google.com","/pagead/form-data","/d"),xk[21]=ok("www.goo
+obh8_gtm.js	path	/ccm/form-data	[21]=ok("www.google.com","/ccm/form-data","/d"),xk[72]=ok("google.
+obh8_gtm.js	path	/travel/flights/click/conversion	[51]=ok("www.google.com","/travel/flights/click/conversion"),zk);var Bk={},Ck=(Bk[1]
+obh8_gtm.js	path	/ddm/activity	.googlesyndication.com")+"/ddm/activity"+(O(467)?";":"/")},Bk[3]=
+obh8_gtm.js	path	/ag/g/c	{return ak()&&!Xk()?bk()+"/ag/g/c":$k()},al[16]=function(){
+obh8_gtm.js	path	/ga/g/c	{return ak()&&!Xk()?bk()+"/ga/g/c":Zk()},al[67]=function(){
+obh8_gtm.js	path	/measurement/conversion	2.googlesyndication.com","/measurement/conversion","/gs")),dl[54]=cl($k,fun
+obh8_gtm.js	path	/g/measurement/conversion	]=function(){return bk()+"/g/measurement/conversion"},dl);function fl(a){retu
+obh8_gtm.js	path	/td	}var gl={},hl=(gl[61]=fl("/td"),gl[56]=fl("/a"),gl);var
+obh8_gtm.js	path	/_/service_worker	href.slice(0,-1):a.href)+"/_/service_worker"};b&&(d.updateViaCache="a
+obh8_gtm.js	path	/gtag/js	=$b(a,"GTM-"),q=gk(),r=c?"/gtag/js":"/gtm.js",t=rB(b,r+f,a);
+obh8_gtm.js	path	/gtm.js	"),q=gk(),r=c?"/gtag/js":"/gtm.js",t=rB(b,r+f,a);if(!t){var
+obh8_gtm.js	path	/gtag/destination	+"/"+k,g,f)})}else{var n="/gtag/destination"+mB(a,{isDestination:!0,S
+obh8_gtm.js	path	/g/collect	Tj(a);f=d&&ac(g.pathname,"/g/collect")&&(e?O(634):O(546)&&Rf(5
+obh8_gtm.js	path	/wp-content	uerySelector('[src^="'+n+'/wp-content"],meta[name="generator"][
+obh8_gtm.js	fetch	"https://www.google.com/ccm/geo"	{Hk(Ek.ba.Me,b||"{}");Hk(Ek.ba.Si,!1)};try{A.fetch("https://www.google.com/ccm/geo",{method:"GET",cache:"no-store",mode:"cors",credentials:"omit"}).then(
+obh8_gtm.js	tmpl	")===-1}yc(function(a){return a(uc)})||yc(function(a){return a(vc)})||yc(function(a){return a(wc)})||yc(function(a){retu	
+obh8_gtm.js	url	https://static.ads-twitter.com/uwt.js	
+obh8_gtm.js	url	https://bzrcdn.openai.com/sdk/oaiq.min.js	
+obh8_gtm.js	url	https://www.redditstatic.com/ads/pixel.js?pixel_id=	
+obh8_gtm.js	url	https://static.ads-twitter.com/uwt.js	
+obh8_gtm.js	url	https://bat.bing.com/bat.js	
+obh8_gtm.js	url	https://adservice.google.com/pagead/regclk	
+obh8_gtm.js	url	https://cct.google/taggy/agent.js	
+obh8_gtm.js	url	https://www.google.com	
+obh8_gtm.js	url	https://www.googleadservices.com	
+obh8_gtm.js	url	https://pagead2.googlesyndication.com	
+obh8_gtm.js	url	https://ad.doubleclick.net/activity;	
+obh8_gtm.js	url	https://ade.googlesyndication.com	
+obh8_gtm.js	url	https://www.google.com/gmp/conversion;	
+obh8_gtm.js	url	https://www.google.com/ccm/geo	
+obh8_gtm.js	url	https://www.google.com/	
+obh8_gtm.js	url	https://www.googletagmanager.com/	
+obh8_gtm.js	url	https://www.google.com	
+obh8_gtm.js	url	https://www.youtube.com	
+obh8_gtm.js	url	https://m.youtube.com	
+obh8_gtm.js	url	https://www.googletagmanager.com/static/service_worker/	
+obh8_gtm.js	url	https://www.googletagmanager.com	
+obh8_loader_id-empty.js	path	/obh8/	0Qa5ObeQB1GgJiOQ==","18":"/obh8/","19":"dataLayer","20":""
+obh8_loader_id-empty.js	path	/as	ww.googleadservices.com":"/as","https://pagead2.googles
+obh8_loader_id-empty.js	path	/gs	2.googlesyndication.com":"/gs"},Yj=["/as/d/ccm/conversi
+obh8_loader_id-empty.js	path	/as/d/ccm/conversion	dication.com":"/gs"},Yj=["/as/d/ccm/conversion","/g/d/ccm/conversion","/
+obh8_loader_id-empty.js	path	/g/d/ccm/conversion	=["/as/d/ccm/conversion","/g/d/ccm/conversion","/gs/ccm/conversion","/d
+obh8_loader_id-empty.js	path	/gs/ccm/conversion	n","/g/d/ccm/conversion","/gs/ccm/conversion","/d/ccm/form-data"],Zj="
+obh8_loader_id-empty.js	path	/d/ccm/form-data	on","/gs/ccm/conversion","/d/ccm/form-data"],Zj="/gtm.js /gtm/js /gt
+obh8_loader_id-empty.js	path	/analytics.js	ak()||Rf(50))return ck(a,"/analytics.js")}function ek(a){return a
+obh8_loader_id-empty.js	path	/_/service_worker/	athname;return b.indexOf("/_/service_worker/")!==-1&&ac(b,"/sw_iframe.
+obh8_loader_id-empty.js	path	/sw_iframe.html	ice_worker/")!==-1&&ac(b,"/sw_iframe.html")}catch(c){return!1}}func
+obh8_loader_id-empty.js	path	/ccm/conversion	ww.googleadservices.com","/ccm/conversion","/as/d"),pk[60]=ok("page
+obh8_loader_id-empty.js	path	/as/d	s.com","/ccm/conversion","/as/d"),pk[60]=ok("pagead2.goog
+obh8_loader_id-empty.js	path	/g/d	e.com","/ccm/conversion","/g/d"),pk);var rk={},sk=(rk[5]
+obh8_loader_id-empty.js	path	/pagead/conversion	ww.googleadservices.com","/pagead/conversion"),rk[6]=ok("pagead2.googl
+obh8_loader_id-empty.js	path	/pagead/1p-conversion	k[8]=ok("www.google.com","/pagead/1p-conversion"),rk[66]=ok("www.google.c
+obh8_loader_id-empty.js	path	/pagead/uconversion	[66]=ok("www.google.com","/pagead/uconversion"),rk[63]=ok("www.googlead
+obh8_loader_id-empty.js	path	/measurement/enhanced	[76]=ok("www.google.com","/measurement/enhanced","/d"),rk[74]=function(){
+obh8_loader_id-empty.js	path	/as/p/c	=function(){return bk()+ "/as/p/c"},rk);var tk={},uk=(tk[45
+obh8_loader_id-empty.js	path	/ccm/collect	[45]=ok("www.google.com","/ccm/collect"),tk[46]=ok("pagead2.goog
+obh8_loader_id-empty.js	path	/ccm/s/collect	=ok("ad.doubleclick.net","/ccm/s/collect"),tk[58]=ok("www.google.c
+obh8_loader_id-empty.js	path	/pagead/set_partitioned_cookie	[58]=ok("www.google.com","/pagead/set_partitioned_cookie"),tk[57]=ok("www.googlead
+obh8_loader_id-empty.js	path	/pagead/viewthroughconversion	leads.g.doubleclick.net","/pagead/viewthroughconversion"),vk[68]=ok("www.google.c
+obh8_loader_id-empty.js	path	/rmkt/collect	[68]=ok("www.google.com","/rmkt/collect"),vk);var xk={},yk=(xk[11
+obh8_loader_id-empty.js	path	/pagead/form-data	[11]=ok("www.google.com","/pagead/form-data","/d"),xk[21]=ok("www.goo
+obh8_loader_id-empty.js	path	/ccm/form-data	[21]=ok("www.google.com","/ccm/form-data","/d"),xk[72]=ok("google.
+obh8_loader_id-empty.js	path	/travel/flights/click/conversion	[51]=ok("www.google.com","/travel/flights/click/conversion"),zk);var Bk={},Ck=(Bk[1]
+obh8_loader_id-empty.js	path	/ddm/activity	.googlesyndication.com")+"/ddm/activity"+(O(467)?";":"/")},Bk[3]=
+obh8_loader_id-empty.js	path	/ag/g/c	{return ak()&&!Xk()?bk()+"/ag/g/c":$k()},al[16]=function(){
+obh8_loader_id-empty.js	path	/ga/g/c	{return ak()&&!Xk()?bk()+"/ga/g/c":Zk()},al[67]=function(){
+obh8_loader_id-empty.js	path	/measurement/conversion	2.googlesyndication.com","/measurement/conversion","/gs")),dl[54]=cl($k,fun
+obh8_loader_id-empty.js	path	/g/measurement/conversion	]=function(){return bk()+"/g/measurement/conversion"},dl);function fl(a){retu
+obh8_loader_id-empty.js	path	/td	}var gl={},hl=(gl[61]=fl("/td"),gl[56]=fl("/a"),gl);var
+obh8_loader_id-empty.js	path	/_/service_worker	href.slice(0,-1):a.href)+"/_/service_worker"};b&&(d.updateViaCache="a
+obh8_loader_id-empty.js	path	/gtag/js	=$b(a,"GTM-"),q=gk(),r=c?"/gtag/js":"/gtm.js",t=rB(b,r+f,a);
+obh8_loader_id-empty.js	path	/gtm.js	"),q=gk(),r=c?"/gtag/js":"/gtm.js",t=rB(b,r+f,a);if(!t){var
+obh8_loader_id-empty.js	path	/gtag/destination	+"/"+k,g,f)})}else{var n="/gtag/destination"+mB(a,{isDestination:!0,S
+obh8_loader_id-empty.js	path	/g/collect	Tj(a);f=d&&ac(g.pathname,"/g/collect")&&(e?O(634):O(546)&&Rf(5
+obh8_loader_id-empty.js	path	/wp-content	uerySelector('[src^="'+n+'/wp-content"],meta[name="generator"][
+obh8_loader_id-empty.js	fetch	"https://www.google.com/ccm/geo"	{Hk(Ek.ba.Me,b||"{}");Hk(Ek.ba.Si,!1)};try{A.fetch("https://www.google.com/ccm/geo",{method:"GET",cache:"no-store",mode:"cors",credentials:"omit"}).then(
+obh8_loader_id-empty.js	tmpl	")===-1}yc(function(a){return a(uc)})||yc(function(a){return a(vc)})||yc(function(a){return a(wc)})||yc(function(a){retu	
+obh8_loader_id-empty.js	url	https://static.ads-twitter.com/uwt.js	
+obh8_loader_id-empty.js	url	https://bzrcdn.openai.com/sdk/oaiq.min.js	
+obh8_loader_id-empty.js	url	https://www.redditstatic.com/ads/pixel.js?pixel_id=	
+obh8_loader_id-empty.js	url	https://static.ads-twitter.com/uwt.js	
+obh8_loader_id-empty.js	url	https://bat.bing.com/bat.js	
+obh8_loader_id-empty.js	url	https://adservice.google.com/pagead/regclk	
+obh8_loader_id-empty.js	url	https://cct.google/taggy/agent.js	
+obh8_loader_id-empty.js	url	https://www.google.com	
+obh8_loader_id-empty.js	url	https://www.googleadservices.com	
+obh8_loader_id-empty.js	url	https://pagead2.googlesyndication.com	
+obh8_loader_id-empty.js	url	https://ad.doubleclick.net/activity;	
+obh8_loader_id-empty.js	url	https://ade.googlesyndication.com	
+obh8_loader_id-empty.js	url	https://www.google.com/gmp/conversion;	
+obh8_loader_id-empty.js	url	https://www.google.com/ccm/geo	
+obh8_loader_id-empty.js	url	https://www.google.com/	
+obh8_loader_id-empty.js	url	https://www.googletagmanager.com/	
+obh8_loader_id-empty.js	url	https://www.google.com	
+obh8_loader_id-empty.js	url	https://www.youtube.com	
+obh8_loader_id-empty.js	url	https://m.youtube.com	
+obh8_loader_id-empty.js	url	https://www.googletagmanager.com/static/service_worker/	
+obh8_loader_id-empty.js	url	https://www.googletagmanager.com	
+themes_igv2_js_marked.min.js	url	https://github.com/markedjs/marked	
+themes_igv2_js_marked.min.js	url	https://github.com/markedjs/marked.	
+themes_igv2_js_moment.min.js	url	http://momentjs.com/guides/#/warnings/define-locale/	
+themes_igv2_js_moment.min.js	url	http://momentjs.com/guides/#/warnings/js-date/	
+themes_igv2_js_moment.min.js	url	http://momentjs.com/guides/#/warnings/min-max/	
+themes_igv2_js_moment.min.js	url	http://momentjs.com/guides/#/warnings/min-max/	
+themes_igv2_js_moment.min.js	url	http://momentjs.com/guides/#/warnings/add-inverted-param/	
+themes_igv2_js_moment.min.js	url	http://momentjs.com/guides/#/warnings/zone/	
+themes_igv2_js_moment.min.js	url	http://momentjs.com/guides/#/warnings/dst-shifted/	
+themes_igv2_js_rollbar.js	url	https://cdnjs.cloudflare.com/ajax/libs/rollbar.js/2.4.6/rollbar.min.js	
+themes_igv2_js_select2.min.js	url	https://github.com/select2/select2/blob/master/LICENSE.md	
+themes_igv2_js_vue.js	url	https://flow.org/blog/2017/05/07/Strict-Function-Call-Arity/).	
+themes_igv2_js_vue.js	url	https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is#polyfill	
+themes_igv2_js_vue.js	url	https://www.w3.org/TR/html53/semantics-scripting.html#potentialcustomelementname	
+themes_igv2_js_vue.js	url	https://github.com/facebook/flow/issues/285	
+themes_igv2_js_vue.js	url	https://v2.vuejs.org/v2/guide/reactivity.html#Declaring-Reactive-Properties.	
+themes_igv2_js_vue.js	url	https://v2.vuejs.org/v2/api/#data	
+themes_igv2_js_vue.js	url	https://github.com/vuejs/vuex/issues/1505	
+themes_igv2_js_vue.js	url	https://v2.vuejs.org/v2/guide/components.html#data-Must-Be-a-Function	
+themes_igv2_js_vue.js	url	http://www.w3.org/1999/xlink	
+themes_igv2_js_vue.js	url	http://www.w3.org/2000/svg	
+themes_igv2_js_vue.js	url	http://www.w3.org/1998/Math/MathML	
+themes_igv2_js_vue.js	url	https://stackoverflow.com/a/28210364/1070244	
+themes_igv2_js_vue.js	url	https://github.com/paldepind/snabbdom/blob/master/LICENSE	
+themes_igv2_js_vue.js	url	https://github.com/vuejs/vue/pull/7730	
+themes_igv2_js_vue.js	url	http://www.matts411.com/post/internet-explorer-9-oninput/	
+themes_igv2_js_vue.js	url	https://github.com/vuejs/vue-devtools	
+themes_igv2_js_vue.js	url	https://vuejs.org/guide/deployment.html	
+themes_igv2_js_vue.js	url	https://html.spec.whatwg.org/multipage/indices.html#elements-3	
+themes_igv2_js_vue.js	url	https://html.spec.whatwg.org/multipage/dom.html#phrasing-content	
+themes_igv2_js_vue.js	url	https://en.wikipedia.org/wiki/Conditional_comment#Downlevel-revealed_conditional_comment	
+themes_igv2_js_vue.js	url	https://v2.vuejs.org/v2/guide/list.html#key	
+themes_igv2_js_vue.min.js	url	http://www.w3.org/1999/xlink	
+themes_igv2_js_vue.min.js	url	http://www.w3.org/2000/svg	
+themes_igv2_js_vue.min.js	url	http://www.w3.org/1998/Math/MathML	
+tools_twitch-js-2.0.0.b42.js	url	https://github.com/twitch-js/twitch-js/compare	
+tools_twitch-js-2.0.0.b42.js	url	https://github.com/twitch-js/twitch-js/compare	
+tools_twitch-js-2.0.0.b42.js	url	https://api.twitch.tv/helix	
+tools_twitch-js-2.0.0.b42.js	url	https://api.twitch.tv/kraken	

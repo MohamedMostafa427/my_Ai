@@ -1,0 +1,88 @@
+[
+ {
+  "family": "min-odd",
+  "item": "fba.js",
+  "n_captures": 146,
+  "newest_any_ts": "20261119201030",
+  "newest_any_status": "200",
+  "first_ts": "20230114001417",
+  "status_counts": {
+   "200": 146
+  },
+  "n_200": 146,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261119201030",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/fba.js",
+  "skipped": [
+   "20261119201030:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200"
+ },
+ {
+  "family": "min-odd",
+  "item": "augur.js",
+  "n_captures": 45,
+  "newest_any_ts": "20180504011321",
+  "newest_any_status": "200",
+  "first_ts": "20160307112201",
+  "status_counts": {
+   "200": 5,
+   "400": 40
+  },
+  "n_200": 5,
+  "n_200_digests": 2,
+  "newest_200_ts": "20180504011321",
+  "newest_200_digest": "63IMMQZVCWADA6ZOVJVHKYHHNFSUS26H",
+  "newest_200_original": "https://www.instant-gaming.com/min/augur.js",
+  "skipped": [
+   "20180504011321:placeholder(63IMMQZV,0B)",
+   "20180408035907:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200"
+ },
+ {
+  "family": "min-odd",
+  "item": "c.js",
+  "n_captures": 189,
+  "newest_any_ts": "20230317090836",
+  "newest_any_status": "200",
+  "first_ts": "20180517013624",
+  "status_counts": {
+   "200": 186,
+   "404": 1,
+   "522": 1,
+   "503": 1
+  },
+  "n_200": 186,
+  "n_200_digests": 2,
+  "newest_200_ts": "20230317090836",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/c.js",
+  "skipped": [
+   "20230317090836:placeholder(3I42H3S6)",
+   "20191120233939:placeholder(63IMMQZV)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200"
+ },
+ {
+  "family": "min-odd",
+  "item": "appleid.js",
+  "n_captures": 146,
+  "newest_any_ts": "20261016203242",
+  "newest_any_status": "200",
+  "first_ts": "20221206202517",
+  "status_counts": {
+   "200": 146
+  },
+  "n_200": 146,
+  "n_200_digests": 1,
+  "newest_200_ts": "20261016203242",
+  "newest_200_digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+  "newest_200_original": "https://www.instant-gaming.com/min/appleid.js",
+  "skipped": [
+   "20261016203242:placeholder(3I42H3S6)"
+  ],
+  "result": "ONLY-PLACEHOLDER-200"
+ }
+]

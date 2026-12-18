@@ -1,0 +1,411 @@
+{
+ "01net.instant-gaming.com": [
+  "subfinder"
+ ],
+ "_dmarc.instant-gaming.com": [
+  "subfinder"
+ ],
+ "admin.igstaff.com": [
+  "rapiddns",
+  "subfinder"
+ ],
+ "ads.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "airflow-old.ig.team": [
+  "crtsh",
+  "subfinder"
+ ],
+ "airflow.ig.team": [
+  "crtsh",
+  "subfinder"
+ ],
+ "airflow.igstaff.com": [
+  "crtsh",
+  "subfinder"
+ ],
+ "airflow2.ig.team": [
+  "crtsh",
+  "subfinder"
+ ],
+ "api.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "auth.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder",
+  "urlscan"
+ ],
+ "bastien-26032024.instant-gaming.com": [
+  "subfinder"
+ ],
+ "battleroyal.igstaff.com": [
+  "subfinder"
+ ],
+ "cc.ig.team": [
+  "crtsh",
+  "rapiddns",
+  "subfinder"
+ ],
+ "cc.igstaff.com": [
+  "crtsh",
+  "subfinder"
+ ],
+ "cftest.staging.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "hackertarget",
+  "subfinder"
+ ],
+ "clutch.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "consent-api.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "consent-api.staging.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "divi-25032024.instant-gaming.com": [
+  "subfinder"
+ ],
+ "divi-network-tmp.instant-gaming.com": [
+  "subfinder"
+ ],
+ "email.email.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "email.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "email.n.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder",
+  "urlscan"
+ ],
+ "email.news.instant-gaming.com": [
+  "subfinder"
+ ],
+ "email.test-email.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "emailing.instant-gaming.com": [
+  "subfinder"
+ ],
+ "etcwmg.instant-gaming.com": [
+  "rapiddns",
+  "subfinder"
+ ],
+ "fb-analytics.com": [
+  "certspotter",
+  "crtsh",
+  "rapiddns"
+ ],
+ "fps.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "gaming-cdn.com": [
+  "certspotter",
+  "crtsh",
+  "rapiddns"
+ ],
+ "gitlab-registry.ig.team": [
+  "certspotter",
+  "crtsh",
+  "hackertarget",
+  "subfinder"
+ ],
+ "gitlab.ig.team": [
+  "certspotter",
+  "crtsh",
+  "hackertarget",
+  "subfinder"
+ ],
+ "ig-httpd.ig.ig-prod.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "rapiddns",
+  "subfinder"
+ ],
+ "ig.team": [
+  "certspotter",
+  "crtsh",
+  "hackertarget",
+  "rapiddns"
+ ],
+ "igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "rapiddns"
+ ],
+ "instant-gaming.com": [
+  "certspotter",
+  "crtsh",
+  "rapiddns",
+  "urlscan"
+ ],
+ "int.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "subfinder"
+ ],
+ "local.instant-gaming.com": [
+  "subfinder"
+ ],
+ "m.igstaff.com": [
+  "subfinder"
+ ],
+ "metabase-old.ig.team": [
+  "crtsh",
+  "subfinder"
+ ],
+ "metabase.ig.team": [
+  "crtsh",
+  "rapiddns",
+  "subfinder"
+ ],
+ "metabase.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "hackertarget",
+  "subfinder"
+ ],
+ "metabase2.ig.team": [
+  "crtsh",
+  "subfinder"
+ ],
+ "metabase23.ig.team": [
+  "crtsh",
+  "subfinder"
+ ],
+ "mlflow.igstaff.com": [
+  "crtsh",
+  "subfinder"
+ ],
+ "n.instant-gaming.com": [
+  "rapiddns",
+  "subfinder"
+ ],
+ "n2.instant-gaming.com": [
+  "subfinder"
+ ],
+ "n3.instant-gaming.com": [
+  "subfinder"
+ ],
+ "n8n.ig.team": [
+  "crtsh",
+  "rapiddns",
+  "subfinder"
+ ],
+ "n8n.igstaff.com": [
+  "crtsh",
+  "subfinder"
+ ],
+ "news.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "rapiddns",
+  "subfinder",
+  "urlscan"
+ ],
+ "node-staging.ig.team": [
+  "crtsh",
+  "subfinder"
+ ],
+ "node-staging.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "hackertarget",
+  "subfinder"
+ ],
+ "node.ig.team": [
+  "certspotter",
+  "crtsh",
+  "hackertarget",
+  "subfinder"
+ ],
+ "node.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "hackertarget",
+  "subfinder"
+ ],
+ "o1.n3.instant-gaming.com": [
+  "hackertarget",
+  "rapiddns",
+  "subfinder"
+ ],
+ "o1.news.instant-gaming.com": [
+  "hackertarget",
+  "subfinder"
+ ],
+ "prod.ig.team": [
+  "subfinder"
+ ],
+ "prometheus.prod.ig.team": [
+  "crtsh",
+  "rapiddns",
+  "subfinder"
+ ],
+ "prometheus.staging.ig.team": [
+  "crtsh",
+  "rapiddns",
+  "subfinder"
+ ],
+ "rancher.ig.team": [
+  "subfinder"
+ ],
+ "rancher2.ig.team": [
+  "crtsh",
+  "rapiddns",
+  "subfinder"
+ ],
+ "rancher2.igstaff.com": [
+  "crtsh",
+  "subfinder"
+ ],
+ "s1.gaming-cdn.com": [
+  "rapiddns",
+  "subfinder"
+ ],
+ "s1.instant-gaming.com": [
+  "rapiddns",
+  "subfinder"
+ ],
+ "s2.gaming-cdn.com": [
+  "rapiddns",
+  "subfinder"
+ ],
+ "s2.instant-gaming.com": [
+  "rapiddns",
+  "subfinder"
+ ],
+ "s3.gaming-cdn.com": [
+  "rapiddns",
+  "subfinder"
+ ],
+ "s3.instant-gaming.com": [
+  "rapiddns",
+  "subfinder"
+ ],
+ "search.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "server.instant-gaming.com": [
+  "subfinder"
+ ],
+ "servers.instant-gaming.com": [
+  "certspotter",
+  "rapiddns",
+  "subfinder"
+ ],
+ "staart.igstaff.com": [
+  "subfinder"
+ ],
+ "staging-news.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "staging.fb-analytics.com": [
+  "subfinder"
+ ],
+ "staging.gaming-cdn.com": [
+  "certspotter",
+  "subfinder"
+ ],
+ "staging.ig.team": [
+  "crtsh",
+  "rapiddns",
+  "subfinder"
+ ],
+ "staging.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "hackertarget",
+  "subfinder"
+ ],
+ "staging.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "staging.news.instant-gaming.com": [
+  "subfinder"
+ ],
+ "tk.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "track.instant-gaming.com": [
+  "subfinder"
+ ],
+ "ufo.instant-gaming.com": [
+  "subfinder"
+ ],
+ "whw.igstaff.com": [
+  "subfinder"
+ ],
+ "wildcard.staging.gaming-cdn.com": [
+  "subfinder"
+ ],
+ "wildcard.staging.ig.team": [
+  "subfinder"
+ ],
+ "wildcard.staging.instant-gaming.com": [
+  "subfinder"
+ ],
+ "ww45.igstaff.com": [
+  "subfinder"
+ ],
+ "www.fb-analytics.com": [
+  "crtsh",
+  "hackertarget",
+  "rapiddns",
+  "subfinder"
+ ],
+ "www.gaming-cdn.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder"
+ ],
+ "www.ig.team": [
+  "crtsh",
+  "subfinder"
+ ],
+ "www.igstaff.com": [
+  "crtsh",
+  "rapiddns",
+  "subfinder"
+ ],
+ "www.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "rapiddns",
+  "subfinder",
+  "urlscan"
+ ]
+}

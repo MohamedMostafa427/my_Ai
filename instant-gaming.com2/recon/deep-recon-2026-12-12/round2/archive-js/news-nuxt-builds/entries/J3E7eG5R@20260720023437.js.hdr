@@ -1,0 +1,47 @@
+# wayback id_ fetch: https://web.archive.org/web/20260720023437id_/https://news.instant-gaming.com/_nuxt/J3E7eG5R.js
+# final: https://web.archive.org/web/20260720023437id_/https://news.instant-gaming.com/_nuxt/J3E7eG5R.js
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:37:13 GMT
+Content-Type: text/javascript
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Mon, 20 Jul 2026 02:34:37 GMT
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: close
+x-archive-orig-server: cloudflare
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Thu, 16 Jul 2026 15:56:45 GMT
+x-archive-orig-cf-cache-status: HIT
+x-archive-orig-cache-control: public, max-age=2678400
+x-archive-orig-expires: Thu, 20 Aug 2026 02:34:37 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-age: 295799
+x-archive-orig-etag: W/"656bc7ca08940-br"
+content-encoding: gzip
+x-archive-orig-cf-ray: a1de9160d98ead8d-SEA
+x-archive-orig-alt-svc: h3=":443"; ma=86400
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Mon, 20 Jul 2026 02:34:37 GMT
+link: <https://news.instant-gaming.com/_nuxt/J3E7eG5R.js>; rel="original", <https://web.archive.org/web/timemap/link/https://news.instant-gaming.com/_nuxt/J3E7eG5R.js>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://news.instant-gaming.com/_nuxt/J3E7eG5R.js>; rel="timegate", <https://web.archive.org/web/20260720023437/https://news.instant-gaming.com/_nuxt/J3E7eG5R.js>; rel="first memento"; datetime="Mon, 20 Jul 2026 02:34:37 GMT", <https://web.archive.org/web/20260720023437/https://news.instant-gaming.com/_nuxt/J3E7eG5R.js>; rel="memento"; datetime="Mon, 20 Jul 2026 02:34:37 GMT", <https://web.archive.org/web/20260720023437/https://news.instant-gaming.com/_nuxt/J3E7eG5R.js>; rel="last memento"; datetime="Mon, 20 Jul 2026 02:34:37 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: GDELT-20260720021025416-00029-zeno-k8s-gdelt0-outlinks-4/GDELT-20260720023155681-00006-zeno-k8s-gdelt0-outlinks-crawl.warc.gz
+server-timing: captures_list;dur=0.995094, exclusion.robots;dur=0.128061, exclusion.robots.policy;dur=0.098991, esindex;dur=0.010048, cdx.remote;dur=61.290608, LoadShardBlock;dur=737.369675, PetaboxLoader3.datanode;dur=773.489820, load_resource;dur=637.314095, Locations.resolve;dur=150.639612
+x-app-server: wwwb-app244-dc8
+x-ts: 200
+x-tr: 1502
+server-timing: TR;dur=0,Tw;dur=970,Tc;dur=15
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

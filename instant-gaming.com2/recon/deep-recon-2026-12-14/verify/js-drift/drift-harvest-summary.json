@@ -1,0 +1,67 @@
+{
+ "fetched_via": "Claude-in-Chrome logged-out; browser resolved CF managed challenge; same-origin fetch cf_clearance -> all 30 HTTP 200 (0 challenged)",
+ "cachebuster": {
+  "baseline_12_12": "9ce43c62",
+  "live_12_14": "c60f23d9",
+  "verdict": "bumped = site redeploy"
+ },
+ "bundle_bytes": {
+  "account": 108046,
+  "blogArticle": 13660,
+  "cartPage": 2774,
+  "category": 461,
+  "contact": 11703,
+  "discordBot": 94031,
+  "discordConnect": 878,
+  "feedback": 1687,
+  "giftCard": 461,
+  "giveaway": 14520,
+  "history": 3612,
+  "historyDetails": 23574,
+  "home": 1054,
+  "lostpassword": 2161,
+  "main": 365244,
+  "partnership": 197064,
+  "payment": 164087,
+  "product": 34728,
+  "recap": 16406,
+  "redeem": 190,
+  "register": 6288,
+  "reviewPage": 4818,
+  "search": 461,
+  "subHome": 730,
+  "supportThread": 52002,
+  "topsales": 1583,
+  "upcoming_games": 6737,
+  "userFriends": 11734,
+  "user_profile": 10148,
+  "wishlist": 3604
+ },
+ "verb_diff": {
+  "live_process_verbs": 58,
+  "baseline_known_union": 125,
+  "NET_NEW": 0,
+  "note": "every live process-verb already in 12-12 known universe (prior-verbs 111 + verbs.tsv col4). See live-verbs-c60f23d9.txt, NETNEW-verbs.txt (empty), baseline-verbs-union.txt"
+ },
+ "endpoint_diff": {
+  "interesting_live": [
+   "/sign-in/apple/",
+   "/tools/twitch-js-2.0.0.b42.js",
+   "/tools/twitch_oauth_callback.php",
+   "/user/",
+   "/user/feedback",
+   "/user/me",
+   "/tools/fancybox3/jquery.fancybox.min.js"
+  ],
+  "NET_NEW": 0,
+  "note": "all known from 12-12"
+ },
+ "sink_analysis": {
+  "supportThread": "4x innerHTML= fed by igRenderMarkdown(...) + nl2br(...); igSanitizeHtml present in-file. SAME structure as 12-12 (markdown render path). Lead premise unchanged - fire = authed post of markdown, confirm igRenderMarkdown output sanitized.",
+  "main": "v-html=\"message\" (confirm-modal) bound via directive el.innerHTML=window.igSanitizeHtml(binding.value) -> sanitized. Unchanged.",
+  "userFriends/user_profile": "3x jQuery .html() each rendering server friend data; feedback-ban confirm wraps nickname in igSanitizeHtml. Consistent with f23 (nickname server-stripped, profile_url format-validated) -> near-nil. Unchanged.",
+  "others": ".html()/.href=/location= = benign framework (currency/price/select2/navigation)"
+ },
+ "VERDICT": "Routine rebuild. 0 net-new verbs, 0 net-new endpoints, unchanged sink structure. NO net-new attack surface from the redeploy. The 12-12/12-14 www desk lead-set is CONFIRMED CURRENT on c60f23d9 - no re-mine owed; 'assessed(no-signal)' desk posture holds on the new corpus.",
+ "raw_bytes_note": "current bundle bytes NOT re-saved to disk: the Claude-in-Chrome tool-output redactor clobbers minified JS as 'query-string data', and 12-12 byte copies already exist. Structural harvest (verbs/endpoints/sinks/bytes) is the persisted evidence. A future authed Burp session captures current bytes natively if a byte-diff is ever needed."
+}

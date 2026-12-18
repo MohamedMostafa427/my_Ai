@@ -1,0 +1,770 @@
+{
+ "01net.instant-gaming.com": [
+  "subfinder:virustotal"
+ ],
+ "_dmarc.instant-gaming.com": [
+  "subfinder:shodan"
+ ],
+ "admin.igstaff.com": [
+  "rapiddns",
+  "subfinder:rapiddns"
+ ],
+ "ads.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "airflow-old.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:waybackarchive"
+ ],
+ "airflow.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "airflow.igstaff.com": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "airflow2.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:thc",
+  "subfinder:waybackarchive"
+ ],
+ "api.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "auth.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:bevigil",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:urlscan",
+  "subfinder:virustotal",
+  "urlscan"
+ ],
+ "bastien-26032024.instant-gaming.com": [
+  "crtsh-psql",
+  "subfinder:chaos"
+ ],
+ "bastien-network-tmp.instant-gaming.com": [
+  "crtsh-psql"
+ ],
+ "battleroyal.igstaff.com": [
+  "subfinder:waybackarchive"
+ ],
+ "cc.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "cc.igstaff.com": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "cftest.staging.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc"
+ ],
+ "clutch.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "consent-api.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "consent-api.staging.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc"
+ ],
+ "divi-25032024.instant-gaming.com": [
+  "crtsh-psql",
+  "subfinder:chaos"
+ ],
+ "divi-network-tmp.instant-gaming.com": [
+  "crtsh-psql",
+  "subfinder:chaos"
+ ],
+ "divi.instant-gaming.com": [
+  "crtsh-psql"
+ ],
+ "email.email.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc"
+ ],
+ "email.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "email.n.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:urlscan",
+  "urlscan"
+ ],
+ "email.news.instant-gaming.com": [
+  "subfinder:shodan"
+ ],
+ "email.test-email.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc"
+ ],
+ "emailing.instant-gaming.com": [
+  "subfinder:chaos",
+  "subfinder:thc"
+ ],
+ "etcwmg.instant-gaming.com": [
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "fb-analytics.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns"
+ ],
+ "footest.instant-gaming.com": [
+  "crtsh-psql"
+ ],
+ "fps.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "gaming-cdn.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns"
+ ],
+ "gitlab-registry.ig.team": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "gitlab.ig.team": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "ig-httpd.ig.ig-prod.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "rapiddns",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:rapiddns",
+  "subfinder:shodan",
+  "subfinder:thc"
+ ],
+ "ig.team": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "rapiddns"
+ ],
+ "igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns"
+ ],
+ "instant-gaming.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns",
+  "urlscan"
+ ],
+ "int.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:certspotter",
+  "subfinder:crtsh",
+  "subfinder:thc"
+ ],
+ "local.instant-gaming.com": [
+  "subfinder:chaos",
+  "subfinder:virustotal"
+ ],
+ "m.igstaff.com": [
+  "subfinder:chaos",
+  "subfinder:thc",
+  "subfinder:waybackarchive"
+ ],
+ "metabase-old.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "metabase.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "metabase.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:urlscan",
+  "subfinder:virustotal"
+ ],
+ "metabase2.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "metabase23.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos"
+ ],
+ "mlflow.igstaff.com": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "n.instant-gaming.com": [
+  "rapiddns",
+  "subfinder:rapiddns"
+ ],
+ "n2.instant-gaming.com": [
+  "subfinder:virustotal"
+ ],
+ "n3.instant-gaming.com": [
+  "subfinder:chaos"
+ ],
+ "n8n.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "n8n.igstaff.com": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:thc",
+  "subfinder:urlscan",
+  "subfinder:virustotal"
+ ],
+ "news.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "rapiddns",
+  "subfinder:bevigil",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:rapiddns",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:urlscan",
+  "subfinder:virustotal",
+  "urlscan"
+ ],
+ "node-staging.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "node-staging.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "node.ig.team": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "node.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "o1.n3.instant-gaming.com": [
+  "hackertarget",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:rapiddns"
+ ],
+ "o1.news.instant-gaming.com": [
+  "hackertarget",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget"
+ ],
+ "prod.ig.team": [
+  "subfinder:chaos"
+ ],
+ "prometheus.prod.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:waybackarchive"
+ ],
+ "prometheus.staging.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:waybackarchive"
+ ],
+ "rancher.ig.team": [
+  "subfinder:chaos"
+ ],
+ "rancher2.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "rancher2.igstaff.com": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "s1.gaming-cdn.com": [
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "s1.instant-gaming.com": [
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "s2.gaming-cdn.com": [
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "s2.instant-gaming.com": [
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "s3.gaming-cdn.com": [
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "s3.instant-gaming.com": [
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "search.instant-gaming.com": [
+  "certspotter",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "server.instant-gaming.com": [
+  "subfinder:chaos",
+  "subfinder:thc"
+ ],
+ "servers.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "staart.igstaff.com": [
+  "subfinder:waybackarchive"
+ ],
+ "staging-news.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "staging.fb-analytics.com": [
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:thc"
+ ],
+ "staging.gaming-cdn.com": [
+  "certspotter",
+  "crtsh-psql",
+  "subfinder:certspotter",
+  "subfinder:thc"
+ ],
+ "staging.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:rapiddns",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "staging.igstaff.com": [
+  "certspotter",
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "staging.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "staging.news.instant-gaming.com": [
+  "crtsh-psql",
+  "subfinder:chaos"
+ ],
+ "tk.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "track.instant-gaming.com": [
+  "subfinder:virustotal"
+ ],
+ "ufo.instant-gaming.com": [
+  "crtsh-psql",
+  "subfinder:chaos",
+  "subfinder:virustotal"
+ ],
+ "whw.igstaff.com": [
+  "subfinder:waybackarchive"
+ ],
+ "wildcard.staging.gaming-cdn.com": [
+  "subfinder:chaos"
+ ],
+ "wildcard.staging.ig.team": [
+  "subfinder:chaos"
+ ],
+ "wildcard.staging.instant-gaming.com": [
+  "subfinder:chaos"
+ ],
+ "ww45.igstaff.com": [
+  "subfinder:waybackarchive"
+ ],
+ "www.fb-analytics.com": [
+  "crtsh",
+  "crtsh-psql",
+  "hackertarget",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:rapiddns",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "www.gaming-cdn.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:virustotal"
+ ],
+ "www.ig.team": [
+  "crtsh",
+  "crtsh-psql",
+  "subfinder:chaos"
+ ],
+ "www.igstaff.com": [
+  "crtsh",
+  "crtsh-psql",
+  "rapiddns",
+  "subfinder:chaos",
+  "subfinder:crtsh",
+  "subfinder:rapiddns",
+  "subfinder:virustotal",
+  "subfinder:waybackarchive"
+ ],
+ "www.instant-gaming.com": [
+  "certspotter",
+  "crtsh-psql",
+  "hackertarget",
+  "rapiddns",
+  "subfinder:bevigil",
+  "subfinder:certspotter",
+  "subfinder:chaos",
+  "subfinder:dnsdumpster",
+  "subfinder:hackertarget",
+  "subfinder:hudsonrock",
+  "subfinder:rapiddns",
+  "subfinder:shodan",
+  "subfinder:thc",
+  "subfinder:urlscan",
+  "subfinder:virustotal",
+  "urlscan"
+ ]
+}

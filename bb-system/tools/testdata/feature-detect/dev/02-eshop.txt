@@ -1,0 +1,11 @@
+# SYNTHETIC dev surface — e-shop (shop.dev.example.test)
+GET https://shop.dev.example.test/products/1182 -> 200
+GET https://shop.dev.example.test/products?category=shoes&sort=price -> 200
+GET https://shop.dev.example.test/search?q=boots -> 200   search box, autocomplete
+POST https://shop.dev.example.test/cart/add {"productId":1182,"quantity":2,"price":49.90}
+GET https://shop.dev.example.test/checkout -> 200   form: address, card (iframe pay.provider.example)
+POST https://shop.dev.example.test/checkout/apply-coupon {"code":"WELCOME10"}
+GET https://shop.dev.example.test/login -> 200 form: email,password
+Set-Cookie: shop_session=8f2a...; Path=/; HttpOnly; Secure
+GET https://shop.dev.example.test/account/orders -> 200
+GET https://shop.dev.example.test/blog/how-we-improved-our-export-logistics -> 200

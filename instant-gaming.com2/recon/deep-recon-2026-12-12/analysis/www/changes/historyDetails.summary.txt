@@ -1,0 +1,9 @@
+# ig-igv2-js-en-historyDetails.js vs sib-0803/www-historyDetails.js [primary]
+# lines added 40 removed 14; security-keyword lines: +2 -0
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++707: handler: function(isVisible) {
++1039: const url = new URL($(e.target).attr('href'), window.location.origin);
+
+## REMOVED (security-keyword lines)

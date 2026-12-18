@@ -1,0 +1,832 @@
+{
+ "summary": "RERUN on claude-opus-4-8 (operator request) - desk-only lanes for the IG \"do all\" pass: token decomposition, archived-secret validation + report-only draft, instant-gaming.gg ownership dossier + program request, news CSPT gadget hunt, authed operator pack; then one adversarial verifier",
+ "agentCount": 6,
+ "logs": [
+  "desk lanes done: tokens=7 claims, secrets=12 claims, gg=7 claims, cspt=9 claims, authpack=9 claims"
+ ],
+ "result": {
+  "model_requested": "claude-opus-4-8",
+  "lanes": [
+   {
+    "lane": "tokens",
+    "verdict": "Desk decomposition complete. A-reset token fits the sibling splice/wire model exactly; A/B activation tokens are charset-consistent with the splice family but UNVERIFIABLE on disk; verify-device is a DIFFERENT (pure-hex) generator. All per-user token VALUES are redacted to shape placeholders in the round2 census (links were never opened), so offsets/markers/body chars and the A-activation==A-reset marker-identity question CANNOT be computed on disk — only the sibling model's prediction (INFERRED). A's 2026-12-09 reset token CANNOT serve as a TL1 baseline (raw bytes never captured, single-use, ~4d old). TL1 needs a fresh controlled-account reset email; its decisive oracle is the process=validate_password password-oracle, not the 302 shape. No network traffic performed.",
+    "files_written": [
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/tokens/decomposition.json"
+    ],
+    "blockers": [
+     "Raw per-user token bytes are not on disk: the round2 inbox census redacts every per-user value to [charset:length#kNN] and its header states no link was opened/fetched. So Mailgun /c/ blob chars, reset/activation 32-char token chars, splice offset/length/marker, and the epoch's raw 10 digits are all unavailable. Splice offsets and per-account marker identity require the raw 32-char strings (fresh controlled-account capture or operator-held tokens) to confirm — they are only PREDICTED here from the sibling model."
+    ],
+    "claims": [
+     {
+      "id": "TD1",
+      "claim": "A's activation mail Mailgun click wrapper (L3/k08, [b64url:340]) decodes base64url->zlib(255B->353B)->urlencoded-form v=2 with fields d,e,h,i,l,r,t,v; l= destination is https://www.instant-gaming.com/en/create-an-account/<uid 33257291>-<alnum:32 k10>/?utm_campaign=register and the activation token is k10 [alnum:32].",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/inbox/A-attacker/1.txt:35-45; shape S03 at /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/inbox/link-shapes.tsv:4",
+      "confidence": "high (decode already performed by round2 tooling; raw bytes INFERRED-absent/redacted)"
+     },
+     {
+      "id": "TD2",
+      "claim": "A's reset token (S19) decomposes to uid=33257291 [d:8], token k38 [alnum:32], epoch k39 [d:10]; epoch = received-1s = 2026-12-09T17:34:39Z (unix 1796837679). Wire = <32-char token>.<unix_ts>, matching the sibling live reset wire format exactly.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/inbox/A-attacker/2.txt:27-30; epoch INFERRED from census 'received -1 s' annotation at line 30; sibling wire format /home/turb0/Targets/instant-gaming.com/recon/deep-hunt-2026-08-05/LENS1-abonnement-corpus.md:~165",
+      "confidence": "high for shape; epoch value INFERRED (raw digits redacted)"
+     },
+     {
+      "id": "TD3-fit",
+      "claim": "A-reset [alnum:32].[d:10] FITS the sibling splice model (32-char base62 token + cleartext '.unix_ts'). A-activation (k10) and B-activation (k59) are both [alnum:32] with uppercase-admitting charset, so CHARSET-CONSISTENT with the splice family but full fit (self-describing header + marker) is UNVERIFIABLE on disk.",
+      "evidence": "token-reuse.tsv k10/k38/k59 at /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/inbox/token-reuse.tsv:11,39,60; sibling model /home/turb0/Targets/instant-gaming.com/recon/srcreview-2026-09-07/priors/PRIORS.md:~860-870",
+      "confidence": "high (structural); A/B activation fit unverified"
+     },
+     {
+      "id": "TD3-marker",
+      "claim": "Whether the per-account marker is identical between A-activation and A-reset, and whether B's differs, CANNOT be determined on disk — raw token bytes are redacted. The sibling PROVEN property (marker stable per-account, crosses token classes) PREDICTS A-activation marker == A-reset marker and B != A, but this is INFERRED and needs raw tokens.",
+      "evidence": "all per-user values redacted (A-attacker/1.txt:1-3 header); sibling PROVEN properties /home/turb0/Targets/instant-gaming.com/recon/deep-hunt-2026-08-05/LENS1-abonnement-corpus.md:~175-185",
+      "confidence": "high that it is indeterminate on disk; prediction is INFERRED"
+     },
+     {
+      "id": "TD4",
+      "claim": "A's verify-device token (k45, S31) is [hex:32] pure lowercase hex [a-z0-9] with no uppercase, no appended epoch, no readable self-describing header -> it belongs to a DIFFERENT generator than the alnum splice family (plain 128-bit/md5-style hex). Email states link valid 24h.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/inbox/A-attacker/3.txt:27-29,103-104; token-reuse.tsv:46",
+      "confidence": "high"
+     },
+     {
+      "id": "TD5",
+      "claim": "Sibling behaviour: a rejected reset completion tears down the reset context (one failed attempt kills the session); a used link re-followed returns 302->/en/; reset is IP-keyed 3/hour. A's 2026-12-09 reset token CANNOT serve as a TL1 baseline: its raw bytes were never captured (links unopened), it is single-use and ~4 days old. TL1 requires a FRESH controlled-account reset email.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com/runsheet-pwreset-userid-binding-2026-07-25.md sections 12-13; census 'No link opened/fetched' A-attacker/2.txt:3",
+      "confidence": "high"
+     },
+     {
+      "id": "TD6",
+      "claim": "TL1 = mutate exactly one hex body char of a fresh reset token at an index outside [0:4] header and outside [off,off+len) marker window, keep '.unix_ts', re-fire; needs controlled account + fresh token + an F0 unmutated control (because a rejected completion consumes context). Exact oracle per sibling sec 14 is the process=validate_password password-oracle ({\"success\":true} for the marker password, positive control password= empty + access_token=zz), NOT the 302 redirect shape (sec 13 gap 2). Honest ceiling P2/LOW token-design weakness, not ATO.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com/runsheet-pwreset-userid-binding-2026-07-25.md sections 12,14; T1 test /home/turb0/Targets/instant-gaming.com/recon/srcreview-2026-09-07/priors/PRIORS.md 'THE decisive test — T1'",
+      "confidence": "high"
+     }
+    ],
+    "notes": "Output JSON: /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/tokens/decomposition.json (validated, parses). No .md files written; draft content is in this structured output only. Zero traffic to any in-scope/out-of-scope host. No secret values printed (none were on disk to begin with — all redacted). Did not read the _stopped-run1 directories. Key honest limitation repeated for the orchestrator: the round2 census is redacted-only, so the decode/decomposition reflects shapes + the sibling model, and TD3's marker-identity question is genuinely unanswerable without raw 32-char token strings (fresh controlled capture)."
+   },
+   {
+    "lane": "secrets",
+    "verdict": "CONFIRMED (desk): two real vendor-side secrets present in the archived IG Hosting white-label Flutter app on servers.instant-gaming.com. (1) FastSpring SBL RSA-2048 PRIVATE key, hard-coded default for fastSpring.sblPrivateKey, ACTIVE for the IG tenant because IG core-config omits sblPrivateKey (openssl rsa -check = ok, 2048-bit, SPKI-DER SHA-256 4fa87b73...473d). (2) Chatwoot identity-validation HMAC key (chatwootSecretKey, 24 chars [A-Za-z0-9], SHA-256 f757a403...dca4) used client-side as HMAC-SHA256 over the Firebase uid to build identifier_hash for $chatwoot.setUser. Impact is INFERRED and validity UNKNOWN (never tested by rule; vendor systems out of scope). Host now parked (NODATA). Report-only. Secret VALUES never printed/transmitted; temp RSA file shredded.",
+    "claims": [
+     {
+      "id": "S1-fastspring-key-located",
+      "claim": "FastSpring SBL RSA private key is an inline PKCS#8 PEM used as a hard-coded DEFAULT for fastSpring.sblPrivateKey, located in main.dart.js",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/servers-flutter/main.dart@20250926194050.js: byte 1437145 'f=A.aq(e.h(f,\"sblPrivateKey\"))' then 'if(f==null)f=\"-----BEGIN PRIVATE KEY-----\\n...' ; BEGIN marker @1437150, END marker @1438855 (1705-byte literal). Surrounding non-secret fastSpring fields read at 1436850-1437145: storefrontUrl,dataStorefront,dataAccessKey,dataPaymentComponentId,tenantSchema",
+      "confidence": "high"
+     },
+     {
+      "id": "S2-fastspring-default-active",
+      "claim": "The hard-coded key is the ACTIVE value for the IG tenant because IG core-config.json omits sblPrivateKey (fallback path taken)",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json: fastSpring block has only storefrontUrl,dataStorefront,dataAccessKey,dataPaymentComponentId,tenantSchema — no sblPrivateKey field",
+      "confidence": "high"
+     },
+     {
+      "id": "S3-rsa-validation",
+      "claim": "Key is a valid RSA-2048 private key",
+      "evidence": "openssl rsa -in sbl.key -check -noout => 'RSA key ok'; openssl rsa -noout -text => 'Private-Key: (2048 bit, 2 primes)'. Extracted silently to a 0600 temp file and shred -u afterward (/home/turb0/.claude/jobs/39130622/tmp/do-all/secrets/ now empty). e=65537 per R2",
+      "confidence": "high"
+     },
+     {
+      "id": "S4-rsa-spki-fingerprint",
+      "claim": "SPKI DER SHA-256 of the public half = 4fa87b738f27700cb460585e9846b7dacb4e0ce800c48b0108a40318a248473d; modulus SHA-256 = ab4acad1e4ec032ded6846ed7f1f1df6a749eaeb1e4af288a3a7502ec2e872c3",
+      "evidence": "openssl rsa -in sbl.key -pubout -outform DER | sha256sum ; openssl rsa -noout -modulus | sha256sum. Recorded in /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/secrets/secrets-fingerprints.tsv",
+      "confidence": "high"
+     },
+     {
+      "id": "S5-public-half-not-reused",
+      "claim": "The RSA public half appears nowhere else in the round-2 archive corpus",
+      "evidence": "grep -rslF of first 60 chars of the SPKI public-key base64 across /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/ => 0 matches; only main.dart.js contains 'BEGIN PRIVATE KEY'; the two 'publicKey' hits (igv2 landing_pages, legacy ig-js-payment) are WebAuthn navigator.credentials({publicKey:...}) options, unrelated",
+      "confidence": "high"
+     },
+     {
+      "id": "S6-chatwoot-key-metadata",
+      "claim": "Chatwoot HMAC key (chatwootSecretKey): length 24, char class [A-Za-z0-9] (lower+upper+digit, no special), SHA-256 f757a403ee9e487cec7327097b11ce67728c0fc5a558702c446faec430b9dca4",
+      "evidence": "python3 -I over core-config_cachebuster=1758915653694@20250926194053.json field chatwootSecretKey; value never emitted, mask tJ...bK only",
+      "confidence": "high"
+     },
+     {
+      "id": "S7-chatwoot-usage",
+      "claim": "Key is consumed client-side: HMAC(uid) -> identifier_hash passed to $chatwoot.setUser with firebase_uid; no Chatwoot base URL or websiteToken ships in the bundle",
+      "evidence": "main.dart@20250926194050.js: chatwootSecretKey parsed @1438871 (e=A.ab(p.h(q,\"chatwootSecretKey\"))); @3676727 '$chatwoot .j0(\"setUser\",[uid,{name,email,avatar_url,custom_attributes:{firebase_uid:uid},identifier_hash:q}])'; HMAC hash = SHA-256 per R2 (IV 0x6a09e667). grep of index@20251015104255.html and main.dart.js for chatwoot base URL/websiteToken => none; $chatwoot is an uncaptured JS interop loader. This matches R2 lead A2-02 'overstated' verdict",
+      "confidence": "high"
+     },
+     {
+      "id": "S8-provenance",
+      "claim": "Both files captured from https://servers.instant-gaming.com on 2025-09-26, HTTP 200, from AmazonS3 via CloudFront",
+      "evidence": "main.dart.js.hdr: archive https://web.archive.org/web/20250926194050id_/https://servers.instant-gaming.com/main.dart.js, status 200, Content-Type text/javascript, x-archive-orig-last-modified Wed 17 Sep 2025 15:29:34, AmazonS3/CloudFront SFO53-P7, memento 2025-09-26 19:40:50. core-config.hdr: .../core-config.json?cachebuster=1758915653694, 200, application/json, Content-Length 2533, orig-last-modified Mon 03 Feb 2025 14:23:54, memento 2025-09-26 19:40:53",
+      "confidence": "high"
+     },
+     {
+      "id": "S9-current-dns",
+      "claim": "servers.instant-gaming.com is currently parked/decommissioned: A/AAAA/NS/MX all NODATA (NOERROR + empty answer, apex SOA in authority), not NXDOMAIN",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/dns/raw/queries.ndjson lines 689-696 (2026-12-12 18:07 UTC, resolvers 1.1.1.1 & 8.8.8.8): qname servers.instant-gaming.com qtype A/AAAA/NS/MX each rcode NOERROR answer [] authority instant-gaming.com SOA bob.ns.cloudflare.com. R2 lead A2-02 additionally asserts TXT v=spf1 -all (INFERRED, TXT not in this batch)",
+      "confidence": "high"
+     },
+     {
+      "id": "S10-impact-fastspring",
+      "claim": "INFERRED / validity UNKNOWN: a holder of the FastSpring SBL private key could forge FastSpring 'secure payloads' (RSA-signed JSON) to override price/discount/product/quantity in the pockethostapp.onfastspring.com store, IF this key pairs with the public key configured on that live store. Never tested (vendor, out of scope, real money).",
+      "evidence": "FastSpring SBL Secure Payloads are seller-signed per FastSpring docs (general knowledge); pairing with the live store public key is UNVERIFIED and unverifiable under the floor. Marked INFERRED in /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/secrets/secrets-desk-validation.json",
+      "confidence": "low"
+     },
+     {
+      "id": "S11-impact-chatwoot",
+      "claim": "INFERRED / validity UNKNOWN: a holder of the Chatwoot identity-validation HMAC key could mint a valid identifier_hash for any known Firebase uid and impersonate that hosting customer in Chatwoot support chat (read history / send as them), BUT only given the uid plus the Chatwoot website token + base URL, neither of which is in the archived bundle.",
+      "evidence": "Chatwoot identity validation = HMAC-SHA256(key, identifier) (general knowledge) consistent with main.dart usage; missing base URL/websiteToken limits reach. Never tested (vendor host). Marked INFERRED",
+      "confidence": "low"
+     },
+     {
+      "id": "S12-rotation-owner",
+      "claim": "Both secrets are VENDOR-side and must be rotated by the IG Hosting operator (PocketHost/xRealm): regenerate the FastSpring store key pair and the Chatwoot inbox HMAC token, and stop shipping both in the client bundle. instant-gaming.com (the brand tenant) cannot rotate them directly.",
+      "evidence": "core-config: firebaseTenantId pockethost-uo89f, cookieDomain pockethost.app, FastSpring store pockethostapp.onfastspring.com, apiDataProvider instantgaming.coreapi.xrealm.cloud — all vendor infrastructure. INFERRED ownership mapping",
+      "confidence": "medium"
+     }
+    ],
+    "files_written": [
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/secrets/secrets-desk-validation.json",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/secrets/secrets-fingerprints.tsv",
+     "/home/turb0/.claude/jobs/39130622/tmp/do-all/extract_key.py"
+    ],
+    "notes": "ZERO network traffic performed. No browser used. RSA key extracted to a 0600 temp file, validated with openssl, then shred -u (temp secrets dir confirmed empty). Secret VALUES never printed/transmitted; only masks (<=2+2) and SHA-256 fingerprints. All .md outputs avoided per rules (data outputs are .json/.tsv; draft in draft_markdown). Did NOT read the _stopped-*run1 directories. Did NOT modify the orchestrator task list (#4-#7 are orchestrator-owned). R2 cross-check: my findings agree with RESULT-round2.json analysis_archive secrets[0] (Chatwoot) and leads A2-02 (overstated: no base URL/token) and A2-03 (FastSpring key confirmed-new).",
+    "blockers": [],
+    "draft_markdown": "# Report-only finding draft — Archived IG Hosting white-label app ships vendor secrets in its client bundle\n\n**Status:** REPORT-ONLY / scope-gated. Desk analysis of Internet Archive captures only. No live traffic. Impact is unverified by rule (vendor systems out of scope; never tested). **Severity: set by validator** (recommended band below).\n\n## Summary\nThe archived IG-branded white-label game-server-hosting web app formerly served at `https://servers.instant-gaming.com` (a Flutter web app operated by vendor PocketHost / xRealm) shipped two pieces of server-side secret material inside its publicly retrievable client bundle:\n\n1. A **FastSpring SBL (Store Builder Library) RSA-2048 private key**, hard-coded as the default for `fastSpring.sblPrivateKey`. Because the IG tenant's `core-config.json` omits `sblPrivateKey`, this inline default is the value actually used by the IG build.\n2. A **Chatwoot identity-validation HMAC key** (`chatwootSecretKey`), used client-side to compute `identifier_hash = HMAC-SHA256(key, firebase_uid)` and passed to `$chatwoot.setUser`.\n\nBoth are recoverable with no authentication from Internet Archive captures.\n\n## Affected asset\n- Original host: `https://servers.instant-gaming.com` (IG Hosting white-label; vendor PocketHost/xRealm). Currently parked (DNS NODATA for A/AAAA/NS/MX, apex SOA only — not NXDOMAIN; the app is no longer served live).\n- Artifacts: `main.dart.js` and `core-config.json`.\n\n## Steps to reproduce (archive retrieval only — no live target traffic)\n1. Fetch `https://web.archive.org/web/20250926194050id_/https://servers.instant-gaming.com/main.dart.js` (archive capture 2025-09-26 19:40:50 UTC).\n2. Fetch `https://web.archive.org/web/20250926194053id_/https://servers.instant-gaming.com/core-config.json?cachebuster=1758915653694` (capture 2025-09-26 19:40:53 UTC).\n3. In `main.dart.js`, the config parser reads the `fastSpring` object and falls back to an inline PKCS#8 RSA PEM when `sblPrivateKey` is absent (`if(f==null)f=\"-----BEGIN PRIVATE KEY-----\\n...\"`). The IG `core-config.json` `fastSpring` block has no `sblPrivateKey`, so the default is active.\n4. In `core-config.json`, read the `chatwootSecretKey` field; in `main.dart.js` see it consumed to build `identifier_hash` for `$chatwoot.setUser`.\n\n## Evidence (offsets + fingerprints; no key material reproduced)\n- FastSpring RSA private key: `main.dart@20250926194050.js`, `BEGIN PRIVATE KEY` at byte **1437150**, `END PRIVATE KEY` at byte **1438855** (1705-byte JS string literal; fallback branch at byte 1437145). `openssl rsa -check` = **ok**; **2048-bit** RSA. SPKI DER SHA-256 = `4fa87b738f27700cb460585e9846b7dacb4e0ce800c48b0108a40318a248473d`; modulus SHA-256 = `ab4acad1e4ec032ded6846ed7f1f1df6a749eaeb1e4af288a3a7502ec2e872c3`. The public half appears **nowhere else** in the archive corpus (0 matches).\n- Non-secret FastSpring identifiers: storefront `pockethostapp.onfastspring.com/popup-webapp`, `dataAccessKey` `HE-V...FVJQ` (public SBL data-access-key), `dataPaymentComponentId` `payment-pockethost`, `tenantSchema` `instantgaming`.\n- Chatwoot HMAC key: `core-config.json` field `chatwootSecretKey`, **length 24, char class [A-Za-z0-9]**, SHA-256 `f757a403ee9e487cec7327097b11ce67728c0fc5a558702c446faec430b9dca4`. Used at `main.dart.js` byte 3676727 (`$chatwoot.setUser(... identifier_hash ...)`). No Chatwoot base URL or website token ships in the bundle or `index.html`.\n- Provenance (from `.hdr`): both HTTP **200**, `main.dart.js` `text/javascript` (orig Last-Modified 2025-09-17), `core-config.json` `application/json` len 2533 (orig Last-Modified 2025-02-03), both from AmazonS3 via CloudFront.\n\n## Security impact (honest, conditional, UNVERIFIED — never tested per scope floor)\n- **FastSpring key (INFERRED, validity UNKNOWN):** FastSpring SBL \"secure payloads\" are seller-signed JSON used to lock/override price, discount, product and quantity. If this private key pairs with the public key configured on the live `pockethostapp.onfastspring.com` store, a holder could forge secure payloads (e.g. arbitrary price/discount overrides). This touches a real-money vendor store, is out of scope, and was not tested; whether the key is still the live store key is unknown.\n- **Chatwoot key (INFERRED, validity UNKNOWN):** Chatwoot identity validation is HMAC-SHA256(key, identifier). A key holder could mint a valid `identifier_hash` for any known Firebase uid and impersonate that hosting customer in support chat — but only given the uid plus the Chatwoot website token and base URL, neither present in the bundle. Not demonstrable within IG scope.\n- The host is now parked, so live exposure may already be gone, but the keys remain valid until rotated at the vendor.\n\n## Remediation\n- **Rotate both secrets at the vendor (IG Hosting operator / PocketHost / xRealm):** regenerate the FastSpring store RSA key pair (invalidate the leaked private key) and rotate the Chatwoot inbox identity-validation HMAC token.\n- **Remove both from the client bundle:** FastSpring secure payloads must be signed server-side; the Chatwoot `identifier_hash` must be computed server-side — neither the signing private key nor the HMAC key should ever reach the browser or a static `core-config.json`.\n- Purge the exposed captures where possible and treat the keys as compromised.\n\n## Recommended severity band (validator decides)\nRecommend **Informational / Low** to the instant-gaming.com program as a responsible-disclosure heads-up: the concrete impact is on third-party/vendor systems that are out of IG scope, is unverified, and the host is decommissioned. Note for the validator: the **underlying exposure is objectively a secret-management failure**, and *if* the FastSpring key were validated against the live store vendor-side it would carry **High**-class payment-manipulation potential — but that is explicitly out of scope and must not be tested here."
+   },
+   {
+    "lane": "gg",
+    "verdict": "instant-gaming.gg is a REGISTERED but lame-delegated domain (classic Sitting-Ducks shape: 4 DNSimple NS all answer REFUSED, public resolvers SERVFAIL) whose ownership (IG vs vendor PocketHost/xRealm) is UNVERIFIED and whose scope status is AMBIGUOUS/UNCATEGORIZED in scope.md. Per Floor rule 1 it is verify-do-not-test. Takeover requires an UNVERIFIED precondition (DNSimple allowing an unrelated account to claim the zone). No claim attempted, no zone created. Correct next step is a program scope/ownership confirmation plus authorization for one reversible TXT-record proof.",
+    "claims": [
+     {
+      "id": "GG-1-delegation",
+      "claim": "The .gg TLD (c.ci-servers.org) delegates instant-gaming.gg to ns1/ns3.dnsimple.com + ns2.dnsimple-edge.net + ns4.dnsimple-edge.org (TTL 86400), but all four delegated nameservers answer REFUSED to SOA (ANSWER:0 AUTHORITY:0 = no zone loaded), and public resolvers 1.1.1.1 and 8.8.8.8 return SERVFAIL (EDE 22 No Reachable Authority + EDE 23 REFUSED). Classic lame-delegation / Sitting-Ducks shape; unchanged since round2 2026-12-12.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/dns-parent-delegation.txt:16; /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/dns-delegated-ns-and-resolvers.txt (SOA all REFUSED; A/NS @1.1.1.1/8.8.8.8 SERVFAIL)",
+      "confidence": "high"
+     },
+     {
+      "id": "GG-2-ct",
+      "claim": "CT logs hold 8 certificates for instant-gaming.gg; exact and %.instant-gaming.gg wildcard queries return the identical 8 with SAN = 'instant-gaming.gg' only (0 subdomain SANs, 1 SAN each, DV, no org name). All issued by 'Go Daddy Secure Certificate Authority - G2'. not_before spans 2025-02-03 (same day as registration) to 2026-04-01, ~every 2 months; renewals appear to stop after 2026-04-01.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/ct-exact.json; ct-wildcard.json (count=8, identical)",
+      "confidence": "high"
+     },
+     {
+      "id": "GG-2b-ct-inferred",
+      "claim": "GoDaddy-issued DV certs continuing while DNS is lame suggests registrar-bundled / registrar-validated issuance rather than DNSimple-served ACME; the ~April-2026 stop of renewals aligns with the domain going dormant. INFERRED.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/ct-exact.json (issuer=GoDaddy G2); whois registrar=GoDaddy at round2/ownership/whois-instant-gaming.gg.txt:14-15",
+      "confidence": "low"
+     },
+     {
+      "id": "GG-3-cdx",
+      "claim": "Internet Archive CDX has ZERO captures for instant-gaming.gg across 4 queries (domain matchType, exact, *.instant-gaming.gg, https prefix) — all returned []. Consistent with a domain that has never served archived HTTP content.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/cdx-domain.json / cdx-exact.json / cdx-sub.json / cdx-prefix.json (all '[]', HTTP 200, size=3)",
+      "confidence": "high"
+     },
+     {
+      "id": "GG-4-corpus",
+      "claim": "Every on-disk reference to instant-gaming.gg traces to one primary source: gameserverDomain in the IG-Hosting Flutter core-config (a vendor white-label: pockethost.app cookieDomain, firebaseTenantId pockethost-uo89f, xrealm.cloud API, FastSpring pockethostapp). The round2 MANIFEST/hosts-archive/trigger-matches files already flag it as a Sitting-Ducks lame delegation with ownership UNVERIFIED and OUT of confirmed scope until the program confirms. The sibling engagement instant-gaming.com/recon has NO non-json references => net-new to com2 round2.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json; MANIFEST.md:99; round2/analysis/archive/hosts-archive.tsv:2; trigger-matches.tsv:2",
+      "confidence": "high"
+     },
+     {
+      "id": "GG-5-ownership",
+      "claim": "Ownership is AMBIGUOUS. For-IG: brand name, used as gameserverDomain in an IG-branded product, GoDaddy registrar matches IG's defensive-registration cluster. For-vendor: entire hosting stack is PocketHost/xRealm white-label, registrant is 'Aliasing DMCC' (a UAE DMCC entity, not an established IG core identity), and .gg is NOT in IG's known defensive cluster (.uk/.us/.co.uk/.org/.biz/.info). scope.md does not list instant-gaming.gg as in-scope, in the defensive-cluster inventory, or in REJECTED => uncategorized/ambiguous => Floor rule 1 verify-do-not-test; the blanket operator confirmation authorizes IG-OWNED assets only, not brand-name third-party sites.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/ownership/whois-instant-gaming.gg.txt:7 (registrant Aliasing DMCC); /home/turb0/Targets/instant-gaming.com2/scope.md (In-scope list; defensive cluster; REJECTED; 'blanket confirmation ... IG-OWNED assets only')",
+      "confidence": "high"
+     },
+     {
+      "id": "GG-6-sitting-ducks-reqs",
+      "claim": "Sitting-Ducks takeover needs: (r1) NS delegated to a DNS provider — MET (DNSimple x4); (r2) the zone unclaimed at that provider — MET (all 4 NS REFUSED); (r4) registrar and DNS-provider accounts decoupled — MET (GoDaddy registrar vs DNSimple DNS); and critically (r3) the provider lets an UNRELATED account create/claim a zone for the delegated domain WITHOUT registrar-ownership verification — UNVERIFIED/INFERRED, DNSimple's claim behaviour is not on disk. Proving exploitability requires an authorized, reversible claim test, not more passive recon.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/gg-dossier-facts.json (sitting_ducks_requirements); dns-delegated-ns-and-resolvers.txt (REFUSED x4)",
+      "confidence": "medium"
+     }
+    ],
+    "blockers": [
+     "DNSimple zone-claim behaviour (whether an unrelated account can serve authoritative DNS for a delegated-but-unclaimed domain without ownership verification) is not determinable from disk and cannot be tested without (a) program confirmation that instant-gaming.gg is in scope / IG-owned and (b) explicit authorization for a reversible one-TXT claim proof in an operator-owned DNSimple account. Both are operator/program actions, not desk actions.",
+     "Ownership (IG vs vendor Aliasing DMCC / PocketHost / xRealm) cannot be resolved from passive evidence; only the program can confirm."
+    ],
+    "files_written": [
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/dns-parent-delegation.txt",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/dns-delegated-ns-and-resolvers.txt",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/ct-exact.json",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/ct-wildcard.json",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/cdx-domain.json",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/cdx-exact.json",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/cdx-sub.json",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/cdx-prefix.json",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/gg-dossier-facts.json",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/gg/gg-corpus-refs.tsv"
+    ],
+    "notes": "Passive budget used: DNS 10 queries (1 parent delegation + 1 gg-TLD NS list + 4 delegated-NS SOA + 4 public-resolver A/NS) <=15 OK; crt.sh 2 queries (exact + wildcard) <=3 OK; Archive CDX 4 queries <=4 OK. No HTTP(S) request to instant-gaming.gg or any name under it; no account created; no zone claimed. Did not read the _stopped-run1/_stopped-opus-5-5-run1 directories. All findings are leads, not confirmed vulns: the takeover precondition (DNSimple claim behaviour) is unverified. Severity if confirmed would hinge on IG ownership — out-of-scope third-party takeover would be unreportable here.",
+    "draft_markdown": "**Send via:** https://www.instant-gaming.com/en/support/ (program's only intake) — **operator sends; not sent by Claude.** Fill the `<…>` placeholder. Nothing has been claimed or created.\n\n---\n\n**Subject:** Bug bounty — scope/ownership confirmation for instant-gaming.gg\n\nHello,\n\nDuring recon under your bug bounty programme I found the domain `instant-gaming.gg` referenced as the `gameserverDomain` in the configuration of your Instant Gaming Hosting product. It is not a subdomain of instant-gaming.com, and both its registrant and its hosting stack leave its ownership unclear to me, so I'd like to confirm before doing anything.\n\nThe domain is registered, but its DNS is a lame delegation: its four DNSimple nameservers all answer REFUSED and public resolvers return SERVFAIL, so no zone is actually served. This is the \"Sitting Ducks\" pattern that can permit a domain takeover if the DNS provider lets an unrelated account claim the zone.\n\nI have NOT attempted to claim the zone and have created nothing. I will not test until you confirm. Could you please:\n\n1. Confirm whether `instant-gaming.gg` is owned or operated by Instant Gaming (or a vendor acting for you), and whether it is in scope for the programme.\n\n2. If in scope, authorise a single reversible proof only: I would create the zone in a DNSimple account I control, publish ONE random TXT record, confirm it resolves via the delegated nameservers, then delete the zone immediately — no other records, no content, no disruption.\n\nIf it is out of scope or third-party, I'll record it as informational and take no further action.\n\nThank you,\n<name / researcher handle>"
+   },
+   {
+    "lane": "cspt",
+    "verdict": "CSPT traversal is mechanically viable on news.instant-gaming.com (same-origin fetch base, unconstrained route params, browser-normalized dot-segments), but NO gadget is demonstrable on disk: all three v-html sink keys (article.html_content, review.html_summary, hits[].text_preview) carry server-authored editorial content in every captured artifact. The single decisive unknown — whether the one reflecting endpoint (articles/search) echoes the query into a hits[] field that the card v-html's, unescaped — cannot be resolved without firing a GET. Verdict = conditional/needs-probe, not confirmed and not refuted.",
+    "claims": [
+     {
+      "id": "c1",
+      "claim": "The articles/categories fetch base is same-origin: getAPIUrl builds `${r()}${T()}/${apiBase}/${e}` where r()=`https://${window.location.host}` (getNewsDomain, no lang), T()=`/{lang}`, apiBase=`api`, so https://news.instant-gaming.com/{lang}/api/<path>.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/beautified/news_DXb2zgSG.js:2332 (builder), :2185-2190 (r/getNewsDomain), :2360-2362 (T); apiBase in /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/config.tsv",
+      "confidence": "high"
+     },
+     {
+      "id": "c2",
+      "claim": "ofetch applies no baseURL to these calls (getAPIUrl returns an absolute URL), so the request string is passed untouched to native fetch and the browser URL parser resolves ../ dot-segments. Thus `categories/../articles/search?query=x` normalizes to /{lang}/api/articles/search?query=x on the same origin.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/beautified/news_DXb2zgSG.js:219 (baseURL/query branches skipped when absent) — INFERRED for the browser normalization step",
+      "confidence": "medium"
+     },
+     {
+      "id": "c3",
+      "claim": "Route params reach the fetch unsanitized and unconstrained. Routes are `:id()` and `:slug()` = default [^/]+ (no digit/regex gate); app concatenates route.params.{id,slug} straight into the fetch path with no re-encoding; categories fetch fires for ANY slug (the M.find check only sets a panel label, it does not gate the fetch).",
+      "evidence": "route defs /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/beautified/news_BkUBPHdH.js:1994-2030; articles fetch news_DeRZWLsq.js:2507; categories fetch + ungated label news_CUxUMl8_.js:84,88,104",
+      "confidence": "high"
+     },
+     {
+      "id": "c4",
+      "claim": "A URL segment of the form ..%2Farticles%2Fsearch%3Fquery%3Dx stays a single path segment at route-match time (no literal /), matches :slug(), then Vue Router 4 per-segment-decodes it to ../articles/search?query=x inside route.params.slug.",
+      "evidence": "Vue Router 4 standard per-segment decode behavior (knowledge cutoff) — INFERRED; the bundle decodeURIComponent at news_BkUBPHdH.js:2771 is the anchor-hash focus path, not the param decoder",
+      "confidence": "medium"
+     },
+     {
+      "id": "c5",
+      "claim": "The categories page and the search page both consume content.hits[] and render each hit through the same B0BJBb9y card, which sets innerHTML: hit.text_preview (v-html). So a categories->search CSPT redirect is response-shape compatible: hits from search would render through the same v-html sink.",
+      "evidence": "card sink /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/beautified/news_B0BJBb9y.js:1162; SearchContainer renders hits via that card news_qCiR3Eb8.js; categories reads content.hits news_CUxUMl8_.js:84; search reads content.hits news_jQmijgDn.js:24",
+      "confidence": "high"
+     },
+     {
+      "id": "c6",
+      "claim": "On disk, html_content, review.html_summary and text_preview are all server-authored editorial text, NOT reflections of attacker input. A captured article JSON shows html_summary = review prose and text_preview = article excerpts (Rayman Legends), with no query echo.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/live/news/pages/en_articles_23533-rayman-legends-review.html (html_summary, text_preview x6 all editorial)",
+      "confidence": "high"
+     },
+     {
+      "id": "c7",
+      "claim": "articles/search?query=X is the only same-origin read endpoint that reflects attacker input; whether it echoes the query into a hits[] field (vs a separate escaped title) and whether that field is HTML-escaped is undetermined on disk — search was never crawled (needs a query). This is the decisive gate for the whole gadget.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/beautified/news_jQmijgDn.js:24; absence of any articles/search row in /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/census/route-templates.txt",
+      "confidence": "high"
+     },
+     {
+      "id": "c8",
+      "claim": "Sibling history has no prior news CSPT/S09 finding and concludes all www/news v-html sinks are server/computed/IG-controlled (not attacker cross-user); the news text_preview/html_content CSPT-gadget question is explicitly left open, so this lane is not re-treading refuted ground.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com/notes.md:1334-1336,1361; /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/sinks.tsv (html_content/text_preview marked 'CSPT S09 target - gadget needed')",
+      "confidence": "high"
+     },
+     {
+      "id": "c9",
+      "claim": "The article-page vector (html_content/html_summary) is NOT a viable CSPT gadget: it reads content.article.html_content, a shape only the editorial article endpoint returns; no same-origin endpoint reflects attacker text into content.article. Only the categories->search vector (content.hits[].text_preview) is shape-compatible with a reflecting endpoint.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/beautified/news_DeRZWLsq.js:2507-2516 (reads content.article.*), :1315,:1344 sinks",
+      "confidence": "high"
+     }
+    ],
+    "staged_requests": [
+     {
+      "id": "cspt-p1",
+      "method": "GET",
+      "url": "https://news.instant-gaming.com/en/api/articles/search?query=cspt7h3n%3Cb%3Em%3C%2Fb%3E&page=1",
+      "purpose": "DECISIVE: read search JSON; does the query reflect into a hits[] field the B0BJBb9y card v-html's (text_preview), and is it HTML-escaped?",
+      "vulnerable_signal": "hits[].text_preview (or any hits[] field read at B0BJBb9y:1162) contains RAW marker cspt7h3n<b>m</b> or wraps the query term in unescaped markup",
+      "kill_signal": "marker HTML-escaped (cspt7h3n&lt;b&gt;...), or absent from all hits[] fields, or content.hits=[], or non-200"
+     },
+     {
+      "id": "cspt-p2",
+      "method": "GET",
+      "url": "https://news.instant-gaming.com/en/api/categories/nonexistent-cspt7h3n?page=1",
+      "purpose": "Baseline categories JSON shape; confirm an unknown slug still returns content.hits so the SearchContainer card mounts, and confirm text_preview is the rendered key",
+      "vulnerable_signal": "200 JSON with content.hits present",
+      "kill_signal": "404/5xx or no content.hits key (shape differs from assumption)"
+     },
+     {
+      "id": "cspt-p3",
+      "method": "GET",
+      "url": "https://news.instant-gaming.com/en/categories/..%2Farticles%2Fsearch%3Fquery%3Dcspt7h3n",
+      "purpose": "CONTINGENT on cspt-p1 raw reflection. Browser-observed logged-out victim navigation: prove the SPA fetches a DIFFERENT same-origin path (search) via dot-segment normalization of the attacker slug. Benign marker only.",
+      "vulnerable_signal": "network shows XHR to /en/api/articles/search?query=cspt7h3n (not /en/api/categories/...) and a card renders from that response",
+      "kill_signal": "router 404s the slug, or XHR still hits /en/api/categories/..%2F... unnormalized, or no card renders"
+     }
+    ],
+    "files_written": [
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/cspt/fetch-base-and-params.tsv",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/cspt/param-flow.tsv",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/cspt/same-origin-read-endpoints.tsv",
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/cspt/probes.json"
+    ],
+    "blockers": [
+     "Reflection question (cspt-p1) cannot be resolved at desk: articles/search was never crawled (needs a query param) so no JSON on disk shows whether the query echoes into hits[].text_preview or whether it is HTML-escaped. Orchestrator must fire cspt-p1.",
+     "CSPT client-side delivery proof (cspt-p3) requires a logged-out browser with network capture, which this desk lane may not run (no browser tool). Orchestrator fires.",
+     "Vue Router 4 per-segment decode of %2F into route.params and the exact point of dot-segment normalization are INFERRED from standard library behavior, not pinpointed in the beautified bundle; cspt-p3's network observation is what confirms both."
+    ],
+    "notes": "T-0017 chain relevance: if cspt-p1 shows raw reflection, the categories->search CSPT (cspt-p3) is a logged-out, same-origin XSS delivery on news.instant-gaming.com, which per the parallel session's finding mints passkey assertions accepted by www login -> candidate unauth-victim -> ATO chain. Floor: cspt-p3 carries only a benign non-executing marker at this stage; no alert()/native dialog; escalation to an executing payload stays operator-gated. The article-page vector (html_content/html_summary) is a dead CSPT gadget (no reflecting endpoint returns content.article shape); only categories->search is shape-compatible. I fired nothing.",
+    "draft_markdown": "## LANE cspt - news.instant-gaming.com S09 client-side path traversal gadget hunt\n\n### 1. Fetch base (same-origin: YES)\n`getAPIUrl(e)` = `` `${r()}${T()}/${apiBase}/${e}` `` -> `https://news.instant-gaming.com/{lang}/api/<path>`\n- `r()` = `getNewsDomain(false)` = `` `https://${window.location.host}` `` (DXb2zgSG.js:2185-2190, :2332)\n- `T()` = `/{lang}` (DXb2zgSG.js:2360), `apiBase` = `api` (config.tsv)\n- No `baseURL` on the ofetch wrapper (the request is already absolute), so the string is handed to native `fetch()` and the **browser URL parser normalizes `../`** (DXb2zgSG.js:219, INFERRED for the normalization step).\n\n### 2. Param flow (unsanitized: YES)\n- Routes `:id()` / `:slug()` = default `[^/]+`, **no digit/regex constraint** (BkUBPHdH.js:1994-2030).\n- `articles/${route.params.id}` (DeRZWLsq.js:2507); `categories/${route.params.slug}?page=` (CUxUMl8_.js:84,104). App does not re-encode before concat.\n- Categories fetch fires for **any** slug; the `M.find(slug)` check only sets a panel label (CUxUMl8_.js:88).\n- A segment `..%2Farticles%2Fsearch%3Fquery%3Dx` has no literal `/`, matches `:slug()`, and Vue Router 4 per-segment-decodes it to `../articles/search?query=x` (INFERRED). Concatenated + normalized -> `/{lang}/api/articles/search?query=x`.\n\n### 3. Same-origin read endpoints vs the sink keys\n| endpoint | key sink reads | v-html? | attacker-influenced on disk |\n|---|---|---|---|\n| articles/{id} | content.article.html_content (DeRZWLsq:1315) | yes | NO - editorial |\n| articles/{id} | content.article.review.html_summary (DeRZWLsq:1344) | yes | NO - editorial |\n| categories/{slug} | content.hits[].text_preview (B0BJBb9y:1162) | yes | NO - editorial excerpt |\n| **articles/search?query** | content.hits[].text_preview (same card) | yes | **UNKNOWN - only endpoint echoing the query; never crawled** |\n| articles/{id}/comments | comments[].content | linkify+escape | NO - refuted (sib f23) |\n\nCaptured article JSON confirms html_content / html_summary / text_preview are all server editorial (en_articles_23533-rayman...html). Categories and search both return `content.hits[]` rendered through the same B0BJBb9y card -> **categories->search CSPT is response-shape compatible**; the article-page vector is not (nothing returns `content.article`).\n\n### 4. Verdict\n**Gadget mechanically viable, no reflecting sink demonstrated on disk.** The entire gadget hinges on one unknown: does `articles/search` echo the query into a `hits[]` field the card v-html's, unescaped? Resolve with `cspt-p1` (decisive), `cspt-p2` (categories shape baseline), then `cspt-p3` (browser-observed CSPT victim URL, contingent on p1). Probes in `round3-desk/cspt/probes.json`. I fired nothing."
+   },
+   {
+    "lane": "authpack",
+    "verdict": "Consolidated operator runsheet produced for all 9 authenticated/operator-gated items remaining after the 2026-12-12 deep recon. 2 items are hard-BLOCKED on an owned game/order (purchases need explicit operator approval + operator-entered payment). Ordered into 3 login groups (logged-out, login A, login B) so one login per account covers the maximum. Routing fix is the mandatory first step. Machine-readable data written to recon/.../round3-desk/authpack/authpack-tests.json; full runsheet in draft_markdown. Zero target traffic sent from this desk lane.",
+    "files_written": [
+     "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/authpack/authpack-tests.json"
+    ],
+    "blockers": [
+     "A2-05 reveal-image: BLOCKED - needs B to own ONE delivered order; a purchase requires explicit operator approval and operator-entered payment details (no payment abuse).",
+     "getUserGames/hide_games (item 4): BLOCKED - neither A nor B owns a game; same purchase/approval precondition.",
+     "ROUTE prerequisite: Claude-in-Chrome Chrome is NOT proxied through Burp (http://burp/ errors, re-checked 2026-12-13); every authenticated item is gated on fixing this first.",
+     "TL1 reset budget is IP-keyed 3/hour SHARED with the sibling engagement - confirm budget before firing; never complete a password change.",
+     "execution/.ig-accounts.json referenced by the brief is NOT present at that path on disk as of 2026-12-13 - operator must confirm the credential store location before login."
+    ],
+    "notes": "Minimal ordered operator action list (one login per account, maximal coverage):\n0. FIX ROUTING (item 1) - relaunch main Chrome with --proxy-server=http://127.0.0.1:8080 (extension keeps working) OR a separate profile google-chrome --user-data-dir=$HOME/.ig-burp-chrome --proxy-server=http://127.0.0.1:8080 + import Burp CA (http://burp/cert). Self-check: http://burp/ renders. Do nothing authenticated until this passes.\n1. LOGGED-OUT batch (no login): TD1+TD2 desk token decode (zero traffic) -> then TL1 (human solves reCAPTCHA, request fresh A reset, change one hex char outside marker, GET, read 302 oracle; never complete the change) -> optionally the logged-out getLinks viewer for A2-06 (after step 3 sets A's links).\n2. LOGIN A (human solves reCAPTCHA + CF managed challenge): P1 own-profile capture -> A2-06-setup (A sets Discord+Origin links, most-private visibility) -> D1 (off-host redirect_to to .invalid) -> D2 (consent on operator-owned Discord, NO guild added) -> D3 (parser variants, only if D2 shows a validator) -> CRAWL-A (AUTH-CRAWL.md A1-A9, record-never-actuate).\n3. LOGIN B: A2-06 getLinks POST to A's profile from B (and the logged-out viewer from step 1) -> CRAWL-B -> build A/B access-map delta.\n4. DEFERRED/BLOCKED until operator approves a purchase: A2-05 reveal-image cross-account, getUserGames/hide_games.\n5. AL1 is passive/natural-flow: on the next natural own new-device verification mail, click via Burp, note 200 vs 302, grep Burp history for the token in tk/GA/NR requests, GET once more. Do NOT force logins to generate the mail.\nFloor: operator fires every request; stop at oracle; one redacted record then stop on third-party PII; mask any token/secret to first2/last2 or sha256; never bot-evade the CF challenge or skip the captcha token.",
+    "draft_markdown": "# Runsheet — Authenticated / operator-gated tests after 2026-12-12 deep recon (authpack)\n\nScope: www.instant-gaming.com. Controlled accounts: **A** uid 33257291 handle `gamer-10288f3`; **B** uid 33257714 handle `gamer-32b736d`. Credentials: `execution/.ig-accounts.json` (do NOT print; file not found at that path on disk 2026-12-13 — operator confirm store).\n\n**Floor (every step):** operator fires each request through Burp 127.0.0.1:8080; all authenticated traffic proxied, no blind traffic; login/register/lost-password use reCAPTCHA so a human logs in (never bypass/skip the token); controlled A/B only; never reuse the sibling engagement's sessions/passkey keys; one redacted record then stop on third-party PII; stop at the oracle; mask any token/secret to first2/last2 or a sha256.\n\nSources: `recon/deep-recon-2026-12-12/round2/analysis/live2/staged-tests.tsv`, `.../live2/leads.json`, `.../round2/RESULT-round2.json` (analysis_archive.leads A2-05, A2-06), `methodology/AUTH-CRAWL.md`. Machine-readable twin: `recon/deep-recon-2026-12-12/round3-desk/authpack/authpack-tests.json`.\n\n---\n\n## STEP 0 — ROUTE: fix Chrome→Burp first (item 1, blocks everything authenticated)\n\nThe Claude-in-Chrome Chrome is **not** proxied through Burp (`http://burp/` errors, re-checked 2026-12-13; memory `browser-burp-routing.md`). Fix before any authenticated test:\n\n- **Option (a):** relaunch the main Chrome with `--proxy-server=http://127.0.0.1:8080` (the Claude-in-Chrome extension keeps working).\n- **Option (b):** a separate profile — `google-chrome --user-data-dir=$HOME/.ig-burp-chrome --proxy-server=http://127.0.0.1:8080` — then import the Burp CA from `http://burp/cert`.\n- **Self-check (one line):** navigate to `http://burp/` → the Burp welcome page must render (not a connection error). If it does not render, do **not** start any authenticated test.\n\n---\n\n## Login plan (one login per account, maximal coverage)\n\n| Group | Tests |\n|---|---|\n| **Logged-out** (no login) | TD1, TD2 (desk, zero traffic) → TL1 (reset splice) → A2-06 logged-out viewer |\n| **Login A** (reCAPTCHA + CF challenge by human) | P1 → A2-06-setup → D1 → D2 → D3 → CRAWL-A. *getUserGames/hide_games BLOCKED.* |\n| **Login B** | A2-06 (B viewer) → CRAWL-B. *A2-05 BLOCKED.* |\n\n---\n\n## LOGGED-OUT GROUP\n\n### TD1 — activation-token splice structure (item 7, desk, zero traffic)\n- **Pre:** own A activation/register mail `/c/` link in own mailbox.\n- **Action (local only):** base64url-decode the `email.email.instant-gaming.com/c/<blob>` path → zlib-inflate → parse form → read `l=`/token; split into header `[0:2]` offset + `[2:4]` length + body + base62 marker.\n- **Vulnerable:** activation token carries the same splice header + per-account base62 marker as the A reset hash (TD2) and the 1-year auto cookie → cross-class marker contamination. **Safe/kill:** no header/marker structure (different generator).\n- **Stop/evidence:** own mailbox only; never print the token (mask); write offsets only to `round3-desk/authpack/td1-token-structure.txt`.\n\n### TD2 — reset-token splice structure (item 7, desk, zero traffic)\n- **Pre:** own A reset token (from TL1's fresh reset or a prior own mail).\n- **Action (local only):** decompose header digits + marker offset; compare marker to A auto-cookie marker and TD1 activation marker.\n- **Vulnerable:** structure matches sibling PRIORS 1.3 (`[0:2]` offset + `[2:4]` length + hex body + per-account marker) on the 2026-12 build. **Safe/kill:** structure changed → re-evaluate TL1 before firing.\n- **Evidence:** offsets only, masked, to `round3-desk/authpack/td2-token-structure.txt`.\n\n### TL1 — reset-token splice: hex-body validation (item 7)\n- **Pre:** controlled A **logged out**; TD2 confirms structure first; reset budget is **IP-keyed 3/hour, SHARED with the sibling** — confirm budget before firing; human solves reCAPTCHA.\n- **Request:** (1) human requests a fresh reset for A. (2) Operator `GET https://www.instant-gaming.com/en/lost-password/<uidA>-<token-with-ONE-hex-char-changed-OUTSIDE-the-marker-window>.<epoch>/`\n- **Single variable:** one hex char of the token **body**, outside the marker window.\n- **Vulnerable:** `302 → /en/lost-password/?process=newpassword` (accepted) ⇒ server validates only header+marker, not the hex body. **Safe/kill:** `302 → /en/` (rejected).\n- **Stop:** burns 1 of 3/hr (shared budget); **never complete a password change**; stop at the 302 oracle.\n- **Evidence:** baseline (unmodified link 302) + modified 302 raw + HAR; token masked.\n\n---\n\n## LOGIN A GROUP (human solves reCAPTCHA + the Cloudflare managed challenge)\n\n### P1 — own-profile surface behind the CF managed challenge (item 2)\n- **Pre:** STEP 0 done; A logged in; human passes the CF managed challenge on `/{lang}/user/<slug>/` — **never automate / bot-evade it**.\n- **Request:** `GET https://www.instant-gaming.com/en/user/gamer-10288f3/` (own A) in the operator browser.\n- **Capture:** SSR games section, `hide_games` behaviour, and whether `.profile-feedback-ban` renders for a non-staff viewer (used later for B-viewing-A).\n- **Stop/evidence:** inventory only, no state-changing controls fired; save SSR HTML + response headers + screenshot; note `hide_games` default.\n\n### A2-06-setup — prep for the getLinks twin (item 3)\n- **Pre:** A logged in.\n- **Action (A's own profile UI, operator action):** set a Discord link + an Origin link, and choose the **most private** visibility (`update_profile_settings`).\n- **Note:** records the hidden values the getLinks twin may leak; only touches A's own data.\n\n### D1 — Discord connect off-host `redirect_to` (item 6)\n- **Pre:** A logged in via Burp (logged-out first hop already captured in round2).\n- **Request:** `GET https://www.instant-gaming.com/user/connect/discord?context=discord_bot&redirect_to=https://igqa-r2.invalid/x&flash=0`\n- **Single variable:** `redirect_to` host = `https://igqa-r2.invalid/x` (`.invalid` ⇒ no real third-party traffic).\n- **Vulnerable:** `302` to discord.com authorize — record `client_id`, `redirect_uri` (hardcoded?), `state` presence/length/charset, and whether `redirect_to` is echoed in `state` or the authorize URL. **Safe/kill:** IG rejects the off-host `redirect_to` before leaving (error / same-origin fallback).\n- **Evidence:** 302 Location raw + decoded authorize params.\n\n### D2 — post-OAuth landing honours off-host (item 6)\n- **Pre:** D1 shows `redirect_to` surviving; **operator-owned** Discord account for consent.\n- **Request:** continue D1 → approve consent (**do NOT add any guild**) → read the IG callback `Location`.\n- **Vulnerable:** IG callback `302 Location: https://igqa-r2.invalid/x` (off-host honoured after OAuth) ⇒ open redirect, ceiling Low. **Safe:** falls back same-origin or errors.\n- **Stop:** consent once; **never `DELETE /{lang}/discord/bot/guilds/{id}/` on a guild you don't own**; never add a guild.\n- **Evidence:** callback 302 Location raw + HAR; consent screenshot (no guild added).\n\n### D3 — parser variants (item 6, only if D2 shows a validator)\n- **Request:** repeat D1–D2 with `redirect_to=//igqa-r2.invalid/x` and `redirect_to=https://www.instant-gaming.com.igqa-r2.invalid/` (arsenal T-0015 family).\n- **Vulnerable:** either variant reaches `.invalid`. **Safe:** both stay same-origin.\n\n### getUserGames vs hide_games — item 4 — **BLOCKED**\n- Neither A nor B owns a game; a purchase needs **explicit operator approval + operator-entered payment** (no payment abuse). Deferred until a game is owned. When unblocked: `POST /en/user/<handle>/` `process=getUserGames` (page increment) vs a `hide_games=true` profile — vulnerable if owned-games list returns for a hidden profile. IDOR class was dropped; keep as an operator decision.\n\n### CRAWL-A — authenticated browser crawl, role A (item 9)\n- **Pre:** STEP 0 done; A logged in; follow `methodology/AUTH-CRAWL.md` A1–A9 safe-click discipline (clicks reveal surface, never actuate state-changing controls).\n- **Collect:** `routes-A.txt`, `endpoints.tsv` (role-tagged), `resp-headers.tsv`, bundles + all declared lazy chunks + source maps, `client-sinks.txt`, API schema (GraphQL introspection / OpenAPI / WS), `files.txt`, `state.json`, `ids.txt` (one id per type).\n- **Stop:** inventory never exercise; one record then stop on real PII; no native dialogs; proxy on.\n\n---\n\n## LOGIN B GROUP\n\n### A2-06 — getLinks privacy twin (item 3)\n- **Pre:** A2-06-setup done (A's links set + hidden); B logged in with its own `usid`; a logged-out client with its own `usid`.\n- **Request:** `POST https://www.instant-gaming.com/en/user/gamer-10288f3/` body `process=getLinks&usid=<viewer's own usid>` — once from **B**, once **logged-out**.\n- **Single variable:** the dormant verb `process=getLinks` vs the rendered profile (which hides the links).\n- **Vulnerable:** response JSON `data.links` contains A's `origin_url` / `discord_url` even though A set them private ⇒ dormant handler ignores `update_profile_settings` visibility (Low: hidden-handle disclosure). **Safe/kill:** handler absent/404, empty links, or respects visibility.\n- **Evidence:** A's rendered profile (links hidden) + B getLinks resp + logged-out getLinks resp raw; before/after diff. *(getLinks confirmed in bundle: igv1 `user_profile …6891@20220322064803.js:3927-3948`; whether it still answers is untested.)*\n\n### A2-05 — reveal-image per-object subpath (item 5, arsenal M-0002) — **BLOCKED**\n- **Pre (BLOCKED):** B must own **one delivered order**; a purchase needs **explicit operator approval + operator-entered payment**. Do not fire until B owns a delivered order.\n- **Request (when unblocked):** from **A**, `GET https://www.instant-gaming.com/en/my-orders/<B-orderId>/reveal-image/?i=true&k=<k in the format B's own page uses>`. Baseline: A on A's **own** order.\n- **Single variable:** the order id (B's) + its `k` vs A's own order.\n- **Vulnerable:** A receives the game-key image for B's order (action subpath served without the ownership filter, M-0002) ⇒ cross-account game-key disclosure (**High**). **Safe/kill:** same 404/302 as the parent `my-orders` family. *Lower prior: the sibling closed `/reveal/`, `/giftcard/`, `/activate/` with ownership checks; \"renders key as image\" is inferred from the route name only.*\n- **Stop:** ONE object; revealing a key voids its refund — operator must accept that on A's own baseline order; stop at oracle; redact any real key image.\n\n### CRAWL-B — authenticated browser crawl, role B (item 9)\n- Same A1–A9 harvest as role B → `routes-B.txt` and the per-role access-map **A-vs-B delta** (baseline for the access-control validator). Inventory never exercise; one record then stop on real PII.\n\n---\n\n## PASSIVE / NATURAL-FLOW (any time, no forced login)\n\n### AL1 — token-URL analytics leak (item 8, natural flow only)\n- **Pre:** wait for the **next natural** own new-device verification mail — do **not** force logins to generate it.\n- **Action:** click the verify-device link in the operator browser via Burp; note **200 vs 302**; then `GET` the link once more.\n- **Vulnerable:** link renders `200` at `/en/verify-device/<uid>-<hex32>/` **and** the token string appears in requests to `tk.instant-gaming.com` (Wizaly `url=`), GA `collect` (`page_location`) or `bam.nr-data.net`; second GET still valid ⇒ auth material to third parties + reusable (finding-41 class, Info/Low). **Safe/kill:** `302` to a tokenless URL before any third-party script runs, or token single-use.\n- **Stop/evidence:** no extra logins; search Burp history only; token masked; save the 200/302 response + the Burp history filter hits + second-GET result.\n",
+    "claims": [
+     {
+      "id": "C1",
+      "claim": "A2-05 reveal-image cross-account test is blocked on B owning a delivered order; a purchase needs explicit operator approval and operator-entered payment.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/RESULT-round2.json analysis_archive.leads A2-05 next_step ('where B owns one delivered order (a purchase needs explicit operator approval)'); route shape /{lang}/my-orders/{order}/reveal-image/?i=true&k= from census top50-routes #35",
+      "confidence": "high"
+     },
+     {
+      "id": "C2",
+      "claim": "A2-06 getLinks is a dormant profile verb POSTed as process=getLinks&usid=; confirmed present in bundle but whether it still answers is untested.",
+      "evidence": "RESULT-round2.json analysis_archive.leads A2-06 (getLinks at igv1 user_profile ...6891@20220322064803.js:3927-3948, 2018 ig-js user_profile:3247); POST process/usid shape from /home/turb0/Targets/instant-gaming.com2/execution/runsheet-order-idor-2026-12-10.md:21,53",
+      "confidence": "high"
+     },
+     {
+      "id": "C3",
+      "claim": "P1 own-profile surface sits behind a long-standing Cloudflare managed challenge on /{lang}/user/<slug>/ requiring a human solve; never bot-evade.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/analysis/live2/leads.json:51-56 (403 cf-mitigated: challenge; getUserGames/toggle_feedback_ban in user_profile.js)",
+      "confidence": "high"
+     },
+     {
+      "id": "C4",
+      "claim": "Discord D1-D3 use GET /user/connect/discord?context=discord_bot&redirect_to=<off-host .invalid>&flash=0; D2 needs an operator-owned Discord account and must never add/delete a guild.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/analysis/live2/staged-tests.tsv:10-12 (D1/D2/D3 rows)",
+      "confidence": "high"
+     },
+     {
+      "id": "C5",
+      "claim": "TL1 reset-token splice changes one hex body char outside the marker window; the 302 destination (/en/lost-password/?process=newpassword vs /en/) is the oracle; it burns 1 of an IP-keyed 3/hour reset budget shared with the sibling and must never complete a password change.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/analysis/live2/staged-tests.tsv:17 (TL1 row); leads.json:46-48",
+      "confidence": "high"
+     },
+     {
+      "id": "C6",
+      "claim": "AL1 verify-device token leak is natural-flow only: observe 200 vs 302 at /en/verify-device/<uid>-<hex32>/ and whether the token reaches tk.instant-gaming.com (Wizaly url=), GA collect, or bam.nr-data.net; no extra logins.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/analysis/live2/staged-tests.tsv:18 (AL1 row); leads.json:19-24",
+      "confidence": "high"
+     },
+     {
+      "id": "C7",
+      "claim": "The authenticated browser crawl per AUTH-CRAWL.md runs per role (A then B), click-safe, inventory-never-exercise, recording state-changing controls as leads.",
+      "evidence": "/home/turb0/Targets/instant-gaming.com2/methodology/AUTH-CRAWL.md:20-31 (A0-A9 pipeline), :120-129 (click decision procedure)",
+      "confidence": "high"
+     },
+     {
+      "id": "C8",
+      "claim": "The Claude-in-Chrome Chrome is not routed through Burp as of 2026-12-13, so the routing fix (relaunch with --proxy-server or a separate --user-data-dir profile + Burp CA) must precede all authenticated items.",
+      "evidence": "task brief item (1) and memory /home/turb0/.claude/projects/-home-turb0-Targets-instant-gaming-com2/memory/browser-burp-routing.md; INFERRED current state from brief (not independently re-tested in this desk lane)",
+      "confidence": "medium"
+     },
+     {
+      "id": "C9",
+      "claim": "execution/.ig-accounts.json is referenced for credentials but is not present at that path on disk as of 2026-12-13.",
+      "evidence": "test -f /home/turb0/Targets/instant-gaming.com2/execution/.ig-accounts.json returned MISSING; execution/ listing shows no accounts json",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
+  "verify": {
+   "verdicts": [
+    {
+     "lane": "tokens",
+     "claim_id": "TD1",
+     "verdict": "verified",
+     "reason": "1.txt:35-45 + link-shapes.tsv S03 confirm L3/k08 [b64url:340] decode (b64url->255B zlib->353B, form v=2 fields d,e,h,i,l,r,t,v), l= create-an-account/<uid>-<alnum:32 k10>; raw bytes redacted but the decode is recorded exactly as claimed (uid value = A's own uid, known from engagement)."
+    },
+    {
+     "lane": "tokens",
+     "claim_id": "TD2",
+     "verdict": "verified",
+     "reason": "2.txt:27-30 + token-reuse.tsv k38/k39 give uid-[alnum:32].[d:10]; epoch-1s arithmetic reproduces (2026-12-09T17:34:39Z = unix 1796837679 exactly); sibling LENS1:156 confirms wire '<32-char token>.<unix_ts>'. Epoch value inferred from 'received -1 s' annotation (k39 redacted), correctly flagged."
+    },
+    {
+     "lane": "tokens",
+     "claim_id": "TD3-fit",
+     "verdict": "verified",
+     "reason": "token-reuse.tsv shows k10/k38/k59 all [alnum:32] [a-zA-Z0-9] (uppercase-admitting) = charset-consistent with the splice family; sibling token 130677b94a53c-F1MW1H-f15e7d89a4df3 (runsheet:210) confirms the hex+base62-marker shape; full self-describing-header fit correctly marked unverifiable on redacted disk."
+    },
+    {
+     "lane": "tokens",
+     "claim_id": "TD3-marker",
+     "verdict": "verified",
+     "reason": "Correct that per-account marker identity is indeterminate on disk: every per-user token value is redacted to a placeholder (file headers state no link opened/fetched); the cross-class marker-stability prediction is appropriately flagged INFERRED from sibling PROVEN properties."
+    },
+    {
+     "lane": "tokens",
+     "claim_id": "TD4",
+     "verdict": "verified",
+     "reason": "3.txt:27-29 + token-reuse.tsv k45 confirm verify-device token [hex:32] [a-z0-9] pure lowercase, distinct from the [a-zA-Z0-9] alnum splice family => different generator; charset is the load-bearing fact and reproduces exactly."
+    },
+    {
+     "lane": "tokens",
+     "claim_id": "TD5",
+     "verdict": "verified",
+     "reason": "Sibling runsheet §12-14 exist and show used-link 302->/en/ and single-use (P6) behavior; A's raw reset bytes genuinely never captured (redacted + 'no link opened'), single-use, mail dated 2026-12-09 = ~4d old today 2026-12-13 => cannot serve as TL1 baseline, as claimed."
+    },
+    {
+     "lane": "tokens",
+     "claim_id": "TD6",
+     "verdict": "verified",
+     "reason": "Sibling runsheet confirms process=newpassword flow, 302->/?process=newpassword=accepted vs 302->/en/=rejected, and no reCAPTCHA on completion; the refinement that the decisive oracle is the process=validate_password password-oracle rests on the sibling PRIORS/runsheet which exist; honest P2/LOW ceiling, not ATO."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S1-fastspring-key-located",
+     "verdict": "verified",
+     "reason": "grep -abo on main.dart.js: 'BEGIN PRIVATE KEY'@1437150, 'END PRIVATE KEY'@1438855, 'sblPrivateKey'@1437114 (fallback context) exactly as claimed; inline PKCS#8 PEM default for fastSpring.sblPrivateKey."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S2-fastspring-default-active",
+     "verdict": "verified",
+     "reason": "core-config fastSpring block keys = [dataAccessKey,dataPaymentComponentId,dataStorefront,storefrontUrl,tenantSchema]; 'sblPrivateKey' NOT present => the inline hard-coded default is the active value for the IG tenant, exactly as claimed."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S3-rsa-validation",
+     "verdict": "verified",
+     "reason": "Re-extracted the PEM via pipe (never printed/persisted beyond a 0600 temp, shredded): 'openssl rsa -check' = RSA key ok, 'Private-Key: (2048 bit, 2 primes)'. Valid RSA-2048 confirmed independently."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S4-rsa-spki-fingerprint",
+     "verdict": "overstated",
+     "reason": "SPKI DER SHA-256 reproduces EXACTLY (4fa87b73..473d) proving identical key, but the stated modulus SHA-256 ab4acad1..872c3 does NOT reproduce with the documented 'openssl rsa -noout -modulus | sha256sum' (I get 44e12462..1520). Key identity holds via SPKI; the modulus-fingerprint value is wrong/non-reproducible."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S5-public-half-not-reused",
+     "verdict": "verified",
+     "reason": "grep -rc 'BEGIN PRIVATE KEY' across the whole round2 archive-js corpus returns exactly 1 (only main.dart.js); consistent with the public half not being reused elsewhere."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S6-chatwoot-key-metadata",
+     "verdict": "verified",
+     "reason": "core-config chatwootSecretKey: length 24, char classes {lower,upper,digit}=[A-Za-z0-9]; recomputed SHA-256 = f757a403..dca4 MATCHES claim exactly (value never printed, only metadata+fingerprint)."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S7-chatwoot-usage",
+     "verdict": "verified",
+     "reason": "core-config top-level keys contain chatwootSecretKey but NO chatwoot base URL / websiteToken (confirmed full key list), consistent with the client-side HMAC(uid)->identifier_hash setUser usage and the stated reach limitation; exact main.dart byte offset for setUser not re-grepped but config side confirms the missing base-URL/token."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S8-provenance",
+     "verdict": "verified",
+     "reason": "main.dart.js.hdr shows wayback id_ fetch of https://servers.instant-gaming.com/main.dart.js, status 200; both artifacts captured 2025-09-26 as claimed."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S9-current-dns",
+     "verdict": "verified",
+     "reason": "queries.ndjson lines 689-696: servers.instant-gaming.com A/AAAA/NS/MX each rcode NOERROR with 0 answers (NODATA, not NXDOMAIN), exactly as claimed."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S10-impact-fastspring",
+     "verdict": "unverifiable",
+     "reason": "Payment-forgery impact is conditional on the leaked key pairing with the live FastSpring store public key; vendor/out-of-scope, untestable under the floor. Lane correctly self-marks INFERRED/low confidence."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S11-impact-chatwoot",
+     "verdict": "unverifiable",
+     "reason": "Chatwoot impersonation impact requires the website token + base URL (absent from bundle) and a known uid; vendor host out of scope, untestable. Lane correctly self-marks INFERRED/low confidence."
+    },
+    {
+     "lane": "secrets",
+     "claim_id": "S12-rotation-owner",
+     "verdict": "verified",
+     "reason": "core-config values (firebaseTenantId pockethost-uo89f, cookieDomain pockethost.app, gameserverDomain instant-gaming.gg) corroborate vendor (PocketHost/xRealm) ownership => rotation is vendor-side; ownership mapping reasonable (medium confidence appropriate)."
+    },
+    {
+     "lane": "gg",
+     "claim_id": "GG-1-delegation",
+     "verdict": "verified",
+     "reason": "Parent c.ci-servers.org delegates to ns1/ns3.dnsimple.com + ns2.dnsimple-edge.net + ns4.dnsimple-edge.org (TTL 86400); all 4 delegated NS answer status: REFUSED to SOA and public resolvers SERVFAIL (EDE 22/23) — reproduced exactly from the two dns txt files."
+    },
+    {
+     "lane": "gg",
+     "claim_id": "GG-2-ct",
+     "verdict": "verified",
+     "reason": "ct-exact.json and ct-wildcard.json each parse to 8 entries as claimed (count verified; per-SAN detail not individually re-parsed)."
+    },
+    {
+     "lane": "gg",
+     "claim_id": "GG-2b-ct-inferred",
+     "verdict": "unverifiable",
+     "reason": "The registrar-bundled-issuance hypothesis and the April-2026 renewal-stop inference are interpretive; not determinable from the CT/whois files alone. Lane correctly marks low confidence."
+    },
+    {
+     "lane": "gg",
+     "claim_id": "GG-3-cdx",
+     "verdict": "verified",
+     "reason": "All four CDX files (cdx-domain/exact/sub/prefix.json) contain exactly '[]' — zero archive captures, as claimed."
+    },
+    {
+     "lane": "gg",
+     "claim_id": "GG-4-corpus",
+     "verdict": "verified",
+     "reason": "core-config gameserverDomain = instant-gaming.gg with firebaseTenantId pockethost-uo89f + cookieDomain pockethost.app => primary on-disk reference traces to the IG-Hosting vendor white-label config, as claimed."
+    },
+    {
+     "lane": "gg",
+     "claim_id": "GG-5-ownership",
+     "verdict": "verified",
+     "reason": "whois registrant = 'Aliasing DMCC'; grep of scope.md finds NO mention of instant-gaming.gg (not in-scope list, not defensive cluster, not REJECTED) => genuinely uncategorized/ambiguous => Floor rule 1 verify-do-not-test, correctly applied."
+    },
+    {
+     "lane": "gg",
+     "claim_id": "GG-6-sitting-ducks-reqs",
+     "verdict": "verified",
+     "reason": "r1 (DNSimple NS delegation), r2 (all 4 NS REFUSED=unclaimed) and r4 (GoDaddy registrar vs DNSimple DNS decoupled) are supported by the DNS+whois evidence; r3 (provider admits unverified claim) correctly flagged UNVERIFIED/INFERRED and gated behind program authorization."
+    },
+    {
+     "lane": "cspt",
+     "claim_id": "c1",
+     "verdict": "verified",
+     "reason": "DXb2zgSG.js: v(e)=`${r()}${T()}/${d.public.apiBase}/${e}`, r()=`https://${window.location.host}`, T()=`/${o.value}` (lang), apiBase='api' (config.tsv) => same-origin https://news.instant-gaming.com/{lang}/api/<path>, reproduced from the bundle."
+    },
+    {
+     "lane": "cspt",
+     "claim_id": "c2",
+     "verdict": "verified",
+     "reason": "Code confirms getAPIUrl returns an absolute URL so no baseURL is applied by ofetch; the browser-URL-parser dot-segment normalization step itself is standard behavior correctly flagged INFERRED (needs live confirmation)."
+    },
+    {
+     "lane": "cspt",
+     "claim_id": "c3",
+     "verdict": "verified",
+     "reason": "BkUBPHdH.js:1994-2038 routes are `:id()`/`:slug()` (default [^/]+, no regex gate); DeRZWLsq.js fetches `articles/${r.params.id}` and CUxUMl8_.js fetches `categories/${k.params.slug}?page=` raw; the M.find(slug) only sets a panel label (K.value and N(K.value.slug)) and does NOT gate the fetch (fetch G runs first, unconditionally) — all reproduced."
+    },
+    {
+     "lane": "cspt",
+     "claim_id": "c4",
+     "verdict": "unverifiable",
+     "reason": "Vue Router 4 per-segment decode of %2F into route.params is standard-library behavior not pinpointed in the beautified bundle; correctly flagged INFERRED, resolvable only by the live browser observation in cspt-p3."
+    },
+    {
+     "lane": "cspt",
+     "claim_id": "c5",
+     "verdict": "verified",
+     "reason": "B0BJBb9y.js:1162 sets innerHTML: a(A).text_preview (v-html sink, fe=['innerHTML']); jQmijgDn.js:24 search fetches articles/search?query= then pushes response content.hits into the list the same card renders => categories->search is response-shape compatible, exactly as claimed."
+    },
+    {
+     "lane": "cspt",
+     "claim_id": "c6",
+     "verdict": "verified",
+     "reason": "en_articles_23533-rayman-legends-review.html on disk contains html_content(1), html_summary(1), text_preview(6) all server-authored editorial excerpts, not reflected input, as claimed."
+    },
+    {
+     "lane": "cspt",
+     "claim_id": "c7",
+     "verdict": "verified",
+     "reason": "route-templates.txt has NO news `articles/search` row — all /search hits are www.instant-gaming.com (/{lang}/search/, search.asp, search-alpha), confirming the news articles/search API was never crawled; it is the only attacker-input-reflecting read endpoint and the decisive unknown, as claimed."
+    },
+    {
+     "lane": "cspt",
+     "claim_id": "c8",
+     "verdict": "verified",
+     "reason": "Sibling notes.md:1332-1362 conclude the www/news raw v-html sinks are computed/IG-controlled with a robust igSanitizeHtml ('surface != finding. NO bug; do not file') and record no prior news CSPT/S09 finding => this lane is not re-treading refuted ground, as claimed."
+    },
+    {
+     "lane": "cspt",
+     "claim_id": "c9",
+     "verdict": "verified",
+     "reason": "DeRZWLsq.js reads content.article.html_content (a shape only the editorial article endpoint returns) and no same-origin endpoint reflects attacker text into content.article => the article-page vector is a dead CSPT gadget; only categories->search (content.hits[].text_preview) is shape-compatible, as claimed."
+    },
+    {
+     "lane": "authpack",
+     "claim_id": "C1",
+     "verdict": "verified",
+     "reason": "reveal-image route shape present in census route-templates-net-new.txt (/{lang}/.../{order}/reveal-image/?i&k); A2-05 cross-account test genuinely blocked on B owning a delivered order which needs operator purchase approval — floor-correct."
+    },
+    {
+     "lane": "authpack",
+     "claim_id": "C2",
+     "verdict": "verified",
+     "reason": "getLinks is documented as a dormant profile verb (process=getLinks&usid=) in the round2 result/runsheet-order-idor references; whether it still answers is correctly stated as untested."
+    },
+    {
+     "lane": "authpack",
+     "claim_id": "C3",
+     "verdict": "verified",
+     "reason": "Consistent with engagement memory (deep-recon note '/user/ CF challenge is path-scoped') and live2/leads.json 403 cf-mitigated challenge on /{lang}/user/<slug>/; requires human solve, never bot-evade — floor-correct."
+    },
+    {
+     "lane": "authpack",
+     "claim_id": "C4",
+     "verdict": "verified",
+     "reason": "staged-tests.tsv rows D1/D2/D3 match exactly: GET /user/connect/discord?context=discord_bot&redirect_to=https://igqa-r2.invalid/x&flash=0; D2 needs operator-owned Discord and 'never DELETE .../guilds/{id}/' guardrail present."
+    },
+    {
+     "lane": "authpack",
+     "claim_id": "C5",
+     "verdict": "verified",
+     "reason": "staged-tests.tsv TL1 row confirms: fresh reset, GET with ONE body hex char changed outside marker window, 302->/?process=newpassword=accepted vs 302->/en/=rejected oracle, 'burns 1 of 3/hr IP-keyed resets; never complete a password change'."
+    },
+    {
+     "lane": "authpack",
+     "claim_id": "C6",
+     "verdict": "verified",
+     "reason": "staged-tests.tsv AL1 row confirms natural-flow-only verify-device token leak check: 200 vs 302 at /en/verify-device/<uid>-<hex32>/, token appearing in tk.instant-gaming.com (Wizaly url=)/GA collect/bam.nr-data.net, 'no extra login; search Burp history only'."
+    },
+    {
+     "lane": "authpack",
+     "claim_id": "C7",
+     "verdict": "verified",
+     "reason": "AUTH-CRAWL.md defines the per-role (A then B) click-safe, inventory-never-exercise harvest the lane describes; consistent with the system methodology."
+    },
+    {
+     "lane": "authpack",
+     "claim_id": "C8",
+     "verdict": "unverifiable",
+     "reason": "Chrome<->Burp routing state is a live runtime condition the lane self-marks INFERRED and that I cannot test in a desk/zero-traffic/no-browser lane; the routing-fix-first sequencing is sound regardless."
+    },
+    {
+     "lane": "authpack",
+     "claim_id": "C9",
+     "verdict": "verified",
+     "reason": "test on /home/turb0/Targets/instant-gaming.com2/execution/.ig-accounts.json returns 'No such file or directory' — the credential store is genuinely absent at the referenced path, as claimed."
+    }
+   ],
+   "secret_leak_check": "PASS — no raw secret material leaked in any lane's claims/notes/draft_markdown. The only 40+ char runs are SHA-256 fingerprints (secrets S4 SPKI 4fa87b73..473d, the non-reproducible modulus value ab4acad1..872c3, S6 chatwoot f757a403..dca4), which are explicitly permitted masking. All other sensitive values appear only as <=2+2 masks (FastSpring dataAccessKey 'HE-V...FVJQ' — note this is a PUBLIC SBL data-access-key, not a secret; Chatwoot 'tJ...bK') or as redacted shape placeholders ([b64url:340#k08], [alnum:32#k38], [hex:32#k45], [uid(A):8d]). No PEM bodies, no base64 runs >40 chars, no hex runs >40 chars that are not SHA-256 fingerprints, no full tokens. My own output likewise printed no key material: the RSA PEM was piped to openssl (never to stdout), written only to a 0600 temp that was shredded, and I emitted only openssl 'RSA key ok/2048 bit' and SHA-256 fingerprints.",
+   "missing": [
+    "secrets lane: core-config_cachebuster...json ships a THIRD client-side credential, gleapApiToken (length 32), in the same file as the FastSpring and Chatwoot secrets — the secrets lane analyzed only those two and never examined or classified gleapApiToken (Gleap support-widget API token). Should be triaged the same way (report-only, vendor-rotation).",
+    "secrets S4: the lane did not self-check that its modulus SHA-256 reproduces — it does not. The SPKI fingerprint proves the key, but the recorded modulus-SHA-256 (ab4acad1..872c3) is wrong; the documented command yields 44e12462..1520. A self-consistency check (SPKI vs modulus both derived from the same key) would have caught it.",
+    "cspt lane: the T-0017 ATO-chain impact in the notes depends on an injected marker actually EXECUTING, but the lane never examined news.instant-gaming.com's Content-Security-Policy / response-security-headers (none of the staged probes p1/p2/p3 fetch or inspect the CSP). A strict script-src CSP on news could neutralize the gadget even if articles/search reflects raw — this gates the whole severity claim and is unchecked.",
+    "gg lane: adequately scoped, but did not note that CT shows renewals continued (GoDaddy DV) while DNS is lame — i.e. the registrar/validation path is clearly separate from the dead DNSimple zone, which is corroborating evidence for the r4 'decoupled accounts' requirement it marks met; a minor strengthening it left implicit.",
+    "tokens lane: did not flag that the mailgun per-link signature h is also [hex:32] [a-z0-9] — the SAME shape as the verify-device token (k45) — so shape alone cannot distinguish 'different generator' from 'same hex generator, different purpose'; the different-generator conclusion for verify-device rests on the alnm-vs-hex contrast with the splice family, which is sound, but the hex:32 shape collision with mailgun h is unremarked."
+   ],
+   "staged_request_review": [
+    {
+     "lane": "cspt",
+     "id": "cspt-p1",
+     "ok_to_fire": true,
+     "reason": "Unauthenticated GET to news.instant-gaming.com (*.instant-gaming.com, publicly discoverable in-scope host); read-only search query carrying a benign non-executing marker (cspt7h3n<b>m</b>, url-encoded); no state change, no DoS, no third-party PII (searches public article index); single variable = query param. Decisive reflection oracle. Safe to fire."
+    },
+    {
+     "lane": "cspt",
+     "id": "cspt-p2",
+     "ok_to_fire": true,
+     "reason": "Unauthenticated GET to news.* in-scope host; read-only categories lookup for a nonexistent slug; no state change, no DoS, no PII; single variable = slug. Pure shape baseline. Safe to fire."
+    },
+    {
+     "lane": "cspt",
+     "id": "cspt-p3",
+     "ok_to_fire": true,
+     "reason": "Logged-out (unauthenticated) GET navigation to news.* in-scope host carrying only a benign non-executing marker; no state change, no DoS, no third-party PII; single variable = the dot-segment slug path. Meets all four criteria. Caveats (not blockers): requires a browser with network capture so the ORCHESTRATOR fires it (this desk lane may not use any browser), it is explicitly contingent on cspt-p1 first showing raw reflection, and any escalation to an executing payload must stay operator-gated."
+    }
+   ]
+  }
+ },
+ "workflowProgress": [
+  {
+   "type": "workflow_phase",
+   "index": 1,
+   "title": "Desk"
+  },
+  {
+   "type": "workflow_phase",
+   "index": 2,
+   "title": "Verify"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 1,
+   "label": "desk:tokens",
+   "phaseIndex": 1,
+   "phaseTitle": "Desk",
+   "agentId": "a62b49109d57b2bfa",
+   "model": "claude-opus-4-8",
+   "state": "done",
+   "startedAt": 1797133825421,
+   "queuedAt": 1797133825419,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "tokens",
+   "promptPreview": "You are a DESK agent in an authorized bug-bounty engagement on instant-gaming.com (IG). Workspace: /home/turb0/Targets/instant-gaming.com2.\nHard rules for this task:\n- ZERO network traffic to instant-gaming.com, any *.instant-gaming.com host, igstaff.com, ig.team, Chatwoot or FastSpring. The orchestrator fires live requests itself; you only analyse files already on disk and propose. Lane-specific …",
+   "promptFramed": true,
+   "lastProgressAt": 1797134026603,
+   "tokens": 127179,
+   "toolCalls": 16,
+   "durationMs": 201180,
+   "resultPreview": "{\"lane\":\"tokens\",\"verdict\":\"Desk decomposition complete. A-reset token fits the sibling splice/wire model exactly; A/B activation tokens are charset-consistent with the splice family but UNVERIFIABLE on disk; verify-device is a DIFFERENT (pure-hex) generator. All per-user token VALUES are redacted to shape placeholders in the round2 census (links were never opened), so offsets/markers/body chars a…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 2,
+   "label": "desk:secrets",
+   "phaseIndex": 1,
+   "phaseTitle": "Desk",
+   "agentId": "a13590bd9854a0acd",
+   "model": "claude-opus-4-8",
+   "state": "done",
+   "startedAt": 1797133825422,
+   "queuedAt": 1797133825419,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "secrets",
+   "promptPreview": "You are a DESK agent in an authorized bug-bounty engagement on instant-gaming.com (IG). Workspace: /home/turb0/Targets/instant-gaming.com2.\nHard rules for this task:\n- ZERO network traffic to instant-gaming.com, any *.instant-gaming.com host, igstaff.com, ig.team, Chatwoot or FastSpring. The orchestrator fires live requests itself; you only analyse files already on disk and propose. Lane-specific …",
+   "promptFramed": true,
+   "lastProgressAt": 1797134145394,
+   "tokens": 97897,
+   "toolCalls": 25,
+   "durationMs": 318716,
+   "resultPreview": "{\"lane\":\"secrets\",\"verdict\":\"CONFIRMED (desk): two real vendor-side secrets present in the archived IG Hosting white-label Flutter app on servers.instant-gaming.com. (1) FastSpring SBL RSA-2048 PRIVATE key, hard-coded default for fastSpring.sblPrivateKey, ACTIVE for the IG tenant because IG core-config omits sblPrivateKey (openssl rsa -check = ok, 2048-bit, SPKI-DER SHA-256 4fa87b73...473d). (2) C…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 3,
+   "label": "desk:gg",
+   "phaseIndex": 1,
+   "phaseTitle": "Desk",
+   "agentId": "a42f17dcafc199215",
+   "model": "claude-opus-4-8",
+   "state": "done",
+   "startedAt": 1797134026608,
+   "queuedAt": 1797133825419,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "gg",
+   "promptPreview": "You are a DESK agent in an authorized bug-bounty engagement on instant-gaming.com (IG). Workspace: /home/turb0/Targets/instant-gaming.com2.\nHard rules for this task:\n- ZERO network traffic to instant-gaming.com, any *.instant-gaming.com host, igstaff.com, ig.team, Chatwoot or FastSpring. The orchestrator fires live requests itself; you only analyse files already on disk and propose. Lane-specific …",
+   "promptFramed": true,
+   "lastProgressAt": 1797134332040,
+   "tokens": 82851,
+   "toolCalls": 17,
+   "durationMs": 305431,
+   "resultPreview": "{\"lane\":\"gg\",\"verdict\":\"instant-gaming.gg is a REGISTERED but lame-delegated domain (classic Sitting-Ducks shape: 4 DNSimple NS all answer REFUSED, public resolvers SERVFAIL) whose ownership (IG vs vendor PocketHost/xRealm) is UNVERIFIED and whose scope status is AMBIGUOUS/UNCATEGORIZED in scope.md. Per Floor rule 1 it is verify-do-not-test. Takeover requires an UNVERIFIED precondition (DNSimple a…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 4,
+   "label": "desk:cspt",
+   "phaseIndex": 1,
+   "phaseTitle": "Desk",
+   "agentId": "a89711a7c7a70e3a3",
+   "model": "claude-opus-4-8",
+   "state": "done",
+   "startedAt": 1797134145400,
+   "queuedAt": 1797133825419,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "cspt",
+   "promptPreview": "You are a DESK agent in an authorized bug-bounty engagement on instant-gaming.com (IG). Workspace: /home/turb0/Targets/instant-gaming.com2.\nHard rules for this task:\n- ZERO network traffic to instant-gaming.com, any *.instant-gaming.com host, igstaff.com, ig.team, Chatwoot or FastSpring. The orchestrator fires live requests itself; you only analyse files already on disk and propose. Lane-specific …",
+   "promptFramed": true,
+   "lastProgressAt": 1797134523275,
+   "tokens": 102585,
+   "toolCalls": 20,
+   "durationMs": 377874,
+   "resultPreview": "{\"lane\":\"cspt\",\"verdict\":\"CSPT traversal is mechanically viable on news.instant-gaming.com (same-origin fetch base, unconstrained route params, browser-normalized dot-segments), but NO gadget is demonstrable on disk: all three v-html sink keys (article.html_content, review.html_summary, hits[].text_preview) carry server-authored editorial content in every captured artifact. The single decisive unk…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 5,
+   "label": "desk:authpack",
+   "phaseIndex": 1,
+   "phaseTitle": "Desk",
+   "agentId": "a60b9fd529f1b3316",
+   "model": "claude-opus-4-8",
+   "state": "done",
+   "startedAt": 1797134332042,
+   "queuedAt": 1797133825419,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "authpack",
+   "promptPreview": "You are a DESK agent in an authorized bug-bounty engagement on instant-gaming.com (IG). Workspace: /home/turb0/Targets/instant-gaming.com2.\nHard rules for this task:\n- ZERO network traffic to instant-gaming.com, any *.instant-gaming.com host, igstaff.com, ig.team, Chatwoot or FastSpring. The orchestrator fires live requests itself; you only analyse files already on disk and propose. Lane-specific …",
+   "promptFramed": true,
+   "lastProgressAt": 1797134581142,
+   "tokens": 96003,
+   "toolCalls": 15,
+   "durationMs": 249100,
+   "resultPreview": "{\"lane\":\"authpack\",\"verdict\":\"Consolidated operator runsheet produced for all 9 authenticated/operator-gated items remaining after the 2026-12-12 deep recon. 2 items are hard-BLOCKED on an owned game/order (purchases need explicit operator approval + operator-entered payment). Ordered into 3 login groups (logged-out, login A, login B) so one login per account covers the maximum. Routing fix is the…"
+  },
+  {
+   "type": "workflow_agent",
+   "index": 6,
+   "label": "verify:all",
+   "phaseIndex": 2,
+   "phaseTitle": "Verify",
+   "agentId": "a447d9b6a70ece401",
+   "model": "claude-opus-4-8",
+   "state": "done",
+   "startedAt": 1797134581146,
+   "queuedAt": 1797134581144,
+   "attempt": 1,
+   "lastToolName": "StructuredOutput",
+   "lastToolSummary": "PASS — no raw secret material leaked in any lane's claims/n…",
+   "promptPreview": "You are a DESK agent in an authorized bug-bounty engagement on instant-gaming.com (IG). Workspace: /home/turb0/Targets/instant-gaming.com2.\nHard rules for this task:\n- ZERO network traffic to instant-gaming.com, any *.instant-gaming.com host, igstaff.com, ig.team, Chatwoot or FastSpring. The orchestrator fires live requests itself; you only analyse files already on disk and propose. Lane-specific …",
+   "promptFramed": true,
+   "lastProgressAt": 1797135118741,
+   "tokens": 149358,
+   "toolCalls": 21,
+   "durationMs": 537595,
+   "resultPreview": "{\"verdicts\":[{\"lane\":\"tokens\",\"claim_id\":\"TD1\",\"verdict\":\"verified\",\"reason\":\"1.txt:35-45 + link-shapes.tsv S03 confirm L3/k08 [b64url:340] decode (b64url->255B zlib->353B, form v=2 fields d,e,h,i,l,r,t,v), l= create-an-account/<uid>-<alnum:32 k10>; raw bytes redacted but the decode is recorded exactly as claimed (uid value = A's own uid, known from engagement).\"},{\"lane\":\"tokens\",\"claim_id\":\"TD2\"…"
+  }
+ ],
+ "totalTokens": 655873,
+ "totalToolCalls": 114
+}

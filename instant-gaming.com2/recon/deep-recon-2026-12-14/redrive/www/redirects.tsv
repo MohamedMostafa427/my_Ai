@@ -1,0 +1,57 @@
+file	sink	context
+ig-igv2-js-en-account.js	window.location=	h.signIn();return false;},loginWithDiscord(){window.location='/user/connect/discord?flash=0&fresh=1&context=register&redirect_to='+
+ig-igv2-js-en-account.js	window.location=	vent){if($(event.target).hasClass('button')){window.location=window.isIOS?'itms-apps://itunes.apple.com/app/id1199040135':'market:/
+ig-igv2-js-en-discordBot.js	window.open	D_REMOVE_ERROR_TITLE_});}});},openPopup(url){window.open(url,null,'width=500,height=700,left=200,top=200');},addEnrolledGuildFr
+ig-igv2-js-en-giveaway.js	location.href=	articipation.productId=data.productId;window.location.href=data.urlHistory;}else{window.igPopin.showWarning({message:data.error})
+ig-igv2-js-en-giveaway.js	window.open	Type:'JSON'}).done((data)=>{if(data.success){window.open(networkLink);let timer=Math.floor(Math.random()*10)+4;setTimeout(()=>{
+ig-igv2-js-en-historyDetails.js	window.open	e.replace(/\d+/i,order.order_id)+'giftcard/';window.open(window.isUAG?url.concat('?order=download_giftcard'):url,'_blank');this
+ig-igv2-js-en-lostpassword.js	location.href=	sponse.success&&response.redirect_to){window.location.href=response.redirect_to;}});return false;} function validateEmail(){const
+ig-igv2-js-en-payment.js	location.href=	is.order.updateInterval.interval=null;window.location.href=this.order.orderHistoryUrl;});},intervalTimer);}},mounted(){if(this.or
+ig-igv2-js-en-payment.js	location.href=	is.order.updateInterval.interval=null;window.location.href=this.order.orderHistoryUrl;});},intervalTimer);},copyCodeToClipboard()
+ig-igv2-js-en-payment.js	location.href=	der.redirect_url;if(window.isDevMode){window.location.href=data.order.redirect_url;return;} this.startPagBrasilAuth(data.order);}
+ig-igv2-js-en-payment.js	location.href=	ng_capture=true;this.is_loading=false;window.location.href=this.order.order_history_url;}).fail((xhr,errorType)=>{this.logPayment
+ig-igv2-js-en-payment.js	location.href=	&&response.redirection!=='undefined'){window.location.href=response.redirection;return;} window.igPopin.showWarning({title:(respo
+ig-igv2-js-en-payment.js	location.href=	status=REVOLUT_SAVED_CARD_STATUS.DONE;window.location.href=response.redirect_url;},openSavedCardChallenge(url){this.savedCard.isC
+ig-igv2-js-en-payment.js	location.href=	status=REVOLUT_SAVED_CARD_STATUS.DONE;window.location.href=this.savedCard.fallbackUrl||window.historyListingUrl;},fetchSavedCardS
+ig-igv2-js-en-payment.js	window.location=	 url.searchParams.set('promocode',promoCode);window.location=url.href;return false;});$igMainContainer.on('click','.address-form .i
+ig-igv2-js-en-product.js	location.href=	.done(function(data){if(data.success){window.location.href=window.location.href.replace(/\#.*/,'');return false;}else{alert(data.
+ig-igv2-js-en-product.js	location.href=	.done(function(data){if(data.success){window.location.href=window.location.href.replace(/\#.*/,'');return false;}else{alert(data.
+ig-igv2-js-en-product.js	window.location=	this.find('option[value="'+$this.val()+'"]');window.location=$option.data('href');});$(document).on('click','[data-fancybox="galler
+ig-igv2-js-en-register.js	window.location=	(data){if('success'in data){if(data.success){window.location=data.redirectionUrl;}else{$errorContainer.text(data.errorMessage);$err
+ig-igv2-js-en-userFriends.js	location.href=	-error').text(res.error).show();}else{window.location.href=res.new_public_page_url;}}});return false;});const TWITCH_CLIENT_ID='4
+ig-igv2-js-en-userFriends.js	location.href=	hievement-unactive').click(function(){window.location.href='https://www.instant-gaming.com/discord/';return true;});$('.ig-profil
+ig-igv2-js-en-userFriends.js	window.open	ease follow us on Twitch and click again !');window.open('https://twitch.tv/'+window.twitch_channel,'_blank');}}).catch(message
+ig-igv2-js-en-userFriends.js	window.open	(navigator.userAgent.indexOf("Firefox")!=-1){window.open('https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/','_bla
+ig-igv2-js-en-userFriends.js	window.open	refox/addon/instant-gaming/','_blank');}else{window.open('https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifd
+ig-igv2-js-en-userFriends.js	window.open	ofile-achievement-unactive')){return false;} window.open('https://news.instant-gaming.com/','_blank');return true;});$('.ig-pro
+ig-igv2-js-en-userFriends.js	window.open	id;});if(!currentAchievement){return false;} window.open(currentAchievement.url);setTimeout(function(){$.ajax({url:window.locat
+ig-igv2-js-en-user_profile.js	location.href=	-error').text(res.error).show();}else{window.location.href=res.new_public_page_url;}}});return false;});const TWITCH_CLIENT_ID='4
+ig-igv2-js-en-user_profile.js	location.href=	hievement-unactive').click(function(){window.location.href='https://www.instant-gaming.com/discord/';return true;});$('.ig-profil
+ig-igv2-js-en-user_profile.js	window.location=	ffiliationLinkSuccessCallback:function(data){window.location=data.new_public_page_url;}};}});});;$(function(){$('#ig-profile-games-
+ig-igv2-js-en-user_profile.js	window.open	ease follow us on Twitch and click again !');window.open('https://twitch.tv/'+window.twitch_channel,'_blank');}}).catch(message
+ig-igv2-js-en-user_profile.js	window.open	(navigator.userAgent.indexOf("Firefox")!=-1){window.open('https://addons.mozilla.org/en-US/firefox/addon/instant-gaming/','_bla
+ig-igv2-js-en-user_profile.js	window.open	refox/addon/instant-gaming/','_blank');}else{window.open('https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifd
+ig-igv2-js-en-user_profile.js	window.open	ofile-achievement-unactive')){return false;} window.open('https://news.instant-gaming.com/','_blank');return true;});$('.ig-pro
+ig-igv2-js-en-user_profile.js	window.open	id;});if(!currentAchievement){return false;} window.open(currentAchievement.url);setTimeout(function(){$.ajax({url:window.locat
+ig-igv2-js-en.js	location.href=	ss==false&&response.csrf_error==true){window.location.href=window.location.href+'?showLoginBox=true';reject(new Error('prelogin c
+ig-igv2-js-en.js	location.replace	urn true;}else{event.preventDefault();window.location.replace(window.searchAlternateLinks[$a.data('lang')]+currentSearchQuery);}});}
+ig-igv2-js-en.js	location.replace	archParams.set('showLoginBox','true');window.location.replace(url.toString());}});return false;} if(response.error){window.igPopin.s
+ig-igv2-js-en.js	window.location=	+encodeURIComponent(url);if(window.isMobile){window.location=twitterUrl;}else{window.open(twitterUrl);}},shareOnWhatsapp(text){let 
+ig-igv2-js-en.js	window.location=	aseUrl+'send?text='+text;if(window.isMobile){window.location=url;}else{window.open(url);}}}},copy:{methods:{copyPaste(text=null){if
+ig-igv2-js-en.js	window.location=	Params.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window.after_sig
+ig-igv2-js-en.js	window.location=	box-register .signin-btn-discord',function(){window.location='/user/connect/discord?context=register&guest=1&redirect_to='+encodeUR
+ig-igv2-js-en.js	window.location=	in additional_params){beforeClose=function(){window.location=additional_params.closeRedirection;return false;}} let options={src:'#
+ig-igv2-js-en.js	window.location=	vent){if($(event.target).hasClass('button')){window.location=window.isIOS?'itms-apps://itunes.apple.com/app/id1199040135':'market:/
+ig-igv2-js-en.js	window.location=	(data){if('success'in data){if(data.success){window.location=data.redirectionUrl;}else{$errorContainer.text(data.errorMessage);$err
+ig-igv2-js-en.js	window.location=	lectedIndex<this.autocompletion.hits.length){window.location=this.$refs.productsList[this.selectedIndex].url;}else if(this.selected
+ig-igv2-js-en.js	window.location=	s.autocompletion.tags[this.selectedTagIndex];window.location=this.tagSearchUrl(tag);}else if(this.selectedIndex===this.companiesRow
+ig-igv2-js-en.js	window.location=	pletion.companies[this.selectedCompanyIndex];window.location=this.companySearchUrl(company);}else if(this.isOnLastSeenRow){const pr
+ig-igv2-js-en.js	window.location=	lastSeenProducts[this.selectedLastSeenIndex];window.location=Vue.filter('product_url')(product);}else if(this.selectedIndex===this.
+ig-igv2-js-en.js	window.open	w.isMobile){window.location=twitterUrl;}else{window.open(twitterUrl);}},shareOnWhatsapp(text){let baseUrl='https://api.whatsapp
+ig-igv2-js-en.js	window.open	f(window.isMobile){window.location=url;}else{window.open(url);}}}},copy:{methods:{copyPaste(text=null){if(null!==text){const $t
+ig-igv2-js-en.js	window.open	ocation.reload();}},options);var oauthWindow=window.open(options.path,options.windowName,options.windowOptions);if(oauthWindow)
+ig-igv2-js-en.js	location=	{windowName:'ConnectWithOAuth',windowOptions:'location=0,status=0,width=800,height=400',callback:function(){window.location.re
+obh8_gtm.js	top.location	:c,Kh:e}},Pt=function(a){var b= xq(!1)===1?A.top.location.href:A.location.href;return a(b)},Qt=function(a){var b=[],c=p(Object.
+obh8_gtm.js	top.location	(a,J.D.Ie),c=Q(a.M,J.D.Ba),d=c;d||(d=b===1?A.top.location.href:A.location.href);X(a,J.D.Ba,bH(d));a.copyToHitData(J.D.Ia,C.refe
+obh8_loader_id-empty.js	top.location	:c,Kh:e}},Pt=function(a){var b= xq(!1)===1?A.top.location.href:A.location.href;return a(b)},Qt=function(a){var b=[],c=p(Object.
+obh8_loader_id-empty.js	top.location	(a,J.D.Ie),c=Q(a.M,J.D.Ba),d=c;d||(d=b===1?A.top.location.href:A.location.href);X(a,J.D.Ba,bH(d));a.copyToHitData(J.D.Ia,C.refe

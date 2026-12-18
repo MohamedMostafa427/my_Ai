@@ -1,0 +1,20 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 200 
+date: Sat, 12 Dec 2026 16:18:38 GMT
+content-type: text/javascript
+vary: Accept-Encoding
+set-cookie: __cf_bm=7YBENif.PV89cSiKmvs8eaSLgb.0rR7DEW1YQi5vTQQ-1797092318.4357908-1.0.1.1-J276A8gT7HBn0WpLbD9zN3BlwjiazKTYRvTLVksaBgWOqppsRnrK0pAdi.ef8092vta_PX0buJKu71pGRmyrXDwdnsgvyNN7hdZs70ywDqQ0EVwkNfAexfwXUauMBHwj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Sat, 12 Dec 2026 16:48:38 GMT
+cross-origin-resource-policy: cross-origin
+cross-origin-opener-policy: same-origin; report-to="analytics-container-tag-serving"
+report-to: {"group":"analytics-container-tag-serving","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/analytics-container-tag-serving"}]}
+service-worker-allowed: ../../service_worker
+expires: Sun, 12 Dec 2027 16:18:38 GMT
+cache-control: public, max-age=31536000
+last-modified: Tue, 30 Jun 2026 21:18:00 GMT
+x-content-type-options: nosniff
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: MISS
+server: cloudflare
+cf-ray: a68e0bce387dd893-MRS
+

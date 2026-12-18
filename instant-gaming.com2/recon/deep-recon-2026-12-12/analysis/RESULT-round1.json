@@ -1,0 +1,1457 @@
+{
+ "passive_subs": {
+  "sources_ok": [
+   "subfinder -all -cs (5/5 roots; providers that hit: chaos, thc, virustotal, shodan, hackertarget, dnsdumpster, certspotter, waybackarchive, rapiddns, crtsh, urlscan, bevigil, hudsonrock)",
+   "crt.sh JSON q=%25.<root> (5/5 after 502/404 retries; DEGRADED for instant-gaming.com: 244 rows, all apex/wildcard only, byte-identical to the 2026-12-10 file)",
+   "crt.sh public Postgres replica crt.sh:5432/certwatch (5/5; source of 3 of the 4 net-new names; DB lags, newest notBefore about 2026-10-17)",
+   "certspotter unauth, paged (5/5; current to 2026-12-12T00:21Z; fb-analytics page 2 got 429 rate_limited, page 1 complete)",
+   "hackertarget hostsearch (5/5)",
+   "rapiddns ?full=1 (5/5)",
+   "urlscan search unauth (5/5; totals 61/0/0/69/1)",
+   "DNS: dig @1.1.1.1 + @8.8.8.8 (A, AAAA, CNAME chain, DO-bit NSEC); used instead of dnsx, which hung on its bundled resolvers in the prior run"
+  ],
+  "sources_failed": [
+   "anubis: jldc.me returns a Cloudflare 301; the anubisdb.com fallback returned 200 [] for all 5 roots, so zero data"
+  ],
+  "total": 96,
+  "net_new": [
+   {
+    "host": "_dmarc.instant-gaming.com",
+    "dns": "NODATA (A/AAAA/CNAME); NSEC: name exists; TXT v=DMARC1; p=reject (rua -> dmarcdigests.com)",
+    "sources": [
+     "subfinder:shodan"
+    ],
+    "wildcard_suspect": false,
+    "verdict": "present-but-not-new"
+   },
+   {
+    "host": "bastien-network-tmp.instant-gaming.com",
+    "dns": "NODATA (NSEC NXNAME: name does not exist; 1 cert 2024-04-24)",
+    "sources": [
+     "crtsh-psql"
+    ],
+    "wildcard_suspect": false,
+    "verdict": "confirmed-new"
+   },
+   {
+    "host": "divi.instant-gaming.com",
+    "dns": "NODATA (NSEC NXNAME: name does not exist; certs 2024-03-27..29)",
+    "sources": [
+     "crtsh-psql"
+    ],
+    "wildcard_suspect": false,
+    "verdict": "confirmed-new"
+   },
+   {
+    "host": "footest.instant-gaming.com",
+    "dns": "NODATA (NSEC NXNAME: name does not exist; 1 cert 2024-03-25)",
+    "sources": [
+     "crtsh-psql"
+    ],
+    "wildcard_suspect": false,
+    "verdict": "confirmed-new"
+   }
+  ],
+  "revived": [],
+  "probe_candidates": [],
+  "notes": "Passive only: no HTTP or TCP traffic went to any target host. Calls went to third-party aggregators and to the public resolvers 1.1.1.1 and 8.8.8.8.\n\nRESULT: 96 unique names this run against a baseline of 109 (10 prior files). There are 4 net-new names, and none resolves to A, AAAA or CNAME. Revived: 0 of 54 change-watch names. probe_candidates: none.\n- `_dmarc` is a DMARC record (p=reject) only.\n- bastien-network-tmp, divi and footest are 2024 test names. Their certs exist in CT, but the zone now reports them as nonexistent.\n\nKEY CAVEAT: the crt.sh JSON API result for instant-gaming.com is incomplete. It holds only apex/wildcard certs and is byte-identical to the 2026-12-10 file. The crt.sh Postgres replica returned 33 identities for the same root, so the prior pass's CT coverage for that root was incomplete. The replica's DB lags (newest cert about 2026-10-17); certspotter covers the gap up to 2026-12-12.\n\nNEW DNS FACTS (no new hosts):\n(1) instant-gaming.com is DNSSEC-signed on Cloudflare with compact denial. A DO-bit NSEC bitmap of 'RRSIG NSEC TYPE128' (NXNAME) means the name does not exist; a full bitmap means it exists with no A record. Both resolvers agree.\n(2) That settles the prior \"NODATA, indistinguishable from nonexistent\" set:\n  - 16 names are definitively nonexistent: 01net, bastien-26032024, divi-25032024, divi-network-tmp, dmarc, emailing, etcwmg, local, n2, s1, s2, s3, server, staging.news, track, ufo.\n  - 3 exist with no A record: n (Mailgun MX/SPF), n3 (empty parent of o1.n3 / SendGrid), servers (SPF -all).\n(3) *.staging-news.instant-gaming.com is a Cloudflare DNS wildcard (A 104.18.4.124, 104.18.5.124). This is not recorded in the prior manifest, so any <x>.staging-news name is wildcard_suspect.\n(4) *.staging.instant-gaming.com, *.staging.igstaff.com and *.staging.gaming-cdn.com are still wildcards.\n(5) *.int.igstaff.com has a wildcard cert (2026-07-27 to 2026-09-01) but no public DNS (NXDOMAIN). It is probably an internal or split-horizon namespace and is not publicly resolvable.\n(6) *.staging.ig.team had a cert until 2026-06-13; its DNS is gone.\n\nSOURCE ISSUES: anubis returned no data. certspotter hit its unauthenticated quota on the fb-analytics page 2 request; page 1 was complete and subfinder's keyed certspotter also covered it.\n\nNOT DONE (outside this step): prior positive names were not re-resolved, so dangling CNAMEs were not checked. No arsenal technique was fired. The engagement-memory write-back is left to the orchestrator."
+ },
+ "passive_baseline": {
+  "bundle_names": [
+   "account",
+   "blog",
+   "blogArticle",
+   "cartPage",
+   "category",
+   "contact",
+   "contest",
+   "dailyDeals",
+   "discordBot",
+   "discordConnect",
+   "faq",
+   "feedback",
+   "giftCard",
+   "giveaway",
+   "history",
+   "historyDetails",
+   "home",
+   "landing_pages",
+   "lostpassword",
+   "partnership",
+   "payment",
+   "privacy",
+   "prod",
+   "product",
+   "promo_page",
+   "recap",
+   "redeem",
+   "register",
+   "reviewPage",
+   "search",
+   "subHome",
+   "supportThread",
+   "terms",
+   "topsales",
+   "tutorials",
+   "upcoming_games",
+   "user_profile",
+   "userFriends",
+   "userLibrary",
+   "wishlist"
+  ],
+  "other_js": 53,
+  "archive_new_hosts": [],
+  "archive_net_new_routes": [
+   "servers.instant-gaming.com/core-config.json?cachebuster  [score=16; 6 url(s); archived-status=?; Flutter app config]",
+   "airflow.ig.team/login/?next  [score=15; archived-status=200:text/html]",
+   "gaming-cdn.com/.well-known/assetlinks.json  [score=15; archived-status=200:application/json (2023)]",
+   "s2.gaming-cdn.com/.well-known/assetlinks.json  [score=15; archived-status=200:application/json (2023)]",
+   "metabase.ig.team/admin  [score=13; archived-status=200:text/html (SPA soft-200)]",
+   "rancher2.ig.team/dashboard/  [score=13; archived-status=200:text/html]",
+   "airflow2.ig.team/login/  [score=10; archived-status=200:text/html]",
+   "www.instant-gaming.com/admin  [score=9; archived-status not pulled; likely third-party scanner probe]",
+   "www.instant-gaming.com/administrator  [score=9; archived-status not pulled]",
+   "www.instant-gaming.com/?__cf_chl_rt_tk&action2&email&uSid  [score=8; action2=newsletter_unsubscribe with subscriber e-mail + 32-hex uSid in GET query; 8 IA captures; redacted e.g. https://www.instant-gaming.com/?action2=newsletter_unsubscribe&email=[REDACTED-EMAIL]&uSid=[REDACTED]; never replay archived tokens]",
+   "gitlab.ig.team/users/sign_in  [score=7; archived-status=200:text/html]",
+   "servers.instant-gaming.com/assets/AssetManifest.bin.json  [score=7; Flutter build artifact]",
+   "servers.instant-gaming.com/assets/AssetManifest.json  [score=7]",
+   "servers.instant-gaming.com/assets/FontManifest.json  [score=7]",
+   "www.instant-gaming.com/(en%7Cru)/partnership/  [score=7; archived-status not pulled]",
+   "www.instant-gaming.com/search-index/companies.json  [score=7; +65 ?v variants]",
+   "www.instant-gaming.com/search-index/tags.{lang}.json?v  [score=7; de/en/es/fr/it/pl/pt variants]",
+   "fb-analytics.com/login  [score=6; archived-status not pulled]",
+   "www.instant-gaming.com/_/giveaway/milkemie  [score=6; /_/ language-neutral prefix]",
+   "auth.instant-gaming.com/?r_url  [score=5; archived-status=302]",
+   "auth.instant-gaming.com/{lang}/?r_url  [score=5; archived-status=200:text/html]",
+   "auth.instant-gaming.com/{lang}/?redirect&showLoginBox  [score=5; archived-status=200:text/html; e.g. redirect=https://news.instant-gaming.com/fr/api...]",
+   "gaming-cdn.com/?r_url  [score=5; apex served IG-app paths]",
+   "www.instant-gaming.com/affgames/igr2/{WxH}?r_url  [score=5; 100 urls; r_url carries external URLs]",
+   "www.instant-gaming.com/affgames/igr{n}/{WxH}?prod_ids&r_url  [score=5; 8 urls]",
+   "consent-api.instant-gaming.com/  [score=4; archived-status=200:text/html]",
+   "consent-api.staging.instant-gaming.com/  [score=4; status pull 504]",
+   "email.test-email.instant-gaming.com/  [score=4]",
+   "staging.instant-gaming.com/  [score=4; host pull returned root + 2 product images]",
+   "staging-news.instant-gaming.com/  [score=4]",
+   "search.instant-gaming.com/search/products  [score=4]",
+   "prometheus.prod.ig.team/  [score=4; archived-status=403:text/html]",
+   "prometheus.staging.ig.team/  [score=4; archived-status=- (revisit)]",
+   "staging.ig.team/  [score=4; archived-status=302]",
+   "node-staging.ig.team/  [score=4; archived-status=302]",
+   "n8n.ig.team/  [score=4; archived-status=204]",
+   "gitlab.ig.team/  [score=4; archived-status=301]",
+   "gitlab-registry.ig.team/  [score=4; archived-status=301]",
+   "metabase.ig.team/  [score=4; archived-status=308]",
+   "metabase2.ig.team/  [score=4; archived-status=308]",
+   "metabase-old.ig.team/  [score=4; archived-status=308]",
+   "rancher2.ig.team/  [score=4; archived-status=302]",
+   "airflow.ig.team/  [score=4; archived-status=308]",
+   "airflow.ig.team/home  [score=4; archived-status=302]",
+   "airflow2.ig.team/  [score=4; archived-status=308]",
+   "airflow-old.ig.team/  [score=4; archived-status=308]"
+  ],
+  "archive_failed": [
+   "gau --subs: PARTIAL, only its wayback provider returned data (commoncrawl connection refused, otx/urlscan providers returned 0; raw/gau-nowayback-verbose.err)",
+   "waybackurls: PARTIAL/near-failed, 18 URLs only (IA 503/504s this session)",
+   "IA CDX whole-domain JS mimetype query (raw/cdx-domain-js.txt): http=504, replaced by www prefix pulls /obh8/ and /search-index/",
+   "IA CDX gaming-cdn.com domain JS filter (raw/cdx-gaming-cdn-js.txt): http=504",
+   "IA CDX www /tools/* (raw/cdx-www-tools.txt): http=503",
+   "IA CDX host ads.instant-gaming.com: http=503 after 1 retry",
+   "IA CDX jsonly-s1.gaming-cdn.com: http=504 after 1 retry",
+   "IA CDX jsonly-s3.gaming-cdn.com: http=504 after 1 retry",
+   "IA CDX host gaming-cdn.com: TRUNCATED at limit=20000 (mostly /images/)",
+   "IA CDX host www.gaming-cdn.com: TRUNCATED at limit=20000 (IA strips www, so this is the same data as gaming-cdn.com)",
+   "IA CDX host instant-gaming.com: TRUNCATED at limit=20000 (IA strips www, so this is a sample of www URLs)",
+   "IA CDX status pull consent-api.staging.instant-gaming.com: http=504",
+   "IA CDX status pull instant-gaming.com/.well-known/*: http=503 (www .well-known/admin statuses unknown)"
+  ],
+  "prior_verb_count": 111,
+  "notes": "No requests went to any target host. The only network calls were to web.archive.org CDX, gau's third-party providers, waybackurls and urlscan.io search, using a generic user agent. All parsing ran with python3 -I from /home/turb0/.claude/jobs/39130622/tmp/deep-recon/.\n\nFloor (third-party PII): the archived URLs contained other people's data. 8 IA captures of https://www.instant-gaming.com/?action2=newsletter_unsubscribe&email=<subscriber email>&uSid=<32-hex token>; old igstaff phpBB sid values; GA4 beacons under /obh8/ag/g/c; tk tracking pixels. Every file this pass wrote, raw archive output included, was redacted in place (30 e-mail and about 112k parameter-value redactions across 11 files; 0 e-mail-like strings remain). The diff applies the same redaction to the prior list. As a result the raw files are not byte-exact IA output. No value was printed or reused.\n\nLead (unverified): newsletter_unsubscribe is a dispatcher action2 value that is in neither prior-action2.txt nor the prior archive. It puts the subscriber e-mail and a per-user token in a GET URL, and public archives captured it. Test it only with a controlled account, never with the archived tokens.\n\nOther leads:\n- servers.instant-gaming.com is a Flutter web app (main.dart.js, flutter.js, core-config.json, version.json, /create/<game>). No prior corpus holds this JS.\n- tk.instant-gaming.com/50326/_debug.js is archived. tk is vendor-operated.\n- prometheus.prod.ig.team was archived with a 403. The ig.team stock-product login pages were archived with 200. ig.team was NXDOMAIN on 2026-12-10, so this is IA-only.\n- gaming-cdn.com and s2.gaming-cdn.com served .well-known/assetlinks.json with a 200 in 2023. The gaming-cdn.com apex has storefront paths archived.\n\nCounts and checks:\n- prior_verb_count 111: 79 come from the spec sources (JS 65, notes/README 63). 32 come only from sibling inventories, labelled inv:/inv-mixed:; the inv-mixed list mixes process/action/action2 names. 3 bad contextual citations were removed: json_encoded, delete, product. All live-inventory verbs are present. There are 15 separate action2 values.\n- Bundles: 40 names. 31 have a prior corpus file, 9 are artifact-only. Archive-only names: contest, faq, giftCard, landing_pages, promo_page, recap, tutorials. 0-byte corpus files only: blog, dailyDeals, privacy, prod, userLibrary.\n- Legacy igv1/ig-js-only names were left out as inference only: indies, reviews, security, shop, toptrending.\n- other-js-candidates.txt has 326 rows: 229 archive-net-new, 75 artifact, 12 relative-ref, 10 notes-only. The structured list collapses the stock-product and crawler-junk floods to representatives and leaves out 10 tk tag_* URLs that appear only in our own probe logs.\n- Correction from the earlier draft: the search-index/*.js entries were really .json (the .js pattern also matched .json), so they were removed.\n- Archive delta: 107,639 merged in-estate URLs, 105,555 of them net-new. Most of that is www /min/ ?v= variants and /affgames/, because the 2026-12-10 pass never got the www wayback corpus. 7,040 net-new route templates, 384 keyword-ranked, 46 in the top slice. Archived 404s, the .well-known crawler sweep and stock-product SPA string literals were demoted.\n- Net-new hosts: 0. Every archive host is already in prior-hosts.txt, which also contains some probe sentinel names copied from notes.\n- news-chunks-prior: 1522 names, of which 44 are in or imported by the prior corpora.\n\nThe sibling-tree paths in sources are written as sib/ = /home/turb0/Targets/instant-gaming.com and com2/ = /home/turb0/Targets/instant-gaming.com2."
+ },
+ "live_www": {
+  "requests": [
+   {
+    "host": "www.instant-gaming.com",
+    "count": 103
+   }
+  ],
+  "blocked": [],
+  "absent": [
+   "contest",
+   "faq",
+   "privacy",
+   "prod",
+   "promo_page",
+   "terms",
+   "tutorials",
+   "userLibrary",
+   "blog",
+   "dailyDeals",
+   "landing_pages"
+  ],
+  "collected": [
+   {
+    "url": "https://www.instant-gaming.com/api/banner/partner/loader.js",
+    "bytes": 8648,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-account.js?v=9ce43c62",
+    "bytes": 107641,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-blogArticle.js?v=9ce43c62",
+    "bytes": 13552,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-cartPage.js?v=9ce43c62",
+    "bytes": 2774,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-category.js?v=9ce43c62",
+    "bytes": 461,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-contact.js?v=9ce43c62",
+    "bytes": 11672,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-discordBot.js?v=9ce43c62",
+    "bytes": 94031,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-discordConnect.js?v=9ce43c62",
+    "bytes": 878,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-feedback.js?v=9ce43c62",
+    "bytes": 1687,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-giftCard.js?v=9ce43c62",
+    "bytes": 461,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-giveaway.js?v=9ce43c62",
+    "bytes": 14520,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-history.js?v=9ce43c62",
+    "bytes": 3612,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-historyDetails.js?v=9ce43c62",
+    "bytes": 23543,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-home.js?v=9ce43c62",
+    "bytes": 1054,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-lostpassword.js?v=9ce43c62",
+    "bytes": 2060,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-partnership.js?v=9ce43c62",
+    "bytes": 197064,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-payment.js?v=9ce43c62",
+    "bytes": 163700,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-product.js?v=9ce43c62",
+    "bytes": 34635,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-recap.js?v=9ce43c62",
+    "bytes": 16406,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-redeem.js?v=9ce43c62",
+    "bytes": 190,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-register.js?v=9ce43c62",
+    "bytes": 6290,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-reviewPage.js?v=9ce43c62",
+    "bytes": 4818,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-search.js?v=9ce43c62",
+    "bytes": 461,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-subHome.js?v=9ce43c62",
+    "bytes": 730,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-supportThread.js?v=9ce43c62",
+    "bytes": 52002,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-topsales.js?v=9ce43c62",
+    "bytes": 1583,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-upcoming_games.js?v=9ce43c62",
+    "bytes": 6737,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-userFriends.js?v=9ce43c62",
+    "bytes": 11572,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-user_profile.js?v=9ce43c62",
+    "bytes": 9986,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en-wishlist.js?v=9ce43c62",
+    "bytes": 3604,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/min/ig-igv2-js-en.js?v=9ce43c62",
+    "bytes": 365063,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://www.instant-gaming.com/obh8/_/service_worker/66u0/sw.js",
+    "bytes": 20897,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/obh8/gtm.js",
+    "bytes": 630514,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/obh8/?id=",
+    "bytes": 630514,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/js/jquery-3.6.3.min.js",
+    "bytes": 89947,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/js/jquery.easing.1.4.2.min.js",
+    "bytes": 2301,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/js/marked.min.js",
+    "bytes": 39810,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/js/maximize-select2-height.min.js",
+    "bytes": 750,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/js/moment.min.js",
+    "bytes": 58134,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/js/rollbar.js",
+    "bytes": 7437,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/js/select2.min.js",
+    "bytes": 73170,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/js/vue.js",
+    "bytes": 434871,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/js/vue.min.js",
+    "bytes": 107679,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/themes/igv2/modules/tutorials/js/tabs.js",
+    "bytes": 633,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://www.instant-gaming.com/tools/twitch-js-2.0.0.b42.js",
+    "bytes": 106244,
+    "vs_prior": "new"
+   }
+  ],
+  "notes": "Done within the floor: 103 of 110 requests used, www only, GET only, no blocks. Pages: /en/ plus 15 linked pages (product, /pc/, search, bestsellers, upcoming, daily-deals, blog, redeem, partnership[302], support, discord, lost-password, create-an-account[302], latest-game-reviews, /l/thegameawards). The giveaway page and bundle were copied from disk, not refetched (the only giveaway link on /en/ is /en/giveaway/christmas). JS: 45 files with content (44 live + 1 copy) = 16 new, 12 changed, 17 same vs prior-js.tsv. ABSENT: 11 names. All returned 0 B, not the 1 B the earlier README described, and unknown names look identical to page-referenced empty bundles (blog, dailyDeals, landing_pages), so the 0-B answer no longer separates \"unknown\" from \"registered but empty\". JS 404s: /themes/igv1/js/select2.min.js, tutorials microsoft-store.js and tutorial-tabs.js, /affgames/igr1019268/nr-rum-1.272.0.min.js. The last one refutes the archived /affgames/igr*/nr-rum-* family: New Relic loads its chunk from js-agent.newrelic.com. Maps: 28 probed (27 path+.map for new/changed files, plus /tools/twitch.js.map declared inside twitch-js), all 404, none kept. They are IG-origin 404s, not a 919-B CF suffix block, so the T-0009 trigger is absent. Deliberate deviation: the 2 Cloudflare-injected /cdn-cgi/ scripts were recorded in script-refs.tsv but not fetched (not IG code; the baseline excludes /cdn-cgi/). Off-www in-estate script ref: only https://tk.instant-gaming.com/50326/tag_50326_1.js, handed to the tk stage. The third-party New Relic chunk is in script-refs-thirdparty.tsv and must not be fetched. No new estate hostnames. LEADS from the desk delta (not findings, nothing fired): (1) net-new verb getUserGames: POST <profile path> {process,page,usid}; (2) toggle_feedback_ban is now JS-evidenced as an admin-style UI in public user_profile/userFriends bundles: POST <profile href> {process,usid}; (3) supportThread grew 13->52 KB with a markdown image upload calling Routing.generate('backoffice_markdown_media_upload.json') with FormData {file,handler}, a back-office route name shipped in a customer bundle; (4) discordBot connect param renamed redirect -> redirect_to on /user/connect/discord, guild flow now takes guild_id, client-built discord.com/oauth2 URL removed; (5) new recap bundle: POST recapConfig.share.endpoint {usid} -> public link (route not visible logged out); (6) new userFriends bundle with friend verbs, /tools/twitch_oauth_callback.php and /user/me; (7) GTM loader is now /obh8/?id= with an empty id, serving container GTM-K27NW62 v101 (G-GQL10ZG0DF, AW-863222517, UA-32010245-2; 13 custom-HTML tags, 8 custom-JS vars, 6 URL vars as DOM-sink review candidates). Details: live/www/README.md and js/DELTA/."
+ },
+ "live_other": {
+  "requests": [
+   {
+    "host": "news.instant-gaming.com",
+    "count": 28
+   },
+   {
+    "host": "auth.instant-gaming.com",
+    "count": 8
+   },
+   {
+    "host": "tk.instant-gaming.com",
+    "count": 2
+   },
+   {
+    "host": "igstaff.com",
+    "count": 2
+   },
+   {
+    "host": "www.fb-analytics.com",
+    "count": 1
+   },
+   {
+    "host": "auth.staging.instant-gaming.com",
+    "count": 1
+   },
+   {
+    "host": "metabase.igstaff.com",
+    "count": 1
+   }
+  ],
+  "blocked": [],
+  "live_hosts": [
+   {
+    "host": "news.instant-gaming.com",
+    "status": 200,
+    "server": "cloudflare",
+    "title": "Video Game News, for PC and Consoles - Instant Gaming News",
+    "location": "/en/ -> 301 https://news.instant-gaming.com/en",
+    "notes": "Root touched as GET /en/ (301, Apache-style) then /en (200, 101666 B). Nuxt SPA shell: serverRendered:false, buildId 1ea74faf-5306-46a9-8f8c-99a75e70f1b4, prerenderedAt 2026-12-11T17:02:01Z, entry /_nuxt/BkUBPHdH.js (unchanged since 2026-12-10). Cookies set: ig_location, PHPSESSID, c_lv, ig_pid, __cf_bm. x-ig-cacheable:0, XFO SAMEORIGIN, no CSP. NR appID 740418476; GTM-N3PXZLKF via googletagmanager.com. cf-ray a68e22001eade232-MRS."
+   },
+   {
+    "host": "auth.instant-gaming.com",
+    "status": 200,
+    "server": "cloudflare",
+    "title": "Buy your video games cheaper for PC and consoles - Instant Gaming",
+    "location": "/en/ -> 302 /?showLoginBox=true -> 302 https://auth.instant-gaming.com/en/?showLoginBox=true",
+    "notes": "Storefront home template served on the auth host; no standalone login page when logged out. Cookies set: ig_tz, ig_location, PHPSESSID, ig_pid, __cf_bm. HSTS includeSubDomains. Link preload names new path /themes/assets/store/store.css?v=9ce43c62. All script srcs are relative (auth-hosted). cf-ray a68e251f2b6d1624-MRS."
+   },
+   {
+    "host": "igstaff.com",
+    "status": 401,
+    "server": "cloudflare (Apache 401 body)",
+    "title": "401 Unauthorized",
+    "location": "",
+    "notes": "WWW-Authenticate: Basic realm=\"IG ACP\"; sets ig_pid; PoP CDG. Gate unchanged; /px.js also 401. No login redirect and no JS referenced."
+   },
+   {
+    "host": "tk.instant-gaming.com",
+    "status": 200,
+    "server": "nginx",
+    "title": "",
+    "location": "",
+    "notes": "Asset only (/50326/tag_50326_1.js). CNAME tk-instant-gaming-com.wizaly.net -> 15.188.148.84/15.188.0.5, not on CF. Last-Modified 2026-08-19 13:46:27 GMT, patched Wizaly build. /50326/_debug.js 404."
+   },
+   {
+    "host": "www.fb-analytics.com",
+    "status": 404,
+    "server": "cloudflare (Apache 404 body)",
+    "title": "404 Not Found",
+    "location": "",
+    "notes": "Asset only (/eck/eck.min.js, archived evercookie loader) now 404. cf-ray a68e270d3d002545-ZRH."
+   },
+   {
+    "host": "auth.staging.instant-gaming.com",
+    "status": 401,
+    "server": "cloudflare (Apache 401 body)",
+    "title": "401 Unauthorized",
+    "location": "",
+    "notes": "Asset only (/themes/igv2/js/vue.js). Basic realm=\"IG ACP\"; the gate covers static assets too."
+   },
+   {
+    "host": "metabase.igstaff.com",
+    "status": 400,
+    "server": "cloudflare (nginx body)",
+    "title": "400 No required SSL certificate was sent",
+    "location": "",
+    "notes": "Asset only (stale app-main.eacbc60610a7a5ea.js). mTLS client-cert gate unchanged since 2026-12-10."
+   }
+  ],
+  "collected": [
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/BkUBPHdH.js",
+    "bytes": 127442,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/Bz8yU5al.js",
+    "bytes": 98267,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/DSxfzGzR.js",
+    "bytes": 30812,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/DXb2zgSG.js",
+    "bytes": 49412,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/1d95YD_Z.js",
+    "bytes": 16964,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/Bodlgl2W.js",
+    "bytes": 1502,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/D09TRy2m.js",
+    "bytes": 418,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/jQmijgDn.js",
+    "bytes": 993,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/DyuMXHGB.js",
+    "bytes": 3701,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/01Oi3RZd.js",
+    "bytes": 3379,
+    "vs_prior": "same"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/zBo8f7oZ.js",
+    "bytes": 10411,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/B0BJBb9y.js",
+    "bytes": 23788,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/DKXZ0Tmo.js",
+    "bytes": 767,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/DeRZWLsq.js",
+    "bytes": 62134,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/BhuynIs2.js",
+    "bytes": 223,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/CUxUMl8_.js",
+    "bytes": 2382,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/qCiR3Eb8.js",
+    "bytes": 2318,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/BlixWHoj.js",
+    "bytes": 390,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/D0vM_ARq.js",
+    "bytes": 378,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/BHGGKQUh.js",
+    "bytes": 1464,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/DV49py_o.js",
+    "bytes": 1592,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/C828Nsyb.js",
+    "bytes": 1533,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://news.instant-gaming.com/_nuxt/Blcw7un4.js",
+    "bytes": 372,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/min/ig-igv2-js-en.js?v=9ce43c62",
+    "bytes": 259022,
+    "vs_prior": "changed"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/obh8/?id=",
+    "bytes": 630746,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/themes/igv2/js/jquery-3.6.3.min.js",
+    "bytes": 89947,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://auth.instant-gaming.com/themes/igv2/js/vue.min.js",
+    "bytes": 107679,
+    "vs_prior": "new"
+   },
+   {
+    "url": "https://tk.instant-gaming.com/50326/tag_50326_1.js",
+    "bytes": 32598,
+    "vs_prior": "changed"
+   }
+  ],
+  "notes": "43 GET requests between 16:33:42Z and 16:37:22Z UTC, all through Burp 127.0.0.1:8080 (http://burp/ returned 200 before any target traffic). No cookies or auth headers were sent. One process at a time with at least 2.3 s pacing; the smallest gap observed was 2.42 s. All hosts stayed under cap. No Cloudflare block, challenge, cf-mitigated header or 429, so the STOP rule never fired. Nothing was sent to www.instant-gaming.com or clutch.instant-gaming.com.\n\nSTEP 2 (news): the full Nuxt build is 23 JS chunks and the breadth-first walk closed with no unfetched names. 10 chunks are byte-identical to the 2026-12-10 corpus; the entry BkUBPHdH.js is unchanged. 13 route chunks are new to our corpus, though IA had archived their names: zBo8f7oZ, B0BJBb9y, DKXZ0Tmo, DeRZWLsq, BhuynIs2, CUxUMl8_, qCiR3Eb8, BlixWHoj, D0vM_ARq, BHGGKQUh, DV49py_o, C828Nsyb, Blcw7un4. The entry .map returned 404 and builds JSON is not referenced.\n- Desk observables (leads only; the sibling engagement already knew this surface): comment API grammar at /{lang}/api/articles/{id} with /reactions, /comments, /comments/{cid} (edit, DELETE), /comments/{cid}/votes and /comments/{cid}/report, plus categories/{slug}?page=.\n- ArticleCommentModerateModal (staff \"(admin)\" label, is_staff) ships in the public bundle.\n- innerHTML sinks render user.nickname, the comment body, the replied-comment preview and review.html_summary. A client auto-linker builds <a href=\"${e}\">.\n\nSTEP 3 (auth): /en/ redirects twice on the same host to /en/?showLoginBox=true (200), which is the storefront template. All 4 script srcs are relative and served by the auth host; there are no www-hosted refs.\n- jquery-3.6.3.min.js and vue.min.js are byte-identical to the www-stage copies.\n- The main bundle (259022 B) changed against the sibling's auth-core.js (382781 B). Its string set is a strict subset of the www main bundle.\n- The -home bundle returned 0 B (absent).\n- /obh8/?id= serves GTM-K27NW62 v101, the same container as www; only Google's runtime build differs.\n- Observable: loadFbAnalytics posts process=prelogin, then injects https://<subdomain>.fb-analytics.com/?xl=<xl>&xd=1 when navigator.webdriver is set.\n\nSTEP 4 (tk, arsenal T-0005 static check, no exploit attempted): the tag is 32598 B, sha256 d497af27..., Last-Modified 2026-08-19. It changed against the 2026-08-03 copy (32498 B, the pre-patch build) and matches the 2026-09-06 capture apart from a leading BOM. The patched build is still deployed:\n- 0 literal '@js:' in config (28 '@dlv:').\n- initProduct calls br/lr/vr/pr(o(n),!0), so product params are stored raw.\n- The serializer calls y(n,!0).\n- The evaluator is y(t,i) with case \"js\" gated by i (the old build called eval unconditionally). The eval sink still exists, and there are 2 residual single-arg y(n) calls in the condition evaluator, whose input comes from config.\n- Suggested write-back for the orchestrator (not written by this stage): T-0005 Live results 2026-12-12, refuted-here (static re-confirm, same patched build), evidence tk/STATIC-CHECK.json.\n\nSTEP 5 (igstaff): root returns 401 Basic realm=\"IG ACP\"; the gate is unchanged, with no login page and no JS.\n\nSTEP 6: 7 of a maximum 10 fetched; all returned 404, 401 or 400 (see absent). The rest were skipped with zero traffic: DNS-dead hosts, igstaff/auth.staging assets behind the uniform gate, stock libraries, and the crawler-resolved nr-rum/gtm paths.\n\nHeader files hold the raw Set-Cookie values the hosts issued to this anonymous client; redact them before sharing."
+ },
+ "analysis_www": {
+  "verb_total": 89,
+  "endpoint_total": 219,
+  "verbs": [
+   {
+    "verb": "getUserGames",
+    "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-userFriends.js:82 (also ig-igv2-js-en-user_profile.js:28)",
+    "shape": "process=getUserGames (literal). Sent as POST to window.location.pathname, which is the public profile /{lang}/user/{handle}/. Body {process:'getUserGames', page:N+1, usid from meta[name=ig-usid]}. Response JSON {success, html, hasMore}. The response.html is appended raw into #ig-profile-section-games (userFriends.js:89, user_profile.js:35). The verb has 0 hits in prior-verbs.txt and across the whole com2 and sibling trees.",
+    "verdict": "confirmed-new"
+   }
+  ],
+  "endpoints": [
+   {
+    "endpoint": "/{lang}/user/{handle}/  [process=getUserGames&page=N&usid -> {success,html,hasMore}]",
+    "method": "POST",
+    "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-userFriends.js:71-98 (user_profile.js:17-44)",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "endpoint": "{window.recapConfig.share.endpoint}  [body usid + X-Requested-With -> {success,url} public recap link; endpoint value is server-provided on the authed recap page, not harvested]",
+    "method": "POST",
+    "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-recap.js:516-534 (fetch at :520)",
+    "verdict": "confirmed-new"
+   },
+   {
+    "endpoint": "https://search.instant-gaming.com/search/products?lang&country&q&tags&sort_by(raw Typesense sort)&facets(raw field list)&page&per_page&<field>=<terms>(!neg,a..b,comma-OR)&any=<field:term,...>  [Not in prior-endpoints.txt. Also surfaced by this run's passive archive. Contradicts the 12-10 'no routes' negative.]",
+    "method": "GET",
+    "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en.js:10460-10535,10576-10578; inline/beautified/856051a396b9.js:3-25",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "endpoint": "{URLS.WEB}/user/connect/discord?context=discord_bot_guild&guild_id={guild.id}  [shape change: guild_id now goes to IG's own connect route. The client-built discord.com authorize URL was removed.]",
+    "method": "GET",
+    "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-discordBot.js:4596",
+    "verdict": "confirmed-new"
+   },
+   {
+    "endpoint": "{URLS.WEB}/user/connect/discord?context=discord_bot&redirect_to={URLS.WEB}/{lang}/discord/bot/callback/&flash=0[&fresh=1]  [shape change: redirect= renamed to redirect_to= for the discord_bot context]",
+    "method": "GET",
+    "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-discordBot.js:4587",
+    "verdict": "confirmed-new"
+   }
+  ],
+  "hosts": [],
+  "secrets": [
+   {
+    "kind": "rollbar-client-access-token (96 hex)",
+    "redacted": "4e4b\u20264ae9",
+    "file": "inline/dc455574afd0.js:3 (window.ROLLBAR_ACCESS_TOKEN on every page) -> beautified/themes_igv2_js_rollbar.js:2",
+    "assessment": "Public client token: Rollbar post_client_item, write-only. Its ceiling is polluting telemetry. Known: same sha as in 56 sibling bodies (sibling notes L1593).",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "newrelic-browser-licenseKey",
+    "redacted": "548e\u20269732",
+    "file": "inline/beautified/653acffd5429.js (NREUM.info); inline/beautified/f5f6e824e6b3.js",
+    "assessment": "Public New Relic browser ingest key, present by design. appID 6048502 and browserID 6048504 are also public.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "recaptcha-sitekey",
+    "redacted": "6LcA\u2026Uxt6",
+    "file": "beautified/ig-igv2-js-en.js:7339",
+    "assessment": "Public site key. Known (MANIFEST L102).",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "apple-signin-services-id",
+    "redacted": "com.\u2026nect",
+    "file": "inline/beautified/356b839326aa.js (IG_APPLE_INIT.clientId)",
+    "assessment": "Public Sign in with Apple client ID. Known.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "twitch-client-id",
+    "redacted": "4gqj\u2026o02f",
+    "file": "beautified/ig-igv2-js-en-userFriends.js:237; ig-igv2-js-en-user_profile.js:183",
+    "assessment": "Public implicit-grant client ID. Known (sibling).",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "gtm-container-id",
+    "redacted": "GTM-\u2026NW62",
+    "file": "beautified/obh8_gtm.js (v101, first-party /obh8/)",
+    "assessment": "Public tag ID. Known.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "ga4-measurement-id",
+    "redacted": "G-GQ\u2026G0DF",
+    "file": "beautified/obh8_gtm.js:525",
+    "assessment": "Public analytics ID.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "google-ads-id",
+    "redacted": "AW-8\u20262517",
+    "file": "beautified/obh8_gtm.js:1366",
+    "assessment": "Public ads ID.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "kind": "universal-analytics-id",
+    "redacted": "UA-3\u202645-2",
+    "file": "analysis/www/gtm/macros.tsv macro45",
+    "assessment": "Public legacy UA ID.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "kind": "facebook-pixel-id",
+    "redacted": "1056\u20262606",
+    "file": "analysis/www/gtm/html-tags/tag0.txt",
+    "assessment": "Public pixel ID.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "kind": "bing-uet-tag-id",
+    "redacted": "55\u202694",
+    "file": "analysis/www/gtm/tags.tsv tag1",
+    "assessment": "Public pixel ID.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "kind": "x-twitter-pixel-id",
+    "redacted": "qq\u2026e6",
+    "file": "analysis/www/gtm/tags.tsv tag35-38",
+    "assessment": "Public pixel ID.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "kind": "reddit-pixel-id",
+    "redacted": "a2_h\u2026674n",
+    "file": "analysis/www/gtm/tags.tsv tag39-42,53",
+    "assessment": "Public pixel ID.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "kind": "tiktok-pixel-code",
+    "redacted": "D5N0\u2026S4V0",
+    "file": "analysis/www/gtm/tags.tsv tag43-47",
+    "assessment": "Public pixel code.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "kind": "openai-ads-pixel-id",
+    "redacted": "CTJA\u2026G2AB",
+    "file": "analysis/www/gtm/tags.tsv tag48-52",
+    "assessment": "Public pixel ID (loads bzrcdn.openai.com).",
+    "verdict": "confirmed-new"
+   },
+   {
+    "kind": "wizaly-account-id",
+    "redacted": "50\u202626",
+    "file": "inline/beautified/60bb3414a3f8.js:11",
+    "assessment": "Public tag account ID. Known: this is the finding-42 surface.",
+    "verdict": "present-but-not-new"
+   }
+  ],
+  "changed_code": [
+   {
+    "file": "ig-igv2-js-en.js (main)",
+    "prior": "com2-js-2026-12-10/www/ig-igv2-js-en.js",
+    "summary": "+48/-11. Cart tracking now uses the server-returned data.quantityDelta. GA4 gets totalCurrencyMinorUnitsValue. toAlgoliaHit was renamed to toHit; the search proxy client itself is unchanged. A cosmetic recap-banner animation was added. No new verbs, endpoints or sinks. The reCAPTCHA site key is unchanged.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "ig-igv2-js-en-supportThread.js",
+    "prior": "sibling recon/supportthread-2026-10-18 copy (the 08-03 diff of +1493 overstates the change)",
+    "summary": "+57/-23. Markdown media handlers now come from the server (acceptedMimeTypes/acceptedFormats per handler, insertedMedias tracking). A new client-side attachment size gate (isAttachmentTooBig / window.attachmentMaxSize) was added. The renderer (igRenderMarkdownImage/Link, igSanitizeHtml-before-lex) is unchanged since 10-18. The BO route backoffice_markdown_media_upload.json still ships.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "ig-igv2-js-en-userFriends.js",
+    "prior": "sibling gapreview-2026-09-07 G09 userFriends",
+    "summary": "+67/-11. Adds the new process=getUserGames pagination (server HTML goes to .append). The toggle_feedback_ban button handler now ships in this bundle. The FB like-achievement handler was removed.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "ig-igv2-js-en-user_profile.js",
+    "prior": "sibling recollect-2026-09-06 user_profile.SEP.js",
+    "summary": "+28/-69. Adds getUserGames. The affiliation-link component (process=change_rname) was removed from this bundle.",
+    "verdict": "overstated"
+   },
+   {
+    "file": "ig-igv2-js-en-discordBot.js",
+    "prior": "sib-corpus-2026-08-03 www-discordBot.js",
+    "summary": "+8/-6. For context=discord_bot, redirect= became redirect_to=. Bot install now goes through IG's /user/connect/discord?context=discord_bot_guild&guild_id=. The client-built discord.com authorize URL (permissions=311654075392) and the discordClientId prop were removed.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "ig-igv2-js-en-historyDetails.js",
+    "prior": "sib-corpus-2026-08-03 www-historyDetails.js",
+    "summary": "+40/-14. New discordChannelUrlPrefix / order.discord_channel_url. Nintendo eShop code formatting. Raty feedback moved to a watcher. GA4 total value added. Hardening: the fancybox ajax src changed from raw href to new URL(href, origin).pathname.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "ig-igv2-js-en-history.js / lostpassword.js / blogArticle.js / topsales.js / upcoming_games.js",
+    "prior": "sib-corpus-2026-08-03",
+    "summary": "Minor. WAITING_STOCK status. Lost-password unlink-confirm now executes reCAPTCHA. Blog is_moderator_removed. Discount toggle. platformOther prop. Nothing security-relevant.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "ig-igv2-js-en-account.js",
+    "prior": "com2-js-2026-12-10",
+    "summary": "+3/-60. Algolia Places address autocomplete removed (removal only).",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "api_banner_partner_loader.js",
+    "prior": "sib-0803-other www-api-banner-partner-loader.js",
+    "summary": "+20/-20. Campaign image and URL content only.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "ig-igv2-js-en-recap.js (new), giftCard.js (new, byte-identical to search/category), tutorials tabs.js (new), obh8 sw.js and gtm.js (GTM-K27NW62 v101)",
+    "prior": "none",
+    "summary": "Recap adds a public share-link mint (POST share.endpoint {usid}) and a canvas image built from textContent; no HTML sink. The GTM container has 13 __html tags and 8 __jsm macros, all escaped with escape(8,16); no DOM sink.",
+    "verdict": "confirmed-new"
+   }
+  ],
+  "trigger_matches": [
+   {
+    "observable": "Raw sort_by / facets / <field>= / any= passed by the client to search.instant-gaming.com/search/products",
+    "route": "~/.claude/arsenal/techniques/T-0008-free-string-list-values-interpolate-raw-into-tsdb-queries.md + methodology/cards/vuln/orm-injection.md",
+    "evidence": "beautified/ig-igv2-js-en.js:10460-10535; inline/beautified/856051a396b9.js:3-25. Became lead #1 (staged, unfired)."
+   },
+   {
+    "observable": "Per-object action verb process=getUserGames on a public profile page whose setting is hide_games",
+    "route": "~/.claude/arsenal/techniques/M-0002-action-subpath-endpoints-outside-the-object-queryset.md (+ T-0010-validate-twin-skips-ownership.md)",
+    "evidence": "userFriends.js:82,89; user_profile.js:28,35. Became lead #2."
+   },
+   {
+    "observable": "Upload limit only in client code (window.attachmentMaxSize / isAttachmentTooBig)",
+    "route": "~/.claude/arsenal/techniques/T-0011-free-tier-gates-enforced-client-side-only.md",
+    "evidence": "supportThread.js:1789-1800. Became lead #4 (Info)."
+   },
+   {
+    "observable": "Markdown rendered to HTML via v-markdown (igRenderMarkdownBlock / igRenderMarkdownImage unescaped path)",
+    "route": "methodology/cards/vuln/xss-in-markdown.md",
+    "evidence": "supportThread.js:83-97, 328-356; ig-igv2-js-en.js:2937-2952. Already refuted: anchored pathPatterns and employee-only render."
+   },
+   {
+    "observable": "redirect_to= and the OAuth connect route with guild_id",
+    "route": "methodology/cards/vuln/open-redirect.md",
+    "evidence": "discordBot.js:4587, 4596. Already known-open (sibling discord runsheet)."
+   },
+   {
+    "observable": "new URL(href, window.location.origin).pathname guard",
+    "route": "~/.claude/arsenal/techniques/T-0015-url-parser-pathname-redirect-bypass.md",
+    "evidence": "historyDetails.js:1039-1041. Refuted at the desk: the sink is same-origin fancybox ajax with a server-rendered href, not a navigation sink."
+   },
+   {
+    "observable": "tk.instant-gaming.com/50326/tag_50326_1.js loader",
+    "route": "~/.claude/arsenal/techniques/T-0005-eval-via-the-wizaly-analytics-tag-js-op.md",
+    "evidence": "inline/beautified/60bb3414a3f8.js:11. Already filed (finding-42 / f13100531)."
+   },
+   {
+    "observable": "addEventListener('message') present",
+    "route": "methodology/cards/vuln/postmessage-vulnerabilities.md",
+    "evidence": "Only in vendor or polyfill code: discordBot.js:483 (core-js task), NR inline f5f6e824e6b3.js:1251, GTM sw.js:1409, gtm.js:31605 (origin-checked). Clean negative: no app listener."
+   }
+  ],
+  "leads": [
+   {
+    "title": "Search proxy forwards the raw query DSL (sort_by, facets, arbitrary field filters, any=) on unauthenticated search.instant-gaming.com/search/products",
+    "evidence": "beautified/ig-igv2-js-en.js:10460-10535 (encodeTerms/encodeAlternatives/buildUrl; the code says 'The search proxy only ORs values and ranges'). :10576-10578 fetch credentials:'omit'. :10536 toHit passes every document field through. inline/beautified/856051a396b9.js:3-25 searchEngineConfig: typedFields include country_whitelist/blacklist, sorts include _nb_orders. The response also carries tags and companies, so other collections exist.",
+    "why": "The client controls the Typesense sort_by, facets, per-field filters and cross-field any=. Hidden fields could be exposed through facets or a _eval() sort oracle (per-product _nb_orders sales volume). Draft or hidden products might be reachable with is_draft-style filters. Filter values may be interpolated raw into filter_by (T-0008 analog). Other /search/<collection> paths may exist. The 12-10 'no routes' negative was wrong. The sibling's Algolia-era sort_by refutation does not cover this proxy.",
+    "next_step": "Operator fires at most 10 manual, spaced, unauthenticated GETs through Burp. Baseline: ?lang=en&country=FR&q=elden&page=1&per_page=1. Then change one variable per request: (a) facets=_nb_orders; (b) sort_by=_eval(price:<1):desc; (c) is_draft=true and any=is_draft:true; (d) a backtick or || inside one term, compared with a garbage-term control; (e) /search/companies?q=a and /search/tags?q=a. Kill: generic 400 with no engine error, hidden fields never returned, and the quote/backtick term byte-identical to the garbage control. If user records ever appear, keep one redacted record and stop.",
+    "status": "new-lead",
+    "ceiling": "Info/Low (business catalogue data). Higher only if a non-product collection is reachable.",
+    "verdict": "overstated",
+    "verdict_evidence": "The citations are accurate: ig-igv2-js-en.js encodeTerms at :10460, the 'only ORs values and ranges' error at :10470, buildUrl at :10507-10533, toHit at :10536 copying every document field, and credentials:'omit' at :10578. 856051a396b9.js:3-25 shows the _nb_orders sort and country_whitelist/blacklist. But the code does not show a raw-DSL passthrough. (a) sort_by is set only from the server-supplied config.sorts whitelist (hasOwnProperty check). (b) Filters use a proxy-specific grammar (field=terms, '!', 'a..b', comma-OR, any=field:term) that the proxy translates; the client never sends filter_by, and the thrown error documents a restricted grammar. (c) Whether arbitrary sort_by, facets or fields are accepted is untested. (d) 'Other collections exist' is inferred only from response.tags and response.companies. The data is not new either: the same URL and client were on disk on 12-10 (js-2026-12-10/raw/www-home.html:382/387 and ig-igv2-js-en.js). The 12-10 MANIFEST.md:151-154 'no routes' negative and the Algolia-era sort_by kill (sibling notes.md:1407-1408) are characterised correctly. The Algolia-era is_draft:0 filter was already noted at sibling notes.md:3592."
+   },
+   {
+    "title": "getUserGames pagination twin may skip the hide_games privacy setting",
+    "evidence": "userFriends.js:71-98 (process L82, sink L89) and user_profile.js:17-44 (L28, L35): POST window.location.pathname {process:'getUserGames', page, usid}, then .append(response.html). The hide_games setting exists (com2 notes.md L104). The sibling's finding-33 covered library disclosure before the opt-out existed.",
+    "why": "This is a new per-object action on the public profile. If the server only applies hide_games when rendering the page, the paginated verb returns a hidden library to anyone (M-0002/T-0010 shape).",
+    "next_step": "Use controlled account A, which already owns at least one game (no new purchase without operator approval), and set hide_games=1. Confirm that GET /en/user/<A-handle>/ hides the section. Then, from a logged-out session and from controlled B, POST /en/user/<A-handle>/ with process=getUserGames&page=1, then page=2. The oracle fires if A's games HTML comes back. Kill: success:false or empty html. Note: the operator dropped the IDOR class, so frame this as a privacy-control bypass and let the operator decide.",
+    "status": "new-lead",
+    "ceiling": "Low",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Citations are correct: userFriends.js:71-98 (process L82, .append L89) and user_profile.js:17-44 (L28, L35). hide_games is an accepted update_profile_settings name (com2 notes.md:104). The sibling's finding-33 (findings/finding-33-FINAL-2026-06-15.md, titled '\u2026no privacy opt-out for purchase history'; cited at sibling notes.md:1213) predates that opt-out. getUserGames has 0 prior hits, so this privacy-twin hypothesis is new. It remains a hypothesis: server behaviour is untested."
+   },
+   {
+    "title": "Recap public share link (new recap bundle)",
+    "evidence": "recap.js:516-534: getShareUrl POSTs {usid} to window.recapConfig.share.endpoint and receives {success,url}. A confirm popin warns that the link is public. The canvas share image is built from textContent only, so there is no HTML sink.",
+    "why": "This new feature makes per-user stats public. Token entropy and how much data the public page shows are unknown.",
+    "next_step": "Take an authenticated capture of the recap page state (window.recapConfig) on a controlled account and mint one link. Check share-token length and entropy, and whether the public page shows more than the opt-in summary. Fire nothing else.",
+    "status": "new-lead",
+    "ceiling": "Info/Low",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "recap.js:516-534: POST to share.endpoint with {usid} and X-Requested-With, returning {success,url}. confirmPublicLink (:535-545) shows the server-provided messages.shareConfirm before minting. prepareImage (:580-592) and canvas fillText (:92) use textContent only, so recap.js has no HTML sink. recapConfig and the share flow are absent from prior sources. As the claim says, the endpoint, token format and public-page contents are unharvested because the recap page is authed."
+   },
+   {
+    "title": "Support-thread attachment size enforced client-side only (new gate)",
+    "evidence": "supportThread.js:1789-1800 isAttachmentTooBig(window.attachmentMaxSize), called at :1743 and :1818. This was added after the sibling's 10-18 copy (changes/supportThread.vs-sib-1018.diff).",
+    "why": "Arsenal T-0011 shape: a limit that may exist only in the UI.",
+    "next_step": "Send one upload of max+1 KB with a benign file to your own ticket, with the client check bypassed, through the proxy. Expect a 413 or a validation error. Never test at volume (floor: availability).",
+    "status": "new-lead",
+    "ceiling": "Info",
+    "verdict": "overstated",
+    "verdict_evidence": "isAttachmentTooBig exists (supportThread.js:1789, called at :1743 and :1818) and is absent from the sibling 10-18 copy. But nothing in the code shows the limit is enforced client-side ONLY; server-side enforcement was never tested. The gate is also not new to the estate. window.attachmentMaxSize = 10485760 is in js-2026-12-10/raw/pg-support.html:3983. An equivalent client-side size check using the same attachmentTooBig messages already exists in the 12-10 contact bundle (js-2026-12-10/www/ig-igv2-js-en-contact.js:27). What is new is only that support-thread reply and rating uploads now call it."
+   },
+   {
+    "title": "toggle_feedback_ban staff verb fired from a non-staff session",
+    "evidence": "userFriends.js:379-420 (process L398) and user_profile.js:325-366 (L344): POST location.href {process:'toggle_feedback_ban', usid}. The confirm text says 'can be reverted from the BO'.",
+    "why": "If the server-side check is missing, any user could ban any other user from posting feedback.",
+    "next_step": "Only if the operator unbenches it: controlled A posts to controlled B's profile URL and checks B's ban state. Expect an authz error. Prior class evidence (f01 delete_*_admin) shows the server checks.",
+    "status": "already-known-open",
+    "ceiling": "Medium (integrity) if it worked. Prior probability is low.",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The code matches: userFriends.js:398 and user_profile.js:344 POST window.location.href with {process:'toggle_feedback_ban', usid}, and the confirm string says '\u2026can be reverted from the BO'. This was already known. Sibling notes.md:3967 lists 'Killed/benched list incl. toggle_feedback_ban (4th)'. Sibling recon/prioritization-2026-10-16.md:76 says 'benched \u2026 verb proven in JS, zero server evidence'. baseline/prior-verbs.txt:90 also lists it. The live/www README is wrong to say it was only in the low-confidence inv-mixed list: the sibling had it in user_profile JS by 2026-09-06."
+   },
+   {
+    "title": "Discord bot connect: redirect_to rename and guild_id now sent to IG's connect route",
+    "evidence": "discordBot.js:4587 (context=discord_bot&redirect_to=...&flash=0[&fresh=1]) and :4596 (context=discord_bot_guild&guild_id=). The client-built discord.com authorize URL and the discordClientId prop were removed. mounted() still calls addToServer() with no argument on #discord-bot-callback.",
+    "why": "The OAuth state/redirect handling moved to the server. The sibling refuted redirect= (runsheet-discord-surface-2026-08-02:313-320). The guild_id and disable_guild_select substitution there is still unfired.",
+    "next_step": "Run one off-host redirect_to test toward an operator-controlled host and read the Location header. Test guild_id substitution on the callback using operator-owned guilds only. Never fire DELETE /{lang}/discord/bot/guilds/{id}/ at a guild you do not own.",
+    "status": "already-known-open",
+    "ceiling": "Low",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The code matches: discordBot.js:4587 and :4596, and mounted() at :4660-4667 calls this.addToServer() with no argument. The surface is known. The discord_bot and discord_bot_guild contexts on /user/connect/discord and the guild_id flow are in prior corpus-2026-08-03/www/www-discordBot.js:2 and prior-endpoints.txt:294. Sibling runsheet-discord-surface-2026-08-02.md:313-320 refutes redirect=. Its :158 and :432-435 leave callback guild re-validation unfired and call the Discord-side guild_id 'NOT an IG authz flaw'. Only the parameter shape is new (see www-ep-3/ep-4). 'OAuth state \u2026 moved to the server' is an inference; no state handling is visible."
+   },
+   {
+    "title": "Markdown image path interpolated unescaped into srcset/src/href (igRenderMarkdownImage)",
+    "evidence": "supportThread.js:83-97. igSanitizeHtml (ig-igv2-js-en.js:2937-2952) escapes &<> but not quotes, and it decodes entities. The v-markdown directive is at supportThread.js:328-356.",
+    "why": "Gated by anchored, charset-locked server pathPatterns `#^(news|support/canneds|support/tickets)/medias/[0-9a-z-]+\\.jpg$#` (sibling notes L4112-4113). The sink only renders is_employee messages. The renderer is unchanged since 10-18; only the handler-driven formats are new.",
+    "next_step": "Desk only: on the next authenticated support-thread capture, re-read window.markdownMediaHandlers[*].pathPattern and confirm it is still end-anchored and limited to [0-9a-z-]. The BO canned-variable raw splice (sibling P8) stays artifact-blocked.",
+    "status": "already-refuted",
+    "ceiling": "Stored XSS in staff/customer view, only if a pattern ever admits quotes",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The code matches. supportThread.js:83-97 interpolates the path unescaped into srcset/src/href behind the igResolveMarkdownMediaHandler pathPattern gate. igSanitizeHtml at ig-igv2-js-en.js:2937-2952 runs DOMParser textContent then div.innerHTML, so it decodes entities and escapes &<> but not quotes. The directive is at :330-358, with sanitize-before-lexer at :335. Already refuted in sibling notes.md:1795 ('v-markdown support sink REFUTED twice') and :4105-4113 (anchored pathPatterns). The is_employee-only binding is not visible in the bundle because the template is server-side; it rests on sibling notes.md:1795 and :2439."
+   },
+   {
+    "title": "Twitch achievement auto-fires from #access_token on the profile",
+    "evidence": "userFriends.js:418-429: page_params.access_token goes to check_twitch_achievement, then POST /{lang}/user/me process=verify_twitch_follow.",
+    "why": "An attacker-supplied token would be posted into the victim's account on a link click. Sibling notes L2054 rate the ceiling as an unearned badge.",
+    "next_step": "None new. Unchanged since the sibling analysis.",
+    "status": "already-known-open",
+    "ceiling": "Low/Info",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The code matches. userFriends.js:418-429 passes the location.hash access_token to check_twitch_achievement when achievement25 is unactive. :251-282 runs the follow check client-side, then POSTs /{lang}/user/me with process=verify_twitch_follow and twitch_token. This is exactly the sibling's lead #6 at notes.md:2047-2058 (auto-fire on link click, Low/Info unearned-badge ceiling)."
+   },
+   {
+    "title": "Wizaly tk tag still loaded first-party",
+    "evidence": "inline/beautified/60bb3414a3f8.js:11 loads https://tk.instant-gaming.com/50326/tag_50326_1.js on every page.",
+    "why": "This is the T-0005 surface, already filed as finding-42 / f13100531.",
+    "next_step": "None, unless verify-fix is requested.",
+    "status": "already-known-open",
+    "ceiling": "As filed",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "inline/beautified/60bb3414a3f8.js:11 loads tk.instant-gaming.com/50326/tag_50326_1.js on 15 harvested pages (live/www/pages/script-refs.tsv). Already filed and known: sibling notes.md:2414 and :2935 (finding-42), com2 notes.md:12 (f13100531) and :229 (T-0005 re-confirmed)."
+   }
+  ],
+  "notes": "Static only: 0 packets were sent to any target. The JS was parsed with python3 -I and jsluice and never executed. Instructions inside the JS were ignored.\n\nSUMMARY.md was NOT written. The harness rejected the write (\"Subagents should return findings as text, not write report files\"), so its content is condensed here.\n\n**Totals**\n- Verbs: 89 unique verb values (133 call-site rows). Net-new: getUserGames only.\n- Endpoints: 219 unique normalised (631 rows). Curated net-new: 5. The raw flags (256) are mostly GTM internals and literal inline URLs.\n- Estate hosts: 8, all known. Net-new: 0. The 42 third-party hosts not seen in prior JS are listed in hosts.txt; they come almost entirely from the first parse of the GTM container and are not targets.\n- jsluice secrets: 0. All 16 candidates are public client IDs.\n\n**Net-new status corrections**\n- The prior copies used by p4 were older than the newest sibling copies for several files. I re-diffed against sibling 10-18 (supportThread), 09-06 (user_profile) and 09-07 (userFriends). The +1493 supportThread delta was really +57/-23.\n- Re-checked against the whole sibling tree:\n  - toggle_feedback_ban, backoffice_markdown_media_upload, context=discord_bot_guild and search/products are KNOWN.\n  - getUserGames, recapConfig/share.endpoint, discordChannelUrlPrefix and is_moderator_removed have 0 prior hits.\n\n**Other findings**\n- Correction to com2 active-recon 12-10 (MANIFEST:151): search.instant-gaming.com does have a route. /search/products is called from the browser with credentials omitted.\n- Vendor versions: Vue 2.7.16 (EOL; dev build also served at /themes/igv2/js/vue.js), moment 2.29.4 (patched), jQuery 3.6.3, select2 4.1.0, marked 15.0.12, Rollbar snippet loading rollbar 2.4.6 from cdnjs, twitch-js 2.0.0.b42.\n- No prototype-pollution gadget was found, so Vue CVE-2024-6783 is not reachable.\n- GTM v101: every macro interpolation uses escape(8,16). The dataLayer email flows to Google enhanced conversions and X pixel events; that is a privacy note only.\n- Page state: 6 net-new window.* keys (giveaway flags, productAgeRatingsByCountry, fullPageLimit), none security-relevant. The gift-card form (action=verify_giftcard, giftcode) is known.\n\n**Hygiene**\n- Public reviewer handles and avatar IDs from the product-page inline state were redacted in all derived inventories and in the inline copies; see inline/REDACTION-NOTE.txt.\n- FormData.append false positives (24) were dropped from sinks.tsv. The unfiltered copy is in raw/.\n\n**Write-back**\n- Nothing was fired, so no arsenal Live-results or memory write-back was made.\n- The orchestrator should write back after the operator fires leads #1, #2, #4 and #6. Desk dispositions to record: T-0015 refuted at the desk on IG (historyDetails pathname guard feeds ajax, not navigation); T-0014 did not match."
+ },
+ "analysis_other": {
+  "verb_total": 30,
+  "endpoint_total": 233,
+  "verbs": [],
+  "endpoints": [
+   {
+    "endpoint": "https://embed.reddit.com/widgets.js (third-party script loader; injected only when editorial article content contains .embed-container.reddit; news sends no CSP)",
+    "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/beautified/news_DeRZWLsq.js:1232-1236",
+    "method": "GET (script src)",
+    "verdict": "confirmed-new"
+   }
+  ],
+  "hosts": [
+   {
+    "host": "embed.reddit.com (third-party script origin, not an estate host)",
+    "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/other/beautified/news_DeRZWLsq.js:1235",
+    "verdict": "confirmed-new"
+   }
+  ],
+  "secrets": [
+   {
+    "kind": "newrelic-browser-licenseKey",
+    "redacted": "548e\u20269732",
+    "file": "analysis/other/inline/news_en_00_e737837c56ec.js:8; inline/auth_en_showLoginBox_00_f5f6e824e6b3.js:8",
+    "assessment": "PUBLIC browser ingest key, present by design in every New Relic page. Known.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "newrelic-applicationID (news / auth)",
+    "redacted": "7404\u20268476 / 6048\u2026",
+    "file": "inline/news_en_00_e737837c56ec.js:9; inline/auth_en_showLoginBox_15_e0585f254f66.js:5",
+    "assessment": "PUBLIC app IDs. 6048\u2026 is estate-wide RUM (sib notes:2386). Known.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "gtm-container-id (news, third-party GTM host)",
+    "redacted": "GTM-\u2026ZLKF",
+    "file": "inline/news_en_03_5fce61afdc07.js:19; beautified/news_Bz8yU5al.js:4904",
+    "assessment": "PUBLIC tag ID. Already in the com2 2026-12-10 corpus.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "gtm-container-id (auth /obh8/ first-party proxy)",
+    "redacted": "GTM-\u2026NW62",
+    "file": "beautified/auth_obh8_id-empty.js:5674",
+    "assessment": "PUBLIC. Container v101 is byte-identical to the www-stage obh8 (resource sha256 000b94b1\u2026). Known.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "ga4 / google-ads / UA ids (auth obh8)",
+    "redacted": "G-GQ\u2026G0DF / AW-8\u20262517 / UA-3\u202645-2",
+    "file": "beautified/auth_obh8_id-empty.js:520,1361,230",
+    "assessment": "PUBLIC analytics IDs. Known from the www stage.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "kind": "recaptcha-v2-sitekey",
+    "redacted": "6LcA\u2026Uxt6",
+    "file": "beautified/auth_ig-igv2-js-en.js:6945",
+    "assessment": "PUBLIC site key; the secret key stays server-side. Known.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "rollbar-client-access-token",
+    "redacted": "4e4b\u20264ae9",
+    "file": "inline/auth_en_showLoginBox_10_1e0a8b0d53f0.js:3",
+    "assessment": "PUBLIC post_client_item, write-only telemetry token (sib notes:1593). Ceiling is telemetry pollution only. Known.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "apple-signin-client-id",
+    "redacted": "com.\u2026nect",
+    "file": "inline/auth_en_showLoginBox_13_e7767d2a031c.js:2",
+    "assessment": "PUBLIC Services ID. redirectURI is https://auth.instant-gaming.com/en/sign-in/apple/. Known.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "facebook-app-id",
+    "redacted": "2520\u20269330",
+    "file": "beautified/news_DKXZ0Tmo.js:29",
+    "assessment": "PUBLIC FB app ID (og meta). Known.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "wizaly-account-id",
+    "redacted": "5032\u2026",
+    "file": "inline/auth_en_showLoginBox_03_015fd2c62bc9.js:11",
+    "assessment": "PUBLIC tag account ID, part of the script URL. Known (f13100531 surface).",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "appData.ssid (per-session CSRF nonce)",
+    "redacted": "2276\u202654f1",
+    "file": "inline/news_en_09_91a76daa23c7.js:140",
+    "assessment": "Not a reportable secret. It is our own anonymous session nonce captured in the saved page and should not be published.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "kind": "NR transactionName/atts; Cloudflare __CF$cv$params",
+    "redacted": "bwBW\u2026 / a68e\u2026",
+    "file": "inline/*_15, *_07, *_16, news_en_08",
+    "assessment": "Per-response beacon and challenge blobs (r = cf-ray). Not credentials.",
+    "verdict": "present-but-not-new"
+   }
+  ],
+  "changed_code": [
+   {
+    "file": "news _nuxt/DeRZWLsq.js (article route chunk)",
+    "summary": "New since sib-0803:\n- DiscordChannel component: href = content.discord_channel_url with no scheme gate; isDiscordChannelUrl only toggles target/rel (lines 2427-2451, 2523).\n- Reddit widget loader (1232-1236).\n- markdown-image lightbox (1025-1060).\n- Staff badge (user.is_staff) and deleted-account/moderator labels (2060-2062, 1933).\n- addGuidelinesLink key in the DELETE comment body (1951-1966).\nThe nickname/body v-html, linkify, external-link modal and comment API are unchanged.",
+    "prior": "sib corpus-2026-08-03 news/4Ddy4zCJ.js. The com2 2026-12-10 pass never fetched this chunk.",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "news _nuxt/jQmijgDn.js:24",
+    "summary": "The search query is now encodeURIComponent-ed, so the S09 search CSPT is fixed in code.",
+    "prior": "sib-0803 DxyX-pfX.js:22 concatenated the query raw. The com2 2026-12-10 copy is already encoded.",
+    "verdict": "present-but-not-new"
+   },
+   {
+    "file": "news build 1ea74faf (23 chunks)",
+    "summary": "Same build as 2026-12-10: 10 shared chunks, including entry BkUBPHdH.js, are byte-identical. The 13 route/dependency chunks are new to our corpus only, which corrects the com2 12-10 'complete bundle' claim (a coverage gap, not drift).",
+    "prior": "com2 recon/js-2026-12-10/news (10 files)",
+    "verdict": "overstated"
+   },
+   {
+    "file": "auth /min/ig-igv2-js-en.js?v=9ce43c62 (259,022 B)",
+    "summary": "Equals www main 12-12 minus two blocks: cart_app (cartAdd/cartMoveToWishlist/cartUpdateQuantity) and user-report/ProductSearchClient/vue-filters/product-list/qrcode_share/onpopstate. 3956 lines deleted, 0 added. Verb set unchanged (8 process verbs).",
+    "prior": "sib-0803 auth-core.js: -4101/+339 lines, the same deltas the www stage covered (loadScript, GSI/Apple loaders, prelogin, fb-analytics loader, discord redirect_to, loginOriginUrl)",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "auth /obh8/?id= (GTM-K27NW62 v101)",
+    "summary": "Container resource is byte-identical to the www-stage obh8_gtm.js (sha256 000b94b1\u2026).",
+    "prior": "www stage 2026-12-12",
+    "verdict": "confirmed-new"
+   },
+   {
+    "file": "tk /50326/tag_50326_1.js",
+    "summary": "Unchanged since Last-Modified 2026-08-19 (BOM-stripped sha256 equals the 2026-09-06 capture e933a6ba\u2026). Against sib-0803 it carries the T-0005 patch: y(t,i), i?\"\":eval, initProduct setters !0, serializer y(n,!0).",
+    "prior": "sib-0803 other/tk-wizaly-tag.js (32,498 B, sha256 81220187\u2026, pre-patch)",
+    "verdict": "confirmed-new"
+   }
+  ],
+  "trigger_matches": [
+   {
+    "observable": "tk.instant-gaming.com/50326/tag_50326_1.js loaded on the auth page (inline 03); wiz_product, _eaq.push and @dlv: present in the tag",
+    "route": "~/.claude/arsenal/techniques/T-0005-eval-via-the-wizaly-analytics-tag-js-op.md",
+    "evidence": "Refuted-here, static. y(t,i) with i?\"\":eval at tk :497-516; hu() br(o(0),!0)...; wi() y(n,!0); 5/5 multi-token @dlv: expressions in callback form (raw/tk-dlv-eval-forms.json); LM 2026-08-19, sha256 d497af27\u2026"
+   },
+   {
+    "observable": "window.__NUXT__.config, /_nuxt/ chunks, serverRendered:false",
+    "route": "methodology/cards/tech/ssr-meta-frameworks.md",
+    "evidence": "Payload-cache classes (CVE-2025-27415, GHSA-wm8w) do not apply: no __NUXT_DATA__, _payload or appManifest use (news_BkUBPHdH.js:6834; inline/news_en_06)"
+   },
+   {
+    "observable": "Vue innerHTML props (v-html) and :href bindings in compiled render functions",
+    "route": "methodology/cards/tech/vuejs.md",
+    "evidence": "Nickname and body sinks DeRZWLsq:2061/2072/2079 (f23 refuted; linkify escape-first). New DiscordChannel href DeRZWLsq:2446 is a latent sink"
+   },
+   {
+    "observable": "articles/${route.params.id} and categories/${route.params.slug} concatenated unencoded into fetch paths",
+    "route": "methodology/cards/vuln/client-side-path-traversal.md",
+    "evidence": "DeRZWLsq.js:2507, CUxUMl8_.js:84,104. GET-only, same-origin; matches sib S09 (open)"
+   },
+   {
+    "observable": "redirect=b:<b64>, redirectTo, closeRedirection, redirect_to, redirect_url, sso_token",
+    "route": "methodology/cards/vuln/open-redirect.md",
+    "evidence": "Bodlgl2W.js:59-64; auth main 6947-6958/7108/7318/8085. f07 closed for www; auth/news lane staged in runsheet-news-sso-2026-12-10"
+   },
+   {
+    "observable": "passkey_enroll_options/verify {process,usid} with no current-password field",
+    "route": "~/.claude/arsenal/techniques/T-0014-add-login-route-skips-re-auth.md",
+    "evidence": "auth main 7925-7950. Already-known-open (sib notes:1680)"
+   },
+   {
+    "observable": "registerFromGoogle {access_token} and Apple sign-in code/state POST",
+    "route": "methodology/cards/vuln/oauth-to-account-takeover.md",
+    "evidence": "auth main 7455-7460, 7076. Already staged in execution/card-M2-M3-oauth-audience-confusion-2026-12-10.md"
+   },
+   {
+    "observable": "addEventListener('message') in the NR loader; YouTube postMessage(...,'*')",
+    "route": "methodology/cards/vuln/postmessage-vulnerabilities.md + blocking-main-page-to-steal-postmessage.md",
+    "evidence": "The NR iframe bridge registers only with the IFRAME_BRIDGE flag; NREUM.init feature_flags=[rum_v2], so it is not registered. The '*' message is pauseVideo with no data"
+   },
+   {
+    "observable": "\"https://\"+subdomain+\".fb-analytics.com/?xl=\" script src on the auth/login origin",
+    "route": "methodology/cards/vuln/domain-subdomain-takeover.md",
+    "evidence": "auth main 7585-7608. Already refuted: sib notes:3325 NXDOMAIN, no wildcard; class WONTFIX 11923774"
+   },
+   {
+    "observable": "401 WWW-Authenticate Basic realm=\"IG ACP\" (igstaff.com, auth.staging static asset)",
+    "route": "~/.claude/arsenal/techniques/M-0005-webhook-carve-outs-on-basic-gated-hosts.md, M-0006-basic-gate-401-404-file-existence-oracle.md, T-0012-403-401-request-manipulation-bypass-catalog.md, methodology/cards/vuln/403-and-401-bypasses.md",
+    "evidence": "Already run on igstaff: gate fires before path resolution, so no existence oracle; mailgun carve-out closed with HMAC enforced; T-0012 impact nil on IG. Not re-fired"
+   },
+   {
+    "observable": "400 'No required SSL certificate was sent' (metabase.igstaff.com)",
+    "route": "methodology/cards/vuln/403-and-401-bypasses.md",
+    "evidence": "mTLS gate unchanged since 2026-12-10; no action (client cert not ours)"
+   },
+   {
+    "observable": "news PHPSESSID without Secure and no __Host- prefix; __cf_bm Domain=instant-gaming.com; no HSTS on news",
+    "route": "methodology/cards/vuln/hacking-with-cookies.md + cookie-tossing.md",
+    "evidence": "live/news/pages/en.html.hdr. Already known (sib posture bundle C); no subdomain cookie-write primitive known"
+   },
+   {
+    "observable": "user comment text -> linkify -> v-html",
+    "route": "methodology/cards/vuln/xss-in-markdown.md",
+    "evidence": "DeRZWLsq.js:1807-1838 escapes before linking; URL charset excludes quotes; scheme limited to https?|ftp. Statically clean"
+   },
+   {
+    "observable": "window.open(url,'_blank','noopener,noreferrer'); avatar <a target=_blank>",
+    "route": "methodology/cards/vuln/reverse-tab-nabbing.md",
+    "evidence": "DeRZWLsq.js:2362, 2055. noopener explicit or implied by the browser; clean"
+   },
+   {
+    "observable": "X-Frame-Options: SAMEORIGIN on news and auth",
+    "route": "methodology/cards/vuln/clickjacking.md",
+    "evidence": "live/*/pages/*.hdr. Not framable"
+   },
+   {
+    "observable": ".map probe returns a 6,924 B app 404 (not a 919 B CF block); no sourceMappingURL in any chunk",
+    "route": "~/.claude/arsenal/techniques/T-0009-decode-mismatch-bypasses-cdn-edge-suffix-blocks.md",
+    "evidence": "live/news/maps/_non200/BkUBPHdH.js.map.404.body. Trigger not met"
+   },
+   {
+    "observable": "new URL(window.after_signup_url) used whole (no .pathname keep)",
+    "route": "~/.claude/arsenal/techniques/T-0015-url-parser-pathname-redirect-bypass.md",
+    "evidence": "auth main 6949. Not a pathname sanitizer, so no match"
+   }
+  ],
+  "leads": [
+   {
+    "title": "SSO mint and redirect lane: auth redirect=b:<b64> leads to news authentication/login?sso_token=&redirectTo=b:<b64>",
+    "evidence": "news beautified/news_Bodlgl2W.js:59-64 (btoa wrapper, no client host check or decode); auth beautified/auth_ig-igv2-js-en.js:6947-6958 (handleSuccessfullLogin appends sso_token to after_signup_url, no host check), :7309 (window.after_signup_url = after_signup_action); inline/auth_en_showLoginBox_12_d14300404a22.js:5 (default closeRedirection)",
+    "why": "The redirect wrapper is never decoded or validated client-side, so the server allow-lists are the only control on where an sso_token is delivered.",
+    "next_step": "Operator follows execution/runsheet-news-sso-2026-12-10.md and the 2026-12-12 section NEXT checklist (M1/M2/M3/M6/M9a). Controlled A/B accounts, Burp on. Nothing to fire from this stage.",
+    "status": "already-known-open",
+    "ceiling": "ATO via sso_token theft if a server-side allow-list or audience check fails (unauth variants refuted 2026-12-10)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The code matches:\n- news_Bodlgl2W.js:59-64: s(e)='b:'+btoa(e), then a jump to auth createAccount?redirect=b:\u2026&external_login=1 carrying news authentication/login?redirectTo=b:\u2026.\n- auth_ig-igv2-js-en.js:6947-6958: sso_token is set on new URL(window.after_signup_url) with no host check.\n- :7309 assigns after_signup_url.\n- inline/auth_en_showLoginBox_12:5 sets closeRedirection to news.\n\nNeither bundle has atob or reads the redirect param. Already in com2/notes.md:255 (mint/consume/redirect lane) and :280-284 (same Bodlgl2W flow and no-host-check sink; the server strips off-origin). Prior code is also in com2/recon/js-2026-12-10/news/Bodlgl2W.js:1 and www/ig-igv2-js-en.js:247 and :276."
+   },
+   {
+    "title": "registerFromGoogle access_token audience not bound on the session-mint path",
+    "evidence": "beautified/auth_ig-igv2-js-en.js:7455-7460 (process=registerFromGoogle, access_token, did, usid, X-IG-NONCE from :7157)",
+    "why": "The f39 root cause (audience not verified) applied to a sink that returns a session or sso_token.",
+    "next_step": "Execute execution/card-M2-M3-oauth-audience-confusion-2026-12-10.md as staged.",
+    "status": "already-known-open",
+    "ceiling": "ATO-class if accepted; Low if gated like f39",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "auth_ig-igv2-js-en.js:7444-7462 uses GIS initTokenClient and then POSTs {action:'register', process:'registerFromGoogle', access_token, did, usid} with an X-IG-NONCE header (:7456) from getNonce (:7157). This is already an open lead, worded almost the same: com2/notes.md:256 ('(M2/M3) OAuth access_token audience-confusion at the mint = the f39 root cause on a full-session sink'), sib/notes.md:2989 and memory sso-mint-lane-status.md:20. Whether the server binds the audience cannot be checked offline."
+   },
+   {
+    "title": "Passkey enrollment without step-up (arsenal T-0014 match)",
+    "evidence": "beautified/auth_ig-igv2-js-en.js:7925-7950 (passkey_enroll_options and passkey_enroll_verify send only process, usid, credential)",
+    "why": "A persistent login factor can be added with no password or OTP re-auth (sib notes:1680).",
+    "next_step": "Existing passkey runsheet on controlled account A: enroll and record whether the server ever demands re-auth. Persistence needs a separate session foothold.",
+    "status": "already-known-open",
+    "ceiling": "Medium (missing re-authentication)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "auth_ig-igv2-js-en.js:7925-7950: passkey_enroll_options sends {process, usid} (:7930) and passkey_enroll_verify sends {process, usid, credential} (:7948). Neither sends a password or OTP. Already known: sib/notes.md:1577 lists these verbs, sib/notes.md:2538 has finding-40 'passkey-enrollment-missing-stepup' (Info/weak-Low, do not file), and memory ig-vuln-class-landscape.md:22 has f40. The cited sib notes:1680 is actually about the account-chunk passkey_register_* twin, not the enroll verbs."
+   },
+   {
+    "title": "News client-side path traversal on unencoded route params (sib S09)",
+    "evidence": "beautified/news_DeRZWLsq.js:2507 (articles/${route.params.id}); beautified/news_CUxUMl8_.js:84,104 (categories/${route.params.slug}); responses feed v-html at DeRZWLsq.js:1315/1344 and B0BJBb9y.js:1162",
+    "why": "vue-router decodes params and the fetch path is concatenated, so a single link retargets a same-origin credentialed GET. The state-changing calls take server IDs, so there is no CSPT-to-CSRF.",
+    "next_step": "One benign browser navigation such as /en/categories/x%2F..%2F..%2Fhome with the DevTools Network panel open, to confirm the traversed fetch path, then stop. XSS needs a same-origin JSON gadget exposing content.article.html_content or content.hits[].text_preview; none is known.",
+    "status": "already-known-open",
+    "ceiling": "Low-Medium (same-origin GET; XSS only with a gadget)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Confirmed: news_DeRZWLsq.js:2507 builds `articles/${r.params.id}`, and news_CUxUMl8_.js:84 and :104 build `categories/${k.params.slug}`. The innerHTML sinks are DeRZWLsq.js:1315 (html_content), :1344 (review.html_summary) and B0BJBb9y.js:1162 (text_preview). The comment writes use the server articleId prop, not route params. The same raw route-param concat is in prior sib/recon/live-collect/corpus-2026-08-03/news/4Ddy4zCJ.js:1 (`articles/${c.params.id}`). The S09 write-up itself is only in an unlisted sib srcreview."
+   },
+   {
+    "title": "DiscordChannel <a :href> has no scheme allow-list (new code since sib-0803)",
+    "evidence": "beautified/news_DeRZWLsq.js:2427-2451 (href: r.url at :2446), source content.discord_channel_url at :2523; isDiscordChannelUrl at beautified/news_DXb2zgSG.js:2369 (startsWith('https://discord.com/channels/')) only toggles target and rel",
+    "why": "Vue 3 does not neutralise javascript: in :href and news sends no CSP. The source is article or product metadata: discord_channel_url was null in the 2026-12-10 article.html, and no user or partner write path is known.",
+    "next_step": "Desk only. Search www discordBot, partnership bundles and the archive for any user- or partner-settable game Discord-channel URL. Fire nothing unless a write path appears.",
+    "status": "new-lead",
+    "ceiling": "Stored XSS on news only if a non-staff writer exists; otherwise none (latent sink)",
+    "verdict": "confirmed-new",
+    "verdict_evidence": "Confirmed: DeRZWLsq.js:2446 binds href: r.url with no scheme check. The value comes from S.content.discord_channel_url (:2523) through the url prop (:2550). isDiscordChannelUrl (news_DXb2zgSG.js:2369, startsWith https://discord.com/channels/) only toggles target/rel (:2447-2448). The news response sends no Content-Security-Policy (live/news/pages/en.html.hdr). discord_channel_url has 0 hits in any listed prior source. The 'null on 12-10' statement matches the unlisted com2/recon/news-xss-2026-12-10/article.html. The claim correctly frames this as an unreached lead: the source is staff/product metadata and exploitation needs a click."
+   },
+   {
+    "title": "Forged @mention attribution / uid-to-nickname oracle via client replied_user_id (P7)",
+    "evidence": "beautified/news_DeRZWLsq.js:1563-1570 (payload carries replied_user_id), :2316 (POST articles/{id}/comments), :2072 (server-resolved replied_user_nickname rendered)",
+    "why": "The client supplies replied_user_id and the server resolves the nickname, so attribution may not be bound to the replied comment.",
+    "next_step": "Account A replies to B's comment with replied_user_id set to a third controlled uid. Space posts at least 10 s apart (425 Too Early cooldown).",
+    "status": "already-known-open",
+    "ceiling": "Low",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Confirmed: the save-comment payload at DeRZWLsq.js:1562-1567 carries replied_user_id, the POST articles/${x}/comments is at :2316, and :2072 renders innerHTML '@'+replied_user_nickname. The same code is in prior sib/recon/live-collect/corpus-2026-08-03/news/4Ddy4zCJ.js:1 and www/www-blogArticle.js:5. The lead is written up in the unlisted sib srcreview-2026-09-07/findings-for-verify.json:1062. Server-side binding is still untested."
+   },
+   {
+    "title": "Auth host sends cookie-consent records to the STAGING consent API",
+    "evidence": "beautified/auth_ig-igv2-js-en.js:6674-6681 (consentApiUrl regex ^(news|www)\\.instant-gaming\\.com$), fetch at :6710",
+    "why": "auth.instant-gaming.com does not match the regex, so prod consent POSTs go to consent-api.staging.",
+    "next_step": "None. Already recorded as Informational and not filable (sib notes:3402): no credentials or PII cross.",
+    "status": "already-refuted",
+    "ceiling": "Info",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "auth_ig-igv2-js-en.js:6674-6679: consentApiUrl returns prod only when the host matches ^(news|www)\\.instant-gaming\\.com$; otherwise it uses consent-api.staging. The POST is at :6710, and the auth page has isCookiesConsentAsked = true (live/auth/pages/en_showLoginBox.html:72). The same regex is in prior sib corpus www/auth-core.js:192 and com2/recon/js-2026-12-10/www/ig-igv2-js-en.js:206. sib/notes.md:116 already says 'news/www \u2192 prod; everything else \u2192 staging', and com2/notes.md:100-101 closed it ('Staging == prod \u2026 informational only')."
+   },
+   {
+    "title": "Wizaly tag @js: / @dlv: eval (arsenal T-0005)",
+    "evidence": "beautified/tk_tag_50326_1.js:497-516 (y(t,i), case js: return i?\"\":eval), hu() setters with !0, wi() y(n,!0); raw/tk-dlv-eval-forms.json (5/5 multi-token @dlv: expressions in callback form); no _eaq.push of single-arg API methods in any harvested IG JS; tag also loaded on the auth host (inline/auth_en_showLoginBox_03:11)",
+    "why": "The patched build is still deployed (Last-Modified 2026-08-19).",
+    "next_step": "Watch item only. If Last-Modified changes, re-run o3_tk.py and o6_dlv.py statically. The tag now runs on 2 no-CSP origins (www and auth).",
+    "status": "already-refuted",
+    "ceiling": "none today (was P1 f13100531)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The patch is confirmed (see other-chg-5) at tk_tag_50326_1.js:497-516, :637-638 and :1187-1189. raw/tk-dlv-eval-forms.json lists 28 @dlv expressions; the 5 multi-token ones are all callback form i(k). Harvested www/auth/news JS and both obh8 GTM containers contain 0 _eaq or wiztrack references. The tag is also loaded on auth (inline/auth_en_showLoginBox_03:11). The lead itself is old: com2/notes.md:12 (f13100531), active-recon js-mine/sinks.txt:39 and sib/notes.md:2936-2938. The 'already-refuted' status rests only on the unlisted sib srcreview-2026-09-07 and arsenal T-0005. The listed com2 notes and memory still treat f13100531 as a live P1, which needs updating."
+   },
+   {
+    "title": "Dynamic <sub>.fb-analytics.com script host on the auth/login origin",
+    "evidence": "beautified/auth_ig-igv2-js-en.js:7585-7608 (subdomain = hostname minus 2 labels, script https://<sub>.fb-analytics.com/?xl=)",
+    "why": "A dangling script source on the login origin would be a takeover-to-XSS path.",
+    "next_step": "Latent re-check only: one passive dig of auth.fb-analytics.com and auth.staging.fb-analytics.com (operator).",
+    "status": "already-refuted",
+    "ceiling": "none (NXDOMAIN, no wildcard, sib notes:3325; class WONTFIX 11923774)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "auth_ig-igv2-js-en.js:7585-7608 builds https://<hostname minus 2 labels>.fb-analytics.com/?xl=, which on auth gives auth.fb-analytics.com. sib/notes.md:3325 already refuted this: NXDOMAIN, no wildcard, zone locked. I re-checked via public DNS today: auth.fb-analytics.com is NXDOMAIN at 1.1.1.1 and 8.8.8.8, the same as a random-label control, so the refutation still holds."
+   },
+   {
+    "title": "Comment nickname and body v-html sinks",
+    "evidence": "beautified/news_DeRZWLsq.js:2061, :2072, :2079; linkify at :1807-1838 escapes & < > \" ' before building links, and its scheme is limited to https?|ftp",
+    "why": "The sinks are the same code as sib-0803 4Ddy4zCJ.js:1898/1909/1916.",
+    "next_step": "Residual only: whether any OAuth-registration-derived nickname path bypasses the update_nickname strip_tags. Unverified, controlled accounts.",
+    "status": "already-refuted",
+    "ceiling": "none demonstrated (sib finding-23 refuted)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "The sinks are at DeRZWLsq.js:2061 (user.nickname), :2072 (replied_user_nickname) and :2079 (me = linkify(content) or the moderation labels, :1933). linkify (:1807-1835) escapes &<>\"' and only matches https?|ftp. These are the same as beautified/prior/sib-0803_news_4Ddy4zCJ.js:1898, :1909 and :1916. The linkify argument only covers the body sink. The two nickname sinks are raw innerHTML, and their refutation rests on server-side stripping and encoding in prior com2/notes.md:49 and memory ig-vuln-class-landscape.md:23 (live-reconfirmed 2026-12-10)."
+   },
+   {
+    "title": "Comment moderation flags (isAdminDisable, edit) plus new addGuidelinesLink body key",
+    "evidence": "beautified/news_DeRZWLsq.js:1951-1966 (DELETE body {isAdminDisable, addGuidelinesLink})",
+    "why": "The server enforces isAdminDisable and edit (f25/f24). addGuidelinesLink is new client code with cosmetic effect at most.",
+    "next_step": "Optional piggyback on any f25 re-test: delete A's own comment with addGuidelinesLink:true and check whether has_guidelines_link persists.",
+    "status": "already-refuted",
+    "ceiling": "cosmetic",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "DeRZWLsq.js:1951-1968 sends DELETE articles/{id}/comments/{cid} with body {isAdminDisable: se, addGuidelinesLink: t}. addGuidelinesLink comes from the ArticleCommentModerateModal checkbox (:1746-1765) and is only true on the admin-disable path, where se needs the NEWS_DISABLE_COMMENTS permission (:1933). isAdminDisable was already in the sib 4Ddy4zCJ.js DELETE body, and f24/f25 were refuted in sib/notes.md:1305 and :2986-2987 and memory ig-vuln-class-landscape.md:19 and :30. addGuidelinesLink has 0 prior hits and is new client code. 'Cosmetic at most' is an untested guess about server behaviour."
+   },
+   {
+    "title": "News search query CSPT",
+    "evidence": "beautified/news_jQmijgDn.js:24 (encodeURIComponent); prior sib-0803 DxyX-pfX.js:22 was raw",
+    "why": "Fixed in code; the com2 2026-12-10 copy is already encoded.",
+    "next_step": "none",
+    "status": "already-refuted",
+    "ceiling": "none (remediated upstream)",
+    "verdict": "present-but-not-new",
+    "verdict_evidence": "Same evidence as other-chg-1. The encodeURIComponent query at beautified/news_jQmijgDn.js:24 is already in prior com2/recon/js-2026-12-10/news/jQmijgDn.js:1 (byte-identical). The raw concat was in sib beautified/prior/sib-0803_news_DxyX-pfX.js:22."
+   }
+  ],
+  "notes": "I could not write SUMMARY.md: the harness refused it (\"Subagents should return findings as text, not write report files\"). I did not work around that block, so the summary is below. Nothing was sent to any target and no DNS was resolved. JS was parsed as data with python3 -I and never executed. Every item is a lead or a disposition; arsenal entries and cards are routes, not evidence.\n\nBOTTOM LINE\n- Net-new verbs: 0. The auth host's process verbs (report, registerFromFacebook, registerFromGoogle, prelogin, passkey_options, passkey_login, passkey_enroll_options, passkey_enroll_verify, plus action=register) are all in prior-verbs.txt.\n- News has no process= dispatcher. Its 21 REST calls are in verbs.tsv; there are 30 unique verbs/calls across both hosts (31 rows).\n- Net-new endpoints: only the third-party https://embed.reddit.com/widgets.js. There is one new body key on a known endpoint: addGuidelinesLink on DELETE /{lang}/api/articles/{id}/comments/{cid}.\n- Net-new estate hosts: 0. Every env-computed host is already in prior-hosts: local., auth.local., staging., auth.staging., s1.local.gaming-cdn.com, consent-api(.staging), *.fb-analytics.com.\n- Third-party link-only hosts not in prior (instagram.com, twitch.com, youtube.com, www.trustpilot.com) are not security-relevant.\n- Secrets: 0 real. All 14 rows are public client IDs or session-scoped blobs.\n- New leads: 1 (DiscordChannel latent href, low). The auth-host consent going to the staging recorder turned out to be already known (sib notes:3402, Info, not filable) and is marked already-refuted.\n\nNEWS (Nuxt 3 SPA, Vue 3.5.42)\n- Build: buildId 1ea74faf-5306-46a9-8f8c-99a75e70f1b4, serverRendered:false, apiBase 'api'.\n- The PHP backend renders window.appData: categories, emojis, ssid, user, user_permissions, urls, defines, env, mediasRules and similar.\n- Headers: no CSP, no HSTS; PHPSESSID without Secure (known).\n- Route map (BkUBPHdH.js:1988-2208, news-routes.tsv): index, articles-id /{lang}/articles/:id(), categories-slug, search, reviews, stories, terms, guidelines, privacy. All are localized for de/en/es/fr/it/pt.\n- API URL form: getAPIUrl = origin/{lang}/api/<path> (DXb2zgSG:2331). authentication* paths go to auth.(local.|staging.)instant-gaming.com.\n- The send() wrapper adds usid; on a 401 it refreshes via GET init and retries once.\n- 20 calls are listed in verbs.tsv/endpoints.tsv. All are known to the sibling or com2.\n- SSO: b:<base64> is built with btoa and never decoded or checked client-side; validation is server-side only. That lane is staged in runsheet-news-sso-2026-12-10 (partly fired 12-12).\n- Consent: consent-api POST with mode:cors (1d95YD_Z:841, 867).\n- postMessage: no app receiver. Senders are IGABridge user_data, YouTube pauseVideo with '*', and a BroadcastChannel.\n- Sinks (sinks.tsv): v-html on nickname, replied_user_nickname, comment body (linkify is escape-first and clean), html_content, html_summary, text_preview and the legal texts.\n- The com2 2026-12-10 'complete bundle / no innerHTML on content' claim was a coverage gap: that pass collected 10 of 23 chunks of the same build.\n\nAUTH\n- The page served is the storefront template. The main bundle equals www main minus the cart and search/user-report blocks, with no verb change.\n- The auth page loads the Wizaly tag and sends no CSP.\n- Default closeRedirection is https://news.instant-gaming.com. IG_APPLE_INIT redirectURI points at the auth host.\n- The GTM obh8 container is byte-identical to www.\n- X-IG-NONCE is a parity-bit bot signal (known).\n\nTK / T-0005\nRefuted-here (static), the same patched build as 2026-12-06 (Last-Modified 2026-08-19).\n- The @dlv: variant is also statically dead: the 23 single-identifier uses take a no-eval branch, and the 5 multi-token expressions are all callback-form, so dataLayerGet returns i(k) and never eval(f).\n- The single-arg y() API methods are never pushed by the config or by any harvested IG JS.\n- Watch item: the tag now runs on two no-CSP origins (www and auth).\n- Suggested arsenal T-0005 Live results row (not written by this stage): 2026-12-12, www+auth, static, REFUTED-here. Evidence: live/tk/STATIC-CHECK.json and analysis/other/raw/tk-dlv-eval-forms.json.\n\nIGSTAFF / f34\nigstaff.com/ and /px.js both return 401 IG-ACP and no JS was obtained. f34 staff-directory presence today: NOT observable. Count 0, no sample, no staff data in the harvest. metabase.igstaff.com returns 400 mTLS, unchanged.\n\nLIVENESS\n| host | status | follow-up |\n|---|---|---|\n| news | Distinct CF+PHP origin serving the Nuxt shell | Yes (comment, CSPT and SSO lanes) |\n| auth | Distinct CF vhost, storefront template, HSTS, no CSP | Yes (SSO/OAuth mint, passkey) |\n| tk | Wizaly nginx (CNAME wizaly.net, not CF) | Watch only |\n| igstaff.com | 401 IG-ACP, gate fires before path resolution | No |\n| metabase.igstaff.com | 400 mTLS | No |\n| auth.staging | 401 IG-ACP, now covers static assets | No. Sibling finding-20 (ungated auth.staging) is effectively remediated; do not file it as live |\n| www.fb-analytics.com | eck.min.js 404, evercookie gone | No (class WONTFIX) |\n\nNo wildcard or CDN catch-all was hit. The DNS-dead candidates were not requested.\n\nOTHER\n- Lead ranking and staged next steps are in the leads field. Operator fires; nothing was fired here.\n- Suggested engagement-memory write-back: news route chunks collected 23/23; auth bundle = www minus cart/search; auth.staging gate covers static assets; DiscordChannel latent href sink.\n- The .hdr files under live/ hold raw Set-Cookie values; redact them before sharing. No .hdr was copied into analysis/other."
+ },
+ "unverified_claim_ids": [],
+ "gaps": [
+  {
+   "gap": "Logged-in surface on the current build was not collected (no logged-in browser crawl this pass). These globals and routes only appear for a signed-in user:\n- /en/settings/ (window.accountHref/accountUrl; passkey_*, confirm_tfa_code, *BillingAddress verbs)\n- /en/my-orders/<id>/ (window.historyListingUrl; the history/historyDetails bundles changed today: WAITING_RESTOCK status, totalCurrencyMinorUnitsValue)\n- /en/partnership/ (isPartner, change_rname, transfer_money, downloadPartnerInvoice)\n- /en/cart/, /en/payment-<id>-<slug>/, /en/wishlist/\n- /en/support/<thread>/ (window.markdownMediaHandlers path patterns and the canned-variable list for the new 52 KB supportThread build)\n- the recap page (window.recapConfig.share.endpoint; route unknown)\n- /en/user/me (verify_twitch_follow) and /en/discord/bot/*\nAlso unknown: any /min/ig-igv2-js-en-<name>.js that only logged-in pages reference (the 40-name candidate list only covers names already seen on disk), and the A/B/logged-out access map.",
+   "why_it_matters": "Most of today's new or changed bundles drive logged-in UI: account, history, historyDetails, supportThread, recap, userFriends, user_profile, discordBot. The request shapes are known, but the server-provided config they rely on is not. Example: igRenderMarkdownImage (/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-supportThread.js:66-96) still writes the image path into src/href/srcset without escaping. The only thing stopping that is the page-level pathPattern. The sibling found it anchored in Oct 2026; nobody has checked the current page.",
+   "next_step": "1. Operator routes Chrome through Burp (--proxy-server=127.0.0.1:8080 or a proxy extension) and confirms http://burp/ loads in the extension tab.\n2. Run the safe-click logged-in crawl as B (uid 33257714), then A (uid 33257291). Navigation and GETs only; never click state-changing controls.\n3. Save HTML, .hdr and window globals per route to recon/auth-crawl-<date>/.\n4. Re-run the page-state and verb extractors and diff.\nThe same fix also unblocks runsheet-sso-mint-forged-token-2026-12-12 \u00a7NEXT and runsheet-news-sso-token-2026-12-10.",
+   "blocked_on": "Operator action. Chrome is not going through Burp, and floor rule 7 requires the proxy for logged-in traffic (see /home/turb0/.claude/projects/-home-turb0-Targets-instant-gaming-com2/memory/browser-burp-routing.md)."
+  },
+  {
+   "gap": "search.instant-gaming.com/search/products has never been fetched live. The 12-10 pass tried 10 generic paths, all 404, and logged the host as closed with no routes. The current code shows the real route:\n- www main bundle: /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en.js:10460-10578 (fetch with credentials:'omit')\n- inline searchEngineConfig (also on the auth host): GET /search/products with lang, country, q, tags, sort_by, facets, page, per_page, <field>=<terms> (! negation, a..b ranges, comma-OR) and any=\nThe response shape is Typesense (facet_counts/field_name). The sort presets expose internal fields _nb_orders and _trending_score.",
+   "why_it_matters": "This is a public API, so it is in scope, and the search backend has changed. The sibling's June closures for search injection and sort_by were tested against Algolia. A proxy that builds Typesense filter_by/facet_by/sort_by from client strings is new ground for filter-expression injection and over-exposure:\n- faceting or sorting on fields outside the whitelist (_nb_orders is sales volume)\n- country_whitelist/blacklist and hidden or region-locked products\n- the full set of document fields it returns",
+   "next_step": "1. Send one baseline GET through Burp that copies the page's exact request (lang=en, country=<page config value>, q=<term>, page=1, per_page=<page default>).\n2. Save .hdr/body and record the document keys and facet_counts.\n3. Stage single-variable variants for the operator: facets=_nb_orders; raw sort_by vs a preset; a <field>= value containing &&, || or a backtick; has_stock=0; country_blacklist=<cc>.\nKeep per_page at the page default (no-DoS floor).",
+   "blocked_on": "Nothing for the baseline GET (logged-out recon through Burp). The operator fires the variants (floor rule 6)."
+  },
+  {
+   "gap": "Anything that needs an order or game library can't be checked: A and B own no orders, no games and a $0 ewallet. Affected:\n- update_status (POST /en/my-orders/<id>/), cancel_preorder, the WAITING_RESTOCK status path\n- getUserGames library pages, recap chapters and share content, Christmas-giveaway eligibility\n- transfer_money / partnerPayment, pagbrasil_* / revolut_saved_card_state\n- real /api/download-tokens downloads",
+   "why_it_matters": "Per /home/turb0/Targets/instant-gaming.com2/notes.md (lanes 1-3, 2026-12-10), most remaining business-logic value sits behind orders. The operator dropped the IDOR class on 2026-12-10 (notes.md:214). Logic that isn't IDOR is untested only because the orders don't exist: status transitions, preorder cancel/refund, recap public-share content.",
+   "next_step": "1. Desk check, once gap 2's baseline works: use the search fields price, is_free_to_play and is_prepaid to see whether any purchasable item costs 0. That would create an order without moving money.\n2. If not, the operator decides on one lowest-value purchase on A.\nEvery money-related verb stays operator-fired.",
+   "blocked_on": "Operator approval under the payment floor (no real money moves without explicit approval). Step 1 depends on gap 2."
+  },
+  {
+   "gap": "The server side of the changed Discord bot connect flow has not been observed.\n- /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-discordBot.js:4587 now sends /user/connect/discord?context=discord_bot&redirect_to=<WEB>/<lang>/discord/bot/callback/&flash=0[&fresh=1]. The parameter was renamed from redirect=.\n- Line 4596 sends guild_id to IG's own route (context=discord_bot_guild&guild_id=<id>).\n- The browser-built discord.com authorize URL (client_id, permissions=311654075392, guild_id) and /discord/bot/callback/guild were removed, so IG now builds the bot-invite OAuth URL on the server.",
+   "why_it_matters": "Moving OAuth redirect and authorize-URL building to the server, plus a parameter rename, is a typical place for validation to regress. The sibling only refuted the old redirect= parameter (runsheet-discord-surface-2026-08-02). Two open questions:\n- Is redirect_to allowlisted for the discord_bot context?\n- When the server builds the Discord URL, is guild_id encoded, or can it inject parameters into the authorize URL?",
+   "next_step": "1. Logged out and through Burp, request both URL shapes once without following redirects. Record Location, state, and whether redirect_to or guild_id appear in the Discord authorize URL.\n2. Stage logged-in variants for the operator: off-host and look-alike redirect_to values; guild_id carrying &redirect_uri= or &permissions=.",
+   "blocked_on": "Nothing for the logged-out first hop. The full flow needs the operator, Chrome through Burp, and a controlled Discord account."
+  },
+  {
+   "gap": "Historical and legacy JS in the Internet Archive was listed but never downloaded.\n- /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/passive/archive/raw/cdx-www-min.txt has 23,648 /min/ URLs across 5,013 ?v= builds: ig-igv2-js (31 names), legacy ig-igv1-js (25 names, including security, shop, indies, reviews, toptrending) and ig-js (18 names). Neither tree has any legacy-family content.\n- Also never pulled: 1,478 news /_nuxt chunk names that exist only in the archive (old builds), and 4 other /min/ names (fba.js, augur.js, c.js, appleid.js), which are probably crawler-resolved string literals.\n- Nobody checked live whether legacy /min/ groups still exist.\n- Stale Early-Hints Link headers on /en/discord/ and /en/latest-game-reviews/ point at other asset versions (v=1a8de47c, v=cafd30c3). Real bundles have max-age=2592000, so those builds may still be in the CDN cache.",
+   "why_it_matters": "The server matches process= and action2= names exactly, so verbs removed from current bundles can still be handled. The legacy security and shop bundles are the best source for older 2FA, password and checkout verbs. This is the only way to extend prior-verbs.txt (111 verbs) without touching the target.",
+   "next_step": "1. Pull the archive's raw copy (id_) of the newest capture for each family and name (about 74 files), plus one entry chunk per distinct historical news buildId.\n2. Run a2_verbs.py and jsluice; diff against baseline/prior-verbs.txt and prior-action2.txt.\n3. Check the archive status code for the 4 odd names before any live request.\n4. Then at most 6 live GETs through Burp: /min/ig-igv1-js-en-{security,shop}.js (a 0-byte answer means absent) and /min/ig-igv2-js-en.js?v={1a8de47c,cafd30c3} (compare sha256, cf-cache-status and age).",
+   "blocked_on": "Nothing (the archive half depends on IA being up)."
+  },
+  {
+   "gap": "The public profile page behind the only fully new verb was never saved. No /en/user/<handle>/ page is on disk, so two things are unknown:\n- getUserGames (/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-user_profile.js:17-44; userFriends.js:71-98). It sends POST <profile path> process=getUserGames&page=N&usid and appends the returned html unescaped. Is #ig-profile-games-more shown, and how is the games section privacy-gated?\n- toggle_feedback_ban (user_profile.js:325-366), a staff-only action. Does .profile-feedback-ban render for non-staff users?",
+   "why_it_matters": "getUserGames pages through the game library that the sibling's unfiled draft finding-33 is about (logged-out /en/user/<handle> library disclosure, no opt-out). If the pager answers logged-out, or beyond the visible page, that draft gets stronger. toggle_feedback_ban is a staff-function check, not IDOR.",
+   "next_step": "1. Two logged-out GETs through Burp, our own profiles only: /en/user/gamer-10288f3 (A) and /en/user/gamer-32b736d (B). No third-party profiles. Extract page state.\n2. Stage for the operator: getUserGames page=2 on B's profile, logged out and as A; toggle_feedback_ban from non-staff A against B (expect denial).\nBefore staging, confirm with the operator that this is outside the 2026-12-10 IDOR drop.",
+   "blocked_on": "Operator fires. A useful library response needs the orders from gap 3. The operator also needs to confirm the IDOR-drop boundary."
+  },
+  {
+   "gap": "The archive census is incomplete.\n- Failed: the whole-domain JS query (cdx-domain-js), the gaming-cdn JS query, the www /tools/* prefix, ads.instant-gaming.com, jsonly-s1/s3.gaming-cdn.com, the consent-api.staging status pull, and the statuses for www .well-known/*, /admin and /administrator.\n- Cut off at 20,000 rows: instant-gaming.com (a sample of www; the full pull is about 420 pages), gaming-cdn.com and www.gaming-cdn.com.\n- gau got data from its Wayback source only (Common Crawl refused the connection; OTX and urlscan returned nothing without keys). waybackurls returned 18 URLs, anubis returned nothing, and urlscan stopped at 100 results.",
+   "why_it_matters": "The 7,040 new route templates and the 384 'interesting' routes all come from a truncated www sample, so route families outside it are invisible. The www /tools/ prefix once held /tools/phpinfo.php (sibling finding-30), and its archive history is unknown. ads.instant-gaming.com (blocked with 403 live) has no history on disk.",
+   "next_step": "1. Re-run the failed and truncated archive queries with pagination (showNumPages=true, then page=N; collapse=urlkey; filter=!mimetype:image/.*).\n2. Query the Common Crawl index API directly for *.instant-gaming.com, igstaff.com and gaming-cdn.com.\n3. Re-run gau and urlscan with OTX and urlscan keys from the operator.\n4. Re-diff into passive/archive/net-new-routes*.tsv.\nNo target traffic.",
+   "blocked_on": "IA health (503/504 errors) and operator-supplied API keys for OTX and urlscan."
+  },
+  {
+   "gap": "Only one page was collected on auth.instant-gaming.com.\n- Auth serves the full store (the archive shows product, search and cart routes there), but its /min/ bundles differ from www: home is 0 B on auth vs 1,054 B on www, and auth's main bundle is a trimmed 259,022 B vs 365,063 B on www.\n- No other auth /min/ name was requested.\n- These auth pages were not saved: /en/sign-in/apple/, /en/create-an-account/?redirect=b:<b64>&external_login=1 (where the news SSO lands), /en/lost-password/, and the GET response of /en/register/ (the SSO mint endpoint).",
+   "why_it_matters": "The open SSO lanes (M1/M2/M9a, per memory sso-mint-lane-status) live on auth. A difference in bundles, nonce or CSRF handling between auth and www is the kind of seam those lanes depend on.",
+   "next_step": "Up to 40 logged-out GETs through Burp: the 29 non-empty section-bundle names plus security and register on auth (a 0-byte answer means absent), and the 4 pages. Compare sha256 against the www copies and diff any auth-only strings.",
+   "blocked_on": "Nothing (logged-out GETs through Burp; the operator approves the request budget)."
+  },
+  {
+   "gap": "servers.instant-gaming.com was a Flutter web app; it now exists only in the archive and its files were never analyzed. DNS returns no address (only a TXT v=spf1 -all record). The archive holds main.dart.js, flutter.js, core-config.json?cachebuster= (6 captures), version.json?cachebuster= (5), assets/AssetManifest(.bin).json, FontManifest.json, and routes /create/<game|id> and ?igr=. Neither tree has a copy.",
+   "why_it_matters": "core-config.json and compiled Dart code usually contain backend URLs, keys and route lists. That backend may still be live under another in-scope name (api., or clutch on Railway): new surface, or a disclosed key (report it, never use it).",
+   "next_step": "Pull the archive's raw copy (id_) of the newest capture of each file into an isolated folder and parse with python3 -I. Extract hosts, keys and routes, then check every host's DNS and scope. No target traffic.",
+   "blocked_on": "Nothing (depends on IA being up)."
+  },
+  {
+   "gap": "Previously live subdomains were not re-checked for dangling DNS records; /home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/passive/subs/MANIFEST.md notes this as a caveat. Only new and change-watch names were re-resolved. Not re-checked: full CNAME and NS chains for names such as tk (\u2192 tk-instant-gaming-com.wizaly.net), consent-api and consent-api.staging (\u2192 ghs.googlehosted.com), the Mailgun/SendGrid mail names (email.n., email.*, o1.n3, o1.news), clutch (Railway), the fb-analytics subdomains, and the new *.staging-news wildcard.",
+   "why_it_matters": "A CNAME pointing at a deleted third-party service can be taken over, which is critical-class. It is the cheapest high-impact check left and needs only DNS lookups.",
+   "next_step": "Resolve all ~60 previously live names in passive/subs/baseline-names.txt on 1.1.1.1 and 8.8.8.8, following full CNAME and NS chains. Flag targets that return NXDOMAIN or match a known unclaimed-service signature. For any hit, the operator fires one confirming HTTP GET.",
+   "blocked_on": "Nothing."
+  },
+  {
+   "gap": "Links inside IG's emails were never collected from our own inboxes.\n- The archive shows GET /?action2=newsletter_unsubscribe&email=<addr>&uSid=<32hex> (8 captured links belonging to other people; never replay them).\n- A sibling question is still open: is the Mailgun tracking token on email.n.instant-gaming.com /c/ and /o/ HMAC-bound? It was never tested because it needs a real token from a real email.\n- com2 has no IG email link shapes on disk.",
+   "why_it_matters": "It shows whether uSid is tied to the email address (unsubscribing or CSRF against other users would be Low). It also supplies the valid-token baseline the Mailgun HMAC test needs.",
+   "next_step": "1. Read the IG emails already delivered to the A/B/C mail.tm inboxes with tools/mailtm.py (our own infrastructure, no target traffic). Extract every link shape: Mailgun /c/ and /o/ tokens, uSid unsubscribe, verify-device.\n2. If no newsletter has arrived, opt A in (activate_newsletter, own account).\n3. Stage the test of whether uSid is bound to the email: A's uSid with B's address.",
+   "blocked_on": "Nothing for reading the inboxes. The operator fires the binding test. Tests against email.n. also need the 2026-07-25 vendor-host scope ticket ID archived first (scope.md hold)."
+  },
+  {
+   "gap": "Logged-out page types were not collected beyond the 15 /en/ pages linked from the home page, which included only one product page. Missing:\n- preorder, DLC and gift-card product pages\n- a blog article page (blogArticle moderation flags canAdminDisable / is_moderator_removed and the comment bootstrap)\n- /en/discover/developers/<x> (window.developerBaseUrl)\n- streamer giveaway pages (/_/giveaway/<streamer>, seen in the archive)\n- gift-card, tutorials, FAQ, contest and promo pages: their bundles are empty, so the page itself is the only artifact\n- /en/payment-<id>-<slug>/ logged out\n- the news article page (appData.article and comment state)\nOnly English was collected.",
+   "why_it_matters": "Each page type injects its own globals, forms and data attributes. page-state.tsv covers only 16 pages, so the per-type config and forms are unknown.",
+   "next_step": "Up to 15 logged-out GETs through Burp, one per page type. Run the page-state extractor (an/p5_pages.py) and diff against analysis/www/page-state.tsv.",
+   "blocked_on": "Nothing."
+  },
+  {
+   "gap": "The iOS apps were never analyzed. Scope covers iOS and Android for both apps, but only the Android APKs were decompiled (/home/turb0/Targets/instant-gaming.com2/recon/mobile-2026-12-10). The www main bundle (ig-igv2-js-en.js:8024) and the news app bundle (BkUBPHdH.js:6174) both send messages to the iOS native bridge (window.webkit.messageHandlers.IGABridge). The sibling already has the apple-app-site-association file (appID DAEC6DYMR8.com.instantgaming.igapp, paths *).",
+   "why_it_matters": "The Android news bridge has no origin check. Two things are untested on iOS: whether the bridge handler checks which page origin is calling it, and how the universal-link/deep-link router behaves. The sibling also lists the iOS binary as untested.",
+   "next_step": "The operator obtains decrypted IPAs for the shop and news apps. Then review statically: the IGABridge handler's origin check, the WebView host allowlist and the deep-link router. Record observables in recon/mobile-ios-<date>/.",
+   "blocked_on": "Operator action (a jailbroken device or Apple-silicon Mac plus decryption tooling)."
+  },
+  {
+   "gap": "The IG browser extensions have not been re-downloaded since v3.4.0 (2026-06-04): Chrome lbnoedlobifdhbpjkcfhcbdcjhampmne (~200k users) and Firefox {b5dd9324-33b6-4ef0-81b6-97496dd6e81d}. Both are IG's own JS calling /ext_api/?process=find_game. com2 holds no extension code.",
+   "why_it_matters": "Search moved from Algolia to the Typesense proxy after the sibling closed /ext_api/. A newer build may call new endpoints or accept messages from www pages (externally_connectable or message handlers).",
+   "next_step": "Download the CRX from Google's update endpoint and the XPI from addons.mozilla.org (third-party stores, no target traffic) into an isolated folder. Diff manifest, host_permissions and background/content scripts against the sibling's v3.4.0 copy, and extract endpoints.",
+   "blocked_on": "Nothing."
+  },
+  {
+   "gap": "clutch.instant-gaming.com was left out of this pass. Its current route and JS surface is not collected, and /home/turb0/Targets/instant-gaming.com2/execution/runsheet-clutch-round7-netnew-2026-12-11.md (the /api/* twin) is staged but not fired.",
+   "why_it_matters": "Clutch is the only IG host skipped today, so the estate census is incomplete without it.",
+   "next_step": "The operator sends the already drafted allowlist request (/home/turb0/Targets/instant-gaming.com2/execution/ig-support-request-clutch-2026-12-12.md, citing the Cloudflare Ray IDs) through IG support. Do not probe clutch again until IG confirms the allowlist.",
+   "blocked_on": "Operator action (IG support allowlist). The Cloudflare block is tied to our source, and getting around it is not allowed."
+  }
+ ]
+}

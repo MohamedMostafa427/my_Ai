@@ -1,0 +1,8 @@
+host	count	scope
+clients2.google.com	1	OUT
+redirector.gvt1.com	1	OUT
+rr3---sn-8vq54voxxb-j5plz.gvt1.com	1	OUT
+www.instant-gaming.com	105	in
+gaming-cdn.com	45	in
+tk.instant-gaming.com	11	in
+www.fb-analytics.com	1	in

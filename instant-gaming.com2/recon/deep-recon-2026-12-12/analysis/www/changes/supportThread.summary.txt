@@ -1,0 +1,129 @@
+# ig-igv2-js-en-supportThread.js vs sib-0803/www-supportThread.js [primary]
+# lines added 1493 removed 20; security-keyword lines: +108 -14
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++38: const MARKDOWN_IMAGE_UPLOADING_MARKER = '![uploading, please wait…]()';
++49: const handlers = window.markdownMediaHandlers || {};
++50: for (const key in handlers) {
++51: if (!Object.prototype.hasOwnProperty.call(handlers, key)) {
++54: const handler = handlers[key];
++55: if (!handler.pathPattern) {
++58: if (igGetMarkdownMediaPathRule(key, handler.pathPattern).test(path)) {
++59: return handler;
++66: return (window.markdownMediaHandlers || {})[key] || null;
++70: const cdn = (window.IG_CDN_URL || (window.URLS && window.URLS.CDN) || '').replace(/\/$/, '');
++72: return cdn + '/images/' + path;
++75: const fileName = segments.pop();
++76: return cdn + '/images/' + segments.join('/') + '/generated/' + size + '/' + fileName;
++84: const handler = igResolveMarkdownMediaHandler(path);
++85: if (null === handler) {
++88: const sizes = handler.sizes || {};
++91: sources += '<source srcset="' + igBuildMarkdownMediaUrl(path, sizes[maxWidth]) + '"' + ' media="(max-width: ' + parseInt(maxWidth, 10) + 'px)">';
++93: const altAttribute = alt ? ' alt="' + igEscapeHtmlAttribute(alt) + '"' : '';
++94: const classes = className ? 'markdown-image ' + className : 'markdown-image';
++95: const picture = '<picture class="' + classes + '">' + sources + '<img src="' + igBuildMarkdownMediaUrl(path, handler.defaultSize) + '"' + altAttribute + ' loading="lazy">' + '</picture>';
++96: return '<a href="' + igBuildMarkdownMediaUrl(path) + '" target="_blank" rel="noopener">' + picture + '</a>';
++113: image: function(token) {
++114: const html = igRenderMarkdownImage(String(token.href || '').trim().replace(/^\/+/, ''), token.text);
++115: return null === html ? (token.text || '') : html;
++128: tokenizer: function(src) {
++141: renderer: function(token) {
++142: const html = igRenderMarkdownImage(String(token.href || '').trim().replace(/^\/+/, ''), token.text, token.className);
++143: return null === html ? (token.text || '') : html;
++196: return '<div class="alerts ' + token.alertType + '">' + this.parser.parseInline(token.tokens) + '</div>';
++206: tokenizer: function(src) {
++217: const tokens = this.lexer.blockTokens(stripped);
++222: tokens: tokens
++225: renderer: function(token) {
++226: return '<blockquote>' + this.parser.parse(token.tokens) + '</blockquote>';
++236: tokenizer: function(src) {
++242: tokens: this.lexer.inlineTokens(match[1])
++246: renderer: function(token) {
++247: return '<u>' + this.parser.parseInline(token.tokens) + '</u>';
++257: tokenizer: function(src) {
++264: tokens: this.lexer.inlineTokens(match[2])
++268: renderer: function(token) {
++269: return '<span style="display: block; text-align: ' + token.align + '">' + this.parser.parseInline(token.tokens) + '</span>';
++308: function stripBreaksAfterAlign(tokens) {
++314: if (token.type === 'align') {
++315: while (tokens[i + 1] && (tokens[i + 1].type === 'br' || tokens[i + 1].type === 'space')) {
++316: tokens.splice(i + 1, 1);
++320: stripBreaksAfterAlign(token.tokens);
++324: stripBreaksAfterAlign(item.tokens);
++338: stripBreaksAfterAlign(tokens);
++339: return parser.parser(tokens);
++496: window.alert('Please enter a valid link starting with https://');
++764: Vue.component('markdown-toolbar', {
++867: file: null,
++878: return this.insertedMedias.filter((media) => (this.value || '').includes(media.path)).map((media) => media.fileName);
++995: ref="textarea":id="textareaId":class="textareaClasses":rows="rows":value="value":placeholder="placeholder":disabled="isDisabled":readonly="isResolvingVariable || isUploadingMedia"@input="onTextareaInput"@keydown="onTextareaKeydown"@scroll="onTextareaScroll"@paste="onTextareaPaste"@blur="variableAuto
++1002: class="modal markdown-media-modal show"
++1004: role="dialog"
++1005: style="display: block;"@click.self="closeMediaModal()"><div class="modal-dialog"role="document"><div class="modal-content"><div class="modal-header"><h4 class="modal-title">Insert an image</h4><button type="button"class="btn-close"aria-label="Close"@click="closeMediaModal()"></button></div><div clas
++1006: id="markdown-media-file":src="media.previewUrl":accept="acceptedMediaMimeTypes":reject-message="acceptedMediaFormats + ' only'":hint="acceptedMediaFormats + ' — 2 MB max.'":is-disabled="media.isUploading"@select="selectMediaFile"@remove="removeMediaFile"></image-drop-field><div v-if="media.error"cla
++1010: class="btn btn-primary":disabled="media.isUploading || null === media.file"@click="uploadMediaFromModal()">%%media.isUploading?'Uploading…':'Insert'%%</button></div></div></div></div><div v-if="media.isModalVisible"class="modal-backdrop show markdown-media-backdrop"></div></div><div v-if="hasPreview
++1152: const file = this.findPastedImage(clipboard);
++1153: if (null === file) {
++1162: this.requestMediaUpload(file, (path) => {
++1175: if ('file' === items[i].kind && 0 === items[i].type.indexOf('image/')) {
++1179: const files = clipboard.files || [];
++1180: for (let i = 0; i < files.length; i++) {
++1181: if (0 === files[i].type.indexOf('image/')) {
++1182: return files[i];
++1196: this.media.file = null;
++1205: this.media.file = null;
++1208: file, dataUrl
++1211: this.media.file = file;
++1215: this.media.file = null;
++1217: }, uploadMediaFromModal() {
++1218: if (null === this.media.file) {
++1222: this.requestMediaUpload(this.media.file, (path) => {
++1224: this.media.file = null;
++1237: }, requestMediaUpload(file, onUploaded, onFailed, onSettled) {
++1240: file: file,
++1241: handler: this.mediaHandler,
++1245: fileName: file.name,
++1261: if ('upload-media' in this.$listeners) {
++1262: this.$emit('upload-media', request);
++1265: this.uploadMedia(request);
++1266: }, uploadMedia(request) {
++1273: request.onFailed('Media upload is unavailable on this page.');
++1277: const formData = new FormData();
++1278: formData.append('file', request.file);
++1279: formData.append('handler', request.handler);
++1280: $.ajax({
++1282: url: Routing.generate('backoffice_markdown_media_upload.json'),
++1285: processData: false,
++1291: request.onFailed(data.error || 'Could not upload the image.');
++1296: request.onFailed((xhr.responseJSON && xhr.responseJSON.error) || 'Could not upload the image.');
++1299: request.onFailed((xhr.responseJSON && xhr.responseJSON.error) || 'Could not upload the image.');
++1306: request.onFailed('Could not upload the image, please try again.');
++1533: const origin = this.getTextareaOffsetInMenuParent();
++1534: const originTop = origin.top;
++1535: const originLeft = origin.left;
++1537: top: originTop + caret.top + caret.lineHeight,
++1538: left: originLeft + caret.left,
++1548: top: originTop + (isAbove ? caret.top - menu.offsetHeight : caret.top + caret.lineHeight),
++1549: left: originLeft + Math.max(0, Math.min(caret.left, textarea.clientWidth - menu.offsetWidth)),
++1742: let file = this.$refs['fileField'].files[0];
++1743: if (this.isAttachmentTooBig(file)) {
++1789: isAttachmentTooBig(file) {
++1790: if ('undefined' === typeof file || file.size <= this.attachmentMaxSize) {
++1818: if (this.isAttachmentTooBig(file)) {
+
+## REMOVED (security-keyword lines)
+-47: const baseRenderer = new marked.Renderer();
+-49: paragraph: function(token) {
+-50: return this.parser.parseInline(token.tokens) + '<br><br>';
+-60: renderer[name] = function(token) {
+-61: return baseRenderer[name].call(this, token) + (token._blankAfter ? '<br>' : '');
+-114: return '<div class="alerts ' + token.alertType + '">' + this.parser.parseInline(token.tokens) + '</div>' + (token._blankAfter ? '<br>' : '');
+-153: function annotateBlankAfterParser(tokens) {
+-159: const next = tokens[i + 1];
+-160: token._blankAfter = (!!next && next.type === 'space') || /\n[^\S\n]*\n[^\S\n]*$/.test(token.raw || '');
+-162: annotateBlankAfterParser(token.tokens);
+-166: annotateBlankAfterParser(item.tokens);
+-180: annotateBlankAfterParser(tokens);
+-181: return parser.parser(tokens).replace(/(?:<br\s*\/?>\s*)+$/i, '');
+-293: let file = this.$refs['fileField'].files[0];

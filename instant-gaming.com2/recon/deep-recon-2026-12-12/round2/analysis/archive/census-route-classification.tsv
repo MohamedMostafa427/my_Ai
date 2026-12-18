@@ -1,0 +1,32 @@
+template	cls	evidence(census)	recommend_live_check	why/dedup
+/tools/twitch_oauth_callback.php	app route (legacy OAuth)	top50 #1 (200)	no	known (sibling: only 200 under /tools/)
+/tools/twitter_oauth_callback.php?auth_twitter	app route (legacy OAuth1)	top50 #2 (302, 2020-06)	yes - 1 logged-out GET, read Location only	net-new; is IG Twitter app still minting request tokens?
+/tools/fetch_media_from_s3.php?path&type	app route (dead)	top50 #3 (404 x8)	optional - 1 GET (expect 404)	path param; dead at every capture
+/tools/ (+ jquery/fancybox/hammer assets)	static decoy/assets	top50 #4	no	sibling: static index.html decoy
+/{lang}/my-orders/{id}/?amount&hash&orderid&reference&state ; /payment/?... ; /payment-{id}-{slug}/?hash&orderid&state	app route (PSP return)	top50 #5,#29,#30	no	payment returns (hash-bound, sibling F1)
+s1.gaming-cdn.com/.well-known/{assetlinks.json,openid-configuration,security.txt,dnt-policy,trust}	scanner/well-known probes	top50 #6-8	no	assetlinks known from APK work
+/{lang}/?afterLogin&redirect&showLoginBox ; ?redirect&showLoginBox ; /sign-in/discord/?redirect	app route (login redirect)	top50 #9-11 (5.6k urls)	no	known-open (round-1 redirect leads)
+/{lang}/giveaway/?auth_twitter_cb&contest_key&oauth_token&oauth_verifier	app route (OAuth1 callback)	top50 #12	with the twitter initiator check	net-new
+/{lang}/?session ; /giveaway/{handle}?session	app route? (session-shaped param)	top50 #13-14	yes - 1 logged-out GET with random value, compare Set-Cookie	net-new
+/{lang}/lost-password/?process=newpassword ; /lost-password/{redacted}	app route	top50 #15,#43	no	known flow
+/{lang}/my-account/?action2=*_unsubscribe ; /{lang}/?action2=newsletter_unsubscribe&email&uSid	app route (email links)	top50 #16-17	yes (controlled accounts) - uSid binding	net-new action2 values
+/{lang}/create-an-account/?ajax&contact ; ?notif_product_stock ; ?after_signup	app route	top50 #18-19	no	seen in com2 passive
+/{lang}/verify-device/{token}/	app route (token in path)	top50 #20	no	live2 lead (token-in-URL to third parties)
+/{lang}/getDataLayer?r_ref	app route (JSON)	top50 #21 (2068 urls)	no	known
+/{lang}/exportCatalog/csv/	app route	top50 #22	no	sibling #21 refuted/known
+/sixpack//participate?...&callback	app route (JSONP, 2017)	top50 #23	yes - 1 GET with benign callback name	net-new; likely dead
+/{lang}/search/?ajax&{filters} ; in-arrivo ?action2=fetchUpcomingProducts	app route	top50 #24-25	no	known
+/{lang}/?action=product|category|redirect_product|search|wishlist	legacy GET router	top50 #26 ; verbs-in-urls	no	id-based
+/{lang}/payment/?ba_token&cancel_order&token	app route (PayPal return)	top50 #27-28	no	PSP return
+/{lang}/payment-{id}-{slug}/?offer_to|buypack|promocode	app route (checkout params)	top50 #31-33	buypack: yes (render-only GET, no purchase)	net-new params
+/{lang}/my-orders/{id}/?redirectResult ; /reveal-image/?i&k ; /giftcard/ ; ?order&order_id	app route (authed)	top50 #34-37	no	my-orders ownership class covered (finding-13)
+/{lang}/mine-ordrer/?msid&transaction_id	dead legacy	top50 #38 (404)	no	-
+/{lang}/cart/?add	app route	top50 #39	no	known
+/{lang}/redeem/{partner}	app route (partner landing)	top50 #40	no	-
+/igr/{handle}/?r_url ; /{lang}/?r_url ; giveaway ?r_url	app route (referral tracking)	top50 #41,#44,#49	no	r_url known (sibling ssrf-rehunt: client-side redirect, not SSRF)
+/{lang}/{id}-{slug}/?live_partners	app route (product param, 2019-2022)	top50 #42	yes - 1 GET with benign marker (reflection)	net-new
+/{lang}/giveaway/{handle}?external_browser_redirect ; ?contest_key	app route	top50 #45-46	optional	net-new param
+/{lang}/contact-us/?preselectOrderId ; kontakt/?goto_article&parent_article_id	app route	top50 #47	no	known
+/{lang}/docs/bugbounty/	policy page	top50 #48	read (archive copy preferred)	scope clarification
+/backend ; /igr/{handle}/{junk} ; giveaway/{handle}?{junk}	scanner/link-rot noise	top50 #50 ; top-routes tail	no	-
+/cdn-cgi/challenge-platform/h/g/jsd/r/...	Cloudflare internals	top-routes (2814)	no	noise

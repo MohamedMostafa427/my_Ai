@@ -1,0 +1,9 @@
+file	line	role	origin_check	category	detail
+beautified/news_BkUBPHdH.js	6174	sender (native bridge)	n/a (webkit.messageHandlers.IGABridge / window.IGABridge.sendMessage)	app	sends {type:user_data,data:{usid,user_id,lang}} at init (BkUBPHdH:6262-6280) + consent; news APK bridge has no origin gate (known DiD, memory/ig-vuln-class-landscape)
+beautified/news_BkUBPHdH.js	6095	sender	targetOrigin '*' (to own youtube-nocookie iframe)	app	{event:'command',func:'pauseVideo'} - no data; not sensitive
+beautified/news_DXb2zgSG.js	654	sender (BroadcastChannel)	same-origin channel	framework	useCookie cross-tab sync (Nuxt) - not window.postMessage
+beautified/auth_ig-igv2-js-en.js	3126	sender	iframe.contentWindow.postMessage(JSON.stringify(...)) (youtube player)	app	www-stage covered
+beautified/auth_ig-igv2-js-en.js	7624	sender (native bridge)	n/a (IGABridge)	app	www-stage covered (shop app bridge gated on own origin)
+inline/news_en_00_e737837c56ec.js	1316	receiver (NR agent iframe bridge)	listener only registered if init.api.register.allow_iframe_bridge (feature flag IFRAME_BRIDGE or experimental) - NREUM.init feature_flags=["rum_v2"] -> NOT registered	vendor	checks t.data.type prefix only; inert under current config
+inline/auth_en_showLoginBox_00_f5f6e824e6b3.js	1316	receiver (NR agent iframe bridge)	same as above (not registered)	vendor	NR loader identical to news except applicationID/browserID
+beautified/auth_obh8_id-empty.js	31355	receiver (GTM internal)	listener on GTM-created iframe contentWindow	vendor-gtm	gtag/GTM runtime (byte-identical container to www)

@@ -1,0 +1,44 @@
+# wayback id_ fetch: https://web.archive.org/web/20180201000336id_/https://www.instant-gaming.com/min/ig-js-topsales.js?v=1507296751
+# final: https://web.archive.org/web/20180201000336id_/https://www.instant-gaming.com/min/ig-js-topsales.js?v=1507296751
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:10:56 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Thu, 01 Feb 2018 00:03:37 GMT
+x-archive-orig-connection: close
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-expires: Sun, 04 Mar 2018 00:03:37 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-cache-control: public, max-age=2678400
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Wed, 31 Jan 2018 22:29:33 GMT
+x-archive-orig-etag: W/"pub1517437773;gz"
+x-archive-orig-cf-cache-status: MISS
+x-archive-orig-expect-ct: max-age=604800, report-uri="https://report-uri.cloudflare.com/cdn-cgi/beacon/expect-ct"
+x-archive-orig-server: cloudflare
+x-archive-orig-cf-ray: 3e60a6085ce36e26-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Thu, 01 Feb 2018 00:03:36 GMT
+link: <https://www.instant-gaming.com/min/ig-js-topsales.js?v=1507296751>; rel="original", <https://web.archive.org/web/timemap/link/https://www.instant-gaming.com/min/ig-js-topsales.js?v=1507296751>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.instant-gaming.com/min/ig-js-topsales.js?v=1507296751>; rel="timegate", <https://web.archive.org/web/20171124182946/https://www.instant-gaming.com/min/ig-js-topsales.js?v=1507296751>; rel="first memento"; datetime="Fri, 24 Nov 2017 18:29:46 GMT", <https://web.archive.org/web/20171124182946/https://www.instant-gaming.com/min/ig-js-topsales.js?v=1507296751>; rel="prev memento"; datetime="Fri, 24 Nov 2017 18:29:46 GMT", <https://web.archive.org/web/20180201000336/https://www.instant-gaming.com/min/ig-js-topsales.js?v=1507296751>; rel="memento"; datetime="Thu, 01 Feb 2018 00:03:36 GMT", <https://web.archive.org/web/20180201000336/https://www.instant-gaming.com/min/ig-js-topsales.js?v=1507296751>; rel="last memento"; datetime="Thu, 01 Feb 2018 00:03:36 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: TWITTER-20180131235428-crawl345/TWITTER-20180201000216-03112.warc.gz
+server-timing: captures_list;dur=0.898996, exclusion.robots;dur=0.094482, exclusion.robots.policy;dur=0.076801, esindex;dur=0.012623, cdx.remote;dur=20.797873, LoadShardBlock;dur=583.516393, PetaboxLoader3.datanode;dur=294.298962, Locations.resolve;dur=361.354711, load_resource;dur=151.952249
+x-app-server: wwwb-app219-dc8
+x-ts: 200
+x-tr: 782
+server-timing: TR;dur=0,Tw;dur=1309,Tc;dur=1
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

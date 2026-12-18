@@ -1,0 +1,126 @@
+{
+ "pass": "deep-recon-2026-12-14 / TASK A1 subdomain+DNS change-watch",
+ "date": "2026-12-14",
+ "resolvers": [
+  "1.1.1.1",
+  "8.8.8.8"
+ ],
+ "baseline": {
+  "all_names_96": 96,
+  "known_union_113": 113,
+  "baseline_ref": "recon/deep-recon-2026-12-12/{passive/subs/all-names.txt, round2/dns/*}"
+ },
+ "passive_sources": {
+  "subfinder": 88,
+  "crtsh": 36,
+  "certspotter": 35,
+  "hackertarget": 31,
+  "rapiddns": 28,
+  "urlscan": 5,
+  "otx": "BLOCKED(403 auth-required)"
+ },
+ "merged_names_today": 93,
+ "net_new_vs_baseline96": 0,
+ "net_new_vs_union113": 0,
+ "net_new_hosts": [],
+ "absent_from_passive_today_but_in_baseline": [
+  "bastien-network-tmp.instant-gaming.com",
+  "divi.instant-gaming.com",
+  "footest.instant-gaming.com"
+ ],
+ "absent_note": "NODATA names w/ no current CT cert; still present in baseline resolve set (not dangling, not removed) - passive-source churn only",
+ "resolved_hosts_non_control": 106,
+ "class_counts": {
+  "1.1.1.1": {
+   "NODATA": 25,
+   "NXDOMAIN": 36,
+   "RESOLVES": 37,
+   "CNAME->RESOLVES": 8
+  },
+  "8.8.8.8": {
+   "NODATA": 25,
+   "NXDOMAIN": 36,
+   "RESOLVES": 37,
+   "CNAME->RESOLVES": 8
+  }
+ },
+ "wildcard_zones_confirmed": [
+  "staging.gaming-cdn.com",
+  "staging.igstaff.com",
+  "staging.instant-gaming.com"
+ ],
+ "dangling_sitting_duck_count": 0,
+ "dangling_hosts": [],
+ "takeover_suffix_live_count": 7,
+ "takeover_suffix_live_hosts": [
+  "consent-api.instant-gaming.com",
+  "consent-api.staging.instant-gaming.com",
+  "email.email.instant-gaming.com",
+  "email.n.instant-gaming.com",
+  "email.news.instant-gaming.com",
+  "email.test-email.instant-gaming.com",
+  "tk.instant-gaming.com"
+ ],
+ "takeover_suffix_note": "Same 7 vendor-front CNAMEs as 12-12 baseline; all CNAME->RESOLVES (vendor resource live), NONE NXDOMAIN -> unchanged, not newly takeoverable",
+ "origin_a_changes": [
+  {
+   "host": "consent-api.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "192.178.204.121"
+   ],
+   "now_a": [
+    "192.178.202.121"
+   ],
+   "class": "Google custom-domain front (ghs.googlehosted.com)"
+  },
+  {
+   "host": "consent-api.staging.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "192.178.203.121"
+   ],
+   "now_a": [
+    "192.178.202.121"
+   ],
+   "class": "Google custom-domain front (ghs.googlehosted.com)"
+  },
+  {
+   "host": "email.email.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "34.102.239.211"
+   ],
+   "now_a": [
+    "34.110.180.34"
+   ],
+   "class": "Mailgun (GCP front)"
+  },
+  {
+   "host": "email.test-email.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "34.102.239.211"
+   ],
+   "now_a": [
+    "34.110.180.34"
+   ],
+   "class": "Mailgun (GCP front)"
+  },
+  {
+   "host": "tk.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "15.188.0.5",
+    "15.188.148.84"
+   ],
+   "now_a": [
+    "13.37.56.240",
+    "15.188.0.5"
+   ],
+   "class": "Wizaly (AWS eu-west-3)"
+  }
+ ],
+ "origin_change_note": "All 5 are same-vendor-class IP rotation (Google ghs / Mailgun GCP / Wizaly AWS eu-west-3). No host moved to a raw/unfronted origin. Matches baseline pattern (all IPS-CHANGED-SAME-CLASS).",
+ "verdict": "No net-new hosts, 0 dangling, DNS posture unchanged vs 12-12 baseline."
+}

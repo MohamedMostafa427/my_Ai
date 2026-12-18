@@ -1,0 +1,10 @@
+# SYNTHETIC dev surface — developer API backend (api.devtools.example.test)
+GET https://api.devtools.example.test/v2/repos/{repo_id} -> 200 JSON
+DELETE https://api.devtools.example.test/v2/repos/{repo_id} -> 403
+POST https://api.devtools.example.test/v2/tokens {"name":"ci","scopes":["repo"]} -> 201 {"token":"pat_8Ux..."}
+GET https://app.devtools.example.test/settings/tokens -> 200 "Personal access tokens"
+Authorization: Bearer pat_8Ux...
+POST https://api.devtools.example.test/v2/hooks {"callback_url":"https://...","events":["push"]}
+POST https://app.devtools.example.test/oauth/authorize?response_type=code&client_id=abc&redirect_uri=https://app.devtools.example.test/auth/callback&state=xyz
+GET https://app.devtools.example.test/auth/callback?code=...&state=xyz -> 302
+"Log in with GitHub" button

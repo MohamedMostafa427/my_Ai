@@ -1,0 +1,44 @@
+# wayback id_ fetch: https://web.archive.org/web/20180130220111id_/https://www.instant-gaming.com/min/ig-js-blog.js?v=1505207692
+# final: https://web.archive.org/web/20180130220111id_/https://www.instant-gaming.com/min/ig-js-blog.js?v=1505207692
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:09:31 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Tue, 30 Jan 2018 22:01:12 GMT
+x-archive-orig-connection: close
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-expires: Fri, 02 Mar 2018 22:01:12 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-cache-control: public, max-age=2678400
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Tue, 30 Jan 2018 21:11:47 GMT
+x-archive-orig-etag: W/"pub1517346707;gz"
+x-archive-orig-cf-cache-status: MISS
+x-archive-orig-expect-ct: max-age=604800, report-uri="https://report-uri.cloudflare.com/cdn-cgi/beacon/expect-ct"
+x-archive-orig-server: cloudflare
+x-archive-orig-cf-ray: 3e57b558d8279607-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Tue, 30 Jan 2018 22:01:11 GMT
+link: <https://www.instant-gaming.com/min/ig-js-blog.js?v=1505207692>; rel="original", <https://web.archive.org/web/timemap/link/https://www.instant-gaming.com/min/ig-js-blog.js?v=1505207692>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.instant-gaming.com/min/ig-js-blog.js?v=1505207692>; rel="timegate", <https://web.archive.org/web/20180130220111/https://www.instant-gaming.com/min/ig-js-blog.js?v=1505207692>; rel="first memento"; datetime="Tue, 30 Jan 2018 22:01:11 GMT", <https://web.archive.org/web/20180130220111/https://www.instant-gaming.com/min/ig-js-blog.js?v=1505207692>; rel="memento"; datetime="Tue, 30 Jan 2018 22:01:11 GMT", <https://web.archive.org/web/20180130220111/https://www.instant-gaming.com/min/ig-js-blog.js?v=1505207692>; rel="last memento"; datetime="Tue, 30 Jan 2018 22:01:11 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: TWITTER-20180130213502-crawl345/TWITTER-20180130220019-02703.warc.gz
+server-timing: captures_list;dur=0.654514, exclusion.robots;dur=0.085441, exclusion.robots.policy;dur=0.070934, esindex;dur=0.009715, cdx.remote;dur=31.679090, LoadShardBlock;dur=1583.970448, PetaboxLoader3.datanode;dur=570.745884, Locations.resolve;dur=259.786555, load_resource;dur=299.060660
+x-app-server: wwwb-app246-dc8
+x-ts: 200
+x-tr: 1947
+server-timing: TR;dur=0,Tw;dur=391,Tc;dur=2
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

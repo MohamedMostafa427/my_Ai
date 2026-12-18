@@ -1,0 +1,8 @@
+# SYNTHETIC dev — Express JSON API (api.r1.example.test)
+GET https://api.r1.example.test/api/v1/orders/1043 -> 200 {"order_id":1043,"user_id":77,"total":19.9}
+X-Powered-By: Express
+Set-Cookie: connect.sid=s%3Aab12...; Path=/; HttpOnly
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI3NyIsInJvbGUiOiJ1c2VyIn0.sig
+PATCH https://api.r1.example.test/api/v1/users/77 {"email":"a@r1.example.test","role":"user"} -> 200
+GET https://api.r1.example.test/api/v1/admin/stats -> 403 {"error":"forbidden"}
+POST https://api.r1.example.test/api/v1/orders {"items":[{"sku":"A1","qty":1}]} -> 201

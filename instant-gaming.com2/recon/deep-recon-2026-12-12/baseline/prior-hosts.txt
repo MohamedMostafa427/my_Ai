@@ -1,0 +1,115 @@
+auth.fb-analytics.com	notes:sib/notes.md
+fb-analytics.com	notes:com2/notes.md;notes:sib/notes.md
+news.fb-analytics.com	notes:sib/notes.md
+staging.fb-analytics.com	subs:active-recon-2026-12-10/subs/all-names.txt
+www.fb-analytics.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+gaming-cdn.com	js:com2-js-2026-12-10/news/Bz8yU5al.js;js:com2-js-2026-12-10/news/DXb2zgSG.js;js:sib-corpus-2026-08-03/news/DwFkB2aN.js;(+3 more)
+local.gaming-cdn.com	notes:sib/notes.md
+s1.gaming-cdn.com	subs:active-recon-2026-12-10/subs/all-names.txt
+s1.local.gaming-cdn.com	js:com2-js-2026-12-10/news/DXb2zgSG.js;js:sib-corpus-2026-08-03/news/DwFkB2aN.js;notes:com2/notes.md;(+3 more)
+s1.staging.gaming-cdn.com	notes:sib/notes.md
+s2.gaming-cdn.com	subs:active-recon-2026-12-10/subs/all-names.txt
+s3.gaming-cdn.com	subs:active-recon-2026-12-10/subs/all-names.txt
+staging.gaming-cdn.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+test.staging.gaming-cdn.com	notes:sib/notes.md
+wildcard.staging.gaming-cdn.com	subs:active-recon-2026-12-10/subs/all-names.txt
+www.gaming-cdn.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+airflow-old.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+airflow.ig.team	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+airflow2.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+api.ig.team	notes:sib/notes.md
+backoffice.ig.team	notes:sib/notes.md
+cc.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+gitlab-registry.ig.team	notes:com2/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+gitlab.ig.team	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+ig.team	notes:com2/notes.md;notes:sib/notes.md
+metabase-old.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+metabase.ig.team	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+metabase2.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+metabase23.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+mlflow.ig.team	notes:sib/notes.md
+n8n.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+node-staging.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+node.ig.team	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+prod.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+prometheus.prod.ig.team	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+prometheus.staging.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+rancher.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+rancher2.ig.team	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+staging.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+wildcard.staging.ig.team	subs:active-recon-2026-12-10/subs/all-names.txt
+www.ig.team	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+admin.igstaff.com	subs:active-recon-2026-12-10/subs/all-names.txt
+airflow.igstaff.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+battleroyal.igstaff.com	archive-template:active-recon-2026-12-10;archive-urls:active-recon-2026-12-10/archive/all-urls.txt;prior-endpoints;(+1 more)
+cc.igstaff.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+cftest.staging.igstaff.com	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+g.igstaff.com	notes:sib/notes.md
+gitlab.igstaff.com	notes:com2/notes.md;notes:sib/notes.md
+igstaff.com	archive-template:active-recon-2026-12-10;archive-urls:active-recon-2026-12-10/archive/all-urls.txt;notes:com2/notes.md;(+2 more)
+int.igstaff.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+m.igstaff.com	archive-urls:active-recon-2026-12-10/archive/all-urls.txt;subs:active-recon-2026-12-10/subs/all-names.txt
+metabase.igstaff.com	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+mlflow.igstaff.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+n8n.igstaff.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+node-staging.igstaff.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+node.igstaff.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+node.staging.igstaff.com	notes:sib/notes.md
+prometheus.prod.igstaff.com	notes:sib/notes.md
+rancher2.igstaff.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+staart.igstaff.com	archive-urls:active-recon-2026-12-10/archive/all-urls.txt;subs:active-recon-2026-12-10/subs/all-names.txt
+staging.igstaff.com	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+whw.igstaff.com	archive-template:active-recon-2026-12-10;archive-urls:active-recon-2026-12-10/archive/all-urls.txt;prior-endpoints;(+1 more)
+ww45.igstaff.com	archive-urls:active-recon-2026-12-10/archive/all-urls.txt;subs:active-recon-2026-12-10/subs/all-names.txt
+www.igstaff.com	archive-template:active-recon-2026-12-10;archive-urls:active-recon-2026-12-10/archive/all-urls.txt;notes:sib/notes.md;(+2 more)
+zzq9-verify.int.igstaff.com	notes:sib/notes.md
+zzq9-verify.staging.igstaff.com	notes:sib/notes.md
+01net.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+25.instant-gaming.com	notes:sib/notes.md
+ads.instant-gaming.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+api.instant-gaming.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+api.staging.instant-gaming.com	notes:sib/notes.md
+auth.instant-gaming.com	archive-urls:active-recon-2026-12-10/archive/all-urls.txt;notes:com2/notes.md;notes:sib/notes.md;(+1 more)
+auth.local.instant-gaming.com	notes:sib/notes.md
+auth.staging.instant-gaming.com	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+bastien-26032024.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+clutch.instant-gaming.com	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+consent-api.instant-gaming.com	js:com2-js-2026-12-10/news/1d95YD_Z.js;js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/news/BQCcTKJD.js;(+7 more)
+consent-api.staging.instant-gaming.com	js:com2-js-2026-12-10/news/1d95YD_Z.js;js:com2-js-2026-12-10/www/ig-igv2-js-en.js;js:sib-corpus-2026-08-03/news/BQCcTKJD.js;(+6 more)
+divi-25032024.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+divi-network-tmp.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+dmarc.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+email.email.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+email.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+email.n.instant-gaming.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+email.news.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+email.test-email.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+emailing.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+etcwmg.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+fps.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+ig-httpd.ig.ig-prod.instant-gaming.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+instant-gaming.com	archive-urls:active-recon-2026-12-10/archive/all-urls.txt;js:com2-js-2026-12-10/news/DXb2zgSG.js;js:sib-corpus-2026-08-03/news/DwFkB2aN.js;(+3 more)
+local.instant-gaming.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+n.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+n2.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+n3.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+news.instant-gaming.com	archive-template:active-recon-2026-12-10;archive-urls:active-recon-2026-12-10/archive/all-urls.txt;js:com2-js-2026-12-10/news/1d95YD_Z.js;(+7 more)
+o1.n3.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+o1.news.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+s1.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+s2.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+s3.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+search.instant-gaming.com	notes:com2/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+server.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+servers.instant-gaming.com	notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+staging-news.instant-gaming.com	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+staging.instant-gaming.com	notes:com2/notes.md;notes:sib/notes.md;subs:active-recon-2026-12-10/subs/all-names.txt
+staging.news.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+test-email.instant-gaming.com	notes:sib/notes.md
+tk.instant-gaming.com	js:sib-corpus-2026-08-03/other/tk-wizaly-tag.js;notes:sib/notes.md;prior-endpoints;(+1 more)
+track.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+ufo.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+wildcard.staging.instant-gaming.com	subs:active-recon-2026-12-10/subs/all-names.txt
+www.instant-gaming.com	archive-urls:active-recon-2026-12-10/archive/all-urls.txt;js:sib-corpus-2026-08-03/other/www-api-banner-partner-loader.js;js:sib-corpus-2026-08-03/www/www-user_profile.js;(+4 more)
+www.staging.instant-gaming.com	notes:sib/notes.md
+zzqx9-nonexistent.staging.instant-gaming.com	notes:sib/notes.md

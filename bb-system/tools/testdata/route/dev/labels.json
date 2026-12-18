@@ -1,0 +1,103 @@
+{
+ "01-express-api.txt": {
+  "expected": [
+   "card:tech/nodejs-express",
+   "card:vuln/hacking-jwt-json-web-tokens",
+   "card:vuln/idor",
+   "card:vuln/403-and-401-bypasses",
+   "arsenal:T-0012",
+   "card:vuln/web-api-pentesting",
+   "card:vuln/mass-assignment-cwe-915",
+   "card:vuln/hacking-with-cookies",
+   "playbook:session-management-lifecycle",
+   "playbook:bfla-role-matrix-forced-browsing"
+  ],
+  "must_reject": {},
+  "notes": {
+   "card:vuln/idor": "two controlled accounts in context + numeric object ids"
+  }
+ },
+ "02-spring.txt": {
+  "expected": [
+   "card:tech/spring-actuators",
+   "playbook:generic-information-disclosure",
+   "card:vuln/xxe-xee-xml-external-entity",
+   "card:vuln/403-and-401-bypasses",
+   "arsenal:T-0012",
+   "card:vuln/web-api-pentesting"
+  ],
+  "must_reject": {
+   "card:vuln/idor": "precondition_unsatisfied"
+  },
+  "notes": {
+   "card:vuln/idor": "only one controlled account"
+  }
+ },
+ "03-wordpress.txt": {
+  "expected": [
+   "card:tech/wordpress",
+   "card:vuln/open-redirect",
+   "card:vuln/403-and-401-bypasses",
+   "card:vuln/web-api-pentesting"
+  ],
+  "must_reject": {},
+  "notes": {
+   "blog slug": "'admin-session' in a post slug is not evidence"
+  }
+ },
+ "04-static-docs.txt": {
+  "expected": [],
+  "must_reject": {
+   "card:vuln/hacking-jwt-json-web-tokens": "excluded"
+  },
+  "notes": {
+   "all": "docs examples, 404 login, blog slug, pricing page"
+  }
+ },
+ "05-saas-oauth.txt": {
+  "expected": [
+   "card:vuln/oauth-to-account-takeover",
+   "card:vuln/open-redirect",
+   "arsenal:T-0015",
+   "arsenal:T-0014",
+   "arsenal:T-0017",
+   "card:vuln/hacking-with-cookies",
+   "playbook:session-management-lifecycle"
+  ],
+  "must_reject": {},
+  "notes": {
+   "arsenal:T-0014": "add-login route /api/me/accounts on an SSO app",
+   "arsenal:T-0017": "rpId apex + passkey"
+  }
+ },
+ "06-admin-basic.txt": {
+  "expected": [
+   "playbook:default-credentials",
+   "playbook:http-verb-tampering",
+   "arsenal:M-0005",
+   "card:tech/tomcat",
+   "card:vuln/403-and-401-bypasses",
+   "arsenal:T-0012"
+  ],
+  "must_reject": {
+   "arsenal:T-0003": "status_ineligible"
+  },
+  "notes": {
+   "arsenal:T-0003": "armed-unfireable (needs admin creds); admin_access false too"
+  }
+ },
+ "07-cdn-sourcemaps.txt": {
+  "expected": [
+   "playbook:browser-storage-review",
+   "card:vuln/403-and-401-bypasses",
+   "arsenal:T-0012"
+  ],
+  "must_reject": {
+   "arsenal:T-0009": "excluded"
+  },
+  "notes": {
+   "arsenal:T-0009": "a sibling .map returns 200 \u2192 the !absent condition is violated"
+  }
+ },
+ "_labelling_rule": "expected = (a) candidates whose own fire-when/trigger condition is evidently met by the surface, (b) cards bound in >=2 FEATURE-PLAYBOOKS scenarios of a clearly present feature, (c) arsenal entries whose triggers are met and preconditions not contradicted; single-scenario feature bindings only when independently evidenced. Revised 2026-12-15 after the first dev run (dev set only; the held-out set is never relabelled)."
+}

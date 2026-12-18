@@ -1,0 +1,17 @@
+domain	role	resolver	txt_rcode	spf	mx	tracking_cname
+email.email.instant-gaming.com	mx/tracking-host	1.1.1.1	NOERROR	-	via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.	-
+email.email.instant-gaming.com	mx/tracking-host	8.8.8.8	NOERROR	-	via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.	-
+email.instant-gaming.com	sending-domain	1.1.1.1	NOERROR	v=spf1 include:mailgun.org include:sparkpostmail.com -all	15 mxa.mailgun.org.,15 mxb.mailgun.org.,20 rx1.sparkpostmail.com.,20 rx2.sparkpostmail.com.,20 rx3.sparkpostmail.com.	email.email.instant-gaming.com > mailgun.org
+email.instant-gaming.com	sending-domain	8.8.8.8	NOERROR	v=spf1 include:mailgun.org include:sparkpostmail.com -all	20 rx2.sparkpostmail.com.,20 rx1.sparkpostmail.com.,15 mxb.mailgun.org.,20 rx3.sparkpostmail.com.,15 mxa.mailgun.org.	email.email.instant-gaming.com > mailgun.org
+email.n.instant-gaming.com	mx/tracking-host	1.1.1.1	NOERROR	-	via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.	-
+email.n.instant-gaming.com	mx/tracking-host	8.8.8.8	NOERROR	-	via-CNAME@mailgun.org:10 mxb.mailgun.org.,via-CNAME@mailgun.org:10 mxa.mailgun.org.	-
+email.news.instant-gaming.com	mx/tracking-host	1.1.1.1	NOERROR	-	via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.	-
+email.news.instant-gaming.com	mx/tracking-host	8.8.8.8	NOERROR	-	via-CNAME@mailgun.org:10 mxb.mailgun.org.,via-CNAME@mailgun.org:10 mxa.mailgun.org.	-
+email.test-email.instant-gaming.com	mx/tracking-host	1.1.1.1	NOERROR	-	via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.	-
+email.test-email.instant-gaming.com	mx/tracking-host	8.8.8.8	NOERROR	-	via-CNAME@mailgun.org:10 mxb.mailgun.org.,via-CNAME@mailgun.org:10 mxa.mailgun.org.	-
+n.instant-gaming.com	sending-domain	1.1.1.1	NOERROR	v=spf1 include:mailgun.org -all	15 mxa.mailgun.org.,15 mxb.mailgun.org.	email.n.instant-gaming.com > mailgun.org
+n.instant-gaming.com	sending-domain	8.8.8.8	NOERROR	v=spf1 include:mailgun.org -all	15 mxb.mailgun.org.,15 mxa.mailgun.org.	email.n.instant-gaming.com > mailgun.org
+news.instant-gaming.com	sending-domain	1.1.1.1	NOERROR	v=spf1 include:mailgun.org -all	10 mxa.mailgun.org.,10 mxb.mailgun.org.	email.news.instant-gaming.com > mailgun.org
+news.instant-gaming.com	sending-domain	8.8.8.8	NOERROR	v=spf1 include:mailgun.org -all	10 mxb.mailgun.org.,10 mxa.mailgun.org.	email.news.instant-gaming.com > mailgun.org
+test-email.instant-gaming.com	sending-domain	1.1.1.1	NOERROR	v=spf1 include:mailgun.org include:sparkpostmail.com ~all	10 mxa.mailgun.org.,10 mxb.mailgun.org.	email.test-email.instant-gaming.com > mailgun.org
+test-email.instant-gaming.com	sending-domain	8.8.8.8	NOERROR	v=spf1 include:mailgun.org include:sparkpostmail.com ~all	10 mxb.mailgun.org.,10 mxa.mailgun.org.	email.test-email.instant-gaming.com > mailgun.org

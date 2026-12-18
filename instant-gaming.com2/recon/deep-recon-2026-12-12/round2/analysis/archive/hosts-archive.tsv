@@ -1,0 +1,16 @@
+host	source(file)	dns(2026-12-12, 1.1.1.1/8.8.8.8 + parent/NS direct)	scope_class	status_vs_baselines	note
+instant-gaming.gg	archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json (gameserverDomain)	REGISTERED; .gg parent delegates NS ns1/ns3.dnsimple.com, ns2.dnsimple-edge.net, ns4.dnsimple-edge.org; all 4 answer REFUSED (no zone); no DS; resolvers SERVFAIL EDE22	brand-named apex, ownership UNVERIFIED (IG or vendor)	NET-NEW	Sitting-Ducks lame delegation shape
+servers.instant-gaming.com	archive-js/servers-flutter/*	"NOERROR/NODATA for A/AAAA/CNAME; TXT ""v=spf1 -all"" (deliberately parked)"	in scope by name; decommissioned	KNOWN (prior-hosts)	was S3+CloudFront (FRA56) per archived headers
+divi.instant-gaming.com	census ia-igdomain-tail (1 url 2024-03-27, 302)	NOERROR/NODATA all types	in scope by name; dead	NET-NEW	preview host (siblings divi-25032024, bastien-26032024 known)
+ts.instant-gaming.com	census ia-igdomain-tail (robots.txt 404, 2018-06-13)	NOERROR/NODATA all types	in scope by name; dead	NET-NEW	-
+instantgaming.coreapi.xrealm.cloud	archive-js/servers-flutter/core-config_cachebuster=1758915653694@20250926194053.json apiDataProvider.baseUrl	A 104.26.12.132/104.26.13.132/172.67.73.143 (Cloudflare)	VENDOR (xRealm) - not authorized	NET-NEW	IG tenant of vendor API; live
+coreapi.xrealm.cloud / xrealm.cloud / xrealm.com	main.dart.js	Cloudflare; xrealm.cloud NS ingrid/zeus.ns.cloudflare.com, MX google	VENDOR	NET-NEW	-
+pockethost.app / sentry.pockethost.app	core-config privacy/terms/imprint; Sentry DSN in main.dart.js	Cloudflare 172.67.204.63/104.21.85.93	VENDOR	NET-NEW	cookieDomain=pockethost.app
+cdn.assets.pockethost.app	core-config image URLs	CNAME d1akrmm48re1hp.cloudfront.net	VENDOR	NET-NEW	/instantgaming/* tenant assets
+pockethostapp.onfastspring.com	core-config fastSpring.storefrontUrl	A 3.214.16.50/52.73.114.97	VENDOR (FastSpring store of PocketHost)	NET-NEW	-
+sbl.onfastspring.com / epml.onfastspring.com	main.dart.js	not resolved (vendor CDN)	third-party	NET-NEW	-
+pockethost-whitelabel.firebaseapp.com / .appspot.com	main.dart.js Firebase options	not resolved	VENDOR Firebase project	NET-NEW	tenant pockethost-uo89f
+sdk.gleap.io	index@20251015104255.html	not resolved	third-party	NET-NEW	-
+ipapi.co	main.dart.js	not resolved	third-party	NET-NEW	-
+secure2-vault.hipay-tpp.com (+dev-/stage-)	ig-igv1-js-payment 2022	not resolved	third-party PSP	NET-NEW	HiPay tokenization env URLs shipped (dev/stage too)
+cdn.augur.io / pixel.cdnwidget.com / ttv-api.s3.amazonaws.com / player.vimeo.com / discord.gg	legacy igv1/ig-js bundles	not resolved	third-party	NET-NEW	-

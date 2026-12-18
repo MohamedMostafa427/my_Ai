@@ -1,0 +1,14 @@
+[
+ "template",
+ "(function(){try{var b=ga.getAll(),c;var a=0;for(c=b.length;a<c;a+=1)if(b[a].get(\"trackingId\")===",
+ [
+  "escape",
+  [
+   "macro",
+   45
+  ],
+  8,
+  16
+ ],
+ ")return b[a].get(\"clientId\")}catch(d){}return\"false\"})();"
+]

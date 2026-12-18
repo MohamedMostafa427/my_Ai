@@ -1,0 +1,35 @@
+# ig-igv2-js-en-payment.js vs sib-0803/www-payment.js [secondary(historical; newer prior already in baseline)]
+# lines added 591 removed 98; security-keyword lines: +27 -1
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++1681: this.onCardOrderError('OAuth token missing', {
++1682: response: tokenData,
++1726: this.onCardOrderError('OAuth token request failed', {
++1872: mixins: [Mixins.usid],
++2037: $.ajax({
++2039: url: window.accountHref,
++2041: process: 'deleteCard',
++2042: user_card: userCard.token,
++2044: usid: this.getUsid()
++2052: this.savedCard.list = this.savedCard.list.filter((card) => card.token !== userCard.token);
++2053: if (this.savedCard.selectedToken === userCard.token) {
++2079: browser_url: window.location.href
++2092: window.openRevolutCardProcessingPopin();
++2110: this.savedCard.chargeXhr = $.ajax({
++2112: url: window.location.href,
++2138: if (response.redirection && response.redirection !== 'undefined') {
++2139: window.location.href = response.redirection;
++2148: if (response.pending || response.action) {
++2150: this.savedCard.fallbackUrl = response.redirect_url;
++2151: if (response.action && !this.savedCard.isChallengeOpen) {
++2152: this.openSavedCardChallenge(response.action.url);
++2158: window.location.href = response.redirect_url;
++2162: window.openRevolutCardChallengePopin(url, () => {
++2185: window.location.href = this.savedCard.fallbackUrl || window.historyListingUrl;
++2188: process: 'revolut_saved_card_state',
++2190: usid: this.getUsid()
++2795: if (!window.ig_hipay || typeof window.ig_hipay.tokenize !== 'function') {
+
+## REMOVED (security-keyword lines)
+-2248: url.searchParams.append('promocode', promoCode);

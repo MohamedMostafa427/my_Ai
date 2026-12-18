@@ -1,0 +1,9 @@
+# SYNTHETIC dev surface — static marketing site (www.mkt.example.test), no app
+GET https://www.mkt.example.test/ -> 200 "Sign up for our newsletter" footer form: email
+GET https://www.mkt.example.test/pricing -> 200 plans: Free / Pro / Enterprise (links to sales@)
+GET https://www.mkt.example.test/pro -> 200 "Pro photography tips" article
+GET https://www.mkt.example.test/blog/invite-only-beta-recap -> 200
+GET https://www.mkt.example.test/docs/webhooks -> 200 static documentation page describing webhooks
+GET https://www.mkt.example.test/careers/admin-assistant -> 200 job post
+"Our session at KubeCon covered GraphQL federation" (blog text)
+Server: cloudfront

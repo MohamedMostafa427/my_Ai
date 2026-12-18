@@ -1,0 +1,34 @@
+# endpoints.txt — API / route paths mined from www (jQuery/Vue) + news (Nuxt) bundles
+# NB: www API calls are built as  /{lang}/...  (lang from <html lang> or window.user.lang)
+
+## === WWW backend endpoints (jQuery $.ajax / $.get / $.post) ===
+/{lang}/user/feedback          POST  data:{process:...}  -> feedback/report actions (report, user_report, delete_*_admin)
+/{lang}/sign-in/apple/         POST  data:{con.., usi..}  -> Apple Sign-In callback (code + usid/user)
+/{lang}/getDataLayer           GET   (sends document.referrer)  -> GTM datalayer builder
+/user/                         (base for user actions)
+?process=downloadPartnerInvoice&paymentId=<id>&v=<ts>        GET export  [partnership]  IDOR candidate
+?process=downloadGeneratedClicksFiltered&timeParam=<val>     GET export  [partnership]
+# process-verb POSTs (saveBillingAddress, deleteCard, edit_user_data, passkey_*, pagbrasil_*, etc.)
+#   are jQuery POSTs carrying process:'<verb>' in the body to the lang-scoped account/payment/partner pages.
+
+## === WWW catalog / search filter params (array facets on listing endpoint) ===
+#   black_friday[] controllers[] features[] game_modes[] os[] platform[] preferences[]
+#   product_types[] steam_deck[] steam_reviews[] tags[] lang[] max_price min_price from to
+
+## === NEWS backend (Nuxt) ===
+authentication/login           (URL via auth-domain builder) -> GET, sets ?redirectTo=b:<base64(location.href)>
+authentication/logout          POST {credentials:include}  + POST to news-domain authentication/logout
+# content API: $fetch(r,{headers}) where r + baseURL come from Nuxt runtimeConfig.public (apiBase) —
+#   NOT a literal in the bundle. See staged_probe: recover apiBase from window.__NUXT__ on rendered page.
+
+## === NEWS i18n FRONTEND routes (SSR pages, per locale de/en/es/fr/it/pt) ===
+/{loc}/articles(articulos/artigos/articoli):id      article detail
+/{loc}/categories(categorias/categorie/kategorien):slug   category
+/{loc}/search(recherche/busca/ricerca/suche/busquedas)    search
+/{loc}/reviews(tests/resenas/recensioni)                  reviews
+/{loc}/stories(chroniques/historias/storie/chroniken/cronicas)   stories
+/{loc}/community-guidelines  /{loc}/privacy-policy  /{loc}/terms-of-use   legal
+
+## === THIRD-PARTY SDK endpoints (not target) ===
+/sdk.js (facebook)  /js/rollbar.js (Rollbar)  /da/r/fb.js (paypal fraudnet)
+accounts.google.com/gsi/client  appleid.auth.js  recaptcha/api.js  gtm.js

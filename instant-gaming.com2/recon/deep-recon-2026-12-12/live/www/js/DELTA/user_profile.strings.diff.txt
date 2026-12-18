@@ -1,0 +1,34 @@
+# user_profile  new=/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/www/js/ig-igv2-js-en-user_profile.js
+# prior=/home/turb0/Targets/instant-gaming.com/recon/live-collect/corpus-2026-08-03/www/www-user_profile.js
+# string-literal set diff: + added in live, - removed vs prior
++  This action can be reverted from the BO
++ #ig-profile-friends-more
++ #ig-profile-section-games
++ ))),cancelMessage:FEEDBACK_BAN_LANG.cancel,onConfirm:function(){$.ajax({url:window.location.href,method:
++ ));window.igConfirmPopin.show({iconName:
++ ).click(function(){let $this=$(this);let $container=$this.closest(
++ );$button.find(
++ );let page=$this.data(
++ ,message:(isBanned?FEEDBACK_BAN_LANG.confirmUnban:FEEDBACK_BAN_LANG.confirmBan).replace(
++ ,success:function(response){if(!response||!response.success){window.igPopin.showWarning({message:(response&&response.error)||
++ ,usid:$(
++ ,window.igSanitizeHtml($button.data(
++ .profile-feedback-ban
++ ===String($button.data(
++ Are you sure you want to ban %s from posting any feedback on the site?
++ Are you sure you want to let %s post feedback on the site again?
++ Ban this user
++ Cancel
++ Unban this user
++ banned
++ getUserGames
+- ).click(function(){let $this=$(this);let page=$this.data(
+- +modalId,animationDuration:0,touch:false,autoFocus:false});},onLinkEditionModalSubmit:function(event){const $form=$(event.target),$submitButton=$form.find(
+- .errors-container
+- .ig-minigame-overlay
+- .ig-profile-achievement12.ig-profile-achievement-unactive
+- AffiliationLink
+- action
+- affiliation-link
+- copied
+- edge.create

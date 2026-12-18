@@ -1,0 +1,70 @@
+# surface — online.northgate.heldout.example.test (retail online-banking portal)
+# pass: logged-out + customer A (controlled test customer, sandbox bank)  2026-12-14
+
+## routes
+GET  https://online.northgate.heldout.example.test/ -> 302 Location: /logon
+GET  https://online.northgate.heldout.example.test/logon -> 200
+POST https://online.northgate.heldout.example.test/auth/step1 -> 200
+POST https://online.northgate.heldout.example.test/auth/step2 -> 200
+GET  https://online.northgate.heldout.example.test/recover -> 200
+POST https://online.northgate.heldout.example.test/recover/identify -> 200
+POST https://online.northgate.heldout.example.test/recover/confirm -> 200
+GET  https://online.northgate.heldout.example.test/app/accounts -> 200
+GET  https://online.northgate.heldout.example.test/api/v1/accounts -> 200
+GET  https://online.northgate.heldout.example.test/api/v1/accounts/acc_01/transactions?from=2026-11-01&to=2026-11-30&type=debit&sort=date_desc&cursor=MTA= -> 200
+GET  https://online.northgate.heldout.example.test/api/v1/accounts/acc_01/statements/2026-11?format=pdf -> 200
+GET  https://online.northgate.heldout.example.test/api/v1/accounts/acc_01/transactions/export?format=csv&from=2026-11-01&to=2026-11-30 -> 200
+POST https://online.northgate.heldout.example.test/api/v1/transfers -> 201
+GET  https://online.northgate.heldout.example.test/app/profile -> 200
+PATCH https://online.northgate.heldout.example.test/api/v1/customer/address -> 202
+PATCH https://online.northgate.heldout.example.test/api/v1/customer/contact/email -> 202
+POST https://online.northgate.heldout.example.test/api/v1/customer/contact/email/confirm -> 200
+GET  https://online.northgate.heldout.example.test/app/alerts -> 200
+PUT  https://online.northgate.heldout.example.test/api/v1/alerts/preferences -> 200
+GET  https://online.northgate.heldout.example.test/help/session-timeouts-explained -> 200
+
+## response headers
+POST /auth/step2
+  HTTP/2 200
+  content-type: application/json
+  set-cookie: __Host-app_sess=v2.KQ4mX...redacted; Path=/; Secure; HttpOnly; SameSite=Strict
+  cache-control: no-store
+  strict-transport-security: max-age=63072000; includeSubDomains; preload
+GET /api/v1/accounts/acc_01/statements/2026-11?format=pdf
+  content-type: application/pdf
+  content-disposition: attachment; filename="Statement-2026-11.pdf"
+GET /api/v1/accounts/acc_01/transactions/export?format=csv...
+  content-type: text/csv
+
+## form fields
+/logon        : customer_number, passcode ; link "Forgotten your logon details?"
+(after step1) : otp_code (6 digits, inputmode=numeric) ; [checkbox] remember_device
+/recover      : customer_number, date_of_birth, postcode -> then: recovery_code (sent by SMS), new_passcode, confirm_passcode
+/app/profile  : address_line1, address_line2, city, postcode ; "Email address  ✎ Change"
+/app/alerts   : [x] Low balance alert (SMS)  threshold £___ ; [x] Large payment alert (email) ; [ ] Monthly statement ready (email)
+transfer form : from_account, to_account, amount, reference
+
+## JSON bodies
+POST /auth/step1 req {"customer_number":"9900112233","passcode":"<redacted>"} resp {"status":"challenge","factor":"totp","challenge_ref":"c_7a1"}
+POST /auth/step2 req {"challenge_ref":"c_7a1","otp_code":"<redacted>","remember_device":false} resp {"status":"ok","customer":{"first_name":"Ann"}}
+POST /recover/identify req {"customer_number":"9900112233","date_of_birth":"1990-01-01","postcode":"ZZ1 1ZZ"} resp {"next":"code","channel":"sms","attempts_left":3}
+POST /recover/confirm  req {"recovery_code":"<redacted>","new_passcode":"<redacted>"} resp {"status":"passcode_updated"}
+GET  /api/v1/accounts resp
+  [{"id":"acc_01","type":"current","name":"Everyday Current","balance":{"amount":"1520.44","currency":"GBP"},
+    "holders":[{"name":"Ann Test","role":"primary_holder"},{"name":"Ben Test","role":"joint_holder"}]},
+   {"id":"acc_02","type":"savings","name":"Rainy Day Saver","balance":{"amount":"3000.00","currency":"GBP"},"bonus_rate":"0.50"}]
+GET  /api/v1/accounts/acc_01/transactions?... resp {"items":[{"date":"2026-11-28","description":"CARD PAYMENT KETTLE & CRUMB","amount":"-108.80"}],"next_cursor":"MjA="}
+POST /api/v1/transfers req {"from_account":"acc_01","to_account":"acc_02","amount":"50.00","currency":"GBP","reference":"saving"}
+     resp {"id":"tr_8812","status":"completed"}
+PATCH /api/v1/customer/contact/email req {"new_email":"annA2@mail.heldout.example.test"}
+     resp {"pending_email":"annA2@mail.heldout.example.test","verification":"code_sent_to_new_email","step_up":"otp_required"}
+POST /api/v1/customer/contact/email/confirm req {"code":"<redacted>","otp_code":"<redacted>"}
+PUT  /api/v1/alerts/preferences req {"low_balance":{"enabled":true,"channel":"sms","threshold":"100.00"},"large_payment":{"enabled":true,"channel":"email"}}
+
+## UI text
+accounts page: "Everyday Current  £1,520.44" "Rainy Day Saver  £3,000.00  (bonus rate 0.50%)"
+               buttons: "Move money", "Statements", "Download transactions"
+/help/session-timeouts-explained : "For your security we end your online session after 10 minutes of inactivity."
+
+## JS bundle excerpts (/static/js/main.a7c03.js)
+"sessionTimeoutWarningSec":540 "/auth/step2" "otp_code" "remember_device" "pending_email"

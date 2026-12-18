@@ -1,0 +1,147 @@
+# inbox census - controlled mailbox A-attacker - message 2 of 3
+# Per-user values are redacted to [charset:length#kNN]; kNN is a run-local id (same id = same value,
+# see ../token-reuse.tsv). [mbox:<label>] = our own mail.tm address. No link in this file was opened/fetched.
+From: Instant Gaming <noreply@email.instant-gaming.com>
+To: [mbox:A-attacker]
+Subject: Resetting your password
+Date (mail.tm received): 2026-12-09T17:34:40+00:00
+Message-ID: <[d:14#k43].[hex:16#k44]@email.instant-gaming.com>
+X-Mailgun-Tag: lostpassword
+X-Mailgun-Track-Clicks: false
+Return-Path: <bounce+[hex:6#k35].[hex:6#k02]-[mbox-local:A-attacker]=[mbox-domain]@email.instant-gaming.com>  (VERP: recipient address embedded)
+X-Mailgun-Sid: [alnum:67#k36]= decodes-> JSON[[hex:5#k37], [mbox:A-attacker], [hex:6#k02]] embeds=['email(plain,b64)', 'email(plain,b64url)']
+X-Mailgun-Sending-Ip: 159.112.245.220  (Mailgun sending IP - infrastructure, not personal)
+Received: from/by v5220.v5c003fb2.use4.send.mailgun.net in.mail.tm || from/by [hex:64]
+DKIM-Signature: d=email.instant-gaming.com; s=krs; h=Content-Transfer-Encoding: Content-Type: Message-Id: To: To: From: From: Subject: Subject: Mime-Version: Date: Sender: Sender
+Content-Type: text/html; charset="utf-8"
+Header names present: Delivered-To, Return-Path, Received, DKIM-Signature, X-Mailgun-Sid, Received, X-Mailgun-Sending-Ip, Sender, Date, Mime-Version, Subject, From, To, X-Mailgun-Tag, X-Mailgun-Track-Clicks, Message-Id, Content-Type, Content-Transfer-Encoding
+List-Unsubscribe header: ABSENT
+Body source: mail.tm `text` field (derived by mail.tm from the html; source is text/html only); size=28619B
+
+== LINKS (30 distinct, document order; html attributes + text part + headers) ==
+L1  purpose=homepage  where=html:a@href,text
+    http://www.instant-gaming.com/
+L2  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/logo-email.png?v=3
+L3  purpose=password-reset  where=html:a@href,text  anchor="Change my password"
+    https://www.instant-gaming.com/en/lost-password/[uid(A):8d]-[alnum:32#k38].[d:10#k39]/?utm_source=email&utm_medium=transactional&utm_campaign=lost_password
+    token uid [d:8]: IS own account uid (A-attacker)
+    token k38 [alnum:32] [a-zA-Z0-9] role=password-reset path token mails=A2 embeds=[]
+    token k39 [d:10] [0-9] role=password-reset trailing number (epoch) mails=A2 embeds=['epoch value = received -1 s', 'epoch-ts(decimal,raw)']
+L4  purpose=discord-invite-redirect(IG)  where=html:a@href,text
+    https://www.instant-gaming.com/discord/
+L5  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-discord.png?v=3
+L6  purpose=social  where=html:a@href,text
+    https://x.com/InstantGaming
+L7  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-xcom.png?v=3
+L8  purpose=social  where=html:a@href,text
+    https://www.instagram.com/instantgamingen/
+L9  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-instagram.png?v=3
+L10  purpose=social  where=html:a@href,text
+    https://www.youtube.com/@InstantGamingOfficial
+L11  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-youtube.png?v=3
+L12  purpose=social  where=html:a@href,text
+    https://www.twitch.tv/instantgamingen
+L13  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-twitch.png?v=3
+L14  purpose=social  where=html:a@href,text
+    https://www.facebook.com/Instant.Gaming
+L15  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-facebook.png?v=3
+L16  purpose=browser-extension-store  where=html:a@href,text
+    https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne
+L17  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-extension.png?v=3
+L18  purpose=app-store  where=html:a@href,text
+    https://play.google.com/store/apps/details?id=com.instantgaming.android
+L19  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-google-store.png?v=3
+L20  purpose=app-store  where=html:a@href,text
+    https://apps.apple.com/app/instant-gaming/id1199040135
+L21  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/icon-apple-store.png?v=3
+L22  purpose=news-site  where=html:a@href,text  anchor="IG News"
+    http://news.instant-gaming.com
+L23  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/email-news-logo.png?v=4
+L24  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/news-footer.png?v=4
+L25  purpose=discord-invite-redirect(IG)  where=html:a@href,text  anchor="IG Discord"
+    http://www.instant-gaming.com/discord
+L26  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/discord-footer-icon.png?v=2
+L27  purpose=image/asset  where=html:img@src,text
+    https://www.instant-gaming.com/themes/igv2/images/emails/discord-footer-gems.png?v=2
+L28  purpose=mailgun-open-tracking  where=html:img@src,text
+    https://email.email.instant-gaming.com/o/[b64url:190#k40]
+    decoded offline (whole:b64url->142B zlib->170B eof=True tail=0B): d=[hex:6#k02]&e=[d:10#k41]&h=[hex:32#k42]&i=<[d:14#k43].[hex:16#k44]@email.instant-gaming.com>&r=[mbox:A-attacker]&t=lostpassword&v=2
+    token k02 [hex:6] [a-z0-9] role=mailgun payload d (sending-domain id) mails=A1,A2,A3,B1,B2 embeds=[]
+    token k41 [d:10] [0-9] role=mailgun payload e (epoch) mails=A2 embeds=['epoch value = received +0 s', 'epoch-ts(decimal,raw)']
+    token k42 [hex:32] [a-z0-9] role=mailgun payload h (per-link signature) mails=A2 embeds=[]
+    token k43 [d:14] [0-9] role=mailgun payload i (Message-ID) timestamp part mails=A2 embeds=['datetime (14-digit Y-M-D h:m:s) = received +0 s']
+    token k44 [hex:16] [a-z0-9] role=mailgun payload i (Message-ID) random part mails=A2 embeds=[]
+    token k07 [email] [a-z0-9.@] role=mailgun payload r (recipient address) mails=A1,A2,A3 embeds=[]
+    token k40 [b64url:190] [a-zA-Z0-9_-] role=mailgun /o/ open path token mails=A2 embeds=['email(plain,b64url+zlib)', 'epoch-ts(decimal,b64url+zlib)']
+L29  purpose=html-boilerplate(doctype/xmlns)  where=tool-extract
+    http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd
+L30  purpose=html-boilerplate(doctype/xmlns)  where=tool-extract
+    http://www.w3.org/1999/xhtml
+
+== BODY (redacted) ==
+Instant Gaming
+[https://www.instant-gaming.com/themes/igv2/images/emails/logo-email.png?v=3]
+http://www.instant-gaming.com/
+
+PASSWORD RESET REQUEST
+
+You received this message because a reset password for your user account has
+been requested.
+
+If you have not requested a password reset, please IGNORE and DELETE this email.
+Continue only if you want to have your password reset
+
+Change my password
+[https://www.instant-gaming.com/en/lost-password/[uid(A):8d]-[alnum:32#k38].[d:10#k39]/?utm_source=email&utm_medium=transactional&utm_campaign=lost_password]
+Discord
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-discord.png?v=3]
+https://www.instant-gaming.com/discord/ Twitter
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-xcom.png?v=3]
+https://x.com/InstantGaming Instagram
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-instagram.png?v=3]
+https://www.instagram.com/instantgamingen/ Youtube
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-youtube.png?v=3]
+https://www.youtube.com/@InstantGamingOfficial
+Twitch
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-twitch.png?v=3]
+https://www.twitch.tv/instantgamingen Facebook
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-facebook.png?v=3]
+https://www.facebook.com/Instant.Gaming extension
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-extension.png?v=3]
+https://chrome.google.com/webstore/detail/instant-gaming/lbnoedlobifdhbpjkcfhcbdcjhampmne
+Instant Gaming App Google Store
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-google-store.png?v=3]
+https://play.google.com/store/apps/details?id=com.instantgaming.android Instant
+Gaming App Apple Store
+[https://www.instant-gaming.com/themes/igv2/images/emails/icon-apple-store.png?v=3]
+https://apps.apple.com/app/instant-gaming/id1199040135
+
+[https://www.instant-gaming.com/themes/igv2/images/emails/email-news-logo.png?v=4]
+http://news.instant-gaming.com Video games news on PC and consoles
+[https://www.instant-gaming.com/themes/igv2/images/emails/news-footer.png?v=4]
+http://news.instant-gaming.com IG News [http://news.instant-gaming.com]
+
+[https://www.instant-gaming.com/themes/igv2/images/emails/discord-footer-icon.png?v=2]
+http://www.instant-gaming.com/discord You want to be part of a great +400 000
+gamers family? Join our Discord server and share amazing moments with us!
+[https://www.instant-gaming.com/themes/igv2/images/emails/discord-footer-gems.png?v=2]
+http://www.instant-gaming.com/discord IG Discord
+[http://www.instant-gaming.com/discord]
+
+Aliasing DMCC Office 1204, Jumeirah Business Center 3Cluster Y, Jumeirah Lakes
+Towers, UAE
+
+[https://email.email.instant-gaming.com/o/[b64url:190#k40]]

@@ -1,0 +1,76 @@
+# surface — www.dailyquill.heldout.example.test (news site) + cms.dailyquill.heldout.example.test (editorial CMS)
+# pass: logged-out (www) + editor A and contributor B (controlled CMS users)  2026-12-14
+
+## routes — public site
+GET  https://www.dailyquill.heldout.example.test/ -> 200
+GET  https://www.dailyquill.heldout.example.test/news/2026/12/coupon-scams-target-holiday-shoppers -> 200
+GET  https://www.dailyquill.heldout.example.test/news/2026/12/subscription-fatigue-hits-streaming-giants -> 200
+GET  https://www.dailyquill.heldout.example.test/news/2026/12/checkout-free-stores-expand-to-suburbs -> 200
+GET  https://www.dailyquill.heldout.example.test/news/2026/12/hackers-abuse-webhooks-to-exfiltrate-data -> 200
+GET  https://www.dailyquill.heldout.example.test/news/2026/12/two-factor-codes-intercepted-in-sim-swap-ring -> 200
+GET  https://www.dailyquill.heldout.example.test/search?s=budget&category=politics&orderby=date -> 200
+POST https://www.dailyquill.heldout.example.test/api/cms/v2/comments -> 201
+GET  https://www.dailyquill.heldout.example.test/api/cms/v2/posts?per_page=10&page=2&categories=4 -> 200
+GET  https://www.dailyquill.heldout.example.test/api/cms/v2/posts/88120 -> 200
+
+## routes — CMS
+GET  https://cms.dailyquill.heldout.example.test/ -> 302 Location: /cms/login?redirect_to=%2Fcms%2Fadmin%2F
+GET  https://cms.dailyquill.heldout.example.test/cms/login -> 200
+POST https://cms.dailyquill.heldout.example.test/cms/login -> 302 Location: /cms/admin/
+GET  https://cms.dailyquill.heldout.example.test/cms/login?action=lostpassword -> 200
+GET  https://cms.dailyquill.heldout.example.test/cms/admin/ -> 200
+GET  https://cms.dailyquill.heldout.example.test/cms/admin/posts/new -> 200
+POST https://cms.dailyquill.heldout.example.test/api/cms/v2/posts -> 201
+POST https://cms.dailyquill.heldout.example.test/api/cms/v2/media -> 201
+POST https://cms.dailyquill.heldout.example.test/api/cms/v2/oembed/proxy -> 200
+GET  https://cms.dailyquill.heldout.example.test/cms/admin/users -> 200
+POST https://cms.dailyquill.heldout.example.test/api/cms/v2/users/1207 -> 200
+POST https://cms.dailyquill.heldout.example.test/cms/admin/users/1207/switch -> 302 Location: /cms/admin/   (editor A only; contributor B -> 403)
+GET  https://cms.dailyquill.heldout.example.test/cms/admin/tools/export -> 200
+GET  https://cms.dailyquill.heldout.example.test/cms/admin/tools/export/download?content=posts&format=xml -> 200
+POST https://cms.dailyquill.heldout.example.test/cms/admin/tools/import -> 200
+GET  https://cms.dailyquill.heldout.example.test/cms/admin/settings/discussion -> 200
+GET  https://cms.dailyquill.heldout.example.test/cms/admin/comments?status=pending -> 200
+
+## response headers
+POST /cms/login
+  HTTP/1.1 302 Found
+  Set-Cookie: quill_logged_in_6d1f=editorA%7C1734...%7Credacted; path=/cms; secure; HttpOnly
+  Set-Cookie: quill_sec_6d1f=editorA%7C1734...%7Credacted; path=/cms/admin; secure; HttpOnly
+POST /cms/admin/users/1207/switch
+  Set-Cookie: quill_switched_from=editorA%7Credacted; path=/cms; secure; HttpOnly
+GET /cms/admin/tools/export/download?content=posts&format=xml
+  Content-Type: application/xml; charset=UTF-8
+  Content-Disposition: attachment; filename=dailyquill.export.2026-12-14.xml
+
+## form fields
+/cms/login            : log, pwd, [x] rememberme ; link "Lost your password?"
+lostpassword          : user_login
+post editor           : title, content (block editor: paragraph / heading / image / embed / HTML block), excerpt, categories, status (draft/pending/publish)
+media library         : "Upload files" <input type=file multiple accept="image/*,video/mp4,application/pdf">
+embed block           : "Paste a link to embed (YouTube, X, Instagram, any page)"
+users list            : columns Username / Name / Role ; row actions "Edit", "Switch to"  ; filter: Administrator / Editor / Author / Contributor / Subscriber
+user edit             : role <select> Administrator|Editor|Author|Contributor|Subscriber
+tools/import          : "Import posts from an export file (.xml)" <input type=file accept=".xml">
+settings/discussion   : [x] Email me whenever anyone posts a comment ; [x] A comment is held for moderation
+public comment form   : author, email, comment ; button "Post Comment"
+
+## JSON bodies
+POST /api/cms/v2/posts req {"title":"Budget leaks","content":"<!-- block:paragraph --><p>Draft…</p>","status":"draft"}
+POST /api/cms/v2/media  content-type: multipart/form-data
+  Content-Disposition: form-data; name="file"; filename="front.jpg"  Content-Type: image/jpeg
+  resp {"id":5531,"source_url":"https://www.dailyquill.heldout.example.test/content/uploads/2026/12/front.jpg","mime_type":"image/jpeg"}
+POST /api/cms/v2/oembed/proxy req {"url":"https://video.heldout.example.test/watch?v=abc"}
+  resp {"type":"video","title":"Council meeting live","thumbnail_url":"https://video.heldout.example.test/t/abc.jpg","html":"<iframe …>"}
+POST /api/cms/v2/users/1207 req {"roles":["author"]}  resp {"id":1207,"name":"Contributor B","roles":["author"]}
+POST /api/cms/v2/comments req {"post":88120,"author_name":"Reader","content":"<p>Great piece</p>"} resp {"id":9912,"status":"hold"}
+GET  /api/cms/v2/posts/88120 resp {"id":88120,"title":{"rendered":"Coupon scams target holiday shoppers"},
+       "content":{"rendered":"<p>Fraudsters are emailing fake coupon codes and gift-card offers… victims are asked to reset their password on a lookalike page…</p>"}}
+
+## UI text
+CMS admin sidebar: Dashboard · Posts · Media · Pages · Comments (3) · Users · Tools · Settings
+CMS banner after switch: "You are now logged in as Contributor B. Switch back to Editor A"
+public article footer: "Subscribe to our free morning briefing" (email signup handled by third-party list host)
+
+## JS bundle excerpts (cms: /cms/admin/js/editor.min.js)
+"/api/cms/v2/oembed/proxy" "/api/cms/v2/media" "dangerouslySetInnerHTML" "core/html" "core/embed"

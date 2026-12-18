@@ -1,0 +1,25 @@
+HTTP/1.1 200 Connection established
+
+HTTP/1.1 405 Method Not Allowed
+Date: Fri, 11 Dec 2026 17:30:46 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 134
+Connection: keep-alive
+allow: POST
+Cache-Control: no-store
+content-security-policy: default-src 'none'; frame-ancestors 'none'
+cross-origin-resource-policy: same-site
+referrer-policy: no-referrer
+Server: cloudflare
+strict-transport-security: max-age=63072000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-railway-request-id: gtM7AkSoSaecyKu_8Hk9cQ
+x-request-id: 7d74e247640794e0409cf022
+x-hikari-trace: cdg1.e9jw
+x-railway-edge: cdg1
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=QgKAM.qGJT1s1tKDhZk0lhpX72rcv9mKNSFb78Nd8hk-1797010246.7884355-1.0.1.1-o_wMorzcwI2VmMmMJDnLHy0xzA0KXF74GaahldFCsRkzcxBTa41Qs5J2s9lA0LXQPvuvybXCx4iFV7AnHaivaHXQvaHU1vTVB_UxEFXwr.G0Pd8dA_NeIph4ZqUs52wZ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Fri, 11 Dec 2026 18:00:46 GMT
+CF-RAY: a686381a691a0b96-MRS
+alt-svc: h3=":443"; ma=86400
+

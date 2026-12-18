@@ -1,0 +1,19 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 301 
+date: Mon, 14 Dec 2026 16:09:52 GMT
+content-type: text/html; charset=UTF-8
+location: https://www.instant-gaming.com/en/10754-buy-xenonauts-2-pc-game-steam/
+server: cloudflare
+x-ig-cacheable: 1
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+vary: Accept-Encoding
+alt-svc: h3=":443"; ma=86400
+cache-control: public, max-age=30
+expires: Mon, 14 Dec 2026 16:10:22 GMT
+cf-cache-status: MISS
+set-cookie: __cf_bm=DLZIYElx6kK33WDZqTjcKD5hWsFCZI8QSE2szW63J8k-1797264592.7890644-1.0.1.1-jD9MbNNfEMcY7k05kkLAbAlZMMe6uBPVqYzlMCU1fbxJN86colYMOx1LO73OdWJytClC8PUcWFEBJolKSP7uPGVaIT1danuXB2_yLX..luZxXq5G.ciioTWTivBPvVQo; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Mon, 14 Dec 2026 16:39:52 GMT
+cf-ray: a69e79b8eb78e28d-MRS
+

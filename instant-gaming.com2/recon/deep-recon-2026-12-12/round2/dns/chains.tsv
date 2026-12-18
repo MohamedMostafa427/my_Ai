@@ -1,0 +1,227 @@
+host	resolver	chain	terminal	status
+01net.instant-gaming.com	1.1.1.1	01net.instant-gaming.com	NODATA(01net.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+01net.instant-gaming.com	8.8.8.8	01net.instant-gaming.com	NODATA(01net.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+_dmarc.instant-gaming.com	1.1.1.1	_dmarc.instant-gaming.com	NODATA(_dmarc.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+_dmarc.instant-gaming.com	8.8.8.8	_dmarc.instant-gaming.com	NODATA(_dmarc.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+admin.igstaff.com	1.1.1.1	admin.igstaff.com	NXDOMAIN(admin.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+admin.igstaff.com	8.8.8.8	admin.igstaff.com	NXDOMAIN(admin.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+ads.instant-gaming.com	1.1.1.1	ads.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+ads.instant-gaming.com	8.8.8.8	ads.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+airflow-old.ig.team	1.1.1.1	airflow-old.ig.team	NXDOMAIN(airflow-old.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+airflow-old.ig.team	8.8.8.8	airflow-old.ig.team	NXDOMAIN(airflow-old.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+airflow.ig.team	1.1.1.1	airflow.ig.team	NXDOMAIN(airflow.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+airflow.ig.team	8.8.8.8	airflow.ig.team	NXDOMAIN(airflow.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+airflow.igstaff.com	1.1.1.1	airflow.igstaff.com	NXDOMAIN(airflow.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+airflow.igstaff.com	8.8.8.8	airflow.igstaff.com	NXDOMAIN(airflow.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+airflow2.ig.team	1.1.1.1	airflow2.ig.team	NXDOMAIN(airflow2.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+airflow2.ig.team	8.8.8.8	airflow2.ig.team	NXDOMAIN(airflow2.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+api.instant-gaming.com	1.1.1.1	api.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+api.instant-gaming.com	8.8.8.8	api.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+auth.fb-analytics.com	1.1.1.1	auth.fb-analytics.com	NXDOMAIN(auth.fb-analytics.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=fb-analytics.com
+auth.fb-analytics.com	8.8.8.8	auth.fb-analytics.com	NXDOMAIN(auth.fb-analytics.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=fb-analytics.com
+auth.instant-gaming.com	1.1.1.1	auth.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+auth.instant-gaming.com	8.8.8.8	auth.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+auth.staging.instant-gaming.com	1.1.1.1	auth.staging.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com;wildcard_suspect=*.staging.instant-gaming.com
+auth.staging.instant-gaming.com	8.8.8.8	auth.staging.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com;wildcard_suspect=*.staging.instant-gaming.com
+bastien-26032024.instant-gaming.com	1.1.1.1	bastien-26032024.instant-gaming.com	NODATA(bastien-26032024.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+bastien-26032024.instant-gaming.com	8.8.8.8	bastien-26032024.instant-gaming.com	NODATA(bastien-26032024.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+bastien-network-tmp.instant-gaming.com	1.1.1.1	bastien-network-tmp.instant-gaming.com	NODATA(bastien-network-tmp.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+bastien-network-tmp.instant-gaming.com	8.8.8.8	bastien-network-tmp.instant-gaming.com	NODATA(bastien-network-tmp.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+battleroyal.igstaff.com	1.1.1.1	battleroyal.igstaff.com	NXDOMAIN(battleroyal.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+battleroyal.igstaff.com	8.8.8.8	battleroyal.igstaff.com	NXDOMAIN(battleroyal.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+cc.ig.team	1.1.1.1	cc.ig.team	NXDOMAIN(cc.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+cc.ig.team	8.8.8.8	cc.ig.team	NXDOMAIN(cc.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+cc.igstaff.com	1.1.1.1	cc.igstaff.com	NXDOMAIN(cc.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+cc.igstaff.com	8.8.8.8	cc.igstaff.com	NXDOMAIN(cc.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+cftest.staging.igstaff.com	1.1.1.1	cftest.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+cftest.staging.igstaff.com	8.8.8.8	cftest.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+clutch.instant-gaming.com	1.1.1.1	clutch.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+clutch.instant-gaming.com	8.8.8.8	clutch.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+consent-api.instant-gaming.com	1.1.1.1	consent-api.instant-gaming.com > ghs.googlehosted.com	A=192.178.204.121;AAAA=2a00:1450:4025:2403::79	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=googlehosted.com;hops=ghs.googlehosted.com:ADDR
+consent-api.instant-gaming.com	8.8.8.8	consent-api.instant-gaming.com > ghs.googlehosted.com	A=192.178.204.121;AAAA=2a00:1450:4025:2405::79	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=googlehosted.com;hops=ghs.googlehosted.com:ADDR
+consent-api.staging.instant-gaming.com	1.1.1.1	consent-api.staging.instant-gaming.com > ghs.googlehosted.com	A=192.178.203.121;AAAA=2a00:1450:4025:2401::79	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=googlehosted.com;hops=ghs.googlehosted.com:ADDR
+consent-api.staging.instant-gaming.com	8.8.8.8	consent-api.staging.instant-gaming.com > ghs.googlehosted.com	A=192.178.204.121;AAAA=2a00:1450:4025:2405::79	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=googlehosted.com;hops=ghs.googlehosted.com:ADDR
+dev-8266-show-sales-previous-days.staging.igstaff.com	1.1.1.1	dev-8266-show-sales-previous-days.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+dev-8266-show-sales-previous-days.staging.igstaff.com	8.8.8.8	dev-8266-show-sales-previous-days.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+divi-25032024.instant-gaming.com	1.1.1.1	divi-25032024.instant-gaming.com	NODATA(divi-25032024.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+divi-25032024.instant-gaming.com	8.8.8.8	divi-25032024.instant-gaming.com	NODATA(divi-25032024.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+divi-network-tmp.instant-gaming.com	1.1.1.1	divi-network-tmp.instant-gaming.com	NODATA(divi-network-tmp.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+divi-network-tmp.instant-gaming.com	8.8.8.8	divi-network-tmp.instant-gaming.com	NODATA(divi-network-tmp.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+divi.instant-gaming.com	1.1.1.1	divi.instant-gaming.com	NODATA(divi.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+divi.instant-gaming.com	8.8.8.8	divi.instant-gaming.com	NODATA(divi.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+dmarc.instant-gaming.com	1.1.1.1	dmarc.instant-gaming.com	NODATA(dmarc.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+dmarc.instant-gaming.com	8.8.8.8	dmarc.instant-gaming.com	NODATA(dmarc.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+email.email.instant-gaming.com	1.1.1.1	email.email.instant-gaming.com > mailgun.org	A=34.102.239.211	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.);soa_zone=mailgun.org;hops=mailgun.org:ADDR
+email.email.instant-gaming.com	8.8.8.8	email.email.instant-gaming.com > mailgun.org	A=34.110.180.34	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.);soa_zone=mailgun.org;hops=mailgun.org:ADDR
+email.instant-gaming.com	1.1.1.1	email.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(15 mxa.mailgun.org.,15 mxb.mailgun.org.,20 rx1.sparkpostmail.com.,20 rx2.sparkpostmail.com.,20 rx3.sparkpostmail.com.);soa_zone=instant-gaming.com
+email.instant-gaming.com	8.8.8.8	email.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(20 rx2.sparkpostmail.com.,20 rx1.sparkpostmail.com.,15 mxb.mailgun.org.,20 rx3.sparkpostmail.com.,15 mxa.mailgun.org.);soa_zone=instant-gaming.com
+email.n.instant-gaming.com	1.1.1.1	email.n.instant-gaming.com > mailgun.org	A=34.102.239.211	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.);soa_zone=mailgun.org;hops=mailgun.org:ADDR
+email.n.instant-gaming.com	8.8.8.8	email.n.instant-gaming.com > mailgun.org	A=34.110.180.34	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(via-CNAME@mailgun.org:10 mxb.mailgun.org.,via-CNAME@mailgun.org:10 mxa.mailgun.org.);soa_zone=mailgun.org;hops=mailgun.org:ADDR
+email.news.instant-gaming.com	1.1.1.1	email.news.instant-gaming.com > mailgun.org	A=34.102.239.211	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.);soa_zone=mailgun.org;hops=mailgun.org:ADDR
+email.news.instant-gaming.com	8.8.8.8	email.news.instant-gaming.com > mailgun.org	A=34.110.180.34	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(via-CNAME@mailgun.org:10 mxb.mailgun.org.,via-CNAME@mailgun.org:10 mxa.mailgun.org.);soa_zone=mailgun.org;hops=mailgun.org:ADDR
+email.test-email.instant-gaming.com	1.1.1.1	email.test-email.instant-gaming.com > mailgun.org	A=34.102.239.211	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(via-CNAME@mailgun.org:10 mxa.mailgun.org.,via-CNAME@mailgun.org:10 mxb.mailgun.org.);soa_zone=mailgun.org;hops=mailgun.org:ADDR
+email.test-email.instant-gaming.com	8.8.8.8	email.test-email.instant-gaming.com > mailgun.org	A=34.110.180.34	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(via-CNAME@mailgun.org:10 mxb.mailgun.org.,via-CNAME@mailgun.org:10 mxa.mailgun.org.);soa_zone=mailgun.org;hops=mailgun.org:ADDR
+emailing.instant-gaming.com	1.1.1.1	emailing.instant-gaming.com	NODATA(emailing.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+emailing.instant-gaming.com	8.8.8.8	emailing.instant-gaming.com	NODATA(emailing.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+etcwmg.instant-gaming.com	1.1.1.1	etcwmg.instant-gaming.com	NODATA(etcwmg.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+etcwmg.instant-gaming.com	8.8.8.8	etcwmg.instant-gaming.com	NODATA(etcwmg.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+fb-analytics.com	1.1.1.1	fb-analytics.com	A=104.21.90.200,172.67.161.19	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR;soa_zone=fb-analytics.com
+fb-analytics.com	8.8.8.8	fb-analytics.com	A=104.21.90.200,172.67.161.19	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR;soa_zone=fb-analytics.com
+footest.instant-gaming.com	1.1.1.1	footest.instant-gaming.com	NODATA(footest.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+footest.instant-gaming.com	8.8.8.8	footest.instant-gaming.com	NODATA(footest.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+fps.instant-gaming.com	1.1.1.1	fps.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+fps.instant-gaming.com	8.8.8.8	fps.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+gaming-cdn.com	1.1.1.1	gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR;soa_zone=gaming-cdn.com
+gaming-cdn.com	8.8.8.8	gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR;soa_zone=gaming-cdn.com
+gitlab-registry.ig.team	1.1.1.1	gitlab-registry.ig.team > gitlab.ig.team	A=193.19.211.29	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=ig.team;hops=gitlab.ig.team:ADDR
+gitlab-registry.ig.team	8.8.8.8	gitlab-registry.ig.team > gitlab.ig.team	A=193.19.211.29	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=ig.team;hops=gitlab.ig.team:ADDR
+gitlab.ig.team	1.1.1.1	gitlab.ig.team	A=193.19.211.29	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=ig.team
+gitlab.ig.team	8.8.8.8	gitlab.ig.team	A=193.19.211.29	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=ig.team
+gitlab.igstaff.com	1.1.1.1	gitlab.igstaff.com	A=193.19.211.29	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+gitlab.igstaff.com	8.8.8.8	gitlab.igstaff.com	A=193.19.211.29	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+ig-httpd.ig.ig-prod.instant-gaming.com	1.1.1.1	ig-httpd.ig.ig-prod.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+ig-httpd.ig.ig-prod.instant-gaming.com	8.8.8.8	ig-httpd.ig.ig-prod.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+ig.team	1.1.1.1	ig.team	A=89.149.243.151	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR;soa_zone=ig.team
+ig.team	8.8.8.8	ig.team	A=89.149.243.151	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR;soa_zone=ig.team
+igstaff.com	1.1.1.1	igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR;soa_zone=igstaff.com
+igstaff.com	8.8.8.8	igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR;soa_zone=igstaff.com
+img.fb-analytics.com	1.1.1.1	img.fb-analytics.com	A=104.21.90.200,172.67.161.19	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=fb-analytics.com
+img.fb-analytics.com	8.8.8.8	img.fb-analytics.com	A=104.21.90.200,172.67.161.19	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=fb-analytics.com
+instant-gaming.com	1.1.1.1	instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR(10 aspmx.l.google.com.,20 alt1.aspmx.l.google.com.,30 alt2.aspmx.l.google.com.,40 aspmx2.googlemail.com.,50 aspmx3.googlemail.com.);soa_zone=instant-gaming.com
+instant-gaming.com	8.8.8.8	instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR(cut:bob.ns.cloudflare.com,gail.ns.cloudflare.com);MX=NOERROR(40 aspmx2.googlemail.com.,30 alt2.aspmx.l.google.com.,50 aspmx3.googlemail.com.,10 aspmx.l.google.com.,20 alt1.aspmx.l.google.com.);soa_zone=instant-gaming.com
+int.igstaff.com	1.1.1.1	int.igstaff.com	NXDOMAIN(int.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+int.igstaff.com	8.8.8.8	int.igstaff.com	NXDOMAIN(int.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+local.instant-gaming.com	1.1.1.1	local.instant-gaming.com	NODATA(local.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+local.instant-gaming.com	8.8.8.8	local.instant-gaming.com	NODATA(local.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+m.igstaff.com	1.1.1.1	m.igstaff.com	NXDOMAIN(m.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+m.igstaff.com	8.8.8.8	m.igstaff.com	NXDOMAIN(m.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+metabase-old.ig.team	1.1.1.1	metabase-old.ig.team	NXDOMAIN(metabase-old.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+metabase-old.ig.team	8.8.8.8	metabase-old.ig.team	NXDOMAIN(metabase-old.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+metabase.ig.team	1.1.1.1	metabase.ig.team	NXDOMAIN(metabase.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+metabase.ig.team	8.8.8.8	metabase.ig.team	NXDOMAIN(metabase.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+metabase.igstaff.com	1.1.1.1	metabase.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+metabase.igstaff.com	8.8.8.8	metabase.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+metabase2.ig.team	1.1.1.1	metabase2.ig.team	NXDOMAIN(metabase2.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+metabase2.ig.team	8.8.8.8	metabase2.ig.team	NXDOMAIN(metabase2.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+metabase23.ig.team	1.1.1.1	metabase23.ig.team	NXDOMAIN(metabase23.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+metabase23.ig.team	8.8.8.8	metabase23.ig.team	NXDOMAIN(metabase23.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+mlflow.igstaff.com	1.1.1.1	mlflow.igstaff.com	NXDOMAIN(mlflow.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+mlflow.igstaff.com	8.8.8.8	mlflow.igstaff.com	NXDOMAIN(mlflow.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+mm41q-nope-8813.igstaff.com	1.1.1.1	mm41q-nope-8813.igstaff.com	NXDOMAIN(mm41q-nope-8813.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+mm41q-nope-8813.igstaff.com	8.8.8.8	mm41q-nope-8813.igstaff.com	NXDOMAIN(mm41q-nope-8813.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+n.instant-gaming.com	1.1.1.1	n.instant-gaming.com	NODATA(n.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(15 mxa.mailgun.org.,15 mxb.mailgun.org.);soa_zone=instant-gaming.com
+n.instant-gaming.com	8.8.8.8	n.instant-gaming.com	NODATA(n.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(15 mxb.mailgun.org.,15 mxa.mailgun.org.);soa_zone=instant-gaming.com
+n2.instant-gaming.com	1.1.1.1	n2.instant-gaming.com	NODATA(n2.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+n2.instant-gaming.com	8.8.8.8	n2.instant-gaming.com	NODATA(n2.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+n3.instant-gaming.com	1.1.1.1	n3.instant-gaming.com	NODATA(n3.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+n3.instant-gaming.com	8.8.8.8	n3.instant-gaming.com	NODATA(n3.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+n8n.ig.team	1.1.1.1	n8n.ig.team	NXDOMAIN(n8n.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+n8n.ig.team	8.8.8.8	n8n.ig.team	NXDOMAIN(n8n.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+n8n.igstaff.com	1.1.1.1	n8n.igstaff.com	NXDOMAIN(n8n.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+n8n.igstaff.com	8.8.8.8	n8n.igstaff.com	NXDOMAIN(n8n.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+news.instant-gaming.com	1.1.1.1	news.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(10 mxa.mailgun.org.,10 mxb.mailgun.org.);soa_zone=instant-gaming.com
+news.instant-gaming.com	8.8.8.8	news.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(10 mxb.mailgun.org.,10 mxa.mailgun.org.);soa_zone=instant-gaming.com
+node-staging.ig.team	1.1.1.1	node-staging.ig.team	NXDOMAIN(node-staging.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+node-staging.ig.team	8.8.8.8	node-staging.ig.team	NXDOMAIN(node-staging.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+node-staging.igstaff.com	1.1.1.1	node-staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+node-staging.igstaff.com	8.8.8.8	node-staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+node-staging.staging.igstaff.com	1.1.1.1	node-staging.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+node-staging.staging.igstaff.com	8.8.8.8	node-staging.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+node.ig.team	1.1.1.1	node.ig.team	A=104.26.8.213,104.26.9.213,172.67.72.167;AAAA=2606:4700:20::681a:8d5,2606:4700:20::681a:9d5,2606:4700:20::ac43:48a7	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=ig.team
+node.ig.team	8.8.8.8	node.ig.team	A=104.26.8.213,104.26.9.213,172.67.72.167;AAAA=2606:4700:20::681a:8d5,2606:4700:20::681a:9d5,2606:4700:20::ac43:48a7	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=ig.team
+node.igstaff.com	1.1.1.1	node.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+node.igstaff.com	8.8.8.8	node.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+o1.n3.instant-gaming.com	1.1.1.1	o1.n3.instant-gaming.com	A=167.89.51.161	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+o1.n3.instant-gaming.com	8.8.8.8	o1.n3.instant-gaming.com	A=167.89.51.161	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+o1.news.instant-gaming.com	1.1.1.1	o1.news.instant-gaming.com	A=167.89.51.161	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+o1.news.instant-gaming.com	8.8.8.8	o1.news.instant-gaming.com	A=167.89.51.161	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+prod.ig.team	1.1.1.1	prod.ig.team	NXDOMAIN(prod.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+prod.ig.team	8.8.8.8	prod.ig.team	NXDOMAIN(prod.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+prometheus.prod.ig.team	1.1.1.1	prometheus.prod.ig.team	NXDOMAIN(prometheus.prod.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+prometheus.prod.ig.team	8.8.8.8	prometheus.prod.ig.team	NXDOMAIN(prometheus.prod.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+prometheus.staging.ig.team	1.1.1.1	prometheus.staging.ig.team	NXDOMAIN(prometheus.staging.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+prometheus.staging.ig.team	8.8.8.8	prometheus.staging.ig.team	NXDOMAIN(prometheus.staging.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+prometheus.staging.igstaff.com	1.1.1.1	prometheus.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+prometheus.staging.igstaff.com	8.8.8.8	prometheus.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+qq91zz-control.staging.gaming-cdn.com	1.1.1.1	qq91zz-control.staging.gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com;wildcard_suspect=*.staging.gaming-cdn.com
+qq91zz-control.staging.gaming-cdn.com	8.8.8.8	qq91zz-control.staging.gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com;wildcard_suspect=*.staging.gaming-cdn.com
+qqzz-nope-8821.staging.igstaff.com	1.1.1.1	qqzz-nope-8821.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+qqzz-nope-8821.staging.igstaff.com	8.8.8.8	qqzz-nope-8821.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+rancher.ig.team	1.1.1.1	rancher.ig.team	NXDOMAIN(rancher.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+rancher.ig.team	8.8.8.8	rancher.ig.team	NXDOMAIN(rancher.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+rancher2.ig.team	1.1.1.1	rancher2.ig.team	NXDOMAIN(rancher2.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+rancher2.ig.team	8.8.8.8	rancher2.ig.team	NXDOMAIN(rancher2.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+rancher2.igstaff.com	1.1.1.1	rancher2.igstaff.com	NXDOMAIN(rancher2.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+rancher2.igstaff.com	8.8.8.8	rancher2.igstaff.com	NXDOMAIN(rancher2.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+s1.gaming-cdn.com	1.1.1.1	s1.gaming-cdn.com	NXDOMAIN(s1.gaming-cdn.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=gaming-cdn.com
+s1.gaming-cdn.com	8.8.8.8	s1.gaming-cdn.com	NXDOMAIN(s1.gaming-cdn.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=gaming-cdn.com
+s1.instant-gaming.com	1.1.1.1	s1.instant-gaming.com	NODATA(s1.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+s1.instant-gaming.com	8.8.8.8	s1.instant-gaming.com	NODATA(s1.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+s1.local.gaming-cdn.com	1.1.1.1	s1.local.gaming-cdn.com	NXDOMAIN(s1.local.gaming-cdn.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=gaming-cdn.com
+s1.local.gaming-cdn.com	8.8.8.8	s1.local.gaming-cdn.com	NXDOMAIN(s1.local.gaming-cdn.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=gaming-cdn.com
+s2.gaming-cdn.com	1.1.1.1	s2.gaming-cdn.com	NXDOMAIN(s2.gaming-cdn.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=gaming-cdn.com
+s2.gaming-cdn.com	8.8.8.8	s2.gaming-cdn.com	NXDOMAIN(s2.gaming-cdn.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=gaming-cdn.com
+s2.instant-gaming.com	1.1.1.1	s2.instant-gaming.com	NODATA(s2.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+s2.instant-gaming.com	8.8.8.8	s2.instant-gaming.com	NODATA(s2.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+s3.gaming-cdn.com	1.1.1.1	s3.gaming-cdn.com	NXDOMAIN(s3.gaming-cdn.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=gaming-cdn.com
+s3.gaming-cdn.com	8.8.8.8	s3.gaming-cdn.com	NXDOMAIN(s3.gaming-cdn.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=gaming-cdn.com
+s3.instant-gaming.com	1.1.1.1	s3.instant-gaming.com	NODATA(s3.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+s3.instant-gaming.com	8.8.8.8	s3.instant-gaming.com	NODATA(s3.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+search.instant-gaming.com	1.1.1.1	search.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+search.instant-gaming.com	8.8.8.8	search.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+server.instant-gaming.com	1.1.1.1	server.instant-gaming.com	NODATA(server.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+server.instant-gaming.com	8.8.8.8	server.instant-gaming.com	NODATA(server.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+servers.instant-gaming.com	1.1.1.1	servers.instant-gaming.com	NODATA(servers.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+servers.instant-gaming.com	8.8.8.8	servers.instant-gaming.com	NODATA(servers.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+staart.igstaff.com	1.1.1.1	staart.igstaff.com	NXDOMAIN(staart.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+staart.igstaff.com	8.8.8.8	staart.igstaff.com	NXDOMAIN(staart.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+staging-news.instant-gaming.com	1.1.1.1	staging-news.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+staging-news.instant-gaming.com	8.8.8.8	staging-news.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+staging.fb-analytics.com	1.1.1.1	staging.fb-analytics.com	A=104.21.90.200,172.67.161.19	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=fb-analytics.com
+staging.fb-analytics.com	8.8.8.8	staging.fb-analytics.com	A=104.21.90.200,172.67.161.19	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=fb-analytics.com
+staging.gaming-cdn.com	1.1.1.1	staging.gaming-cdn.com	NODATA(staging.gaming-cdn.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com
+staging.gaming-cdn.com	8.8.8.8	staging.gaming-cdn.com	NODATA(staging.gaming-cdn.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com
+staging.ig.team	1.1.1.1	staging.ig.team	NXDOMAIN(staging.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+staging.ig.team	8.8.8.8	staging.ig.team	NXDOMAIN(staging.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+staging.igstaff.com	1.1.1.1	staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+staging.igstaff.com	8.8.8.8	staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com
+staging.instant-gaming.com	1.1.1.1	staging.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+staging.instant-gaming.com	8.8.8.8	staging.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+staging.news.instant-gaming.com	1.1.1.1	staging.news.instant-gaming.com	NODATA(staging.news.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+staging.news.instant-gaming.com	8.8.8.8	staging.news.instant-gaming.com	NODATA(staging.news.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+test-email.instant-gaming.com	1.1.1.1	test-email.instant-gaming.com	NODATA(test-email.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(10 mxa.mailgun.org.,10 mxb.mailgun.org.);soa_zone=instant-gaming.com
+test-email.instant-gaming.com	8.8.8.8	test-email.instant-gaming.com	NODATA(test-email.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR(10 mxb.mailgun.org.,10 mxa.mailgun.org.);soa_zone=instant-gaming.com
+tk.instant-gaming.com	1.1.1.1	tk.instant-gaming.com > tk-instant-gaming-com.wizaly.net	A=15.188.0.5,15.188.148.84	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=wizaly.net;hops=tk-instant-gaming-com.wizaly.net:ADDR
+tk.instant-gaming.com	8.8.8.8	tk.instant-gaming.com > tk-instant-gaming-com.wizaly.net	A=15.188.0.5,15.188.148.84	CNAME->RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=wizaly.net;hops=tk-instant-gaming-com.wizaly.net:ADDR
+track.instant-gaming.com	1.1.1.1	track.instant-gaming.com	NODATA(track.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+track.instant-gaming.com	8.8.8.8	track.instant-gaming.com	NODATA(track.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+ufo.instant-gaming.com	1.1.1.1	ufo.instant-gaming.com	NODATA(ufo.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+ufo.instant-gaming.com	8.8.8.8	ufo.instant-gaming.com	NODATA(ufo.instant-gaming.com)	NODATA;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+whw.igstaff.com	1.1.1.1	whw.igstaff.com	NXDOMAIN(whw.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+whw.igstaff.com	8.8.8.8	whw.igstaff.com	NXDOMAIN(whw.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+wildcard.staging.gaming-cdn.com	1.1.1.1	wildcard.staging.gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com;wildcard_suspect=*.staging.gaming-cdn.com
+wildcard.staging.gaming-cdn.com	8.8.8.8	wildcard.staging.gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com;wildcard_suspect=*.staging.gaming-cdn.com
+wildcard.staging.ig.team	1.1.1.1	wildcard.staging.ig.team	NXDOMAIN(wildcard.staging.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+wildcard.staging.ig.team	8.8.8.8	wildcard.staging.ig.team	NXDOMAIN(wildcard.staging.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+wildcard.staging.instant-gaming.com	1.1.1.1	wildcard.staging.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com;wildcard_suspect=*.staging.instant-gaming.com
+wildcard.staging.instant-gaming.com	8.8.8.8	wildcard.staging.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com;wildcard_suspect=*.staging.instant-gaming.com
+ww45.igstaff.com	1.1.1.1	ww45.igstaff.com	NXDOMAIN(ww45.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+ww45.igstaff.com	8.8.8.8	ww45.igstaff.com	NXDOMAIN(ww45.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+www.fb-analytics.com	1.1.1.1	www.fb-analytics.com	A=104.21.90.200,172.67.161.19	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=fb-analytics.com
+www.fb-analytics.com	8.8.8.8	www.fb-analytics.com	A=104.21.90.200,172.67.161.19	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=fb-analytics.com
+www.gaming-cdn.com	1.1.1.1	www.gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com
+www.gaming-cdn.com	8.8.8.8	www.gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com
+www.ig.team	1.1.1.1	www.ig.team	NXDOMAIN(www.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+www.ig.team	8.8.8.8	www.ig.team	NXDOMAIN(www.ig.team)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=ig.team
+www.igstaff.com	1.1.1.1	www.igstaff.com	NXDOMAIN(www.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+www.igstaff.com	8.8.8.8	www.igstaff.com	NXDOMAIN(www.igstaff.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=igstaff.com
+www.instant-gaming.com	1.1.1.1	www.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+www.instant-gaming.com	8.8.8.8	www.instant-gaming.com	A=104.18.4.124,104.18.5.124	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=instant-gaming.com
+zq7v3x-nope.fb-analytics.com	1.1.1.1	zq7v3x-nope.fb-analytics.com	NXDOMAIN(zq7v3x-nope.fb-analytics.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=fb-analytics.com
+zq7v3x-nope.fb-analytics.com	8.8.8.8	zq7v3x-nope.fb-analytics.com	NXDOMAIN(zq7v3x-nope.fb-analytics.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=fb-analytics.com
+zq7v3x-nope.staging.fb-analytics.com	1.1.1.1	zq7v3x-nope.staging.fb-analytics.com	NXDOMAIN(zq7v3x-nope.staging.fb-analytics.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=fb-analytics.com
+zq7v3x-nope.staging.fb-analytics.com	8.8.8.8	zq7v3x-nope.staging.fb-analytics.com	NXDOMAIN(zq7v3x-nope.staging.fb-analytics.com)	NXDOMAIN;A=NXDOMAIN;AAAA=NXDOMAIN;NS=NXDOMAIN;MX=NXDOMAIN;soa_zone=fb-analytics.com
+zq7v3x-nope.staging.gaming-cdn.com	1.1.1.1	zq7v3x-nope.staging.gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com;wildcard_suspect=*.staging.gaming-cdn.com
+zq7v3x-nope.staging.gaming-cdn.com	8.8.8.8	zq7v3x-nope.staging.gaming-cdn.com	A=104.18.14.72,104.18.15.72;AAAA=2606:4700::6812:e48,2606:4700::6812:f48	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=gaming-cdn.com;wildcard_suspect=*.staging.gaming-cdn.com
+zq7x9-control.staging.igstaff.com	1.1.1.1	zq7x9-control.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com
+zq7x9-control.staging.igstaff.com	8.8.8.8	zq7x9-control.staging.igstaff.com	A=104.26.6.4,104.26.7.4,172.67.74.124;AAAA=2606:4700:20::681a:604,2606:4700:20::681a:704,2606:4700:20::ac43:4a7c	RESOLVES;A=NOERROR;AAAA=NOERROR;NS=NOERROR;MX=NOERROR;soa_zone=igstaff.com;wildcard_suspect=*.staging.igstaff.com

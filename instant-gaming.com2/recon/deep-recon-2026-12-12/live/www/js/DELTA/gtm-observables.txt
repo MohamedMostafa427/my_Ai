@@ -1,0 +1,23 @@
+container_version	101
+tag_id	AW-863222517	2
+tag_id	G-GQL10ZG0DF	17
+tag_id	GTM-K27NW62	2
+tag_id	UA-32010245-2	2
+tag_functions	__aev:2,__awct:6,__awec:1,__baut:3,__c:1,__cl:1,__e:2,__f:1,__gaawe:16,__gas:1,__gclidw:1,__googtag:1,__html:13,__jsm:8,__paused:4,__remm:4,__sdl:1,__smm:1,__u:6,__v:68
+host	www.google.com	5
+host	www.googletagmanager.com	4
+host	static.ads-twitter.com	4
+host	cmodul.solutenetwork.com	2
+host	bzrcdn.openai.com	2
+host	www.redditstatic.com	2
+host	bat.bing.com	2
+host	connect.facebook.net	1
+host	analytics.tiktok.com	1
+host	adservice.google.com	1
+host	cct.google	1
+host	www.googleadservices.com	1
+host	pagead2.googlesyndication.com	1
+host	ad.doubleclick.net	1
+host	ade.googlesyndication.com	1
+host	www.youtube.com	1
+host	m.youtube.com	1

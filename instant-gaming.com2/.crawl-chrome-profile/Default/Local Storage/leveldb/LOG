@@ -1,0 +1,9 @@
+2026/12/15-16:26:32.593 5 Reusing MANIFEST /home/turb0/Targets/instant-gaming.com2/.crawl-chrome-profile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/12/15-16:26:32.596 5 Recovering log #4
+2026/12/15-16:26:32.596 5 Reusing old log /home/turb0/Targets/instant-gaming.com2/.crawl-chrome-profile/Default/Local Storage/leveldb/000004.log 
+2026/12/15-17:24:33.620 7 Level-0 table #8: started
+2026/12/15-17:24:33.622 7 Level-0 table #8: 9876 bytes OK
+2026/12/15-17:24:33.625 7 Delete type=0 #4
+2026/12/16-02:37:38.083 5 Level-0 table #10: started
+2026/12/16-02:37:38.087 5 Level-0 table #10: 11003 bytes OK
+2026/12/16-02:37:38.090 5 Delete type=0 #7

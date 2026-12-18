@@ -1,0 +1,25 @@
+# verbs.txt — server action verbs mined from `process:`/`process=` dispatch
+# source: recon/js-2026-12-10/www/*.js (news app uses REST paths, not process-verbs)
+# form A: POST body  process:'<verb>'   | form B: GET link ...?process=<verb>&...
+
+## === NET-NEW (NOT in inherited 43-verb list) ===
+downloadPartnerInvoice            GET  ?process=downloadPartnerInvoice&paymentId=<id>&v=<ts>   [partnership.js] -> partner invoice export; paymentId = IDOR candidate
+downloadGeneratedClicksFiltered   GET  ?process=downloadGeneratedClicksFiltered&timeParam=<val> [partnership.js] -> affiliate click-report export
+
+## === KNOWN verbs re-observed in this bundle set (subset of inherited list) ===
+activate_newsletter cartAdd cartMoveToWishlist cartUpdateQuantity change_rname
+confirm_disable_tfa_code confirm_tfa_code deleteBillingAddress deleteCard deletePaypalAgreement
+edit_user_data fetchMoreSales pagbrasil_card_authorize pagbrasil_oauth_token partnerPayment
+partner_register passkey_delete passkey_enroll_options passkey_enroll_verify passkey_login
+passkey_options passkey_register_options passkey_register_verify prelogin registerFromFacebook
+registerFromGoogle report revolut_saved_card_state saveBillingAddress selectBillingAddress
+switchPartner update_communication_settings update_news_settings update_profile_settings update_status
+update_wishlist_display update_wishlist_settings user_report validate_password
+
+## === NEWS app (Nuxt) — REST endpoints, not process-verbs (see endpoints.txt) ===
+# authentication/login  authentication/logout
+
+## === NOT server verbs — client-side method names bound to selectedProcess (noise) ===
+# setTimeParamToGetLastSalesFiltered / setTimeParamToGetGeneratedVisitsFiltered /
+# setTimeParamToGetGeneratedClicksFiltered  (set client-side from the partner filter dropdown;
+#   feed into the download* GET verbs above)

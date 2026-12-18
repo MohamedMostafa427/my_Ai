@@ -1,0 +1,8 @@
+host	class	provider	chain	reason
+consent-api.instant-gaming.com	takeover-suffix-cname	Google custom-domain front	consent-api.instant-gaming.com > ghs.googlehosted.com	cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)
+consent-api.staging.instant-gaming.com	takeover-suffix-cname	Google custom-domain front	consent-api.staging.instant-gaming.com > ghs.googlehosted.com	cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)
+email.email.instant-gaming.com	takeover-suffix-cname	Mailgun	email.email.instant-gaming.com > mailgun.org	cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)
+email.n.instant-gaming.com	takeover-suffix-cname	Mailgun	email.n.instant-gaming.com > mailgun.org	cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)
+email.news.instant-gaming.com	takeover-suffix-cname	Mailgun	email.news.instant-gaming.com > mailgun.org	cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)
+email.test-email.instant-gaming.com	takeover-suffix-cname	Mailgun	email.test-email.instant-gaming.com > mailgun.org	cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)
+tk.instant-gaming.com	takeover-suffix-cname	Wizaly	tk.instant-gaming.com > tk-instant-gaming-com.wizaly.net	cf=CNAME->RESOLVES g=CNAME->RESOLVES (resolves -> takeover only if service-side resource unclaimed)

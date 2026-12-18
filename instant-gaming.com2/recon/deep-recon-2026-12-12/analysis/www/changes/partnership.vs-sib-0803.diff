@@ -1,0 +1,80 @@
+--- sib-0803/www-partnership.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-partnership.js (beautified)
+@@ -79,9 +79,7 @@
+             }
+         },
+         computed: {
+-            shouldDisplayGains() {
+-                return '0' !== this.partner.affiliate_type;
+-            }, hasSales() {
++            hasSales() {
+                 return this.lastSales.length > 0;
+             }, renderedSalesList() {
+                 let formattedSales = [];
+@@ -536,7 +534,7 @@
+     data() {
+         return {
+             affiliationBalance: this.balance,
+-            amount: 0,
++            amount: '',
+             availableMethods: ['ewallet', 'iban', 'paypal'],
+             choosenMethod: '',
+             methods: {
+@@ -649,8 +647,9 @@
+                 this.invoice.file = true;
+             }
+         }, initialize() {
+-            this.resetData(['invoice', 'isSubmitting', 'errorMessage', 'methods', 'availableMethods', 'hasAcceptedCondition', 'choosenMethod']);
+-            if (!!parseInt(this.partner.is_autoinvoice_enabled)) {
++            this.resetData(['amount', 'invoice', 'isSubmitting', 'errorMessage', 'methods', 'availableMethods', 'hasAcceptedCondition', 'choosenMethod']);
++            const isAutoInvoiceEnabled = !!parseInt(this.partner.is_autoinvoice_enabled);
++            if (isAutoInvoiceEnabled) {
+                 this.availableMethods = ['ewallet', 'paypal'];
+                 let transferDefineAsArray = this.lang._PARTNER_MINIMUM_TRANSFER_.split('/');
+                 let ibanIndex = transferDefineAsArray.findIndex((value) => {
+@@ -667,7 +666,9 @@
+                     this.methods[method].min = this.minimumByCurrency[this.partner.currency] * this.multiplicatorCoefficients[method];
+                 }
+             }
+-            this.amount = this.affiliationBalance;
++            if (isAutoInvoiceEnabled) {
++                this.amount = this.affiliationBalance;
++            }
+             for (let method of this.availableMethods) {
+                 let regex = new RegExp("%" + method + "%", "i");
+                 this.lang._PARTNER_MINIMUM_TRANSFER_ = this.lang._PARTNER_MINIMUM_TRANSFER_.replace(regex, (this.methods[method].min + this.currencies[this.partner.currency].symbol));
+@@ -679,12 +680,16 @@
+             if (this.isSubmitting) {
+                 return false;
+             }
++            const amount = parseFloat(this.amount);
++            if (isNaN(amount) || amount <= 0) {
++                return false;
++            }
+             if (window.hasUserImpersonatePermission) {
+                 return true;
+             } else if (!this.hasAcceptedCondition) {
+                 return false;
+             }
+-            return null === this.getErrorMessage && !this.isStringEmpty(this.amount) && !this.isStringEmpty(this.choosenMethod) && !this.isStringEmpty(this.methods[this.choosenMethod].account) && parseFloat(this.amount) >= this.methods[this.choosenMethod].min && parseFloat(this.amount) <= parseFloat(this.affiliationBalance) && this.affiliationBalance - this.amount >= 0 && (this.isAgencyPayment || this.invoice.auto || (!this.invoice.auto && this.invoice.file));
++            return null === this.getErrorMessage && !this.isStringEmpty(this.choosenMethod) && !this.isStringEmpty(this.methods[this.choosenMethod].account) && amount >= this.methods[this.choosenMethod].min && amount <= parseFloat(this.affiliationBalance) && this.affiliationBalance - amount >= 0 && (this.isAgencyPayment || this.invoice.auto || (!this.invoice.auto && this.invoice.file));
+         }, getMinimumPaymentAmount() {
+             if (window.hasUserImpersonatePermission) {
+                 return 0;
+@@ -7823,12 +7828,13 @@
+     },
+     methods: {
+         copyAffiliateLink: function(event) {
+-            let link = event.target.parentElement;
++            let link = event.currentTarget;
++            let affiliateLink = link.querySelector('.affiliate-link-text').textContent.trim();
+             link.classList.add('copied');
+-            navigator.clipboard.writeText(event.target.textContent.trim());
++            navigator.clipboard.writeText(affiliateLink);
+             setTimeout(function() {
+                 link.classList.remove('copied');
+-            }, 500);
++            }, 2000);
+         },
+         openModal: function(modalId) {
+             $.fancybox.open({

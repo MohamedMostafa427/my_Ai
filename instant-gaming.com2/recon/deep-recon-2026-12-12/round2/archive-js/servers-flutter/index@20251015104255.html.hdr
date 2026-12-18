@@ -1,0 +1,44 @@
+# wayback id_ fetch: https://web.archive.org/web/20251015104255id_/https://servers.instant-gaming.com/
+# final: https://web.archive.org/web/20251015104255id_/https://servers.instant-gaming.com/
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:25:51 GMT
+Content-Type: text/html
+Content-Length: 7095
+Connection: close
+x-archive-orig-content-length: 7095
+x-archive-orig-connection: keep-alive
+x-archive-orig-last-modified: Thu, 23 Jan 2025 16:35:15 GMT
+x-archive-orig-x-amz-server-side-encryption: AES256
+x-archive-orig-accept-ranges: bytes
+x-archive-orig-server: AmazonS3
+x-archive-orig-date: Wed, 15 Oct 2025 07:51:55 GMT
+x-archive-orig-etag: "0cdcb82c001eee354354710268f99f01"
+x-archive-orig-x-cache: Hit from cloudfront
+x-archive-orig-via: 1.1 98997c223299d9efd138e7fb9a08a072.cloudfront.net (CloudFront)
+x-archive-orig-x-amz-cf-pop: FRA56-C1
+x-archive-orig-x-amz-cf-id: 8JW9kXRowysfiqVS7rJDFkyyWx07DO8PeIbYkcGjnzTyHtIO3RXVdQ==
+x-archive-orig-age: 10261
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Wed, 15 Oct 2025 10:42:55 GMT
+link: <https://servers.instant-gaming.com/>; rel="original", <https://web.archive.org/web/timemap/link/https://servers.instant-gaming.com/>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://servers.instant-gaming.com/>; rel="timegate", <https://web.archive.org/web/20250217110817/https://servers.instant-gaming.com/>; rel="first memento"; datetime="Mon, 17 Feb 2025 11:08:17 GMT", <https://web.archive.org/web/20251015100132/https://servers.instant-gaming.com/>; rel="prev memento"; datetime="Wed, 15 Oct 2025 10:01:32 GMT", <https://web.archive.org/web/20251015104255/https://servers.instant-gaming.com/>; rel="memento"; datetime="Wed, 15 Oct 2025 10:42:55 GMT", <https://web.archive.org/web/20251015104255/https://servers.instant-gaming.com/>; rel="last memento"; datetime="Wed, 15 Oct 2025 10:42:55 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: archiveteam_urls_20251015104401_3bb4ab1c/urls_20251015104401_3bb4ab1c.1757241962.megawarc.warc.zst
+server-timing: captures_list;dur=0.651597, exclusion.robots;dur=0.133494, exclusion.robots.policy;dur=0.075027, esindex;dur=0.009241, cdx.remote;dur=14.391749, LoadShardBlock;dur=379.842607, PetaboxLoader3.datanode;dur=417.929502, Locations.resolve;dur=387.968050, load_resource;dur=667.389731, loaddict;dur=265.724394
+x-app-server: wwwb-app233-dc8
+x-ts: 200
+x-tr: 1093
+server-timing: TR;dur=0,Tw;dur=731,Tc;dur=2
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

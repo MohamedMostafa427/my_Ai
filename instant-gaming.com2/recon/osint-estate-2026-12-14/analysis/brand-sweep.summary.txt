@@ -1,0 +1,5 @@
+
+# SUMMARY
+# candidates checked: 905
+# registered (have NS/SOA): 120
+# IG-account (bob+gail NS): 7 -> ['instant-gaming.com', 'gaming-cdn.com', 'fb-analytics.com', 'press-start.com', 'igstaff.com', 'logic-sunrise.com', 'ig.team']

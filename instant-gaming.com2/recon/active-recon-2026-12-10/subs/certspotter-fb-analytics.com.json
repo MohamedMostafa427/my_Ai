@@ -1,0 +1,67 @@
+[
+	{
+		"id": "17609033352",
+		"tbs_sha256": "592871f18a7ce559a8aae84a0087e37190b79ceedb1c193be1a7cf22967cf804",
+		"cert_sha256": "8331a25359acf3883a184206f3911b9a083c85fc845171ba11ac26a925e50048",
+		"dns_names": [
+			"*.fb-analytics.com",
+			"fb-analytics.com"
+		],
+		"pubkey_sha256": "b244a464a9479a0949279958d2e92be3b0292b2ce7c6f4029240afc0af1acc1a",
+		"not_before": "2026-10-05T23:57:33Z",
+		"not_after": "2027-01-03T21:57:01Z",
+		"revoked": false
+	},
+	{
+		"id": "17659446530",
+		"tbs_sha256": "627a53831012362988ded229ea03309fecd3ffd97c91358ab7e806742c9a13f8",
+		"cert_sha256": "a0dd77e5d93abdee48f069a57288032e9679471040bad94bd1549e1c956745d7",
+		"dns_names": [
+			"*.fb-analytics.com",
+			"fb-analytics.com"
+		],
+		"pubkey_sha256": "487ac7dfa5a7e951023a04c78d6e24ae669bad8d55d90e86223e843212613a44",
+		"not_before": "2026-10-08T09:25:37Z",
+		"not_after": "2027-01-06T10:24:25Z",
+		"revoked": false
+	},
+	{
+		"id": "17660236836",
+		"tbs_sha256": "cfc80b8bc26c6cf10621ef2dc244d8b9b2670e54782d43ee444f4143fd9f2113",
+		"cert_sha256": "6b4d73d7499b226569a77235bf63d5025b2e651c42ab3563b9440505bab63768",
+		"dns_names": [
+			"*.fb-analytics.com",
+			"fb-analytics.com"
+		],
+		"pubkey_sha256": "766ec3579d0ab4b6cda143d1ea7f8d53b01806590e5c1fa4c0f5fb845f91b9dc",
+		"not_before": "2026-10-08T10:17:27Z",
+		"not_after": "2027-01-06T11:17:13Z",
+		"revoked": false
+	},
+	{
+		"id": "18853452794",
+		"tbs_sha256": "0e4ffaf6c4974b239043a03d0c11d65e4a528118c10f3e4b4f528113002d0e4b",
+		"cert_sha256": "276553128ee16969e760c06f712ef409274acb400d07b9ae7ab86d42354e82ab",
+		"dns_names": [
+			"*.fb-analytics.com",
+			"fb-analytics.com"
+		],
+		"pubkey_sha256": "80826e3f7214151952383bf437b53910098c57a3af2fe4c7388579677cfc9275",
+		"not_before": "2026-12-06T13:15:01Z",
+		"not_after": "2027-03-06T14:12:32Z",
+		"revoked": false
+	},
+	{
+		"id": "18853970939",
+		"tbs_sha256": "9c772d751c4578cbd9cc4094b32f81739788fdc3aee841f6dddfebb457ccda5d",
+		"cert_sha256": "a2422b6a8fe5a2edd7665ec7a4aa541b5edbc9a779be4292971b8f27ce2f43a0",
+		"dns_names": [
+			"*.fb-analytics.com",
+			"fb-analytics.com"
+		],
+		"pubkey_sha256": "69cef41f09e7c977519e051e01a4ef2b5e2934dea8a04ee87ac7f89b5d23ce52",
+		"not_before": "2026-12-06T13:54:02Z",
+		"not_after": "2027-03-06T14:53:48Z",
+		"revoked": false
+	}
+]

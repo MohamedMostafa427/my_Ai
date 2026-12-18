@@ -1,0 +1,1 @@
+Partial outputs of workflow wf_79653fe8-aeb (desk lanes tokens+secrets, model claude-opus-5-5), stopped by the operator on 2026-12-13 before completion ("stop and do it by opus 4.8"). Kept for the record; NOT inputs to the rerun.

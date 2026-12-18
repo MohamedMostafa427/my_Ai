@@ -1,0 +1,11 @@
+--- sib-0803/www-topsales.js (beautified)
++++ live-2026-12-12/ig-igv2-js-en-topsales.js (beautified)
+@@ -30,7 +30,7 @@
+                                 let $prod = $('<div class="item best">' + '<a class="cover" href="#">' + '<div class="badge' + window.badge + '"></div>' + '<img class="picture"/>' + '<div class="shadow">' + '<div class="discount"></div>' + '<div class="price"></div>' + '</div>' + '</a>' + '<div class="name"></div>' + '</div>');
+                                 $('<div class="rank"></div>').addClass(isUp ? 'up' : isDown ? 'down' : 'equal').insertBefore($prod.find('.name'));
+                                 $prod.find('.cover').attr('href', value.prod_url);
+-                                $prod.find('.discount').text('-' + value.discount + '%');
++                                $prod.find('.discount').text('-' + value.discount + '%').toggle(value.discount > 0);
+                                 $prod.find('.price').html(currency.replace("%s", value.price));
+                                 $prod.find('.name').text(value.name);
+                                 $prod.find('.picture').attr('src', value.prod_img);

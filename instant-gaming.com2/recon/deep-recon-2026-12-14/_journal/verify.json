@@ -1,0 +1,269 @@
+{
+ "verdicts": [
+  {
+   "claim": "A1: subdomain net-new = 0 vs baseline (93 merged passive names all within known union-113)",
+   "verdict": "CONFIRMED",
+   "source_stream": "subs-dns-delta",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/net-new.txt + net-new-vs-union.txt (both 0 lines); delta-result.json net_new_vs_baseline96=0, net_new_vs_union113=0",
+   "corrected_note": "Re-derived from the two empty net-new files and delta-result.json. Clean, well-evidenced negative."
+  },
+  {
+   "claim": "A1: dangling/sitting-duck = 0; the 7 takeover-suffix vendor CNAMEs unchanged and not newly takeoverable",
+   "verdict": "CONFIRMED",
+   "source_stream": "subs-dns-delta",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/subs/flagged-2026-12-14.tsv",
+   "corrected_note": "flagged.tsv shows exactly 7 rows, all CNAME->RESOLVES, zero CNAME->NXDOMAIN. The delta (unchanged vs baseline) is sound. Minor: 'not takeoverable' was NOT HTTP-verified this passive pass (the row text itself says 'takeover only if service-side resource unclaimed'); claim holds only as an unchanged-delta, not a positive claimed-resource proof."
+  },
+  {
+   "claim": "A2: 0 net-new in-scope hosts across 971,340 archived URLs; the ~798k 'net-new URLs' figure",
+   "verdict": "CONFIRMED",
+   "source_stream": "archive-cdx-gapfill",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/summary.json",
+   "corrected_note": "0 net-new in-scope hosts is the honest closure; the collector itself flags the 798k URL figure as inflated (product/user catalog + per-language translations of known routes). No new app bundles."
+  },
+  {
+   "claim": "A2: offer_to={user_id} on /betaling-/payment pages = IDOR/gift-abuse 'strongest new lead'",
+   "verdict": "OVERSTATED",
+   "source_stream": "archive-cdx-gapfill",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/payment-offer_to-gift-flow.txt",
+   "corrected_note": "Archived param is real, but IDOR class was operator-DROPPED (notes.md L221-222 'ignore all the idor in this app') and the gift flow requires completing a purchase (payment floor). 'Strongest lead' inflates a dropped + floor-bound class."
+  },
+  {
+   "claim": "A2: preselectOrderId on /kontakt/-/support = cross-user order-detail IDOR",
+   "verdict": "OVERSTATED",
+   "source_stream": "archive-cdx-gapfill",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/support-preselectOrderId-idor.txt",
+   "corrected_note": "IDOR class dropped; a contact-form order prefill; cross-user disclosure is server-side (unreached) AND in the dropped class."
+  },
+  {
+   "claim": "A2: my-orders/{id}?amount&currency&hash&orderid&reference&state = price/hash-integrity + order IDOR",
+   "verdict": "OVERSTATED",
+   "source_stream": "archive-cdx-gapfill",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/order-view-hash-params.txt",
+   "corrected_note": "PSP return-URL params; hash-integrity testing needs a completed payment (payment floor) and order IDOR is the dropped class."
+  },
+  {
+   "claim": "A2: legacy /?action=redirect_product&prod_id= = open-redirect",
+   "verdict": "REFUTED",
+   "source_stream": "archive-cdx-gapfill",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/legacy-action-dispatcher.txt",
+   "corrected_note": "The only example is action=redirect_product&prod_id=186 — a NUMERIC product id (internal redirect to the product), not an attacker-controlled URL. No open-redirect primitive. Legacy igv1 query router; liveness on the current igv2 site unverified."
+  },
+  {
+   "claim": "A2: registration ajax ?after_signup / ?notif_product_stock flow",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "archive-cdx-gapfill",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/registration-ajax-flow.txt",
+   "corrected_note": "after_signup = the already-dispositioned f07 after_signup_url redirect residual (open-redirect refuted unauth, notes.md 2026-12-10); notif_product_stock is a benign stock-subscribe."
+  },
+  {
+   "claim": "A2: giveaway Twitter-OAuth1.0a callback + ?session = auth/CSRF/session-fixation",
+   "verdict": "OVERSTATED",
+   "source_stream": "archive-cdx-gapfill",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/diff/net-new-routes-interesting.tsv",
+   "corrected_note": "Giveaway-integrity class already FILED as #11956894; session-fixation from an archived OAuth-callback URL is speculative."
+  },
+  {
+   "claim": "A2: *.ig.team devops estate (metabase/gitlab/airflow/rancher2) = top live-probe, Metabase pre-auth RCE",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "archive-cdx-gapfill",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/devops-estate-endpoints.txt",
+   "corrected_note": "Collector admits all in the 12-12 96-name inventory. Stale: metabase.ig.team + rancher2.ig.team are NXDOMAIN/decommissioned (notes.md L123); endpoints are historical IA captures; the IG-ACP/firewall perimeter is proven solid and sibling-covered."
+  },
+  {
+   "claim": "A2: news comments REST API, action2 upcoming/preorder values, /igr/{handle}/Send",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "archive-cdx-gapfill",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/archive/leads/news-api-endpoints.txt",
+   "corrected_note": "Collector itself marks news-API and action2 'NOT net-new' (census-known). /igr/Send is 1 crawler-polluted capture the collector grades LOW/likely affiliate-bio artifact (effectively refuted)."
+  },
+  {
+   "claim": "A3: iOS app catalogue — dev id 1199040134, exactly 2 apps (com.instantgaming.igapp v11.0.9 + IGNews)",
+   "verdict": "CONFIRMED",
+   "source_stream": "ios-whois-github",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/lookup-developer-us.json",
+   "corrected_note": "Genuinely net-new asset (prior mobile recon was Android-only); resultCount=3 (developer + 2 apps) confirms the count and bundle ids. BUT binary analysis is BLOCKED (FairPlay) -> unreached; the Android twin was a hardened thin WebView wrapper, so expected value is low."
+  },
+  {
+   "claim": "A3: IGNews iOS is a white-label on Loyal Foundry / newsfusion / loyal.app",
+   "verdict": "CONFIRMED",
+   "source_stream": "ios-whois-github",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/ios/appstore-ignews.html",
+   "corrected_note": "Real, but loyal.app/newsfusion.com are third-party and OUT OF NAMED SCOPE — informational data-flow mapping, not a testable asset."
+  },
+  {
+   "claim": "A3: reverse-whois 4 net-new brand domains (instant-gaming.mobi, instantgamingfiable.com, presstart.co, xbox-gift.com)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "ios-whois-github",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/whois/viewdns-reverse-ig-domains.tsv",
+   "corrected_note": "Present in the tsv and new to the name list, but ALL out-of-current-scope + parked/non-resolving (2 of 4 don't resolve); presstart.co/xbox-gift.com are variants of the already-known press-start/abonnement-xbox holds. Subsumed by the already-dispositioned 'estate BOUNDED, no net-new testable asset' (memory osint-estate-2026-12-14). Scope-expansion/ownership-gate note only; nil security surface."
+  },
+  {
+   "claim": "A3: GitHub pass — 0 IG-owned repos, 0 leaked secrets, 0 net-new endpoints",
+   "verdict": "CONFIRMED",
+   "source_stream": "ios-whois-github",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/passive/ios-whois-github/github/",
+   "corrected_note": "Clean negative, consistent with the prior osint pass. Nothing to carry forward."
+  },
+  {
+   "claim": "A4: dormant-verb census net_new vs 12-12 baseline = 0; the 17 JS verbs match 12-12 verbs-dormant.tsv exactly (census complete)",
+   "verdict": "CONFIRMED",
+   "source_stream": "legacy-js-census",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/archive-js/extract/netnew-vs-known.txt vs recon/deep-recon-2026-12-12/round2/analysis/archive/verbs-dormant.tsv",
+   "corrected_note": "Every name in the 12-14 netnew-vs-known.txt (getLinks, check_rname, all *_follow/verify_*/validate_* verbs, getNextPage, suscribeToWeeklyNewsletter) is present in the 12-12 verbs-dormant.tsv. Completeness re-confirmation is valid; forward value is confirmation + clean inventory, not new surface."
+  },
+  {
+   "claim": "A4: the 18 dormant verbs (getLinks profile-leak, verify_*_follow/verify_yt_subscribe/verify_fb_like oauth-token-audience, check_rname, giveaway follow/sharing verbs) are leads needing live probes",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "legacy-js-census",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round2/analysis/archive/verbs-dormant.tsv",
+   "corrected_note": "Every verb is in the 12-12 verbs-dormant.tsv (the 12-14 baseline); the collector itself tags each 'Already in 12-12 round-2; CONFIRMS.' The giveaway follow/sharing verbs are the already-FILED #11956894 class. Server-side acceptance remains unreached but that is a known 12-12 disposition, not net-new."
+  },
+  {
+   "claim": "A4: servers-flutter FastSpring SBL RSA private key + Chatwoot identity-HMAC key present",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "legacy-js-census",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/round3-desk/RESULT-opus48.json",
+   "corrected_note": "Already FILED (findings/flutter-vendor-secrets-2026-12-13); 12-12 graded it 'confirmed key exposure / impact overstated', report-only, vendor-owned (xRealm/PocketHost). Not to be re-pitched."
+  },
+  {
+   "claim": "A5: the app's two-level process+action2 dispatcher is 'THE missed shape' the prior literal-process: parse missed (confirmed-new)",
+   "verdict": "REFUTED",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/verbs.tsv",
+   "corrected_note": "The 12-12 verbs.tsv (134 rows) ALREADY carries the full action2 sub-action class (sendReply, rateThread, checkReply, submit_review, review_vote, review_load_more, productFeedback, addToWishlist, removeFromWishlist, subscribeProductEmail...), each tagged 'prior-action2', plus a baseline/prior-action2.txt. The class was not missed. The collector's own '90 tokens vs prior 91' concedes the prior had more. Novelty claim is false."
+  },
+  {
+   "claim": "A5: getFriends nickname/avatar/profile_url unescaped template-literal -> jQuery append DOM-XSS (highest-value net-new, High ceiling)",
+   "verdict": "OVERSTATED",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-userFriends.js:116-131",
+   "corrected_note": "Sink verified in bytes (profile_url/avatar/nickname into a template literal then .append). BUT nickname is server-tag-stripped (notes.md refutation #7 / f23, live-reconfirmed 2026-12-10); profile_url derives from a format-validated handle (change_rname rejects HTML) and avatar is a server-assigned CDN path, so attribute-breakout needs a quote the server will not store. 'Highest-value/High' inflates a near-nil residual; the userFriends bundle itself was already 12-12 lead #6. Survives only as a low-probability avatar/profile_url attribute probe."
+  },
+  {
+   "claim": "A5: supportThread markdown post -> igRenderMarkdownBlock -> innerHTML stored render (Rank 1, stored XSS to support staff)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-supportThread.js:330-356",
+   "corrected_note": "Value is routed through the robust igSanitizeHtml (L335; 12-10 audit: 'no HTML/mXSS bypass') then marked. 12-12 analyzed this (renderer 'unchanged since 10-18') AND a 12-12 verifier marked the supportThread gate 'overstated' (12-12 MANIFEST lead #5). Behind an already-audited sanitizer; not net-new."
+  },
+  {
+   "claim": "A5: getUserGames hide_games privacy-paging bypass (the delta's one net-new verb)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:881,928",
+   "corrected_note": "The identical hypothesis ('getUserGames pagination twin may skip the hide_games privacy setting') was already staged on 12-12 and getUserGames is in memory deep-recon-js-2026-12-12. Verb + append sink verified in userFriends.js:78-95. Server-side privacy enforcement is UNREACHED (operator-gated) — a known 12-12 open lead, not new."
+  },
+  {
+   "claim": "A5: backoffice_markdown_media_upload.json upload (file+handler) content-type confusion (Rank 4)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:1008",
+   "corrected_note": "Route verified in supportThread.js:1282, but 12-12 explicitly lists 'backoffice_markdown_media_upload ... KNOWN.' Customer vs server reachability + MIME handling are server-side (unreached)."
+  },
+  {
+   "claim": "A5: recap public share-link mint (getShareUrl) -> enumerable-token cross-user recap PII (Rank 5)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:418 (lead #5)",
+   "corrected_note": "recapConfig/share.endpoint was 12-12 lead #5 (0 prior hits THEN, now baseline). Verified in recap.js:516-526. Token entropy/enumerability lives in server page-state (off-disk) and the feature is seasonal -> unreachable this pass regardless."
+  },
+  {
+   "claim": "A5: toggle_feedback_ban privileged-moderation authz (Rank 7)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:418 (lead #2)",
+   "corrected_note": "12-12 lead #2; verified in userFriends.js:386-416 (confirm text 'reverted from the BO'). Same feedback/review-admin family that sibling finding-01 proved server-authz'd -> strong prior = defended; authz itself unreached."
+  },
+  {
+   "claim": "A5: discordBot /user/connect/discord?redirect_to= open-redirect -> Discord OAuth code/token leak (Rank 8)",
+   "verdict": "OVERSTATED",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-discordBot.js:4587",
+   "corrected_note": "Client builds redirect_to from window.URLS.WEB (own origin) + a hardcoded path, NOT from an attacker param — the client-side premise is unsupported. Was 12-12 lead #4 (renamed redirect->redirect_to). Any server-side open-redirect is heavily de-risked by estate-wide f07 host-coercion (proven live 2026-12-10)."
+  },
+  {
+   "claim": "A5: obh8 first-party Google-tag reverse-proxy open-proxy/SSRF (Rank 9)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:418 (lead #7)",
+   "corrected_note": "12-12 lead #7 (GTM-K27NW62 via /obh8/?id=). SW is origin-checked (failureType:18 cross-origin command); Google-managed, upstream pinned -> Low. Not new."
+  },
+  {
+   "claim": "A5: net-new endpoint grammar /discord/bot/{callback,guilds,me} + /tools/twitch_oauth_callback.php (confirmed-new)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "www-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:418 (lead #6)",
+   "corrected_note": "Covered by 12-12 lead #6 ('userFriends ... /tools/twitch_oauth_callback.php and /user/me'); Twitch client_id is a public OAuth id (not a secret), as the collector notes."
+  },
+  {
+   "claim": "A6 HEADLINE: the 2026-12-10 news client-XSS clean-negative rested on an incomplete 10-chunk bundle; DeRZWLsq comment-nickname innerHTML sink never audited (TOP lead, stored XSS to all comment readers)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "other-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:1362,1332,1339,652",
+   "corrected_note": "The 12-12 pass made the EXACT gap-finding ('the com2 2026-12-10 complete-bundle / no-innerHTML claim was a coverage gap: 10 of 23 chunks') AND catalogued the nickname sinks (DeRZWLsq:2061/2072) as 'f23 refuted; rests on server-side stripping, live-reconfirmed 2026-12-10'. Sink verified in bytes, but it is a known, leaning-refuted item: nickname is server-tag-stripped, so 'stored XSS to all readers' contradicts the standing f23 disposition and overstates."
+  },
+  {
+   "claim": "A6: DiscordChannel sets href:r.url unconditionally; isDiscordChannelUrl gates only target/rel -> click DOM-XSS",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "other-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:1118,1282,1284",
+   "corrected_note": "Verified in news_DeRZWLsq.js:2443-2451/2523, but 12-12 already raised it verbatim (title 'DiscordChannel <a :href> has no scheme allow-list') and dispositioned it Low: discord_channel_url is author/article metadata with 'no user or partner write path known' -> same role-gated content bucket, not external-attacker-reachable."
+  },
+  {
+   "claim": "A6: article listing text_preview innerHTML reflected-XSS probe",
+   "verdict": "OVERSTATED",
+   "source_stream": "other-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:1279",
+   "corrected_note": "Sink (news_B0BJBb9y.js:1162) catalogued on 12-12. text_preview is author article content; the 'reflected ?query= highlight' premise is contradicted by the prior refutation that the news search query is never reflected (notes.md 2026-12-10). Speculative."
+  },
+  {
+   "claim": "A6: 2FA client-side-only gate may leak sso_token in the login body (M1)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "other-redrive",
+   "evidence_path": "/home/turb0/.claude/projects/-home-turb0-Targets-instant-gaming-com2/memory/sso-mint-lane-status.md",
+   "corrected_note": "This is the already-staged SSO mint lane M1 (runsheet-sso-mint-forged-token-2026-12-12); operator-gated, needs a 2FA-enrolled controlled account. Not new."
+  },
+  {
+   "claim": "A6: OAuth mint accepts a raw Google access_token with unproven audience check (M2/M3)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "other-redrive",
+   "evidence_path": "/home/turb0/.claude/projects/-home-turb0-Targets-instant-gaming-com2/memory/sso-mint-lane-status.md",
+   "corrected_note": "Already-staged SSO mint lane M2/M3; the forged-token slice was REFUTED 2026-12-12 (26 anon POSTs). Remaining needs an operator IG-audience token. Not new."
+  },
+  {
+   "claim": "A6: auth handleSuccessfullLogin new URL(after_signup_url)+sso_token with no host check (f07 residual)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "other-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/notes.md (2026-12-10 news-redirect block, f07)",
+   "corrected_note": "f07 residual already dispositioned: client sink intact but after_signup_url is NOT set from a raw ?redirect= param; off-origin refuted unauth, authed residual operator-gated."
+  },
+  {
+   "claim": "A6: news SSO consume endpoint A-token-in-B bearer/ATO test",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "other-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:1362",
+   "corrected_note": "SSO consume lane staged in runsheet-news-sso-2026-12-10 (partly fired 12-12); invalid-token bounce already refuted. Operator-gated for the valid-token rungs."
+  },
+  {
+   "claim": "A6: /user/connect/discord connect redirect_to on the auth host (open redirect / post-connect token leak)",
+   "verdict": "DUPLICATE-OF-PRIOR",
+   "source_stream": "other-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/notes.md (2026-12-10 auth-host open-redirect block, f07-parity)",
+   "corrected_note": "The auth-host redirect/redirectTo allowlist was proven to coerce/strip off-origin live on 2026-12-10 (f07-parity). Low; authed residual only."
+  },
+  {
+   "claim": "A6 confirmed_complete: comment-TEXT linkify REFUTED (escape-first); no cross-origin postMessage receiver; no first-party eval; news sends no CSP",
+   "verdict": "CONFIRMED",
+   "source_stream": "other-redrive",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/RESULT-round1.json:1217,1339,1362",
+   "corrected_note": "Consistent re-derivation, but all three were already established on 12-12 (linkify escape-first/f23; 'postMessage: no app receiver'; the only eval is the Wizaly tag, already filed f13100531). Negative closures, duplicate of prior."
+  }
+ ],
+ "summary": "ADVERSARIAL VERDICT: the 2026-12-14 deep-recon pass produced essentially ZERO net-new, security-relevant surface vs the 2026-12-12 baseline. It is a clean re-confirmation that 12-12 was complete — valuable as confirmation + inventory, but its headline \"net_new leads\" are overwhelmingly re-derivations of prior dispositions. A1 (subs/DNS) and A4 (dormant-verb census) are well-evidenced NEGATIVES, re-derived from the empty net-new files, delta-result.json, flagged.tsv, and the 12-12 verbs-dormant.tsv (CONFIRMED). A5 (www-redrive) and A6 (other-redrive) are near-total DUPLICATES: every one of their ranked \"net_new\" leads (getUserGames hide_games, toggle_feedback_ban, supportThread markdown + backoffice upload, discordBot redirect_to, recap share-link, userFriends/twitch_oauth, obh8, and the entire SSO M1/M2/M3 + f07 + news comment/DiscordChannel/text_preview innerHTML cluster) appears verbatim in the 12-12 RESULT-round1.json desk-delta list, the SSO mint lane (memory), or the f07 refutations. A5's central framing — the \"two-level process+action2 dispatcher was THE missed shape\" — is REFUTED: the 12-12 verbs.tsv already carried the full action2 class with a prior-action2 baseline. A6's headline — \"the 2026-12-10 clean-negative rested on an incomplete 10-chunk bundle\" — was itself stated verbatim on 12-12 (10 of 23 chunks), and the nickname innerHTML sink it leads with was already marked f23-refuted (server-side nickname strip). A2 (archive) honestly reports 0 net-new in-scope hosts; its param leads (offer_to, preselectOrderId, order-hash) are the operator-DROPPED IDOR class and/or payment-floor-bound, and its legacy ?action=redirect_product \"open-redirect\" is REFUTED (numeric prod_id = internal redirect). The devops estate is duplicate + partly stale (metabase/rancher2 .ig.team are NXDOMAIN). The ONLY genuinely net-new in-scope asset in the whole pass is the iOS app catalogue (A3), and its binary is FairPlay-blocked (analysis unreached) with a hardened thin-wrapper Android precedent. Bottom line for the operator: nothing here changes the posture or warrants a new live lane; the strongest STILL-OPEN items (getUserGames hide_games, supportThread markdown, news comment-nickname innerHTML) are all known 12-12 operator-gated leads awaiting the authed/live step, not discoveries.",
+ "net_new_surviving": [
+  "1. iOS app catalogue (A3) — dev id 1199040134: com.instantgaming.igapp v11.0.9 (in-scope) + IGNews (white-label, out-of-scope). The ONLY genuinely net-new in-scope asset this pass; but binary analysis is FairPlay-blocked (unreached, needs operator Apple ID + device) and the Android twin was a hardened thin WebView wrapper -> low expected value.",
+  "2. getFriends www template-literal DOM-injection on friend.profile_url / friend.avatar HTML attributes (userFriends.js:117) — a real www client sink not individually dispositioned on 12-12; exploitability near-nil (nickname is server-tag-stripped per f23; profile_url derives from a format-validated handle and avatar is a server CDN path, so an attribute-breakout quote is unlikely to be stored). At most one low-priority operator probe.",
+  "NOTE: no net-new security-relevant WEB surface survived. The strongest open leads (getUserGames hide_games privacy-paging, supportThread markdown render, news comment-nickname innerHTML, SSO M1/M2/M3) are all 12-12 DUPLICATES — real but gated on untested server-side behavior and already staged/operator-gated; do not re-file as discoveries."
+ ]
+}

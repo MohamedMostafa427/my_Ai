@@ -1,0 +1,113 @@
+package com.google.android.gms.internal.measurement;
+
+import com.google.android.gms.internal.measurement.zzadp;
+import com.google.android.gms.internal.measurement.zzadu;
+import java.io.IOException;
+
+/* JADX INFO: compiled from: r8-map-id-e1c6f55ac485730347bd0a50f39895075f4465f320570ac22570ffed2288e77f */
+/* JADX INFO: loaded from: classes.dex */
+public class zzadp<MessageType extends zzadu<MessageType, BuilderType>, BuilderType extends zzadp<MessageType, BuilderType>> extends zzaca<MessageType, BuilderType> {
+    protected zzadu zza;
+    private final zzadu zzb;
+
+    protected zzadp(MessageType messagetype) {
+        this.zzb = messagetype;
+        if (messagetype.zzch()) {
+            throw new IllegalArgumentException("Default instance must be immutable.");
+        }
+        this.zza = messagetype.zzck();
+    }
+
+    private static void zza(Object obj, Object obj2) {
+        zzafl.zza().zzb(obj.getClass()).zzd(obj, obj2);
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzaca
+    public final /* bridge */ /* synthetic */ zzaca zzaT(byte[] bArr, int i10, int i11) throws zzaeh {
+        int i12 = zzadf.zzb;
+        int i13 = zzacf.zza;
+        zzbf(bArr, 0, i11, zzadf.zza);
+        return this;
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzaca
+    public final /* bridge */ /* synthetic */ zzaca zzaU(byte[] bArr, int i10, int i11, zzadf zzadfVar) throws zzaeh {
+        zzbf(bArr, 0, i11, zzadfVar);
+        return this;
+    }
+
+    protected final void zzaY() {
+        if (this.zza.zzch()) {
+            return;
+        }
+        zzaZ();
+    }
+
+    protected void zzaZ() {
+        zzadu zzaduVarZzck = this.zzb.zzck();
+        zza(zzaduVarZzck, this.zza);
+        this.zza = zzaduVarZzck;
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzaca
+    /* JADX INFO: renamed from: zzbb, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
+    public final zzadp zzaS() {
+        zzadp zzadpVar = (zzadp) this.zzb.zzg(5, null, null);
+        zzadpVar.zza = zzbg();
+        return zzadpVar;
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzafb
+    /* JADX INFO: renamed from: zzbc, reason: merged with bridge method [inline-methods] */
+    public MessageType zzbg() {
+        if (!this.zza.zzch()) {
+            return (MessageType) this.zza;
+        }
+        this.zza.zzcm();
+        return (MessageType) this.zza;
+    }
+
+    public final MessageType zzbd() {
+        MessageType messagetype = (MessageType) zzbg();
+        if (messagetype.zzcJ()) {
+            return messagetype;
+        }
+        throw new zzafy(messagetype);
+    }
+
+    public final zzadp zzbe(zzadu zzaduVar) {
+        if (!this.zzb.equals(zzaduVar)) {
+            if (!this.zza.zzch()) {
+                zzaZ();
+            }
+            zza(this.zza, zzaduVar);
+        }
+        return this;
+    }
+
+    public final zzadp zzbf(byte[] bArr, int i10, int i11, zzadf zzadfVar) throws zzaeh {
+        if (!this.zza.zzch()) {
+            zzaZ();
+        }
+        try {
+            zzafl.zza().zzb(this.zza.getClass()).zzj(this.zza, bArr, 0, i11, new zzacg(zzadfVar));
+            return this;
+        } catch (zzaeh e10) {
+            throw e10;
+        } catch (IOException e11) {
+            throw new RuntimeException("Reading from byte array should not throw IOException.", e11);
+        } catch (IndexOutOfBoundsException unused) {
+            throw new zzaeh("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
+        }
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzafd
+    public final boolean zzcJ() {
+        return zzadu.zzd(this.zza, false);
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzafd
+    public final /* synthetic */ zzafc zzcK() {
+        throw null;
+    }
+}

@@ -1,0 +1,21 @@
+# ig-igv2-js-en-account.js vs sib-0803/www-account.js [secondary(historical; newer prior already in baseline)]
+# lines added 117 removed 85; security-keyword lines: +10 -4
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++413: $.ajax({
++414: url: $form.attr('action'),
++420: window.location.reload();
++2907: access_token: accessToken,
++2962: $.ajax({
++2963: url: window.accountHref,
++2966: process: 'confirm_disable_tfa_code',
++2968: usid: this.getUsid()
++2994: container.innerHTML = '';
++3084: window.location = '/user/connect/discord?flash=0&fresh=1&context=register&redirect_to=' + window.discordRedirect;
+
+## REMOVED (security-keyword lines)
+-2877: qrcode_url: '',
+-2924: access_token: accessToken
+-2964: tfa_token: this.tfa_token,
+-3063: window.location = '/user/connect/discord?flash=0&fresh=1&context=register&redirect=' + window.discordRedirect;

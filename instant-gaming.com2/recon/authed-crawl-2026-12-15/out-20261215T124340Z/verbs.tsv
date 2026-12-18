@@ -1,0 +1,5 @@
+verb	host	route	body_keys
+update_status	www.instant-gaming.com	/en/my-orders/{id}/	current_statuses,usid
+update_wishlist_display	www.instant-gaming.com	/en/wishlist/	
+update_wishlist_display	www.instant-gaming.com	/en/wishlist/	hide_out_of_stock,sort
+update_wishlist_display	www.instant-gaming.com	/en/wishlist/	hide_out_of_stock,sort,usid

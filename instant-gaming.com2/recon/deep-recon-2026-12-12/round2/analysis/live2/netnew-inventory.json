@@ -1,0 +1,44 @@
+{
+ "scope": "round2/live, round2/inbox, round2/dns (static desk analysis, 0 packets sent)",
+ "verbs": [],
+ "endpoints": [],
+ "hosts": [],
+ "near_misses_not_net_new": [
+  {
+   "item": "/{lang}/tutorial-{productId}",
+   "why": "archived /ua/tutorial-6808 and tutorial-442 (passive/archive)"
+  },
+  {
+   "item": "/{lang}/tutorial-microsoft-store",
+   "why": "instance of archived /{lang}/tutorial-{platform} (tutorial-epic-games) + archived tutorials/js/microsoft-store.js"
+  },
+  {
+   "item": "/{lang}/prepaid-cards/{pc|instant-gaming|gift-cards}/",
+   "why": "archived template /{lang}/prepaid-cards/{slug}/"
+  },
+  {
+   "item": "localized route aliases (crea-tu-cuenta, configuracion, entdecken/entwickler, decouvrir/developpeurs, ...)",
+   "why": "aliases of known handlers; sibling forms hold crea-tu-cuenta"
+  },
+  {
+   "item": "afterLogin=1 on the login-wall redirect",
+   "why": "sibling PRIORS.md:574 + round-1 en_partnership.html.hdr"
+  },
+  {
+   "item": "external_login=1 on auth create-an-account",
+   "why": "round-1 analysis/other/endpoints.tsv + sibling notes"
+  },
+  {
+   "item": "getUserGames / getFriends / toggle_feedback_ban / followIg / followPartner / participate / addReaction",
+   "why": "all in round-1 verbs.tsv or baseline prior-verbs.txt"
+  },
+  {
+   "item": "email.news.instant-gaming.com, prometheus./node-staging./dev-8266-*.staging.igstaff.com, img.fb-analytics.com",
+   "why": "in passive/subs/baseline-names.txt; the igstaff staging names resolve only via the *.staging.igstaff.com CF wildcard"
+  },
+  {
+   "item": "challenges.cloudflare.com, store.steampowered.com, www.tiktok.com, www.twitch.tv",
+   "why": "only hosts absent from inventories in round-2 artifacts; third-party, out of scope (hosts-r2-census.tsv)"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+host	class	status	categories	files(:lines)
+consent-api.instant-gaming.com	estate	known	app	beautified/ig-igv2-js-en.js:6653
+consent-api.staging.instant-gaming.com	estate	known	app	beautified/ig-igv2-js-en.js:6655
+gaming-cdn.com	estate	known	inline-app	inline/beautified/692feb50a72a.js:27 inline/beautified/8c190f1b3643.js:76,84,103 inline/beautified/914a6e843b73.js:27
+instant-gaming.com	estate	known	vendor	beautified/themes_igv2_js_rollbar.js:5
+news.instant-gaming.com	estate	known	app	beautified/ig-igv2-js-en-userFriends.js:328 beautified/ig-igv2-js-en-user_profile.js:274
+search.instant-gaming.com	estate	known	inline-app	inline/beautified/856051a396b9.js:5 inline/beautified/d030d83291c4.js:5
+tk.instant-gaming.com	estate	known	inline-app	inline/beautified/60bb3414a3f8.js:11
+www.instant-gaming.com	estate	known	app,inline-app	beautified/api_banner_partner_loader.js:8,14,20 beautified/ig-igv2-js-en-userFriends.js:312 beautified/ig-igv2-js-en-user_profile.js:258 inline/beautified/1beb083d2f54.js:1 inline/beautified/356b839326aa.js:4 inline/beautified/604bf951a0dc.js:13 inline/beautified/692feb50a72a.js:26 inline/beautified/8c190f1b3643.js:29,75,85 inline/beautified/914a6e843b73.js:26 inline/beautified/c5ff3b4b8c76.js:3 i
+accounts.google.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en.js:7920
+ad.doubleclick.net	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:13397,13406
+addons.mozilla.org	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-userFriends.js:318 beautified/ig-igv2-js-en-user_profile.js:264
+ade.googlesyndication.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:13408
+adservice.google.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:5691
+analytics.google.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:13631
+analytics.tiktok.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:1384
+api.twitch.tv	third-party	not-in-prior-js	vendor	beautified/tools_twitch-js-2.0.0.b42.js:4235,4238
+api.whatsapp.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en.js:2478
+appleid.cdn-apple.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-account.js:3113 beautified/ig-igv2-js-en.js:7928
+bam.nr-data.net	third-party	not-in-prior-js	inline-nr	inline/beautified/0afccc253006.js:3,10 inline/beautified/1b4e321ab0da.js:3,10 inline/beautified/2341ae39d7b9.js:3,10 inline/beautified/3902a0b46ba4.js:3,10 inline/beautified/41ccc475b375.js:3,10 inline/beautified/4c0b24497d6e.js:3,10 inline/beautified/653acffd5429.js:3,10 inline/beautified/863e01ce5611.js:3,10 inline/beautified/98e05ec513a9.js:3,10 inline/beautified/ba356c76be1d.js:3,10 inline/bea
+bat.bing.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:4264,6324
+battle.net	third-party	not-in-prior-js	inline-app	inline/beautified/227fdf041a7e.js:82,83 inline/beautified/c3d7e63ea69e.js:80,81 inline/beautified/e69a44f416a5.js:80,81 inline/beautified/fcf28709e362.js:1573
+bzrcdn.openai.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:2599,6189
+c.paypal.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-payment.js:3137
+cct.google	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:5693,5695
+cdnjs.cloudflare.com	third-party	not-in-prior-js	vendor	beautified/themes_igv2_js_rollbar.js:29
+chrome.google.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-userFriends.js:320 beautified/ig-igv2-js-en-user_profile.js:266
+cmodul.solutenetwork.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:1347,1356
+connect.facebook.net	third-party	seen-in-prior-js	app,gtm	beautified/ig-igv2-js-en.js:7951 beautified/obh8_gtm.js:494
+connect.pagead2.googlesyndication.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:19011
+developer.mozilla.org	third-party	not-in-prior-js	vendor	beautified/themes_igv2_js_vue.js:339
+ecommerce.detail.products.0.id	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:175
+ecommerce.purchase.actionfield.id	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:58
+en.wikipedia.org	third-party	not-in-prior-js	vendor	beautified/themes_igv2_js_vue.js:9658
+enduser.id	third-party	not-in-prior-js	inline-nr	inline/beautified/f5f6e824e6b3.js:1405,1406
+flow.org	third-party	not-in-prior-js	vendor	beautified/themes_igv2_js_vue.js:248
+gap.ch	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:21375,22079
+github.com	third-party	seen-in-prior-js	app,inline-nr,vendor	beautified/ig-igv2-js-en-product.js:137 beautified/ig-igv2-js-en-reviewPage.js:3 beautified/ig-igv2-js-en.js:3602 beautified/themes_igv2_js_marked.min.js:4,1648 beautified/themes_igv2_js_select2.min.js:1 beautified/themes_igv2_js_vue.js:514,3739,6537 beautified/tools_twitch-js-2.0.0.b42.js:2275,3458 inline/beautified/f5f6e824e6b3.js:422
+gog.com	third-party	not-in-prior-js	inline-app	inline/beautified/227fdf041a7e.js:91,92 inline/beautified/c3d7e63ea69e.js:89,90 inline/beautified/e69a44f416a5.js:89,90
+google.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:13401
+googleads.g.doubleclick.net	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:13399
+html.spec.whatwg.org	third-party	not-in-prior-js	vendor	beautified/themes_igv2_js_vue.js:9584,9585
+id.twitch.tv	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-userFriends.js:247 beautified/ig-igv2-js-en-user_profile.js:193
+img.youtube.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en.js:3090,3095
+irc-ws.chat.twitch.tv	third-party	not-in-prior-js	vendor	beautified/tools_twitch-js-2.0.0.b42.js:2184
+itunes.apple.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-account.js:3093 beautified/ig-igv2-js-en.js:8055
+jquery.org	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-account.js:2166 beautified/ig-igv2-js-en-payment.js:4932
+js-agent.newrelic.com	third-party	not-in-prior-js	inline-nr	inline/beautified/f5f6e824e6b3.js:879
+m.youtube.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:28392
+momentjs.com	third-party	seen-in-prior-js	app,vendor	beautified/ig-igv2-js-en.js:788,968,971 beautified/themes_igv2_js_moment.min.js:597,777,780
+pagead2.googlesyndication.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:13269,13390,13392
+schema.org	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-product.js:1286
+stackoverflow.com	third-party	not-in-prior-js	vendor	beautified/themes_igv2_js_vue.js:6357
+static.ads-twitter.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:1696,3563,6045
+tagassistant.google.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:5685
+tmi.twitch.tv	third-party	not-in-prior-js	vendor	beautified/tools_twitch-js-2.0.0.b42.js:1937
+twitch.tv	third-party	seen-in-prior-js	app,inline-app,vendor	beautified/ig-igv2-js-en-userFriends.js:288 beautified/ig-igv2-js-en-user_profile.js:234 beautified/tools_twitch-js-2.0.0.b42.js:921 inline/beautified/604bf951a0dc.js:29
+twitter.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en.js:2471
+v2.vuejs.org	third-party	not-in-prior-js	vendor	beautified/themes_igv2_js_vue.js:682,688,4466
+ve-interactive.cn	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:34810
+veinteractive.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:34810
+vuejs.org	third-party	not-in-prior-js	vendor	beautified/themes_igv2_js_vue.js:9447
+widget.trustpilot.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en.js:3133
+www.chartjs.org	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-partnership.js:782
+www.facebook.com	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en-userFriends.js:339 beautified/ig-igv2-js-en-user_profile.js:285
+www.gnu.org	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en.js:8071
+www.google.com	third-party	seen-in-prior-js	app,gtm	beautified/ig-igv2-js-en-lostpassword.js:7 beautified/ig-igv2-js-en.js:7702 beautified/obh8_gtm.js:13267,13390,13392
+www.googleadservices.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:13268,13390,13392
+www.googletagmanager.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:1366,5682,5687
+www.gstatic.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:31932,31937,31946
+www.instagram.com	third-party	seen-in-prior-js	app,inline-app	beautified/ig-igv2-js-en-userFriends.js:351 beautified/ig-igv2-js-en-user_profile.js:297 inline/beautified/604bf951a0dc.js:21
+www.matts411.com	third-party	not-in-prior-js	vendor	beautified/themes_igv2_js_vue.js:8897
+www.opensource.org	third-party	seen-in-prior-js	app	beautified/ig-igv2-js-en.js:8070
+www.redditstatic.com	third-party	not-in-prior-js	gtm	beautified/obh8_gtm.js:3481,6194
+www.w3.org	third-party	seen-in-prior-js	app,vendor	beautified/ig-igv2-js-en-payment.js:734,748,761 beautified/ig-igv2-js-en.js:11730,11733,11785 beautified/themes_igv2_js_vue.js:447,6215,6304 beautified/themes_igv2_js_vue.min.js:2393,2435,2436
+www.youtube-nocookie.com	third-party	seen-in-prior-js	app,gtm	beautified/ig-igv2-js-en.js:3041 beautified/obh8_gtm.js:30818
+www.youtube.com	third-party	seen-in-prior-js	app,gtm,inline-app	beautified/ig-igv2-js-en-userFriends.js:347 beautified/ig-igv2-js-en-user_profile.js:293 beautified/obh8_gtm.js:28392,30818 inline/beautified/604bf951a0dc.js:45
+x.com	third-party	seen-in-prior-js	app,inline-app	beautified/ig-igv2-js-en-userFriends.js:343 beautified/ig-igv2-js-en-user_profile.js:289 inline/beautified/604bf951a0dc.js:37

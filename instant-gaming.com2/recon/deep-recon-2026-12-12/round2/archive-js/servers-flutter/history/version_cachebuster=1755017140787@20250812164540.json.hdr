@@ -1,0 +1,43 @@
+# wayback id_ fetch: https://web.archive.org/web/20250812164540id_/https://servers.instant-gaming.com/version.json?cachebuster=1755017140787
+# final: https://web.archive.org/web/20250812164540id_/https://servers.instant-gaming.com/version.json?cachebuster=1755017140787
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:25:26 GMT
+Content-Type: application/json
+Content-Length: 102
+Connection: close
+x-archive-orig-content-length: 102
+x-archive-orig-connection: keep-alive
+x-archive-orig-date: Tue, 12 Aug 2025 16:45:42 GMT
+x-archive-orig-last-modified: Thu, 03 Jul 2025 16:35:55 GMT
+x-archive-orig-etag: "179c036534e79caf0683215311f5b2f5"
+x-archive-orig-x-amz-server-side-encryption: AES256
+x-archive-orig-accept-ranges: bytes
+x-archive-orig-server: AmazonS3
+x-archive-orig-x-cache: Miss from cloudfront
+x-archive-orig-via: 1.1 fb1699c4cb8ff04b39762e99ca06e3d2.cloudfront.net (CloudFront)
+x-archive-orig-x-amz-cf-pop: SFO53-P7
+x-archive-orig-x-amz-cf-id: boh_-Z7xx2D-XnUgF96sQBSs3YHJDY7AeyY-givBz3KOWjmRhql0Iw==
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Tue, 12 Aug 2025 16:45:40 GMT
+link: <https://servers.instant-gaming.com/version.json?cachebuster=1755017140787>; rel="original", <https://web.archive.org/web/timemap/link/https://servers.instant-gaming.com/version.json?cachebuster=1755017140787>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://servers.instant-gaming.com/version.json?cachebuster=1755017140787>; rel="timegate", <https://web.archive.org/web/20250812164540/https://servers.instant-gaming.com/version.json?cachebuster=1755017140787>; rel="first memento"; datetime="Tue, 12 Aug 2025 16:45:40 GMT", <https://web.archive.org/web/20250812164540/https://servers.instant-gaming.com/version.json?cachebuster=1755017140787>; rel="memento"; datetime="Tue, 12 Aug 2025 16:45:40 GMT", <https://web.archive.org/web/20250812164540/https://servers.instant-gaming.com/version.json?cachebuster=1755017140787>; rel="last memento"; datetime="Tue, 12 Aug 2025 16:45:40 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: spn2-20250812174738/spn2-20250812161438-wwwb-spn34.us.archive.org-8001.warc.gz
+server-timing: captures_list;dur=0.473099, exclusion.robots;dur=0.065882, exclusion.robots.policy;dur=0.055983, esindex;dur=0.009705, cdx.remote;dur=82.586640, LoadShardBlock;dur=331.738417, PetaboxLoader3.datanode;dur=349.111044, load_resource;dur=192.191142, Locations.resolve;dur=132.149184
+x-app-server: wwwb-app264-dc8
+x-ts: 200
+x-tr: 651
+server-timing: TR;dur=0,Tw;dur=931,Tc;dur=13
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

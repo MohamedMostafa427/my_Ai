@@ -1,0 +1,20 @@
+package com.google.android.gms.internal.auth;
+
+import android.os.Bundle;
+import com.google.android.gms.common.api.Status;
+import com.google.android.gms.tasks.TaskCompletionSource;
+
+/* JADX INFO: compiled from: r8-map-id-e1c6f55ac485730347bd0a50f39895075f4465f320570ac22570ffed2288e77f */
+/* JADX INFO: loaded from: classes.dex */
+final class zzy extends zzj {
+    final /* synthetic */ TaskCompletionSource zza;
+
+    zzy(zzab zzabVar, TaskCompletionSource taskCompletionSource) {
+        this.zza = taskCompletionSource;
+    }
+
+    @Override // com.google.android.gms.internal.auth.zzk
+    public final void zzb(Status status, Bundle bundle) {
+        zzab.zzf(status, bundle, this.zza);
+    }
+}

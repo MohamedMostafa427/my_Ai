@@ -1,0 +1,13 @@
+HTTP/1.1 200 Connection established
+
+HTTP/2 401 
+date: Sat, 12 Dec 2026 16:37:19 GMT
+content-type: text/html; charset=iso-8859-1
+server: cloudflare
+www-authenticate: Basic realm="IG ACP"
+set-cookie: ig_pid=ce7ee7f09a63dfd0; path=/
+cf-cache-status: BYPASS
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=y3mIj2fX8G83ne23ZJueRqNWIkoEDBOjhi9GMpmDht5uui%2BPH32gKXtfj5Ooqs8umIr9%2FdZ5Yd9mK0mL2TxrTMf8BfsO7UmDpHBx5thK%2FkKfcVgBtMjcuS3Cp3Eg"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a68e272ee8acfa77-CDG
+

@@ -1,0 +1,45 @@
+# wayback id_ fetch: https://web.archive.org/web/20250812164539id_/https://servers.instant-gaming.com/assets/FontManifest.json
+# final: https://web.archive.org/web/20250812164539id_/https://servers.instant-gaming.com/assets/FontManifest.json
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:25:47 GMT
+Content-Type: application/json
+Content-Length: 544
+Connection: close
+x-archive-orig-content-length: 544
+x-archive-orig-connection: keep-alive
+x-archive-orig-last-modified: Thu, 03 Jul 2025 16:35:53 GMT
+x-archive-orig-x-amz-server-side-encryption: AES256
+x-archive-orig-accept-ranges: bytes
+x-archive-orig-server: AmazonS3
+x-archive-orig-date: Tue, 12 Aug 2025 04:01:34 GMT
+x-archive-orig-etag: "3ddd9b2ab1c2ae162d46e3cc7b78ba88"
+x-archive-orig-vary: accept-encoding
+x-archive-orig-x-cache: Hit from cloudfront
+x-archive-orig-via: 1.1 a2df2413207d4bf6462c2592b304bffe.cloudfront.net (CloudFront)
+x-archive-orig-x-amz-cf-pop: SFO53-P7
+x-archive-orig-x-amz-cf-id: SoGET7ys1xdVUZ6nzkQpsqp_fL6Akjz5dROA1ohTJl63mAALxOkqvA==
+x-archive-orig-age: 45846
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Tue, 12 Aug 2025 16:45:39 GMT
+link: <https://servers.instant-gaming.com/assets/FontManifest.json>; rel="original", <https://web.archive.org/web/timemap/link/https://servers.instant-gaming.com/assets/FontManifest.json>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://servers.instant-gaming.com/assets/FontManifest.json>; rel="timegate", <https://web.archive.org/web/20250206204331/https://servers.instant-gaming.com/assets/FontManifest.json>; rel="first memento"; datetime="Thu, 06 Feb 2025 20:43:31 GMT", <https://web.archive.org/web/20250809032352/https://servers.instant-gaming.com/assets/FontManifest.json>; rel="prev memento"; datetime="Sat, 09 Aug 2025 03:23:52 GMT", <https://web.archive.org/web/20250812164539/https://servers.instant-gaming.com/assets/FontManifest.json>; rel="memento"; datetime="Tue, 12 Aug 2025 16:45:39 GMT", <https://web.archive.org/web/20250926194052/https://servers.instant-gaming.com/assets/FontManifest.json>; rel="next memento"; datetime="Fri, 26 Sep 2025 19:40:52 GMT", <https://web.archive.org/web/20250926194052/https://servers.instant-gaming.com/assets/FontManifest.json>; rel="last memento"; datetime="Fri, 26 Sep 2025 19:40:52 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: spn2-20250812183413/spn2-20250812154132-wwwb-front8.us.archive.org-8007.warc.gz
+server-timing: captures_list;dur=0.727954, exclusion.robots;dur=0.086214, exclusion.robots.policy;dur=0.072116, esindex;dur=0.011075, cdx.remote;dur=30.533265, LoadShardBlock;dur=1512.589066, Locations.resolve;dur=512.776912, PetaboxLoader3.datanode;dur=363.669700, load_resource;dur=248.409553
+x-app-server: wwwb-app245-dc8
+x-ts: 200
+x-tr: 2064
+server-timing: TR;dur=0,Tw;dur=874,Tc;dur=17
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

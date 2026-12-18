@@ -1,0 +1,925 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/auth/js/ig-igv2-js-en.js",
+ "label": "auth:ig-igv2-js-en.js",
+ "size": 257695,
+ "cats": {
+  "exec_html_sink": [
+   {
+    "off": 88815,
+    "match": "innerHTML",
+    "ctx": "MENT_CAPTURED:18,AUTHORIZATION_VOIDED:19,REFUND_REQUESTED:20,REFUND_REVERSED:21,REFUND_FAILED:22,RECAPTURE_PENDING:23})}}}};Vue.directive('safe-html',{bind:function(el,binding){el.innerHTML=window.igSanitizeHtml(binding.value);},update:function(el,binding){if(binding.value!==binding.oldValue){el.innerHTML=window.igSanitizeHtml(binding.value);}}});window.igSanitizeHtm"
+   },
+   {
+    "off": 88932,
+    "match": "innerHTML",
+    "ctx": "})}}}};Vue.directive('safe-html',{bind:function(el,binding){el.innerHTML=window.igSanitizeHtml(binding.value);},update:function(el,binding){if(binding.value!==binding.oldValue){el.innerHTML=window.igSanitizeHtml(binding.value);}}});window.igSanitizeHtml=function(input){if(!input){return'';} let str=String(input);str=str.replace(/<br\\s*\\/?>\\n?/gi,'\\n');let parts=str.s"
+   },
+   {
+    "off": 89386,
+    "match": "innerHTML",
+    "ctx": "{let leading=part.match(/^[ \\t]*/)[0];let rest=part.slice(leading.length);div.textContent=new DOMParser().parseFromString(rest,'text/html').body.textContent||'';return leading+div.innerHTML;});return escaped.join('<br>');};Vue.filter('nl2br',function(value){return value.replace(/\\n/g,\"<br />\");});;(function($){const FANCYBOX_URL='/tools/fancybox3/jquery.fancybox.min."
+   },
+   {
+    "off": 101662,
+    "match": "v-html",
+    "ctx": "id=\"alert-popin\":class=\"popinClasses\"><div v-if=\"iconName\":class=\"'icon-' + iconName + ' icon-xxl'\"></div><h2 class=\"title\"v-if=\"title\">%%title%%</h2><span class=\"content readable\"v-html=\"message\"></span><div data-fancybox-close class=\"button fancybox-button--close\"v-if=\"withConfirmButton\">OK</div></div>`,data(){return{iconName:null,title:null,message:null,popinCl"
+   },
+   {
+    "off": 102690,
+    "match": ".html(",
+    "ctx": "le=options.title;this.withConfirmButton=options.withConfirmButton??true;if('message'in options){this.message=options.message;}else if('id'in options){this.message=$('#'+options.id).html();} if(options.iconName==='inbox'&&document.hidden){this.startTitleAlternation();} $.fancybox.open({src:'#alert-popin',animationDuration:0,touch:false,autoFocus:false,afterClose:()"
+   },
+   {
+    "off": 104270,
+    "match": "v-html",
+    "ctx": "n\" class=\"popin popin-closing-thread\"><div v-if=\"iconName\":class=\"'icon-' + iconName + ' icon-xxl'\"></div><h2 class=\"title\"v-if=\"title\">%%title%%</h2><span class=\"content readable\"v-html=\"message\"></span><div class=\"actions\"><div data-fancybox-close id=\"cancel-button\" class=\"button button-secondary fancybox-button--close\" v-on=\"onCancel ? {click: onCancel} : {}\">%"
+   },
+   {
+    "off": 118310,
+    "match": "innerHTML",
+    "ctx": "op(n))},s.prototype.template=function(e,t){var n=this.options.get(\"templateResult\"),s=this.options.get(\"escapeMarkup\"),e=n(e,t);null==e?t.style.display=\"none\":\"string\"==typeof e?t.innerHTML=s(e):d(t).append(e)},s}),u.define(\"select2/keys\",[],function(){return{BACKSPACE:8,TAB:9,ENTER:13,SHIFT:16,CTRL:17,ALT:18,ESC:27,SPACE:32,PAGE_UP:33,PAGE_DOWN:34,END:35,HOME:36,LEF"
+   },
+   {
+    "off": 121444,
+    "match": ".html(",
+    "ctx": "__.constructor.apply(this,arguments)}return n.Extend(i,t),i.prototype.render=function(){var e=i.__super__.render.call(this);return e[0].classList.add(\"select2-selection--single\"),e.html('<span class=\"select2-selection__rendered\"></span><span class=\"select2-selection__arrow\" role=\"presentation\"><b role=\"presentation\"></b></span>'),e},i.prototype.bind=function(t,e){"
+   },
+   {
+    "off": 122996,
+    "match": ".html(",
+    "ctx": ".constructor.apply(this,arguments)}return c.Extend(r,e),r.prototype.render=function(){var e=r.__super__.render.call(this);return e[0].classList.add(\"select2-selection--multiple\"),e.html('<ul class=\"select2-selection__rendered\"></ul>'),e},r.prototype.bind=function(e,t){var n=this;r.__super__.bind.apply(this,arguments);var s=e.id+\"-container\";this.$selection.find(\"."
+   },
+   {
+    "off": 125161,
+    "match": ".html(",
+    "ctx": "}return e.prototype.normalizePlaceholder=function(e,t){return\"string\"==typeof t&&(t={id:\"\",text:t}),t},e.prototype.createPlaceholder=function(e,t){var n=this.selectionContainer();n.html(this.display(t)),n[0].classList.add(\"select2-selection__placeholder\"),n[0].classList.remove(\"select2-selection__choice\");t=t.title||t.text||n.text();return this.$selection.find(\".s"
+   },
+   {
+    "off": 152923,
+    "match": ".html(",
+    "ctx": "e=n('<li class=\"select2-results__option select2-results__option--load-more\"role=\"option\" aria-disabled=\"true\"></li>'),t=this.options.get(\"translations\").get(\"loadingMore\");return e.html(t(this.lastParams)),e},e}),u.define(\"select2/dropdown/attachBody\",[\"jquery\",\"../utils\"],function(u,o){function e(e,t,n){this.$dropdownParent=u(n.get(\"dropdownParent\")||document.bod"
+   },
+   {
+    "off": 213992,
+    "match": ".html(",
+    "ctx": "Class('side-panel-open')){$bubbleContainer=$('<div id=\"bubbleContainer\" class=\"bubble-container\">').appendTo('body');} const $bubble=$('<div class=\"bubble\" style=\"display: none\">').html(text).appendTo($bubbleContainer).fadeIn();setTimeout(function(){$bubble.fadeOut();},10000);} function postMessageToAppHandler(message){if(window.webkit&&window.webkit.messageHandle"
+   },
+   {
+    "off": 236303,
+    "match": ".html(",
+    "ctx": "ion;state=state||this.state().toggle;otherState=otherState||this.otherState().toggle;this.toggleElement.attr(state.attr).addClass(state.className).removeClass(otherState.className).html(state.content);targetPadding=this.toggleElement.outerWidth()+this.options.toggle.offset*2;if(this.element.css(paddingProp)!==targetPadding){this.element.css(paddingProp,targetPaddi"
+   },
+   {
+    "off": 242988,
+    "match": ".html(",
+    "ctx": "apper');if($searchWrapper.length>0){$('.ig-search-items').css('opacity',0.5);let searchUrl=$(this).attr('action');$.get(searchUrl,urlParams.toString(),function(html){$searchWrapper.html(html);if($('#ig-responsive-menu-button:visible').length>0){$('#ig-responsive-menu-drop').prop('checked',false);}});urlParams.delete('ajax');window.history.pushState('','',searchUrl"
+   },
+   {
+    "off": 246807,
+    "match": "innerHTML",
+    "ctx": ";defer(()=>{const templateNode=document.querySelector('#search-bar-app');if(!templateNode){return;} window.SearchBar={name:'SearchBar',delimiters:['%%','%%'],template:templateNode.innerHTML,mixins:[Mixins.throttle],props:{baseQuery:{type:String,required:false,default:''}},data(){return{isAdvancedButtonShown:!this.$parent.isVisible||!window.searchConfig.withFilters,is"
+   },
+   {
+    "off": 250373,
+    "match": "innerHTML",
+    "ctx": "e=document.querySelector('#search-autocompletion');if(!templateNode){return;} window.SearchAutocompletion={name:'SearchAutocompletion',delimiters:['%%','%%'],template:templateNode.innerHTML,props:{autocompletion:{type:Object,required:true},queryStore:{type:Object,required:true},searchBaseUrl:{type:String,required:true},developerBaseUrl:{type:String,required:true},lan"
+   }
+  ],
+  "exec_eval": [
+   {
+    "off": 79229,
+    "match": "Function(",
+    "ctx": "arget.offsetTop,behavior:'smooth'})}}}},rendering:{methods:{onRender(callbackFunction){if(null!==callbackFunction&&typeof callbackFunction===\"function\"){this.$nextTick(()=>callbackFunction());}}}},socials:{methods:{shareOnFacebook(url,text,callback=null){FB.ui({method:'share',href:url,display:'popup',quote:text},function(response){if(undefined===response){return;} if"
+   },
+   {
+    "off": 150219,
+    "match": "setTimeout(function(){s.$search.trigger(\"focus\"",
+    "ctx": "is.$search.on(\"keyup input\",function(e){s.handleSearch(e)}),t.on(\"open\",function(){s.$search.attr(\"tabindex\",0),s.$search.attr(\"aria-controls\",i),s.$search.trigger(\"focus\"),window.setTimeout(function(){s.$search.trigger(\"focus\")},0)}),t.on(\"close\",function(){s.$search.attr(\"tabindex\",-1),s.$search.removeAttr(\"aria-controls\"),s.$search.removeAttr(\"aria-activedescendant\"),s.$search.val(\"\"),s.$search.trigge"
+   },
+   {
+    "off": 177406,
+    "match": "setTimeout(function(){var n=t(\"#select2-\"+o.id+\"-results\"",
+    "ctx": ".top,u=i.height()-n.height(),r=h-e.scrollTop()-u),r-o(c,s).cushion} t.fn.maximizeSelect2Height=function(e){return this.each(function(n,o){var c=t(o) c.on(\"select2:open\",function(){setTimeout(function(){var n=t(\"#select2-\"+o.id+\"-results\"),s=n.parent(),r=s.parent(),u=r.hasClass(\"select2-dropdown--below\"),h=i(c,n,r,e,u) s.css(\"max-height\",h),n.css(\"max-height\",h),t(document).trigger(\"scroll\")})})})}}(jQuery);$(funct"
+   },
+   {
+    "off": 178972,
+    "match": "constructor(",
+    "ctx": "&&$userReport.get(0).contains(e.target)==false){$userReport.find('.tooltip, .user-report').removeClass('display');$userReport.css({\"visibility\":\"\",\"opacity\":\"\"});}});});class IGBD{constructor(options={}){this.defaultConfig={debug:false,thresholds:{suspicionScore:50,webdriverPoints:100,headlessUAPoints:20,emptyPluginsPoints:20,emptyLanguagePoints:15,canvasDataMinLength:1"
+   },
+   {
+    "off": 195777,
+    "match": "setTimeout(function(){link.removeClass('copied'",
+    "ctx": "ateLink);}});}).on('click','#qrcode-share .icon-copy',function(){const $this=$(this);let link=$this.prev();link.addClass('copied');navigator.clipboard.writeText($this.data('url'));setTimeout(function(){link.removeClass('copied');},500);});if($body.hasClass('no-autoplay')){$('.autoplay-toggle').removeClass('checked');}else{$('.autoplay-toggle').addClass('checked');} $('.autoplay-videos').click(function(){"
+   },
+   {
+    "off": 240517,
+    "match": "setTimeout(function(){$('#ig-pm-filters'",
+    "ctx": "his).val());}else if(id=='ig-pm-filter-by-lang-select'){$('#ig-pm-filters input[name=has_lang]').val($(this).val());} if(searchTimeout){clearTimeout(searchTimeout);} searchTimeout=setTimeout(function(){$('#ig-pm-filters').submit();},50);});$('select[name=sort_by]').on('change',function(){let sortByValue=$('select[name=sort_by]').val(),sortByFiltersExcludingPricesFilters=['','bestsellers_desc','rev"
+   },
+   {
+    "off": 241758,
+    "match": "setTimeout(function(){$('#ig-pm-filters'",
+    "ctx": "input[type=text]').on('keyup',function(e){if([38,40,39,37,27,32,17,18,16,9,36].indexOf(e.keyCode)==-1){if(this.submitTimeout){clearTimeout(this.submitTimeout);} this.submitTimeout=setTimeout(function(){$('#ig-pm-filters').submit();},300);}}).on('click',function(){$(this).val('');}).on('blur',function(){if($(this).val()==''){$(this).val($(this).data('default'));$('#ig-pm-filters').submit();}else if"
+   },
+   {
+    "off": 248340,
+    "match": "setTimeout(()=>{document.addEventListener('mousedown'",
+    "ctx": "true){if(this.isOpen){return;} this.isOpen=true;this.$body.addClass('search-open');if(this.query){this.$body.addClass('search-typing');} if(canFocus){this.$refs['input'].focus();} setTimeout(()=>{document.addEventListener('mousedown',this.onMouseDown);document.addEventListener('click',this.onClick);},1);},close(){if(!this.isOpen){return;} document.removeEventListener('mousedown',this.onMouseDown);document.remo"
+   }
+  ],
+  "redirect_sink": [
+   {
+    "off": 60801,
+    "match": ".assign(",
+    "ctx": "=function(e,t){if(!this.isValid())return this.localeData().invalidDate();var n=!1,s=On;return\"object\"==typeof e&&(t=e,e=!1),\"boolean\"==typeof e&&(n=e),\"object\"==typeof t&&(s=Object.assign({},On,t),null!=t.s&&null==t.ss&&(s.ss=t.s-1)),e=this.localeData(),t=bn(this,!n,s,e),n&&(t=e.pastFuture(+this,t)),e.postformat(t)},U.toISOString=Nn,U.toString=Nn,U.toJSON=Nn,U.local"
+   },
+   {
+    "off": 68996,
+    "match": ".assign(",
+    "ctx": "{if(fields){if(typeof fields==='string') fields=[fields];const fresh_data=this.$options.data.call(this);fields.forEach(field=>{Vue.set(this,field,fresh_data[field]);});}else{Object.assign(this,this.$options.data.call(this));}}}},usid:{methods:{getUsid(){return $('meta[name=ig-usid]').attr('content');}}},map:{methods:{orderBy(data,attributeName,isAsc=true){return Obj"
+   },
+   {
+    "off": 79706,
+    "match": "window.location",
+    "ctx": "onst twitterUrl='https://twitter.com/intent/tweet?' +'text='+encodeURIComponent(text.length>278?text.substr(0,277)+'...':text) +'&url='+encodeURIComponent(url);if(window.isMobile){window.location=twitterUrl;}else{window.open(twitterUrl);}},shareOnWhatsapp(text){let baseUrl='https://api.whatsapp.com/';if(window.isMobile){baseUrl='whatsapp://';} const url=baseUrl+'send?text="
+   },
+   {
+    "off": 79739,
+    "match": "window.open",
+    "ctx": "com/intent/tweet?' +'text='+encodeURIComponent(text.length>278?text.substr(0,277)+'...':text) +'&url='+encodeURIComponent(url);if(window.isMobile){window.location=twitterUrl;}else{window.open(twitterUrl);}},shareOnWhatsapp(text){let baseUrl='https://api.whatsapp.com/';if(window.isMobile){baseUrl='whatsapp://';} const url=baseUrl+'send?text='+text;if(window.isMobile){wi"
+   },
+   {
+    "off": 79928,
+    "match": "window.location",
+    "ctx": "en(twitterUrl);}},shareOnWhatsapp(text){let baseUrl='https://api.whatsapp.com/';if(window.isMobile){baseUrl='whatsapp://';} const url=baseUrl+'send?text='+text;if(window.isMobile){window.location=url;}else{window.open(url);}}}},copy:{methods:{copyPaste(text=null){if(null!==text){const $textarea=$('<textarea style=\"width: 1px; height: 1px\">').val(text).appendTo(document.bod"
+   },
+   {
+    "off": 79954,
+    "match": "window.open",
+    "ctx": "hatsapp(text){let baseUrl='https://api.whatsapp.com/';if(window.isMobile){baseUrl='whatsapp://';} const url=baseUrl+'send?text='+text;if(window.isMobile){window.location=url;}else{window.open(url);}}}},copy:{methods:{copyPaste(text=null){if(null!==text){const $textarea=$('<textarea style=\"width: 1px; height: 1px\">').val(text).appendTo(document.body);$textarea.select();"
+   },
+   {
+    "off": 96760,
+    "match": "window.location",
+    "ctx": "r){window.user.countryCode=data.countryCode;} document.dispatchEvent(new Event('getDataLayer'));initUsidForms();if(callback){callback();}});} $(function(){const initialSearchQuery=window.location.search;if($('meta[name=ig-usid]').length===0&&(!$('body').hasClass('act-promo_page')||document.location.search.indexOf('igr=')>-1||document.location.search.indexOf('utm_')>-1)){fe"
+   },
+   {
+    "off": 97155,
+    "match": "window.location",
+    "ctx": "{initUsidForms();} function setUserRegionCookie(regionCode,reload){$.cookie('user_region',regionCode,{path:'/',expires:365});$('body').removeClass('has-country-banner');if(reload){window.location.reload();}else{$('.cookie-region').hide();}} $('.validate-user-region').click(function(){let selectedRegion=$('#select-region-banner').val();setUserRegionCookie(selectedRegion,sel"
+   },
+   {
+    "off": 97727,
+    "match": "window.location",
+    "ctx": ").change(function(){setUserRegionCookie($(this).val(),true);});$(document).on('click','body.search-home .language-button',function(event){const $a=$(this);const currentSearchQuery=window.location.search;if(typeof window.isHandleAlternateLinkWithoutQuery!=='undefined'&&window.isHandleAlternateLinkWithoutQuery&&$a.attr('href').length>0){return true;}else{event.preventDefault"
+   },
+   {
+    "off": 97925,
+    "match": "window.location",
+    "ctx": "arch;if(typeof window.isHandleAlternateLinkWithoutQuery!=='undefined'&&window.isHandleAlternateLinkWithoutQuery&&$a.attr('href').length>0){return true;}else{event.preventDefault();window.location.replace(window.searchAlternateLinks[$a.data('lang')]+currentSearchQuery);}});});function hasActiveProductBadge(product,badgeName){if(!Array.isArray(product.badges)||!product.badge"
+   },
+   {
+    "off": 102108,
+    "match": ".assign(",
+    "ctx": "itle??\"New message!\",interval:800,isActive:false,intervalId:null},documentWasHidden:null,withConfirmButton:true,isOpen:false,queue:[]};},methods:{showInfo(options){this.show(Object.assign(options,{iconName:'information'}));},showSuccess(options){this.show(Object.assign(options,{iconName:'success'}));},showWarning(options){this.show(Object.assign(options,{iconName:'w"
+   },
+   {
+    "off": 102190,
+    "match": ".assign(",
+    "ctx": "n:null,withConfirmButton:true,isOpen:false,queue:[]};},methods:{showInfo(options){this.show(Object.assign(options,{iconName:'information'}));},showSuccess(options){this.show(Object.assign(options,{iconName:'success'}));},showWarning(options){this.show(Object.assign(options,{iconName:'warning'}));},showNotification(options){this.show(Object.assign(options,{iconName:'"
+   },
+   {
+    "off": 102268,
+    "match": ".assign(",
+    "ctx": "ns){this.show(Object.assign(options,{iconName:'information'}));},showSuccess(options){this.show(Object.assign(options,{iconName:'success'}));},showWarning(options){this.show(Object.assign(options,{iconName:'warning'}));},showNotification(options){this.show(Object.assign(options,{iconName:'inbox'}));},show(options){if(this.isOpen){this.queue.push(options);return;} th"
+   },
+   {
+    "off": 102351,
+    "match": ".assign(",
+    "ctx": "s){this.show(Object.assign(options,{iconName:'success'}));},showWarning(options){this.show(Object.assign(options,{iconName:'warning'}));},showNotification(options){this.show(Object.assign(options,{iconName:'inbox'}));},show(options){if(this.isOpen){this.queue.push(options);return;} this.isOpen=true;this.iconName=options.iconName;this.title=options.title;this.withCon"
+   },
+   {
+    "off": 178369,
+    "match": "window.location",
+    "ctx": "obalLangs['_REPORT_WIDGET_CONFIRM_'])){$userReport.find('.tooltip, .user-report').removeClass('display');$userReport.css({\"visibility\":\"\",\"opacity\":\"\"});return false;} $.ajax({url:window.location.href,type:'POST',data:{process:'report',type:$item.data('type'),id:$item.data('id'),usid:$('meta[name=ig-usid]').attr('content')},dataType:'JSON',}).done((response)=>{if(response."
+   },
+   {
+    "off": 190936,
+    "match": "window.location",
+    "ctx": "er',delimiters:['%%','%%'],data(){return{visible:true===window.isCookiesConsentAsked,showCustomize:false,settings:{analytics:false,marketing:false}};},computed:{consentApiUrl(){if(window.location.host.match(/^(news|www)\\.instant-gaming\\.com$/)){return'https://consent-api.instant-gaming.com';}else{return'https://consent-api.staging.instant-gaming.com';}},},methods:{show(){t"
+   },
+   {
+    "off": 192290,
+    "match": "window.open",
+    "ctx": "'Consent value must be either granted or denied');} if(consentValue==='granted'){window.cookiesConsentApp.acceptAll();}else{window.cookiesConsentApp.rejectAll();} return true;}});;window.openLanguagesFooter=function(){$.fancybox.open({src:'#languages-footer',animationDuration:0,touch:false,autoFocus:false});};$(document).ready(function(){$('.geo-selected').click(window"
+   },
+   {
+    "off": 192475,
+    "match": "window.open",
+    "ctx": "w.openLanguagesFooter=function(){$.fancybox.open({src:'#languages-footer',animationDuration:0,touch:false,autoFocus:false});};$(document).ready(function(){$('.geo-selected').click(window.openLanguagesFooter);});;$(function(){const $nav=$('.top-marker'),$loginContainer=$('.login-container'),$body=$('body');let $header=$('.parallax');const isPastTopMarker=function(){retu"
+   },
+   {
+    "off": 194984,
+    "match": "window.location",
+    "ctx": "lass('checked');}else{$('.neon-toggle').removeClass('checked');} $('.switch-theme').click(function(){$body.toggleClass('neon');$('.neon-toggle').toggleClass('checked');$.ajax({url:window.location.origin+'/'+window.user.lang+'/',type:'POST',data:{process:$body.hasClass('neon')?'set-cookie-neon':'remove-cookie-neon',usid:$('meta[name=ig-usid]').attr('content')},dataType:'JSO"
+   },
+   {
+    "off": 197417,
+    "match": "after_signup_url",
+    "ctx": "Loaded',init);}else{defer(init);}})();;var isSubmitting=false;const recaptchaSiteKey='6LcAtSoUAAAAAPGaTTvQstuQa4RwcuPVYMdNUxt6';function handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup"
+   },
+   {
+    "off": 197458,
+    "match": "after_signup_url",
+    "ctx": "r isSubmitting=false;const recaptchaSiteKey='6LcAtSoUAAAAAPGaTTvQstuQa4RwcuPVYMdNUxt6';function handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window.after_signup_callback(r"
+   },
+   {
+    "off": 197554,
+    "match": "window.location",
+    "ctx": "handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window.after_signup_callback(response);}else{window.location.reload();}} $(function(){if(window.show2FA){setLoginFieldsRequir"
+   },
+   {
+    "off": 197669,
+    "match": "window.location",
+    "ctx": "so_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window.after_signup_callback(response);}else{window.location.reload();}} $(function(){if(window.show2FA){setLoginFieldsRequiredProperty(false);displayTwoFactorField();} let isRegisterCaptchaInit=false;$('#loginbox-register .manual').click(f"
+   },
+   {
+    "off": 200683,
+    "match": "redirect",
+    "ctx": "/',method:'POST',data:{confirm_email:email,usid:$('meta[name=ig-usid]').attr('content')},dataType:'json',success:handleAppleSignInAjaxResponse});}}else if('two-factor auth'===data.redirect){setLoginFieldsRequiredProperty(false);displayTwoFactorField();}else if(data.success&&data.isAuthenticated){trackLogin('Apple',data.isRegistered,function(){handleSuccessfullLogin("
+   },
+   {
+    "off": 201996,
+    "match": "window.location",
+    "ctx": "a:{}});}else{AppleID.auth.signIn().catch(function(error){console.log('ERROR',error);});} return false;});$(document).on('click','#loginbox-register .signin-btn-discord',function(){window.location='/user/connect/discord?context=register&guest=1&redirect_to='+encodeURIComponent($(this).data('redirect'));return false;});$('#ig-consent-form input[type=checkbox]').on('change',f"
+   },
+   {
+    "off": 202060,
+    "match": "redirect_to",
+    "ctx": ".log('ERROR',error);});} return false;});$(document).on('click','#loginbox-register .signin-btn-discord',function(){window.location='/user/connect/discord?context=register&guest=1&redirect_to='+encodeURIComponent($(this).data('redirect'));return false;});$('#ig-consent-form input[type=checkbox]').on('change',function(){const isEveryConsentChecked=$('#ig-consent-form in"
+   },
+   {
+    "off": 202107,
+    "match": "redirect",
+    "ctx": "ment).on('click','#loginbox-register .signin-btn-discord',function(){window.location='/user/connect/discord?context=register&guest=1&redirect_to='+encodeURIComponent($(this).data('redirect'));return false;});$('#ig-consent-form input[type=checkbox]').on('change',function(){const isEveryConsentChecked=$('#ig-consent-form input[type=checkbox]:not(:checked)').length==="
+   },
+   {
+    "off": 204067,
+    "match": "window.location",
+    "ctx": "unction(response){if(!response.success&&response.csrf_error){window.igPopin.showWarning({message:'Your session has expired. Please try again.',onClose:function(){const url=new URL(window.location.href);url.searchParams.set('showLoginBox','true');window.location.replace(url.toString());}});return false;} if(response.error){window.igPopin.showWarning({message:response.error,"
+   },
+   {
+    "off": 204133,
+    "match": "window.location",
+    "ctx": "w.igPopin.showWarning({message:'Your session has expired. Please try again.',onClose:function(){const url=new URL(window.location.href);url.searchParams.set('showLoginBox','true');window.location.replace(url.toString());}});return false;} if(response.error){window.igPopin.showWarning({message:response.error,onClose:function(){if('type'in response&&'mobile'===response.type)"
+   },
+   {
+    "off": 204329,
+    "match": "window.location",
+    "ctx": "replace(url.toString());}});return false;} if(response.error){window.igPopin.showWarning({message:response.error,onClose:function(){if('type'in response&&'mobile'===response.type){window.location.reload();return;} if($('#two-factor-auth-code').is(':visible')){$('#two-factor-auth-code').val('').focus();} if(response.warning){Vue.nextTick(()=>{window.igPopin.showWarning({mes"
+   },
+   {
+    "off": 204594,
+    "match": "redirect",
+    "ctx": "wo-factor-auth-code').val('').focus();} if(response.warning){Vue.nextTick(()=>{window.igPopin.showWarning({message:response.warning});});}}});}else if('two-factor auth'===response.redirect){displayTwoFactorField();const $twoFaForm=$(\"form.ig-2fa-form\");$twoFaForm.find(\"input[name=email]\").val($(\"form.ig-login-form input[name=email]\").val());$twoFaForm.find(\"input[na"
+   },
+   {
+    "off": 205724,
+    "match": "window.location",
+    "ctx": "xt},function(){if(errorstr=='parsererror'&&xhr.status==200){window.igPopin.showWarning({message:'Unexpected error, please retry or contact the customer support',onClose:function(){window.location.reload();}});}});};if(typeof Rollbar==='undefined'){const rollbarConfig={canCapture:false};$.getScript('/themes/igv2/js/rollbar.js').done(rollbarCallback);}else{rollbarCallback();"
+   },
+   {
+    "off": 206978,
+    "match": "after_signup_url",
+    "ctx": "ton.g-recaptcha').length>0&&!isAuthRecaptchaInit){onRecaptchaCallback();} if(typeof(after_signup_action)=='function'){window.after_signup_callback=after_signup_action;}else{window.after_signup_url=after_signup_action;} if($('#loginbox-register').length>0){$('#loginbox-register').data('gtmtracking',additional_params&&additional_params.gtm_tracking?true:null);$('#ig-loginbox-"
+   },
+   {
+    "off": 207435,
+    "match": "window.location",
+    "ctx": "e);$('.loginbox-register').addClass('open');let beforeClose=null;if(!window.user.isAuthenticated&&additional_params&&'closeRedirection'in additional_params){beforeClose=function(){window.location=additional_params.closeRedirection;return false;}} let options={src:'#loginbox-register',animationDuration:0,touch:false,autoFocus:false,beforeClose:beforeClose,baseClass:\"fancybo"
+   },
+   {
+    "off": 209695,
+    "match": "redirect",
+    "ctx": "_step2.is_new_user);callback(response_step2);}}});}}else if(response.error){window.igPopin.showWarning({message:response.error});return false;}else if('two-factor auth'===response.redirect){setLoginFieldsRequiredProperty(false);displayTwoFactorField();}else{trackLogin('Facebook',response.is_new_user);callback(response);}}});});}},{scope:'email,user_location,user_bir"
+   },
+   {
+    "off": 210654,
+    "match": "redirect",
+    "ctx": "g-usid]').attr('content')},dataType:'json',success:function(response){if(response.error){window.igPopin.showWarning({message:response.error});}else if('two-factor auth'===response.redirect){setLoginFieldsRequiredProperty(false);displayTwoFactorField();}else{trackLogin('Google',response.is_new_user);window.gsi.IgParams.callback(response);}}});});}}});} function regis"
+   },
+   {
+    "off": 212740,
+    "match": "window.location",
+    "ctx": "lang')+'/',data:{usid:$('meta[name=ig-usid]').attr('content'),process:'prelogin'},dataType:'json',success:function(response){if(response.success==false&&response.csrf_error==true){window.location.href=window.location.href+'?showLoginBox=true';reject(new Error('prelogin csrf error'));return;} resolve(response);},error:function(){preLoginRequest=null;reject(new Error('prelog"
+   },
+   {
+    "off": 212756,
+    "match": "href=",
+    "ctx": "{usid:$('meta[name=ig-usid]').attr('content'),process:'prelogin'},dataType:'json',success:function(response){if(response.success==false&&response.csrf_error==true){window.location.href=window.location.href+'?showLoginBox=true';reject(new Error('prelogin csrf error'));return;} resolve(response);},error:function(){preLoginRequest=null;reject(new Error('prelogin fai"
+   },
+   {
+    "off": 212761,
+    "match": "window.location",
+    "ctx": ":$('meta[name=ig-usid]').attr('content'),process:'prelogin'},dataType:'json',success:function(response){if(response.success==false&&response.csrf_error==true){window.location.href=window.location.href+'?showLoginBox=true';reject(new Error('prelogin csrf error'));return;} resolve(response);},error:function(){preLoginRequest=null;reject(new Error('prelogin failed'));}});});}"
+   },
+   {
+    "off": 213184,
+    "match": "window.location",
+    "ctx": "cs(){if(document.getElementById('fba.js')==null&&!window.fba){preLogin().then(function(response){if(!response.xl||document.getElementById('fba.js')!=null){return;} const subdomain=window.location.hostname.toLowerCase().split('.').slice(0,-2).join('.');if(subdomain===''){return;} const script=document.createElement('script');script.type='text/javascript';script.setAttribute"
+   },
+   {
+    "off": 215158,
+    "match": "window.location",
+    "ctx": "ajorVersion<requiredVersion){if(showPopup){window.igPopin.showWarning({message:window.langs.uagUpdateAppleSignIn,onClose:function(a,b,event){if($(event.target).hasClass('button')){window.location=window.isIOS?'itms-apps://itunes.apple.com/app/id1199040135':'market://details?id=com.instantgaming.android';}}});} return false;} return true;} /*!  * jQuery OAuth via popup wind"
+   },
+   {
+    "off": 215801,
+    "match": "window.location",
+    "ctx": "h){throw new Error(\"options.path must not be empty\");} options=$.extend({windowName:'ConnectWithOAuth',windowOptions:'location=0,status=0,width=800,height=400',callback:function(){window.location.reload();}},options);var oauthWindow=window.open(options.path,options.windowName,options.windowOptions);if(oauthWindow){var oauthInterval=window.setInterval(function(){if(oauthWin"
+   },
+   {
+    "off": 215854,
+    "match": "window.open",
+    "ctx": "} options=$.extend({windowName:'ConnectWithOAuth',windowOptions:'location=0,status=0,width=800,height=400',callback:function(){window.location.reload();}},options);var oauthWindow=window.open(options.path,options.windowName,options.windowOptions);if(oauthWindow){var oauthInterval=window.setInterval(function(){if(oauthWindow.closed){window.clearInterval(oauthInterval);o"
+   },
+   {
+    "off": 216858,
+    "match": "href=",
+    "ctx": "s+$/g,'');}} $(function(){$(document).on('click','.ig-show-loginbox',function(){var additional_params=null;if($(this).hasClass('ig-contact-btn')) additional_params={contact:1};var href=$(this).attr('href')&&$(this).attr('href')!='#'?$(this).attr('href'):null;showRegister(href,false,additional_params);return false;});if(window.document.referrer&&window.document.re"
+   },
+   {
+    "off": 217051,
+    "match": "window.location",
+    "ctx": "attr('href')&&$(this).attr('href')!='#'?$(this).attr('href'):null;showRegister(href,false,additional_params);return false;});if(window.document.referrer&&window.document.referrer!=window.location.href) $('#ig-responsive-back').addClass('show');$('#footer-email').text($('#footer-email').text().split('@').reverse().join('@'));});if(window.console){console.log(\"%cWarning!\",\"c"
+   },
+   {
+    "off": 222289,
+    "match": "window.location",
+    "ctx": "re',baseClass:'passkey-enroll-popin',title:window.passkeyEnrollLang.title,withConfirmButton:false});},async enrollPasskey(){const lang=window.passkeyEnrollLang||{};const enrollUrl=window.location.href.split('#')[0];this.cancelConditionalLogin();try{const optionsResponse=await $.ajax({url:enrollUrl,method:'POST',dataType:'JSON',data:{process:'passkey_enroll_options',usid:th"
+   },
+   {
+    "off": 226435,
+    "match": "window.location",
+    "ctx": "e=>{$.ajax({method:'POST',url:$form.attr('action'),data:$form.serialize(),dataType:'json',headers:{'X-IG-NONCE':nonce},success:function(data){if('success'in data){if(data.success){window.location=data.redirectionUrl;}else{$errorContainer.text(data.errorMessage);$errorContainer.slideDown();}}else{alert('An unknown error has occurred, please retry or contact the support');} "
+   },
+   {
+    "off": 254391,
+    "match": "window.location",
+    "ctx": "eventDefault();this.moveLastSeenColumn(-1);} break;case'Enter':if(this.isOpen&&null!==this.selectedIndex){e.preventDefault();if(this.selectedIndex<this.autocompletion.hits.length){window.location=this.$refs.productsList[this.selectedIndex].url;}else if(this.selectedIndex===this.filtersNoticeIndex){this.$parent.clearAll();}else if(this.selectedIndex===this.tagsRowIndex){con"
+   },
+   {
+    "off": 254641,
+    "match": "window.location",
+    "ctx": "if(this.selectedIndex===this.filtersNoticeIndex){this.$parent.clearAll();}else if(this.selectedIndex===this.tagsRowIndex){const tag=this.autocompletion.tags[this.selectedTagIndex];window.location=this.tagSearchUrl(tag);}else if(this.selectedIndex===this.companiesRowIndex){const company=this.autocompletion.companies[this.selectedCompanyIndex];window.location=this.companySea"
+   },
+   {
+    "off": 254805,
+    "match": "window.location",
+    "ctx": "lectedTagIndex];window.location=this.tagSearchUrl(tag);}else if(this.selectedIndex===this.companiesRowIndex){const company=this.autocompletion.companies[this.selectedCompanyIndex];window.location=this.companySearchUrl(company);}else if(this.isOnLastSeenRow){const product=this.lastSeenProducts[this.selectedLastSeenIndex];window.location=Vue.filter('product_url')(product);}e"
+   },
+   {
+    "off": 254947,
+    "match": "window.location",
+    "ctx": ".companies[this.selectedCompanyIndex];window.location=this.companySearchUrl(company);}else if(this.isOnLastSeenRow){const product=this.lastSeenProducts[this.selectedLastSeenIndex];window.location=Vue.filter('product_url')(product);}else if(this.selectedIndex===this.moreResultsIndex){if(this.autocompletion.hitCount>1){this.submit();}else if(!this.$parent.isVisible){this.goT"
+   }
+  ],
+  "postmessage": [
+   {
+    "off": 93327,
+    "match": "postMessage",
+    "ctx": "body').removeClass('video-opened');}} function pauseYoutube(container){const iframe=$(container).find('iframe')[0];if(!iframe||!iframe.contentWindow){return;} iframe.contentWindow.postMessage(JSON.stringify({event:'command',func:'pauseVideo',args:[]}),'*');}});;defer(function(){const widgets=document.querySelectorAll('.trustpilot-widget');if(0===widgets.length){return;"
+   },
+   {
+    "off": 191557,
+    "match": "postMessage",
+    "ctx": "dataLayer.push({event:'ig_cookies_consent',consentMarketingCookies:this.settings.marketing?'granted':'denied',consentAnalyticsCookies:this.settings.analytics?'granted':'denied',});postMessageToAppHandler({type:'consent',data:{marketing:this.settings.marketing?'true':'false',analytics:this.settings.analytics?'true':'false'}});fetch(this.consentApiUrl,{method:'POST',mode"
+   },
+   {
+    "off": 194999,
+    "match": ".origin",
+    "ctx": ";}else{$('.neon-toggle').removeClass('checked');} $('.switch-theme').click(function(){$body.toggleClass('neon');$('.neon-toggle').toggleClass('checked');$.ajax({url:window.location.origin+'/'+window.user.lang+'/',type:'POST',data:{process:$body.hasClass('neon')?'set-cookie-neon':'remove-cookie-neon',usid:$('meta[name=ig-usid]').attr('content')},dataType:'JSON'});re"
+   },
+   {
+    "off": 201769,
+    "match": "postMessage",
+    "ctx": "log('ERROR',error);}});$(document).on('click','#loginbox-register .signin-btn-apple',function(){if(window.isIOS&&(window.isUAGIGNews||(window.isUAGIG&&checkMobileAppVersion(11)))){postMessageToAppHandler({type:'login_apple',data:{}});}else{AppleID.auth.signIn().catch(function(error){console.log('ERROR',error);});} return false;});$(document).on('click','#loginbox-regis"
+   },
+   {
+    "off": 208254,
+    "match": "postMessage",
+    "ctx": "App&&window.passkeyLoginApp.isPasskeySupported()){window.passkeyLoginApp.startConditionalLogin();}} return false;} function registerWithFacebook(postUrl,callback){if(window.isUAG){postMessageToAppHandler({type:'login_facebook',data:{},redirect_url:window.loginOriginUrl||''});} if(!window.FB){window.igPopin.showWarning({message:'You have an extension that prevents Faceb"
+   },
+   {
+    "off": 210891,
+    "match": "postMessage",
+    "ctx": "oFactorField();}else{trackLogin('Google',response.is_new_user);window.gsi.IgParams.callback(response);}}});});}}});} function registerWithGoogle(postUrl,callback){if(window.isUAG){postMessageToAppHandler({type:'login_google',data:{},redirect_url:window.loginOriginUrl||''});return true;} if(window.gsi){window.gsi.IgParams={postUrl:postUrl,callback:callback};window.gsi.r"
+   },
+   {
+    "off": 214100,
+    "match": "postMessage",
+    "ctx": "('body');} const $bubble=$('<div class=\"bubble\" style=\"display: none\">').html(text).appendTo($bubbleContainer).fadeIn();setTimeout(function(){$bubble.fadeOut();},10000);} function postMessageToAppHandler(message){if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers.IGABridge){window.webkit.messageHandlers.IGABridge.postMessage(message);}else i"
+   },
+   {
+    "off": 214263,
+    "match": "postMessage",
+    "ctx": "0000);} function postMessageToAppHandler(message){if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers.IGABridge){window.webkit.messageHandlers.IGABridge.postMessage(message);}else if(window.IGABridge!==undefined){window.IGABridge.sendMessage(JSON.stringify(message));}} function resetRecaptcha(){if(typeof grecaptcha!='undefined'){grecaptcha.re"
+   },
+   {
+    "off": 236899,
+    "match": "event.origin",
+    "ctx": "{this.toggleEvent(event);return false}},this))},toggleTouchEvent:function(event){var toggleX=this.toggleElement.offset().left,eventX,lesser,greater;if(toggleX){eventX=event.pageX||event.originalEvent.pageX;if(this.options.toggle.position===\"left\"){toggleX+=this.toggleElement.outerWidth();lesser=eventX;greater=toggleX}else{lesser=toggleX;greater=eventX}if(greater>=lesser"
+   }
+  ],
+  "sso_flow": [
+   {
+    "off": 197374,
+    "match": "handleSuccessfull",
+    "ctx": "tate){document.addEventListener('DOMContentLoaded',init);}else{defer(init);}})();;var isSubmitting=false;const recaptchaSiteKey='6LcAtSoUAAAAAPGaTTvQstuQa4RwcuPVYMdNUxt6';function handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=u"
+   },
+   {
+    "off": 197488,
+    "match": "sso_token",
+    "ctx": "aptchaSiteKey='6LcAtSoUAAAAAPGaTTvQstuQa4RwcuPVYMdNUxt6';function handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window.after_signup_callback(response);}else{window.l"
+   },
+   {
+    "off": 197521,
+    "match": "sso_token",
+    "ctx": "vQstuQa4RwcuPVYMdNUxt6';function handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window.after_signup_callback(response);}else{window.location.reload();}} $(function(){"
+   },
+   {
+    "off": 197541,
+    "match": "sso_token",
+    "ctx": "t6';function handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window.after_signup_callback(response);}else{window.location.reload();}} $(function(){if(window.show2FA){s"
+   },
+   {
+    "off": 199560,
+    "match": "handleSuccessfull",
+    "ctx": "-register .signin-btn-fb',function(){const postUrl=$(this).attr('href');registerWithFacebook(postUrl,function(response){trackLogin('facebook login',response.is_new_user,function(){handleSuccessfullLogin(response);});});return false;});$(document).on('keyup','#two-factor-auth-code',function(e){if(/^[0-9]$/i.test(e.key)&&this.value.length>=6){$('#login-submit-2fa').addClass('d"
+   },
+   {
+    "off": 199640,
+    "match": "two-factor",
+    "ctx": "WithFacebook(postUrl,function(response){trackLogin('facebook login',response.is_new_user,function(){handleSuccessfullLogin(response);});});return false;});$(document).on('keyup','#two-factor-auth-code',function(e){if(/^[0-9]$/i.test(e.key)&&this.value.length>=6){$('#login-submit-2fa').addClass('disabled').click();}});$(document).on('click','#two-factor-auth-back',func"
+   },
+   {
+    "off": 199804,
+    "match": "two-factor",
+    "ctx": "t).on('keyup','#two-factor-auth-code',function(e){if(/^[0-9]$/i.test(e.key)&&this.value.length>=6){$('#login-submit-2fa').addClass('disabled').click();}});$(document).on('click','#two-factor-auth-back',function(){$('.already').toggleClass('inactive');$('.two-factor-auth').toggleClass('active');$('.wallpaper').toggleClass('inactive');$('#two-factor-auth-code').removeAt"
+   },
+   {
+    "off": 199879,
+    "match": "two-factor",
+    "ctx": "&&this.value.length>=6){$('#login-submit-2fa').addClass('disabled').click();}});$(document).on('click','#two-factor-auth-back',function(){$('.already').toggleClass('inactive');$('.two-factor-auth').toggleClass('active');$('.wallpaper').toggleClass('inactive');$('#two-factor-auth-code').removeAttr('required').val('');setLoginFieldsRequiredProperty(true);resetRecaptcha("
+   },
+   {
+    "off": 199963,
+    "match": "two-factor",
+    "ctx": "cument).on('click','#two-factor-auth-back',function(){$('.already').toggleClass('inactive');$('.two-factor-auth').toggleClass('active');$('.wallpaper').toggleClass('inactive');$('#two-factor-auth-code').removeAttr('required').val('');setLoginFieldsRequiredProperty(true);resetRecaptcha();}) $(document).on('click','#loginbox-register .signin-btn-google',function(){var p"
+   },
+   {
+    "off": 200285,
+    "match": "handleSuccessfull",
+    "ctx": "ox-register .signin-btn-google',function(){var postUrl=$(this).attr('href');registerWithGoogle(postUrl,function(response){trackLogin('google login',response.is_new_user,function(){handleSuccessfullLogin(response);});});return false;});function handleAppleSignInAjaxResponse(data){if(data.need_email){let email=prompt(data.need_email);if(email){$.ajax({url:'/'+$('html').attr('l"
+   },
+   {
+    "off": 200659,
+    "match": "two-factor",
+    "ctx": "('lang')+'/sign-in/apple/',method:'POST',data:{confirm_email:email,usid:$('meta[name=ig-usid]').attr('content')},dataType:'json',success:handleAppleSignInAjaxResponse});}}else if('two-factor auth'===data.redirect){setLoginFieldsRequiredProperty(false);displayTwoFactorField();}else if(data.success&&data.isAuthenticated){trackLogin('Apple',data.isRegistered,function(){h"
+   },
+   {
+    "off": 200848,
+    "match": "handleSuccessfull",
+    "ctx": "r auth'===data.redirect){setLoginFieldsRequiredProperty(false);displayTwoFactorField();}else if(data.success&&data.isAuthenticated){trackLogin('Apple',data.isRegistered,function(){handleSuccessfullLogin(data);});}else if(!data.success){window.igPopin.showWarning({message:data.error});}} document.addEventListener('AppleIDSignInOnSuccess',(data)=>{if(window.user.isAuthenticate"
+   },
+   {
+    "off": 204111,
+    "match": "showLoginBox",
+    "ctx": "onse.csrf_error){window.igPopin.showWarning({message:'Your session has expired. Please try again.',onClose:function(){const url=new URL(window.location.href);url.searchParams.set('showLoginBox','true');window.location.replace(url.toString());}});return false;} if(response.error){window.igPopin.showWarning({message:response.error,onClose:function(){if('type'in response&&"
+   },
+   {
+    "off": 204370,
+    "match": "two-factor",
+    "ctx": "} if(response.error){window.igPopin.showWarning({message:response.error,onClose:function(){if('type'in response&&'mobile'===response.type){window.location.reload();return;} if($('#two-factor-auth-code').is(':visible')){$('#two-factor-auth-code').val('').focus();} if(response.warning){Vue.nextTick(()=>{window.igPopin.showWarning({message:response.warning});});}}});}els"
+   },
+   {
+    "off": 204413,
+    "match": "two-factor",
+    "ctx": "ning({message:response.error,onClose:function(){if('type'in response&&'mobile'===response.type){window.location.reload();return;} if($('#two-factor-auth-code').is(':visible')){$('#two-factor-auth-code').val('').focus();} if(response.warning){Vue.nextTick(()=>{window.igPopin.showWarning({message:response.warning});});}}});}else if('two-factor auth'===response.redirect)"
+   },
+   {
+    "off": 204566,
+    "match": "two-factor",
+    "ctx": "code').is(':visible')){$('#two-factor-auth-code').val('').focus();} if(response.warning){Vue.nextTick(()=>{window.igPopin.showWarning({message:response.warning});});}}});}else if('two-factor auth'===response.redirect){displayTwoFactorField();const $twoFaForm=$(\"form.ig-2fa-form\");$twoFaForm.find(\"input[name=email]\").val($(\"form.ig-login-form input[name=email]\").val())"
+   },
+   {
+    "off": 205233,
+    "match": "handleSuccessfull",
+    "ctx": " $tokenField.val(response.recaptcha_token);} isSubmitting=false;}else{if(response.usid){$('meta[name=ig-usid]').attr('content',response.usid);} trackLogin('Email',false,function(){handleSuccessfullLogin(response);});}},error:function(xhr,errorstr){if(!$('body.is-env-dev').length){const rollbarCallback=function(){const formData=new FormData($form[0]);formData.delete('password"
+   },
+   {
+    "off": 206464,
+    "match": "showRegister",
+    "ctx": "captchaCallback(){isAuthRecaptchaInit=true;$('#login-submit').data('recaptcha-id',grecaptcha.render('login-submit',{'sitekey':recaptchaSiteKey,'callback':loginSubmit}));} function showRegister(after_signup_action,modal,additional_params) {loadGsiScript().catch(function(){});loadAppleIdScript();loadFbSdk();loadFbAnalytics();if(!window.grecaptcha&&$('button.g-recaptcha')."
+   },
+   {
+    "off": 208709,
+    "match": "registerFromFacebook",
+    "ctx": "s extension (Adblock, ABP or Firefox too strong privacy settings...).',});return false;} FB.login(function(response){if(response.authResponse){let user={action:'register',process:'registerFromFacebook',usid:$('meta[name=ig-usid]').attr('content')};getNonce().then(nonce=>{$.ajax({url:postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:user,dataType:'json',success:function(re"
+   },
+   {
+    "off": 209085,
+    "match": "registerFromFacebook",
+    "ctx": "n(response){if(response.need_email){var email=prompt(response.need_email);if(email){$.ajax({url:postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:{action:'register',process:'registerFromFacebook',confirm_email:email,country:user.country,city:user.city,did:null,usid:$('meta[name=ig-usid]').attr('content')},dataType:'json',success:function(response_step2){if(response_step2."
+   },
+   {
+    "off": 209667,
+    "match": "two-factor",
+    "ctx": "ackLogin('Facebook',response_step2.is_new_user);callback(response_step2);}}});}}else if(response.error){window.igPopin.showWarning({message:response.error});return false;}else if('two-factor auth'===response.redirect){setLoginFieldsRequiredProperty(false);displayTwoFactorField();}else{trackLogin('Facebook',response.is_new_user);callback(response);}}});});}},{scope:'em"
+   },
+   {
+    "off": 210139,
+    "match": "access_token",
+    "ctx": ".initTokenClient({client_id:$('meta[name=\"google-signin-clientid\"]').attr('content'),scope:\"openid profile email\",ux_mode:'popup',callback:function(response){if(response&&response.access_token){getNonce().then(nonce=>{$.ajax({url:window.gsi.IgParams.postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:{action:'register',process:'registerFromGoogle',access_token:respo"
+   },
+   {
+    "off": 210293,
+    "match": "registerFromGoogle",
+    "ctx": "se){if(response&&response.access_token){getNonce().then(nonce=>{$.ajax({url:window.gsi.IgParams.postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:{action:'register',process:'registerFromGoogle',access_token:response.access_token,did:(window.bxgraph&&window.bxgraph.info?(window.bxgraph.info.tor?'TOR':window.bxgraph.IDs.deviceID):null),usid:$('meta[name=ig-usid]').attr('c"
+   },
+   {
+    "off": 210313,
+    "match": "access_token",
+    "ctx": "ponse.access_token){getNonce().then(nonce=>{$.ajax({url:window.gsi.IgParams.postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:{action:'register',process:'registerFromGoogle',access_token:response.access_token,did:(window.bxgraph&&window.bxgraph.info?(window.bxgraph.info.tor?'TOR':window.bxgraph.IDs.deviceID):null),usid:$('meta[name=ig-usid]').attr('content')},data"
+   },
+   {
+    "off": 210335,
+    "match": "access_token",
+    "ctx": "tNonce().then(nonce=>{$.ajax({url:window.gsi.IgParams.postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:{action:'register',process:'registerFromGoogle',access_token:response.access_token,did:(window.bxgraph&&window.bxgraph.info?(window.bxgraph.info.tor?'TOR':window.bxgraph.IDs.deviceID):null),usid:$('meta[name=ig-usid]').attr('content')},dataType:'json',success:fu"
+   },
+   {
+    "off": 210626,
+    "match": "two-factor",
+    "ctx": "D):null),usid:$('meta[name=ig-usid]').attr('content')},dataType:'json',success:function(response){if(response.error){window.igPopin.showWarning({message:response.error});}else if('two-factor auth'===response.redirect){setLoginFieldsRequiredProperty(false);displayTwoFactorField();}else{trackLogin('Google',response.is_new_user);window.gsi.IgParams.callback(response);}}}"
+   },
+   {
+    "off": 212784,
+    "match": "showLoginBox",
+    "ctx": ").attr('content'),process:'prelogin'},dataType:'json',success:function(response){if(response.success==false&&response.csrf_error==true){window.location.href=window.location.href+'?showLoginBox=true';reject(new Error('prelogin csrf error'));return;} resolve(response);},error:function(){preLoginRequest=null;reject(new Error('prelogin failed'));}});});} return preLoginRequ"
+   },
+   {
+    "off": 214577,
+    "match": "two-factor",
+    "ctx": "aptcha(){if(typeof grecaptcha!='undefined'){grecaptcha.reset($('#login-submit').data('recaptcha-id'));}} function displayTwoFactorField(){$('.already').toggleClass('inactive');$('.two-factor-auth').toggleClass('active');$('#two-factor-auth-code').attr('required','').focus();} function setLoginFieldsRequiredProperty(value){$('#login-email').prop('required',value);$('#l"
+   },
+   {
+    "off": 214621,
+    "match": "two-factor",
+    "ctx": "grecaptcha.reset($('#login-submit').data('recaptcha-id'));}} function displayTwoFactorField(){$('.already').toggleClass('inactive');$('.two-factor-auth').toggleClass('active');$('#two-factor-auth-code').attr('required','').focus();} function setLoginFieldsRequiredProperty(value){$('#login-email').prop('required',value);$('#login-password').prop('required',value);} fun"
+   },
+   {
+    "off": 216937,
+    "match": "showRegister",
+    "ctx": "{var additional_params=null;if($(this).hasClass('ig-contact-btn')) additional_params={contact:1};var href=$(this).attr('href')&&$(this).attr('href')!='#'?$(this).attr('href'):null;showRegister(href,false,additional_params);return false;});if(window.document.referrer&&window.document.referrer!=window.location.href) $('#ig-responsive-back').addClass('show');$('#footer-ema"
+   },
+   {
+    "off": 221519,
+    "match": "handleSuccessfull",
+    "ctx": "or((response&&response.error)||window.passkeyGenericError);return;} if(response.usid){$('meta[name=ig-usid]').attr('content',response.usid);} trackLogin('Passkey',false,function(){handleSuccessfullLogin(response);});},showEnrollModal(){if(!this.isPasskeySupported()||$('#passkey-enroll-popin').length===0){return;} const self=this;$(document).off('click.passkeyEnroll');$(docum"
+   }
+  ],
+  "token_url": [
+   {
+    "off": 96231,
+    "match": "URLSearchParams",
+    "ctx": "yer';if(document.referrer&&document.referrer!==''){dataLayerUrl+='?r_ref='+encodeURIComponent(document.referrer);} if(document.location.search.indexOf('igr=')>-1){const params=new URLSearchParams(document.location.search);let separator='?';if(dataLayerUrl.indexOf('?')>-1){separator='&';} dataLayerUrl+=separator+'igr='+params.get('igr');} $.get(dataLayerUrl,function(data){$"
+   },
+   {
+    "off": 191782,
+    "match": "URLSearchParams",
+    "ctx": "{marketing:this.settings.marketing?'true':'false',analytics:this.settings.analytics?'true':'false'}});fetch(this.consentApiUrl,{method:'POST',mode:'cors',cache:'no-cache',body:new URLSearchParams({lang:window.user.lang||'en',country:window.user.countryCode||'XX',value:JSON.stringify(this.settings),version:1})});}}});window.askCookiesConsent=function(){window.cookiesConsent"
+   },
+   {
+    "off": 197443,
+    "match": "new URL(",
+    "ctx": "init);}})();;var isSubmitting=false;const recaptchaSiteKey='6LcAtSoUAAAAAPGaTTvQstuQa4RwcuPVYMdNUxt6';function handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window."
+   },
+   {
+    "off": 197503,
+    "match": "searchParams.set",
+    "ctx": "6LcAtSoUAAAAAPGaTTvQstuQa4RwcuPVYMdNUxt6';function handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window.after_signup_callback(response);}else{window.location.reload();}} $("
+   },
+   {
+    "off": 204059,
+    "match": "new URL(",
+    "ctx": "uccess:function(response){if(!response.success&&response.csrf_error){window.igPopin.showWarning({message:'Your session has expired. Please try again.',onClose:function(){const url=new URL(window.location.href);url.searchParams.set('showLoginBox','true');window.location.replace(url.toString());}});return false;} if(response.error){window.igPopin.showWarning({message:"
+   },
+   {
+    "off": 204093,
+    "match": "searchParams.set",
+    "ctx": "onse.success&&response.csrf_error){window.igPopin.showWarning({message:'Your session has expired. Please try again.',onClose:function(){const url=new URL(window.location.href);url.searchParams.set('showLoginBox','true');window.location.replace(url.toString());}});return false;} if(response.error){window.igPopin.showWarning({message:response.error,onClose:function(){if('type"
+   },
+   {
+    "off": 242653,
+    "match": "URLSearchParams",
+    "ctx": "oprice').is(':checked')?1:0);const formData=new FormData($this[0]);$('#search-category option:selected').each((i,item)=>{formData.append('cat[]',item.value);});const urlParams=new URLSearchParams();for(let field of formData){urlParams.append(field[0],field[1]);} urlParams.set('ajax',1);handleReset();const $searchWrapper=$('.search-wrapper');if($searchWrapper.length>0){$('."
+   }
+  ],
+  "discord": [
+   {
+    "off": 201976,
+    "match": "discord",
+    "ctx": "pe:'login_apple',data:{}});}else{AppleID.auth.signIn().catch(function(error){console.log('ERROR',error);});} return false;});$(document).on('click','#loginbox-register .signin-btn-discord',function(){window.location='/user/connect/discord?context=register&guest=1&redirect_to='+encodeURIComponent($(this).data('redirect'));return false;});$('#ig-consent-form input[ty"
+   },
+   {
+    "off": 202027,
+    "match": "discord",
+    "ctx": "n().catch(function(error){console.log('ERROR',error);});} return false;});$(document).on('click','#loginbox-register .signin-btn-discord',function(){window.location='/user/connect/discord?context=register&guest=1&redirect_to='+encodeURIComponent($(this).data('redirect'));return false;});$('#ig-consent-form input[type=checkbox]').on('change',function(){const isEvery"
+   }
+  ],
+  "cspt_gadget": [
+   {
+    "off": 68035,
+    "match": "review.",
+    "ctx": "-cover.jpg?v=${timestamp}`;});Vue.filter('product_video_url',function(productId,size,seoName,timestamp){return window.URLS['CDN']+`videos/products/${productId}/${size}/${seoName}-preview.webm?v=${timestamp}`;});Vue.filter('product_cover_title',function(product){if(!('name'in product)){return'';} let title=product.name;if('type'in product&&product.type!=='Other'){ti"
+   },
+   {
+    "off": 101662,
+    "match": "v-html",
+    "ctx": "id=\"alert-popin\":class=\"popinClasses\"><div v-if=\"iconName\":class=\"'icon-' + iconName + ' icon-xxl'\"></div><h2 class=\"title\"v-if=\"title\">%%title%%</h2><span class=\"content readable\"v-html=\"message\"></span><div data-fancybox-close class=\"button fancybox-button--close\"v-if=\"withConfirmButton\">OK</div></div>`,data(){return{iconName:null,title:null,message:null,popinCl"
+   },
+   {
+    "off": 104270,
+    "match": "v-html",
+    "ctx": "n\" class=\"popin popin-closing-thread\"><div v-if=\"iconName\":class=\"'icon-' + iconName + ' icon-xxl'\"></div><h2 class=\"title\"v-if=\"title\">%%title%%</h2><span class=\"content readable\"v-html=\"message\"></span><div class=\"actions\"><div data-fancybox-close id=\"cancel-button\" class=\"button button-secondary fancybox-button--close\" v-on=\"onCancel ? {click: onCancel} : {}\">%"
+   },
+   {
+    "off": 112235,
+    "match": "highlight",
+    "ctx": "ge\",{message:\"noResults\"})},s.prototype.position=function(e,t){t.find(\".select2-results\").append(e)},s.prototype.sort=function(e){return this.options.get(\"sorter\")(e)},s.prototype.highlightFirstItem=function(){var e=this.$results.find(\".select2-results__option--selectable\"),t=e.filter(\".select2-results__option--selected\");(0<t.length?t:e).first().trigger(\"mouseenter\""
+   },
+   {
+    "off": 114700,
+    "match": "highlight",
+    "ctx": "),t},s.prototype.bind=function(t,e){var i=this,n=t.id+\"-results\";this.$results.attr(\"id\",n),t.on(\"results:all\",function(e){i.clear(),i.append(e.data),t.isOpen()&&(i.setClasses(),i.highlightFirstItem())}),t.on(\"results:append\",function(e){i.append(e.data),t.isOpen()&&i.setClasses()}),t.on(\"query\",function(e){i.hideMessages(),i.showLoading(e)}),t.on(\"select\",function()"
+   },
+   {
+    "off": 114956,
+    "match": "highlight",
+    "ctx": ".isOpen()&&i.setClasses()}),t.on(\"query\",function(e){i.hideMessages(),i.showLoading(e)}),t.on(\"select\",function(){t.isOpen()&&(i.setClasses(),i.options.get(\"scrollAfterSelect\")&&i.highlightFirstItem())}),t.on(\"unselect\",function(){t.isOpen()&&(i.setClasses(),i.options.get(\"scrollAfterSelect\")&&i.highlightFirstItem())}),t.on(\"open\",function(){i.$results.attr(\"aria-exp"
+   },
+   {
+    "off": 115073,
+    "match": "highlight",
+    "ctx": "sOpen()&&(i.setClasses(),i.options.get(\"scrollAfterSelect\")&&i.highlightFirstItem())}),t.on(\"unselect\",function(){t.isOpen()&&(i.setClasses(),i.options.get(\"scrollAfterSelect\")&&i.highlightFirstItem())}),t.on(\"open\",function(){i.$results.attr(\"aria-expanded\",\"true\"),i.$results.attr(\"aria-hidden\",\"false\"),i.setClasses(),i.ensureHighlightVisible()}),t.on(\"close\",functi"
+   },
+   {
+    "off": 116502,
+    "match": "highlight",
+    "ctx": "1),e=i.$results.scrollTop()+n-t,0===s?i.$results.scrollTop(0):t<n&&i.$results.scrollTop(e))}),t.on(\"results:focus\",function(e){e.element[0].classList.add(\"select2-results__option--highlighted\"),e.element[0].setAttribute(\"aria-selected\",\"true\")}),t.on(\"results:message\",function(e){i.displayMessage(e)}),d.fn.mousewheel&&this.$results.on(\"mousewheel\",function(e){var t=i"
+   },
+   {
+    "off": 117489,
+    "match": "highlight",
+    "ctx": "n})}),this.$results.on(\"mouseenter\",\".select2-results__option--selectable\",function(e){var t=p.GetData(this,\"data\");i.getHighlightedResults().removeClass(\"select2-results__option--highlighted\").attr(\"aria-selected\",\"false\"),i.trigger(\"results:focus\",{data:t,element:d(this)})})},s.prototype.getHighlightedResults=function(){return this.$results.find(\".select2-results__"
+   },
+   {
+    "off": 117686,
+    "match": "highlight",
+    "ctx": "r(\"aria-selected\",\"false\"),i.trigger(\"results:focus\",{data:t,element:d(this)})})},s.prototype.getHighlightedResults=function(){return this.$results.find(\".select2-results__option--highlighted\")},s.prototype.destroy=function(){this.$results.remove()},s.prototype.ensureHighlightVisible=function(){var e,t,n,s,i=this.getHighlightedResults();0!==i.length&&(e=this.$results"
+   },
+   {
+    "off": 158511,
+    "match": "highlight",
+    "ctx": ",n.copyNonInternalCssClasses(t[0],this.$element[0])),t.addClass(e),t},e}),u.define(\"select2/dropdown/tagsSearchHighlight\",[\"../utils\"],function(s){function e(){}return e.prototype.highlightFirstItem=function(e){var t=this.$results.find(\".select2-results__option--selectable:not(.select2-results__option--selected)\");if(0<t.length){var n=t.first(),t=s.GetData(n[0],\"data"
+   },
+   {
+    "off": 231344,
+    "match": "content:",
+    "ctx": ":0,marginBottom:0,marginLeft:0}},states:{shown:{className:\"hideShowPassword-shown\",changeEvent:\"passwordShown\",props:{type:\"text\"},toggle:{className:\"hideShowPassword-toggle-hide\",content:\"Hide\",attr:{\"aria-pressed\":\"true\",title:\"Hide Password\"}}},hidden:{className:\"hideShowPassword-hidden\",changeEvent:\"passwordHidden\",props:{type:\"password\"},toggle:{className:\"hide"
+   },
+   {
+    "off": 231558,
+    "match": "content:",
+    "ctx": "\":\"true\",title:\"Hide Password\"}}},hidden:{className:\"hideShowPassword-hidden\",changeEvent:\"passwordHidden\",props:{type:\"password\"},toggle:{className:\"hideShowPassword-toggle-show\",content:\"Show\",attr:{\"aria-pressed\":\"false\",title:\"Show Password\"}}}}};function HideShowPassword(element,options){this.element=$(element);this.wrapperElement=$();this.toggleElement=$();thi"
+   },
+   {
+    "off": 236314,
+    "match": ".content",
+    "ctx": "tate||this.state().toggle;otherState=otherState||this.otherState().toggle;this.toggleElement.attr(state.attr).addClass(state.className).removeClass(otherState.className).html(state.content);targetPadding=this.toggleElement.outerWidth()+this.options.toggle.offset*2;if(this.element.css(paddingProp)!==targetPadding){this.element.css(paddingProp,targetPadding)}}return t"
+   }
+  ],
+  "url_scheme": [
+   {
+    "off": 70049,
+    "match": "sanitiz",
+    "ctx": "ng===undefined||string===null||string==='null'||string.trim()==='';},decodeHtml(htmlEncoded){return new DOMParser().parseFromString(htmlEncoded,'text/html').body.textContent||'';},sanitize(string){if(!string){return'';} const mapping=[{'base':'A','letters':/[\\u0041\\u24B6\\uFF21\\u00C0\\u00C1\\u00C2\\u1EA6\\u1EA4\\u1EAA\\u1EA8\\u00C3\\u0100\\u0102\\u1EB0\\u1EAE\\u1EB4\\u1EB2\\u0226"
+   },
+   {
+    "off": 86354,
+    "match": "data:",
+    "ctx": "wValue==oldValue){return false;} $(this.$el).val(this.normalize(newValue)).trigger('change');this.$emit('change',newValue);},options:function(options){$(this.$el).empty().select2({data:options});}},destroyed:function(){this.destroy();},methods:{mount(){const vm=this;let data={data:this.options,width:'style',templateResult:function(data,container){if(!data.id){ret"
+   },
+   {
+    "off": 86451,
+    "match": "data:",
+    "ctx": ".$emit('change',newValue);},options:function(options){$(this.$el).empty().select2({data:options});}},destroyed:function(){this.destroy();},methods:{mount(){const vm=this;let data={data:this.options,width:'style',templateResult:function(data,container){if(!data.id){return data.text;} const $opt=$(data.element);const isPseudoDisabled=$opt.attr('data-disabled')==='t"
+   },
+   {
+    "off": 88350,
+    "match": "data:",
+    "ctx": "});}},template:'<select' +' :id=\"id\"' +' :class=\"[\\'selectable2 manual\\', { \\'searchable\\': searchable }]\"' +'>' +'<slot></slot>' +'</select>',});;var GlobalMixins={orderStatuses:{data:function(){return{ORDER_STATUSES:Object.freeze({PENDING_PAYMENT:0,DELIVERED:1,CANCELLED:2,REFUNDED:3,WAITING_STOCK:4,REFUSED:6,CHARGEBACK:7,PENDING_VERIFICATION:8,REPLACED:9,PREORD"
+   },
+   {
+    "off": 115694,
+    "match": "data:",
+    "ctx": "ect\",function(){var e,t=i.getHighlightedResults();0!==t.length&&(e=p.GetData(t[0],\"data\"),t.hasClass(\"select2-results__option--selected\")?i.trigger(\"close\",{}):i.trigger(\"select\",{data:e}))}),t.on(\"results:previous\",function(){var e,t=i.getHighlightedResults(),n=i.$results.find(\".select2-results__option--selectable\"),s=n.index(t);s<=0||(e=s-1,0===t.length&&(e=0),"
+   },
+   {
+    "off": 117237,
+    "match": "data:",
+    "ctx": "ion--selectable\",function(e){var t=d(this),n=p.GetData(this,\"data\");t.hasClass(\"select2-results__option--selected\")?i.options.get(\"multiple\")?i.trigger(\"unselect\",{originalEvent:e,data:n}):i.trigger(\"close\",{}):i.trigger(\"select\",{originalEvent:e,data:n})}),this.$results.on(\"mouseenter\",\".select2-results__option--selectable\",function(e){var t=p.GetData(this,\"data"
+   },
+   {
+    "off": 117304,
+    "match": "data:",
+    "ctx": ";t.hasClass(\"select2-results__option--selected\")?i.options.get(\"multiple\")?i.trigger(\"unselect\",{originalEvent:e,data:n}):i.trigger(\"close\",{}):i.trigger(\"select\",{originalEvent:e,data:n})}),this.$results.on(\"mouseenter\",\".select2-results__option--selectable\",function(e){var t=p.GetData(this,\"data\");i.getHighlightedResults().removeClass(\"select2-results__option--"
+   },
+   {
+    "off": 117560,
+    "match": "data:",
+    "ctx": "le\",function(e){var t=p.GetData(this,\"data\");i.getHighlightedResults().removeClass(\"select2-results__option--highlighted\").attr(\"aria-selected\",\"false\"),i.trigger(\"results:focus\",{data:t,element:d(this)})})},s.prototype.getHighlightedResults=function(){return this.$results.find(\".select2-results__option--highlighted\")},s.prototype.destroy=function(){this.$results"
+   },
+   {
+    "off": 123485,
+    "match": "data:",
+    "ctx": "his.$selection.on(\"click\",\".select2-selection__choice__remove\",function(e){var t;n.isDisabled()||(t=i(this).parent(),t=c.GetData(t[0],\"data\"),n.trigger(\"unselect\",{originalEvent:e,data:t}))}),this.$selection.on(\"keydown\",\".select2-selection__choice__remove\",function(e){n.isDisabled()||e.stopPropagation()})},r.prototype.clear=function(){var e=this.$selection.find("
+   },
+   {
+    "off": 126404,
+    "match": "data:",
+    "ctx": ".$selection.find(\".select2-selection__clear\");if(0!==n.length){t.stopPropagation();var s=a.GetData(n[0],\"data\"),i=this.$element.val();this.$element.val(this.placeholder.id);var r={data:s};if(this.trigger(\"clear\",r),r.prevented)this.$element.val(i);else{for(var o=0;o<s.length;o++)if(r={data:s[o]},this.trigger(\"unselect\",r),r.prevented)return void this.$element.val"
+   },
+   {
+    "off": 126510,
+    "match": "data:",
+    "ctx": "ata\"),i=this.$element.val();this.$element.val(this.placeholder.id);var r={data:s};if(this.trigger(\"clear\",r),r.prevented)this.$element.val(i);else{for(var o=0;o<s.length;o++)if(r={data:s[o]},this.trigger(\"unselect\",r),r.prevented)return void this.$element.val(i);this.$element.trigger(\"input\").trigger(\"change\"),this.trigger(\"toggle\",{})}}}},e.prototype._handleKeyb"
+   },
+   {
+    "off": 130657,
+    "match": "data:",
+    "ctx": "Search(),this._keyUpPrevented||(e=this.$search.val(),this.trigger(\"query\",{term:e})),this._keyUpPrevented=!1},e.prototype.searchRemoveChoice=function(e,t){this.trigger(\"unselect\",{data:t}),this.$search.val(t.text),this.handleSearch()},e.prototype.resizeSearch=function(){this.$search.css(\"width\",\"25px\");var e=\"100%\";\"\"===this.$search.attr(\"placeholder\")&&(e=.75*(t"
+   },
+   {
+    "off": 143975,
+    "match": "data:",
+    "ctx": "ons.processResults&&(this.processResults=this.ajaxOptions.processResults),n.__super__.constructor.call(this,e,t)}return t.Extend(n,e),n.prototype._applyDefaults=function(e){var t={data:function(e){return r.extend({},e,{q:e.term})},transport:function(e,t,n){e=r.ajax(e);return e.then(t),e.fail(n),e}};return r.extend({},t,e,!0)},n.prototype.processResults=function(e"
+   },
+   {
+    "off": 146821,
+    "match": "data:",
+    "ctx": "t.find(\"option\").filter(function(){return c(this).val()===n.id}).length||((t=s.option(n)).attr(\"data-select2-tag\",!0),s._removeOldTags(),s.addOptions([t])),t=n,s.trigger(\"select\",{data:t})});i.term!==t.term&&(this.$search.length&&(this.$search.val(i.term),this.$search.trigger(\"focus\")),t.term=i.term),e.call(this,t,n)},e.prototype.tokenizer=function(e,t,n,s){for(v"
+   },
+   {
+    "off": 157681,
+    "match": "data:",
+    "ctx": "ect\"===n._type)return}n=this.getHighlightedResults();n.length<1||(null!=(n=s.GetData(n[0],\"data\")).element&&n.element.selected||null==n.element&&n.selected||this.trigger(\"select\",{data:n}))},e}),u.define(\"select2/dropdown/closeOnSelect\",[],function(){function e(){}return e.prototype.bind=function(e,t,n){var s=this;e.call(this,t,n),t.on(\"select\",function(e){s._sel"
+   },
+   {
+    "off": 167559,
+    "match": "data:",
+    "ctx": "s._registerSelectionEvents(),this._registerDropdownEvents(),this._registerResultsEvents(),this._registerEvents(),this.dataAdapter.current(function(e){s.trigger(\"selection:update\",{data:e})}),e[0].classList.add(\"select2-hidden-accessible\"),e.attr(\"aria-hidden\",\"true\"),this._syncAttributes(),r.StoreData(e[0],\"select2\",this),e.data(\"select2\",this)};return r.Extend(o"
+   },
+   {
+    "off": 169023,
+    "match": "data:",
+    "ctx": "this.$container)},o.prototype._registerDomEvents=function(){var t=this;this.$element.on(\"change.select2\",function(){t.dataAdapter.current(function(e){t.trigger(\"selection:update\",{data:e})})}),this.$element.on(\"focus.select2\",function(e){t.trigger(\"focus\",e)}),this._syncA=r.bind(this._syncAttributes,this),this._syncS=r.bind(this._syncSubtree,this),this._observer="
+   },
+   {
+    "off": 170570,
+    "match": "data:",
+    "ctx": "tainer[0].classList.remove(\"select2-container--focus\")}),this.on(\"query\",function(t){n.isOpen()||n.trigger(\"open\",{}),this.dataAdapter.query(t,function(e){n.trigger(\"results:all\",{data:e,query:t})})}),this.on(\"query:append\",function(t){this.dataAdapter.query(t,function(e){n.trigger(\"results:append\",{data:e,query:t})})}),this.on(\"keypress\",function(e){var t=e.whic"
+   },
+   {
+    "off": 170691,
+    "match": "data:",
+    "ctx": "s.dataAdapter.query(t,function(e){n.trigger(\"results:all\",{data:e,query:t})})}),this.on(\"query:append\",function(t){this.dataAdapter.query(t,function(e){n.trigger(\"results:append\",{data:e,query:t})})}),this.on(\"keypress\",function(e){var t=e.which;n.isOpen()?t===s.ESC||t===s.UP&&e.altKey?(n.close(e),e.preventDefault()):t===s.ENTER||t===s.TAB?(n.trigger(\"results:sel"
+   },
+   {
+    "off": 171848,
+    "match": "data:",
+    "ctx": "._isChangeMutation(e)})}return!1},o.prototype._syncSubtree=function(e){var e=this._isChangeMutation(e),t=this;e&&this.dataAdapter.current(function(e){t.trigger(\"selection:update\",{data:e})})},o.prototype.trigger=function(e,t){var n=o.__super__.trigger,s={open:\"opening\",close:\"closing\",select:\"selecting\",unselect:\"unselecting\",clear:\"clearing\"};if(void 0===t&&(t={"
+   },
+   {
+    "off": 178402,
+    "match": "data:",
+    "ctx": "_'])){$userReport.find('.tooltip, .user-report').removeClass('display');$userReport.css({\"visibility\":\"\",\"opacity\":\"\"});return false;} $.ajax({url:window.location.href,type:'POST',data:{process:'report',type:$item.data('type'),id:$item.data('id'),usid:$('meta[name=ig-usid]').attr('content')},dataType:'JSON',}).done((response)=>{if(response.success){window.igPopin"
+   },
+   {
+    "off": 191597,
+    "match": "data:",
+    "ctx": "t',consentMarketingCookies:this.settings.marketing?'granted':'denied',consentAnalyticsCookies:this.settings.analytics?'granted':'denied',});postMessageToAppHandler({type:'consent',data:{marketing:this.settings.marketing?'true':'false',analytics:this.settings.analytics?'true':'false'}});fetch(this.consentApiUrl,{method:'POST',mode:'cors',cache:'no-cache',body:new "
+   },
+   {
+    "off": 195044,
+    "match": "data:",
+    "ctx": "');} $('.switch-theme').click(function(){$body.toggleClass('neon');$('.neon-toggle').toggleClass('checked');$.ajax({url:window.location.origin+'/'+window.user.lang+'/',type:'POST',data:{process:$body.hasClass('neon')?'set-cookie-neon':'remove-cookie-neon',usid:$('meta[name=ig-usid]').attr('content')},dataType:'JSON'});return false;});$(document).on('click','#part"
+   },
+   {
+    "off": 197443,
+    "match": "new URL(",
+    "ctx": "init);}})();;var isSubmitting=false;const recaptchaSiteKey='6LcAtSoUAAAAAPGaTTvQstuQa4RwcuPVYMdNUxt6';function handleSuccessfullLogin(response){if(window.after_signup_url){let url=new URL(window.after_signup_url);if(response.sso_token){url.searchParams.set('sso_token',response.sso_token);} window.location=url.toString();}else if(window.after_signup_callback){window."
+   },
+   {
+    "off": 200520,
+    "match": "data:",
+    "ctx": "function handleAppleSignInAjaxResponse(data){if(data.need_email){let email=prompt(data.need_email);if(email){$.ajax({url:'/'+$('html').attr('lang')+'/sign-in/apple/',method:'POST',data:{confirm_email:email,usid:$('meta[name=ig-usid]').attr('content')},dataType:'json',success:handleAppleSignInAjaxResponse});}}else if('two-factor auth'===data.redirect){setLoginFiel"
+   },
+   {
+    "off": 201128,
+    "match": "data:",
+    "ctx": "or});}} document.addEventListener('AppleIDSignInOnSuccess',(data)=>{if(window.user.isAuthenticated){return;} $.ajax({url:'/'+$('html').attr('lang')+'/sign-in/apple/',method:'POST',data:{usid:$('meta[name=ig-usid]').attr('content'),code:data.detail.authorization.code,state:data.detail.authorization.state,firstname:'user'in data.detail&&'name'in data.detail.user?da"
+   },
+   {
+    "off": 201813,
+    "match": "data:",
+    "ctx": "','#loginbox-register .signin-btn-apple',function(){if(window.isIOS&&(window.isUAGIGNews||(window.isUAGIG&&checkMobileAppVersion(11)))){postMessageToAppHandler({type:'login_apple',data:{}});}else{AppleID.auth.signIn().catch(function(error){console.log('ERROR',error);});} return false;});$(document).on('click','#loginbox-register .signin-btn-discord',function(){wi"
+   },
+   {
+    "off": 202501,
+    "match": "data:",
+    "ctx": ".toggleClass('disabled',!isEveryConsentChecked).prop('disabled',!isEveryConsentChecked);});$('#ig-consent-form').submit(function(){$.ajax({url:$(this).attr('action'),method:'POST',data:$(this).serialize(),dataType:'json',success:function(data){if(data.success){$.fancybox.close();}else{window.igPopin.showWarning({message:data.errorMessage});}}});return false;});if"
+   },
+   {
+    "off": 203810,
+    "match": "data:",
+    "ctx": "form=$('form.ig-2fa-form');} if(!$form.get(0).checkValidity||$form.get(0).checkValidity()){isSubmitting=true;getNonce().then(nonce=>{$.ajax({url:$form.attr('action'),method:'POST',data:$form.serialize(),dataType:'JSON',headers:{'X-IG-NONCE':nonce},success:function(response){if(!response.success&&response.csrf_error){window.igPopin.showWarning({message:'Your sessi"
+   },
+   {
+    "off": 204059,
+    "match": "new URL(",
+    "ctx": "uccess:function(response){if(!response.success&&response.csrf_error){window.igPopin.showWarning({message:'Your session has expired. Please try again.',onClose:function(){const url=new URL(window.location.href);url.searchParams.set('showLoginBox','true');window.location.replace(url.toString());}});return false;} if(response.error){window.igPopin.showWarning({message:"
+   },
+   {
+    "off": 205485,
+    "match": "data:",
+    "ctx": "$('body.is-env-dev').length){const rollbarCallback=function(){const formData=new FormData($form[0]);formData.delete('password');Rollbar.info(new Error('Cannot authenticate user'),{data:Array.from(formData.entries()),response:xhr.responseText},function(){if(errorstr=='parsererror'&&xhr.status==200){window.igPopin.showWarning({message:'Unexpected error, please retr"
+   },
+   {
+    "off": 208301,
+    "match": "data:",
+    "ctx": ")){window.passkeyLoginApp.startConditionalLogin();}} return false;} function registerWithFacebook(postUrl,callback){if(window.isUAG){postMessageToAppHandler({type:'login_facebook',data:{},redirect_url:window.loginOriginUrl||''});} if(!window.FB){window.igPopin.showWarning({message:'You have an extension that prevents Facebook Javascript from running. If you want "
+   },
+   {
+    "off": 208864,
+    "match": "data:",
+    "ctx": "tion:'register',process:'registerFromFacebook',usid:$('meta[name=ig-usid]').attr('content')};getNonce().then(nonce=>{$.ajax({url:postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:user,dataType:'json',success:function(response){if(response.need_email){var email=prompt(response.need_email);if(email){$.ajax({url:postUrl,method:'POST',headers:{'X-IG-NONCE':nonc"
+   },
+   {
+    "off": 209052,
+    "match": "data:",
+    "ctx": "r,dataType:'json',success:function(response){if(response.need_email){var email=prompt(response.need_email);if(email){$.ajax({url:postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:{action:'register',process:'registerFromFacebook',confirm_email:email,country:user.country,city:user.city,did:null,usid:$('meta[name=ig-usid]').attr('content')},dataType:'json',suc"
+   },
+   {
+    "off": 210260,
+    "match": "data:",
+    "ctx": ":'popup',callback:function(response){if(response&&response.access_token){getNonce().then(nonce=>{$.ajax({url:window.gsi.IgParams.postUrl,method:'POST',headers:{'X-IG-NONCE':nonce},data:{action:'register',process:'registerFromGoogle',access_token:response.access_token,did:(window.bxgraph&&window.bxgraph.info?(window.bxgraph.info.tor?'TOR':window.bxgraph.IDs.device"
+   },
+   {
+    "off": 210936,
+    "match": "data:",
+    "ctx": "onse.is_new_user);window.gsi.IgParams.callback(response);}}});});}}});} function registerWithGoogle(postUrl,callback){if(window.isUAG){postMessageToAppHandler({type:'login_google',data:{},redirect_url:window.loginOriginUrl||''});return true;} if(window.gsi){window.gsi.IgParams={postUrl:postUrl,callback:callback};window.gsi.requestAccessToken();return;} loadGsiScr"
+   },
+   {
+    "off": 212571,
+    "match": "data:",
+    "ctx": "-jssdk'));} let preLoginRequest=null;function preLogin(){if(null===preLoginRequest){preLoginRequest=new Promise(function(resolve,reject){$.post({url:'/'+$('html').attr('lang')+'/',data:{usid:$('meta[name=ig-usid]').attr('content'),process:'prelogin'},dataType:'json',success:function(response){if(response.success==false&&response.csrf_error==true){window.location."
+   },
+   {
+    "off": 220223,
+    "match": "data:",
+    "ctx": "nal',conditionalAbortController);});},async loginWithPasskey(mediation,abortController){try{const optionsResponse=await $.ajax({url:this.getPostUrl(),method:'POST',dataType:'JSON',data:{process:'passkey_options',usid:this.getUsid()}});if(!optionsResponse||!optionsResponse.success){if(mediation!=='conditional'){this.showError(window.passkeyGenericError);} return;}"
+   },
+   {
+    "off": 221141,
+    "match": "data:",
+    "ctx": "icError);}}finally{if(mediation==='conditional'){conditionalAbortController=null;}}},verifyAssertion(credential){return $.ajax({url:this.getPostUrl(),method:'POST',dataType:'JSON',data:{process:'passkey_login',usid:this.getUsid(),credential:JSON.stringify(this.serializeCredential(credential))}});},handleAssertionResponse(response){if(!response||!response.success)"
+   },
+   {
+    "off": 222438,
+    "match": "data:",
+    "ctx": "EnrollLang||{};const enrollUrl=window.location.href.split('#')[0];this.cancelConditionalLogin();try{const optionsResponse=await $.ajax({url:enrollUrl,method:'POST',dataType:'JSON',data:{process:'passkey_enroll_options',usid:this.getUsid()}});if(!optionsResponse||!optionsResponse.success){throw new Error('options');} const credential=await navigator.credentials.cr"
+   },
+   {
+    "off": 222826,
+    "match": "data:",
+    "ctx": "PublicKeyCredential.parseCreationOptionsFromJSON(optionsResponse.options)});if(!credential){return;} const verifyResponse=await $.ajax({url:enrollUrl,method:'POST',dataType:'JSON',data:{process:'passkey_enroll_verify',usid:this.getUsid(),credential:JSON.stringify(this.serializeCredential(credential))}});if(verifyResponse&&verifyResponse.success){window.igPopin.sh"
+   },
+   {
+    "off": 226306,
+    "match": "data:",
+    "ctx": "|$('#ig-register-once').val()=='')){if(!isAjaxResponse){$('#ig-register-once').val('1');} if(isAjaxResponse){getNonce().then(nonce=>{$.ajax({method:'POST',url:$form.attr('action'),data:$form.serialize(),dataType:'json',headers:{'X-IG-NONCE':nonce},success:function(data){if('success'in data){if(data.success){window.location=data.redirectionUrl;}else{$errorContaine"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+marker	current (2026-12-12, sha256 d497af27…, LM 2026-08-19)	sib 2026-08-03 (sha256 81220187…)	T-0005 meaning
+bytes / BOM-stripped sha256	32598 / e933a6ba43a9… (= 2026-09-06 capture e933a6ba…)	32498 / 1d8019cf9cf2…	build unchanged since 2026-08-19
+evaluator signature	function y(t,i)	function y(t)	patch adds the i flag
+case "js"	return i?"":eval(...)	return eval(...)	eval only when i falsy
+initProduct hu()	br(o(0),!0),lr(o(1),!0),vr(o(2),!0),pr(o(3),!0)	br(o(0)),lr(o(1)),vr(o(2)),pr(o(3))	PATCHED: URL wiz_/esv_/utm_product stored raw (kill switch)
+stored-var serializer wi()	y(n,!0)	y(n)	PATCHED: wzup/wzvp persistence defused
+literal @js: / @dlv: / eval(	0 / 28 / 3	0 / 28 / 3	no config-side @js:
+multi-token @dlv: exprs	5/5 callback-array form -> dataLayerGet i(k), never eval(f) (raw/tk-dlv-eval-forms.json)	n/a	sib residue "dataLayerGet backslash bug" statically unreachable with this config
+_eaq API methods with single-arg y()	setSegment/setPageCategory/trackEvent/trackSiteSearch/trackLink/trackPageView(customTitle)/setClientStatus	same	no _eaq.push of these in tag config or in any harvested IG JS (www+auth+news) -> no attacker route
+window._noeaq	not set by IG pages	not set	quick-fix kill switch still unused
+embedding origins (today)	www (www stage) + auth.instant-gaming.com (inline 03); news does NOT load it	www	both embedding origins send no CSP

@@ -1,0 +1,187 @@
+host	route	loc	key	example
+gaming-cdn.com	/images/marketing/banners/{id}/homepage/en/1400x500/homepage-en.jpg	query	v	1797338623
+gaming-cdn.com	/images/marketing/banners/{id}/homepage/en/1920x620/homepage-en.jpg	query	v	1797338623
+gaming-cdn.com	/images/products/{id}/380x218/elden-ring-shadow-of-the-erdtree-xbox-series-x-s-game-microsoft-store-cover.jpg	query	v	1739352232
+tk.instant-gaming.com	/p/v.gif	query	action_name	Buy your video games cheaper for PC and consoles - Instant Gaming
+tk.instant-gaming.com	/p/v.gif	query	action_name	My orders
+tk.instant-gaming.com	/p/v.gif	query	action_name	Wishlist
+tk.instant-gaming.com	/p/v.gif	query	consentRequired_esvcv	0
+tk.instant-gaming.com	/p/v.gif	query	countryCode_esvcv	***
+tk.instant-gaming.com	/p/v.gif	query	customerStatus_esvcv	Visitor
+tk.instant-gaming.com	/p/v.gif	query	esvccid	63d07013f7666b2131a8
+tk.instant-gaming.com	/p/v.gif	query	esvid	A50326
+tk.instant-gaming.com	/p/v.gif	query	esvlv	5
+tk.instant-gaming.com	/p/v.gif	query	esvr	248564b0
+tk.instant-gaming.com	/p/v.gif	query	esvr	29edd62b
+tk.instant-gaming.com	/p/v.gif	query	esvr	37c9ace3
+tk.instant-gaming.com	/p/v.gif	query	esvr	d51e40b8
+tk.instant-gaming.com	/p/v.gif	query	esvtid	1
+tk.instant-gaming.com	/p/v.gif	query	esvts	1797338623423
+tk.instant-gaming.com	/p/v.gif	query	esvts	1797338636300
+tk.instant-gaming.com	/p/v.gif	query	esvts	1797339063270
+tk.instant-gaming.com	/p/v.gif	query	esvts	1797339224895
+tk.instant-gaming.com	/p/v.gif	query	esvtv	15
+tk.instant-gaming.com	/p/v.gif	query	esvuid	cb8868471a279a3d5ed
+tk.instant-gaming.com	/p/v.gif	query	exuid_esvcv	33296479
+tk.instant-gaming.com	/p/v.gif	query	gt_ms	0
+tk.instant-gaming.com	/p/v.gif	query	gt_ms	257
+tk.instant-gaming.com	/p/v.gif	query	hasConsent_esvcv	1
+tk.instant-gaming.com	/p/v.gif	query	tsid	1797338623423
+tk.instant-gaming.com	/p/v.gif	query	tsid	1797338636300
+tk.instant-gaming.com	/p/v.gif	query	tsid	1797339063270
+tk.instant-gaming.com	/p/v.gif	query	tsid	1797339224894
+tk.instant-gaming.com	/p/v.gif	query	uid	33296479
+tk.instant-gaming.com	/p/v.gif	query	url	https://www.instant-gaming.com/en/
+tk.instant-gaming.com	/p/v.gif	query	url	https://www.instant-gaming.com/en/my-orders/
+tk.instant-gaming.com	/p/v.gif	query	url	https://www.instant-gaming.com/en/wishlist/
+tk.instant-gaming.com	/t/i.gif	query	customerStatus	Visitor
+tk.instant-gaming.com	/t/i.gif	query	esvccid	63d07013f7666b2131a8
+tk.instant-gaming.com	/t/i.gif	query	esvid	A50326
+tk.instant-gaming.com	/t/i.gif	query	esvlv	5
+tk.instant-gaming.com	/t/i.gif	query	esvr	2dc9ce43
+tk.instant-gaming.com	/t/i.gif	query	esvr	5a41544d
+tk.instant-gaming.com	/t/i.gif	query	esvr	732cb674
+tk.instant-gaming.com	/t/i.gif	query	esvr	7c56319d
+tk.instant-gaming.com	/t/i.gif	query	esvr	8afbd384
+tk.instant-gaming.com	/t/i.gif	query	esvr	8cffb9d3
+tk.instant-gaming.com	/t/i.gif	query	esvr	a424b365
+tk.instant-gaming.com	/t/i.gif	query	esvr	b7ec4d53
+tk.instant-gaming.com	/t/i.gif	query	esvr	c82cbdf0
+tk.instant-gaming.com	/t/i.gif	query	esvr	e776d1d5
+tk.instant-gaming.com	/t/i.gif	query	esvr	f560b1a2
+tk.instant-gaming.com	/t/i.gif	query	esvr	fb95d2cc
+tk.instant-gaming.com	/t/i.gif	query	esvtid	1
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797338623530
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797338636450
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797338636452
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797338636453
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797339063393
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797339063394
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797339225035
+tk.instant-gaming.com	/t/i.gif	query	esvts	1797339225036
+tk.instant-gaming.com	/t/i.gif	query	esvtv	15
+tk.instant-gaming.com	/t/i.gif	query	esvuid	cb8868471a279a3d5ed
+tk.instant-gaming.com	/t/i.gif	query	exuid	33296479
+tk.instant-gaming.com	/t/i.gif	query	exuid	c1b05bfea6af88b862fdccf99d9e4a84
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797338623530
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797338636450
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797338636452
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797338636453
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797339063393
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797339063394
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797339225035
+tk.instant-gaming.com	/t/i.gif	query	tsid	1797339225036
+www.instant-gaming.com	/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js	query	ray	a6a5891a4ac3c8e8
+www.instant-gaming.com	/cdn-cgi/challenge-platform/scripts/jsd/main.js	query	ray	a6a5891a4ac3c8e8
+www.instant-gaming.com	/en/my-orders/	query	order	download_invoice
+www.instant-gaming.com	/en/my-orders/	query	order_id	175040813
+www.instant-gaming.com	/en/my-orders/{id}/	body	current_statuses	0
+www.instant-gaming.com	/en/my-orders/{id}/	body	current_statuses	6
+www.instant-gaming.com	/en/my-orders/{id}/	body	current_statuses	99
+www.instant-gaming.com	/en/my-orders/{id}/	body	process	update_status
+www.instant-gaming.com	/en/my-orders/{id}/	body	usid	***
+www.instant-gaming.com	/en/my-orders/{id}/reveal/	body	hash	***
+www.instant-gaming.com	/en/support/	query	preselectOrderId	175040813
+www.instant-gaming.com	/en/wishlist/	body	hide_out_of_stock	0
+www.instant-gaming.com	/en/wishlist/	body	process	update_wishlist_display
+www.instant-gaming.com	/en/wishlist/	body	sort	added_at_desc
+www.instant-gaming.com	/en/wishlist/	body	sort	name_asc
+www.instant-gaming.com	/en/wishlist/	body	sort	name_asc'
+www.instant-gaming.com	/en/wishlist/	body	sort	name_asc,1
+www.instant-gaming.com	/en/wishlist/	body	sort	price_asc
+www.instant-gaming.com	/en/wishlist/	body	sort	zzz_desc
+www.instant-gaming.com	/en/wishlist/	body	usid	***
+www.instant-gaming.com	/en/wishlist/	query	hide_out_of_stock	0
+www.instant-gaming.com	/en/wishlist/	query	process	update_wishlist_display
+www.instant-gaming.com	/en/wishlist/	query	sort	release_date_asc
+www.instant-gaming.com	/obh8/	query	id	
+www.instant-gaming.com	/obh8/ag/g/c	body	_et	3
+ en=view_item
+www.instant-gaming.com	/obh8/ag/g/c	body	en	scroll_to_10
+www.instant-gaming.com	/obh8/ag/g/c	body	en	view_item
+www.instant-gaming.com	/obh8/ag/g/c	body	en	view_item_list
+www.instant-gaming.com	/obh8/ag/g/c	body	ep.item_list_id	Trending products list
+www.instant-gaming.com	/obh8/ag/g/c	body	ep.item_list_name	Trending products list
+www.instant-gaming.com	/obh8/ag/g/c	body	gap.gtb	2
+www.instant-gaming.com	/obh8/ag/g/c	body	gap.gtb	2
+ en=scroll_to_10
+www.instant-gaming.com	/obh8/ag/g/c	body	gap.gtb	2
+ en=scroll_to_25
+www.instant-gaming.com	/obh8/ag/g/c	body	pr1	nmGrand Theft Auto VI~id15505~pr69.91~k0price_eur~v064.99~qt1~caMicrosoft Store~
+www.instant-gaming.com	/obh8/ag/g/c	body	pr2	nmArcheAge Chronicles~id17585~pr23.33~k0price_eur~v021.69~qt1~caSteam~k1currency
+www.instant-gaming.com	/obh8/ag/g/c	body	pr3	nmCall of Duty: Modern Warfare 4 - Vault Edition~id22745~pr79.59~k0price_eur~v07
+www.instant-gaming.com	/obh8/ag/g/c	body	pr4	nmCronos: Lazarus~id22761~pr7.52~k0price_eur~v06.99~qt1~caSteam~k1currency~v1USD
+www.instant-gaming.com	/obh8/ag/g/c	body	pr5	nmEA Sports FC 27~id21656~pr45.28~k0price_eur~v042.09~qt1~caEA App~k1currency~v1
+www.instant-gaming.com	/obh8/ag/g/c	query	_et	1141
+www.instant-gaming.com	/obh8/ag/g/c	query	_et	4
+www.instant-gaming.com	/obh8/ag/g/c	query	_eu	EAAAAGQC
+www.instant-gaming.com	/obh8/ag/g/c	query	_gaz	1
+www.instant-gaming.com	/obh8/ag/g/c	query	_gsid	l2CYZmkFiGFSFzs0VRATmLtbcUOAO3MIYQ
+www.instant-gaming.com	/obh8/ag/g/c	query	_p	1797338623340
+www.instant-gaming.com	/obh8/ag/g/c	query	_p	1797338636292
+www.instant-gaming.com	/obh8/ag/g/c	query	_p	1797339063203
+www.instant-gaming.com	/obh8/ag/g/c	query	_p	1797339224887
+www.instant-gaming.com	/obh8/ag/g/c	query	_s	1
+www.instant-gaming.com	/obh8/ag/g/c	query	_s	2
+www.instant-gaming.com	/obh8/ag/g/c	query	_tu	CA
+www.instant-gaming.com	/obh8/ag/g/c	query	_uip	::
+www.instant-gaming.com	/obh8/ag/g/c	query	are	1
+www.instant-gaming.com	/obh8/ag/g/c	query	cid	225956747.1797337111
+www.instant-gaming.com	/obh8/ag/g/c	query	dl	https://www.instant-gaming.com/en/
+www.instant-gaming.com	/obh8/ag/g/c	query	dl	https://www.instant-gaming.com/en/my-orders/
+www.instant-gaming.com	/obh8/ag/g/c	query	dl	https://www.instant-gaming.com/en/wishlist/
+www.instant-gaming.com	/obh8/ag/g/c	query	dma	0
+www.instant-gaming.com	/obh8/ag/g/c	query	dt	Buy your video games cheaper for PC and consoles - Instant Gaming
+www.instant-gaming.com	/obh8/ag/g/c	query	dt	My orders
+www.instant-gaming.com	/obh8/ag/g/c	query	dt	Wishlist
+www.instant-gaming.com	/obh8/ag/g/c	query	ecid	1385249416
+www.instant-gaming.com	/obh8/ag/g/c	query	en	user_engagement
+www.instant-gaming.com	/obh8/ag/g/c	query	en	view_item
+www.instant-gaming.com	/obh8/ag/g/c	query	en	view_promotion
+www.instant-gaming.com	/obh8/ag/g/c	query	ep.creative_name	creative_name
+www.instant-gaming.com	/obh8/ag/g/c	query	ep.creative_slot	creative_slot
+www.instant-gaming.com	/obh8/ag/g/c	query	ep.promotion_name	promotion_name
+www.instant-gaming.com	/obh8/ag/g/c	query	fp	1
+www.instant-gaming.com	/obh8/ag/g/c	query	frm	0
+www.instant-gaming.com	/obh8/ag/g/c	query	gaf	2
+www.instant-gaming.com	/obh8/ag/g/c	query	gap.gtb	2
+www.instant-gaming.com	/obh8/ag/g/c	query	gcd	13t3t3t3t5l1
+www.instant-gaming.com	/obh8/ag/g/c	query	gcs	G111
+www.instant-gaming.com	/obh8/ag/g/c	query	gdid	dNzQzZD
+www.instant-gaming.com	/obh8/ag/g/c	query	gtb	2
+www.instant-gaming.com	/obh8/ag/g/c	query	gtm	45g92e6cb1h1v888486115z876054797za20kzb76054797zd76054797xf4
+www.instant-gaming.com	/obh8/ag/g/c	query	gtm	45g92e6cb1h1v888486115za20kzb76054797zd76054797xf4
+www.instant-gaming.com	/obh8/ag/g/c	query	ir	1
+www.instant-gaming.com	/obh8/ag/g/c	query	npa	0
+www.instant-gaming.com	/obh8/ag/g/c	query	pscdl	noapi
+www.instant-gaming.com	/obh8/ag/g/c	query	rcb	1
+www.instant-gaming.com	/obh8/ag/g/c	query	rcb	12
+www.instant-gaming.com	/obh8/ag/g/c	query	rcb	14
+www.instant-gaming.com	/obh8/ag/g/c	query	rcb	9
+www.instant-gaming.com	/obh8/ag/g/c	query	sct	1
+www.instant-gaming.com	/obh8/ag/g/c	query	seg	1
+www.instant-gaming.com	/obh8/ag/g/c	query	sid	1797337110
+www.instant-gaming.com	/obh8/ag/g/c	query	sr	1563x1042
+www.instant-gaming.com	/obh8/ag/g/c	query	tag_exp	115938465~115938469~120213116~120385423~124411062~124706729~124706737
+www.instant-gaming.com	/obh8/ag/g/c	query	tag_exp	115938466~115938468~120213116~120385423~124706729~124706737~124843771~124896445
+www.instant-gaming.com	/obh8/ag/g/c	query	tag_exp	115938466~115938469~120213116~120385422~124325910~124411063~124706729~124706737~
+www.instant-gaming.com	/obh8/ag/g/c	query	tag_exp	115938466~115938469~120213116~120385423~124706729~124706737~124896446
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	1820
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	427129
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	5836
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	5865
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	5883
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	6827
+www.instant-gaming.com	/obh8/ag/g/c	query	tfd	823
+www.instant-gaming.com	/obh8/ag/g/c	query	tid	G-GQL10ZG0DF
+www.instant-gaming.com	/obh8/ag/g/c	query	uaa	x86
+www.instant-gaming.com	/obh8/ag/g/c	query	uab	64
+www.instant-gaming.com	/obh8/ag/g/c	query	uafvl	Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0
+www.instant-gaming.com	/obh8/ag/g/c	query	uam	
+www.instant-gaming.com	/obh8/ag/g/c	query	uamb	0
+www.instant-gaming.com	/obh8/ag/g/c	query	uap	Linux
+www.instant-gaming.com	/obh8/ag/g/c	query	uapv	
+www.instant-gaming.com	/obh8/ag/g/c	query	uaw	0
+www.instant-gaming.com	/obh8/ag/g/c	query	ul	en-us
+www.instant-gaming.com	/obh8/ag/g/c	query	ur	EG-C
+www.instant-gaming.com	/obh8/ag/g/c	query	v	2

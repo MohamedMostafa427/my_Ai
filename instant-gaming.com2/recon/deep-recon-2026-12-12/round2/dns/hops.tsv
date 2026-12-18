@@ -1,0 +1,9 @@
+hop	resolver	own_state	A_rcode	A_chain_from_hop	A_addrs	CNAME_rr	ede	referenced_by
+ghs.googlehosted.com	1.1.1.1	ADDR	NOERROR	ghs.googlehosted.com	192.178.202.121			consent-api.instant-gaming.com,consent-api.staging.instant-gaming.com
+ghs.googlehosted.com	8.8.8.8	ADDR	NOERROR	ghs.googlehosted.com	192.178.204.121			consent-api.instant-gaming.com,consent-api.staging.instant-gaming.com
+gitlab.ig.team	1.1.1.1	ADDR	NOERROR	gitlab.ig.team	193.19.211.29			gitlab-registry.ig.team
+gitlab.ig.team	8.8.8.8	ADDR	NOERROR	gitlab.ig.team	193.19.211.29			gitlab-registry.ig.team
+mailgun.org	1.1.1.1	ADDR	NOERROR	mailgun.org	34.102.239.211			email.email.instant-gaming.com,email.n.instant-gaming.com,email.news.instant-gaming.com,email.test-email.instant-gaming.com
+mailgun.org	8.8.8.8	ADDR	NOERROR	mailgun.org	34.102.239.211			email.email.instant-gaming.com,email.n.instant-gaming.com,email.news.instant-gaming.com,email.test-email.instant-gaming.com
+tk-instant-gaming-com.wizaly.net	1.1.1.1	ADDR	NOERROR	tk-instant-gaming-com.wizaly.net	15.188.0.5,15.188.148.84			tk.instant-gaming.com
+tk-instant-gaming-com.wizaly.net	8.8.8.8	ADDR	NOERROR	tk-instant-gaming-com.wizaly.net	15.188.0.5,15.188.148.84			tk.instant-gaming.com

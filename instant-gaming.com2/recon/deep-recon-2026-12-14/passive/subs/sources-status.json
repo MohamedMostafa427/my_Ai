@@ -1,0 +1,403 @@
+{
+ "generated": "2026-12-14",
+ "resolvers_for_dns": [
+  "1.1.1.1",
+  "8.8.8.8"
+ ],
+ "sources": {
+  "crtsh": {
+   "instant-gaming.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 86184,
+      "note": ""
+     }
+    ],
+    "max_bytes": 86184,
+    "ok": true
+   },
+   "igstaff.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 96531,
+      "note": ""
+     }
+    ],
+    "max_bytes": 96531,
+    "ok": true
+   },
+   "ig.team": {
+    "attempts": [
+     {
+      "code": "502",
+      "bytes": 150,
+      "note": ""
+     }
+    ],
+    "max_bytes": 150,
+    "ok": false
+   },
+   "gaming-cdn.com": {
+    "attempts": [
+     {
+      "code": "502",
+      "bytes": 150,
+      "note": ""
+     }
+    ],
+    "max_bytes": 150,
+    "ok": false
+   },
+   "fb-analytics.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 114201,
+      "note": ""
+     }
+    ],
+    "max_bytes": 114201,
+    "ok": true
+   }
+  },
+  "certspotter": {
+   "instant-gaming.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 44127,
+      "note": "page=1"
+     },
+     {
+      "code": "200",
+      "bytes": 7891,
+      "note": "page=2"
+     },
+     {
+      "code": "200",
+      "bytes": 3,
+      "note": "page=3"
+     }
+    ],
+    "max_bytes": 44127,
+    "ok": true
+   },
+   "igstaff.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 21448,
+      "note": "page=1"
+     },
+     {
+      "code": "200",
+      "bytes": 3,
+      "note": "page=2"
+     }
+    ],
+    "max_bytes": 21448,
+    "ok": true
+   },
+   "ig.team": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 4330,
+      "note": "page=1"
+     },
+     {
+      "code": "200",
+      "bytes": 3,
+      "note": "page=2"
+     }
+    ],
+    "max_bytes": 4330,
+    "ok": true
+   },
+   "gaming-cdn.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 13033,
+      "note": "page=1"
+     },
+     {
+      "code": "200",
+      "bytes": 3,
+      "note": "page=2"
+     }
+    ],
+    "max_bytes": 13033,
+    "ok": true
+   },
+   "fb-analytics.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 2268,
+      "note": "page=1"
+     },
+     {
+      "code": "429",
+      "bytes": 253,
+      "note": "page=2"
+     }
+    ],
+    "max_bytes": 2268,
+    "ok": true
+   }
+  },
+  "hackertarget": {
+   "instant-gaming.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 824,
+      "note": ""
+     }
+    ],
+    "max_bytes": 824,
+    "ok": true
+   },
+   "igstaff.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 171,
+      "note": ""
+     }
+    ],
+    "max_bytes": 171,
+    "ok": true
+   },
+   "ig.team": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 116,
+      "note": ""
+     }
+    ],
+    "max_bytes": 116,
+    "ok": true
+   },
+   "gaming-cdn.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 32,
+      "note": ""
+     }
+    ],
+    "max_bytes": 32,
+    "ok": true
+   },
+   "fb-analytics.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 35,
+      "note": ""
+     }
+    ],
+    "max_bytes": 35,
+    "ok": true
+   }
+  },
+  "rapiddns": {
+   "instant-gaming.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 97149,
+      "note": ""
+     }
+    ],
+    "max_bytes": 97149,
+    "ok": true
+   },
+   "igstaff.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 53969,
+      "note": ""
+     }
+    ],
+    "max_bytes": 53969,
+    "ok": true
+   },
+   "ig.team": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 71803,
+      "note": ""
+     }
+    ],
+    "max_bytes": 71803,
+    "ok": true
+   },
+   "gaming-cdn.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 69848,
+      "note": ""
+     }
+    ],
+    "max_bytes": 69848,
+    "ok": true
+   },
+   "fb-analytics.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 45427,
+      "note": ""
+     }
+    ],
+    "max_bytes": 45427,
+    "ok": true
+   }
+  },
+  "urlscan": {
+   "instant-gaming.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 101432,
+      "note": ""
+     }
+    ],
+    "max_bytes": 101432,
+    "ok": true
+   },
+   "igstaff.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 102,
+      "note": ""
+     }
+    ],
+    "max_bytes": 102,
+    "ok": true
+   },
+   "ig.team": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 102,
+      "note": ""
+     }
+    ],
+    "max_bytes": 102,
+    "ok": true
+   },
+   "gaming-cdn.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 125180,
+      "note": ""
+     }
+    ],
+    "max_bytes": 125180,
+    "ok": true
+   },
+   "fb-analytics.com": {
+    "attempts": [
+     {
+      "code": "200",
+      "bytes": 1944,
+      "note": ""
+     }
+    ],
+    "max_bytes": 1944,
+    "ok": true
+   }
+  },
+  "otx": {
+   "instant-gaming.com": {
+    "attempts": [
+     {
+      "code": "403",
+      "bytes": 37,
+      "note": ""
+     }
+    ],
+    "max_bytes": 37,
+    "ok": false
+   },
+   "igstaff.com": {
+    "attempts": [
+     {
+      "code": "403",
+      "bytes": 37,
+      "note": ""
+     }
+    ],
+    "max_bytes": 37,
+    "ok": false
+   },
+   "ig.team": {
+    "attempts": [
+     {
+      "code": "403",
+      "bytes": 37,
+      "note": ""
+     }
+    ],
+    "max_bytes": 37,
+    "ok": false
+   },
+   "gaming-cdn.com": {
+    "attempts": [
+     {
+      "code": "403",
+      "bytes": 37,
+      "note": ""
+     }
+    ],
+    "max_bytes": 37,
+    "ok": false
+   },
+   "fb-analytics.com": {
+    "attempts": [
+     {
+      "code": "403",
+      "bytes": 37,
+      "note": ""
+     }
+    ],
+    "max_bytes": 37,
+    "ok": false
+   }
+  }
+ },
+ "names_per_source": {
+  "otx": 0,
+  "hackertarget": 31,
+  "crtsh": 36,
+  "rapiddns": 28,
+  "certspotter": 35,
+  "subfinder": 88,
+  "urlscan": 5
+ },
+ "blocked": [
+  {
+   "source": "otx/alienvault",
+   "reason": "HTTP 403 Authentication required on all 5 zones (now requires API key); not routed around",
+   "domains": "all"
+  },
+  {
+   "source": "certspotter",
+   "domain": "fb-analytics.com",
+   "reason": "HTTP 429 rate_limited on page 2 (page 1 captured)"
+  }
+ ],
+ "note": "subfinder = combined -dL across 5 zones (-all). crt.sh ig.team/gaming-cdn.com needed retry (transient 502->200). urlscan igstaff.com/ig.team returned 0 results (empty, not error)."
+}

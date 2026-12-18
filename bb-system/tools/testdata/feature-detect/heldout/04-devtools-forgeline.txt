@@ -1,0 +1,82 @@
+# surface — app.forgeline.heldout.example.test (CI/CD dev-tools SaaS)
+# pass: logged-out + user A (org owner) + user B (org member), both controlled  2026-12-14
+
+## routes
+GET  https://app.forgeline.heldout.example.test/signup -> 200
+POST https://app.forgeline.heldout.example.test/api/v1/users -> 201
+GET  https://app.forgeline.heldout.example.test/verify-email?token=ev_3b81 -> 302 Location: /onboarding
+GET  https://app.forgeline.heldout.example.test/login -> 200
+POST https://app.forgeline.heldout.example.test/api/v1/sessions -> 200
+GET  https://app.forgeline.heldout.example.test/auth/github -> 302 Location: https://github.heldout.example.test/login/oauth/authorize?client_id=Iv1.8a61f9&redirect_uri=https%3A%2F%2Fapp.forgeline.heldout.example.test%2Fauth%2Fgithub%2Fcallback&scope=read%3Auser%20user%3Aemail&state=Zk2pQ
+GET  https://app.forgeline.heldout.example.test/auth/github/callback?code=4d1c2a&state=Zk2pQ -> 302 Location: /dashboard
+GET  https://app.forgeline.heldout.example.test/orgs/opa-labs/pipelines -> 200
+GET  https://app.forgeline.heldout.example.test/orgs/opa-labs/pipelines/checkout-service/builds/412 -> 200
+GET  https://app.forgeline.heldout.example.test/orgs/opa-labs/pipelines/search-indexer -> 200
+POST https://app.forgeline.heldout.example.test/graphql -> 200
+GET  https://app.forgeline.heldout.example.test/api/v1/me -> 200
+GET  https://app.forgeline.heldout.example.test/settings/profile -> 200
+PUT  https://app.forgeline.heldout.example.test/api/v1/me -> 200
+GET  https://app.forgeline.heldout.example.test/settings/security -> 200
+POST https://app.forgeline.heldout.example.test/api/v1/me/totp/enroll -> 200
+POST https://app.forgeline.heldout.example.test/api/v1/me/totp/confirm -> 200
+GET  https://app.forgeline.heldout.example.test/settings/tokens -> 200
+POST https://app.forgeline.heldout.example.test/api/v1/me/tokens -> 201
+POST https://app.forgeline.heldout.example.test/api/v1/me/tokens/tok_71/regenerate -> 200
+DELETE https://app.forgeline.heldout.example.test/api/v1/me/tokens/tok_70 -> 204
+GET  https://app.forgeline.heldout.example.test/settings/account -> 200
+GET  https://app.forgeline.heldout.example.test/settings/notifications -> 200
+GET  https://app.forgeline.heldout.example.test/orgs/opa-labs/settings/members -> 200
+POST https://app.forgeline.heldout.example.test/api/v1/orgs/opa-labs/invites -> 201
+GET  https://app.forgeline.heldout.example.test/invite/accept?code=iv_92hd -> 200
+PATCH https://app.forgeline.heldout.example.test/api/v1/orgs/opa-labs/members/usr_B/role -> 200
+GET  https://app.forgeline.heldout.example.test/orgs/opa-labs/settings/webhooks -> 200
+POST https://app.forgeline.heldout.example.test/api/v1/orgs/opa-labs/webhooks -> 201
+POST https://app.forgeline.heldout.example.test/api/v1/orgs/opa-labs/webhooks/wh_3/test -> 200
+GET  https://app.forgeline.heldout.example.test/orgs/opa-labs/settings/billing -> 200
+PATCH https://app.forgeline.heldout.example.test/api/v1/orgs/opa-labs/subscription -> 200
+GET  https://app.forgeline.heldout.example.test/orgs/opa-labs/settings/sso -> 200   (page renders upsell)
+
+## response headers
+POST /api/v1/sessions
+  HTTP/2 200
+  content-type: application/json
+  set-cookie: fl_session=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c3JfQSIsIm9yZyI6Im9wYS1sYWJzIn0.redacted; Path=/; HttpOnly; Secure; SameSite=Strict
+API calls (from CLI capture):
+  authorization: Bearer fl_pat_3kq9...redacted
+
+## form fields
+/signup            : name, email, password ; button "Create account" ; "or Continue with GitHub"
+/login             : email, password, [checkbox] remember ; "Continue with GitHub"
+/settings/profile  : display_name, username, bio, website
+/settings/security : "Two-factor authentication: Scan this QR code with your authenticator app" ; code ; "Download recovery codes"
+/settings/tokens   : token name, expiration (30/90/never), scopes [ ] read:pipelines [ ] write:pipelines [ ] admin:org ; buttons "Generate token", "Regenerate", "Revoke"
+/settings/account  : "Danger zone" -> "Delete my account" (dialog: type your username to confirm)
+/settings/notifications : [x] Email me when a build I triggered fails  [ ] Weekly digest
+org members        : "Invite member" (email, role: Owner/Admin/Member/Viewer)
+org webhooks       : "Add webhook" (payload URL, events, secret) ; "Send test delivery"
+org billing        : plan: Free / Team / Enterprise ; "Seats: [ 5 ] - +" ; "Manage subscription"
+org sso            : "SAML SSO enforcement  [Enterprise]  Upgrade to enable" (button disabled)
+
+## JSON bodies
+POST /api/v1/users req {"name":"Op A","email":"opA@mail.heldout.example.test","password":"<redacted>"} resp {"id":"usr_A","email_verified":false}
+GET  /api/v1/me resp {"id":"usr_A","username":"opa","orgs":[{"slug":"opa-labs","role":"owner"}],
+                      "plan":"team","features":{"saml_sso":false,"audit_log_export":false,"parallel_jobs":4},"mfa_enabled":true}
+POST /api/v1/me/totp/enroll resp {"otpauth_url":"otpauth://totp/Forgeline:opa?secret=JBSW...&issuer=Forgeline","qr_svg":"<svg…"}
+POST /api/v1/me/tokens req {"name":"ci-bot","scopes":["read:pipelines"],"expires_in_days":90}
+     resp {"id":"tok_71","token":"fl_pat_3kq9...redacted","prefix":"fl_pat_3kq9","shown_once":true}
+POST /api/v1/orgs/opa-labs/invites req {"email":"opB@mail.heldout.example.test","role":"member"} resp {"id":"inv_4","expires_at":"2026-12-21T12:00:00Z"}
+PATCH /api/v1/orgs/opa-labs/members/usr_B/role req {"role":"viewer"}
+POST /api/v1/orgs/opa-labs/webhooks req {"url":"https://hooks.opA.heldout.example.test/fl","events":["build.finished"],"secret":"<generated>","active":true}
+POST /api/v1/orgs/opa-labs/webhooks/wh_3/test resp {"response_code":200,"headers_sent":{"X-Forgeline-Signature-256":"sha256=..."}}
+PATCH /api/v1/orgs/opa-labs/subscription req {"plan_id":"team_monthly","seats":6} resp {"status":"active","provider":"stripe","current_period_end":"2027-01-14"}
+POST /graphql req {"operationName":"Builds","variables":{"pipeline":"checkout-service"},"query":"query Builds($pipeline:String!){ pipeline(slug:$pipeline){ builds(first:10){ nodes{ id state } } } }"}
+
+## build log excerpt (pipeline checkout-service, build 412 — repo content, not app UI)
+  step 1  uses: actions/checkout@v4
+  step 4  run: ./scripts/export-artifacts.sh dist/
+  step 6  env STRIPE_COUPON_ID=*** (masked)
+  step 7  run: curl -s https://admin.staging.opa-labs.heldout.example.test/healthz
+  "Login succeeded" (docker login to registry)
+
+## JS bundle excerpts (/_next/static/chunks/main-1e9a.js)
+"/graphql" "fl_session" "/api/v1/me/tokens" "regenerate" "planGate" "UpgradeBadge" "features.saml_sso"

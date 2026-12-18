@@ -1,0 +1,9 @@
+ts 2026-12-14T16:08:35Z
+== S1.1 GET /en/ ==
+http=200 bytes=53918 ct=text/html; charset=UTF-8 ray=a69e77d88b42e27a-MRS
+product http=301 bytes=0 ray=a69e79b8eb78e28d-MRS
+support http=200 bytes=318781 ray=a69e79c83ff1e28d-MRS
+lostpw  http=200 bytes=308229 ray=a69e79d7f90ce28d-MRS
+giveaway http=404 bytes=36040 ray=a69e79e7ae0de28d-MRS
+product(-L) http=200 bytes=459816 url=https://www.instant-gaming.com/en/10754-buy-xenonauts-2-pc-game-steam/
+fetched https://www.instant-gaming.com/min/ig-igv2-js-en.js?v=c60f23d9 -> http=403 bytes=5046

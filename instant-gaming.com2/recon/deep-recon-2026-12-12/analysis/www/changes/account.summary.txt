@@ -1,0 +1,7 @@
+# ig-igv2-js-en-account.js vs com2-1210/ig-igv2-js-en-account.js [primary]
+# lines added 3 removed 60; security-keyword lines: +0 -0
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
+
+## REMOVED (security-keyword lines)

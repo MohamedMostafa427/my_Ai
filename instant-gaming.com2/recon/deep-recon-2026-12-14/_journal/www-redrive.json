@@ -1,0 +1,141 @@
+{
+ "confirmed_complete": [
+  "change_rname handle/referral-takeover -> REFUTED 2026-12-10 (global case-insensitive uniqueness); present in userFriends/user_profile/partnership",
+  "update_profile_settings mass-assign -> REFUTED (strict allowlist, 12 privileged names rejected); present in account/userFriends/user_profile",
+  "update_nickname mass-assign + stored-XSS + SQLi -> REFUTED (allowlist; server HTML-strip; parameterized/entity-encoded)",
+  "switchPartner standalone BOLA -> REFUTED 2026-12-10",
+  "fetchMoreSales IDOR -> REFUTED (owner-scoped cursor)",
+  "www login/auth/news redirect= open-redirect family -> REFUTED f07 + 12-10 host-coercion (NOTE: discord /user/connect/discord redirect_to is a DIFFERENT endpoint, kept as a lead)",
+  "www igSanitizeHtml client sanitizer -> robust DOMParser-textContent (it partially DEFENDS the new markdown/getFriends sinks; the new end-to-end paths themselves remain untested)",
+  "source maps *.js.map -> 404 REFUTED live 12-10",
+  "IDOR/BOLA class dropped by operator (notes L214): supportThread client-supplied thread_id, order_mat, cancel_preorder, billing = present-but-class-dropped, NOT re-staged"
+ ],
+ "counts": {
+  "files": 45,
+  "app_bundles": 32,
+  "dispatch_tokens_total": 90,
+  "process_verbs": 68,
+  "action2_subactions": 16,
+  "action_controllers": 6,
+  "endpoints_distinct": 257,
+  "params_distinct": 123,
+  "client_exec_sinks_app": 80,
+  "postmessage_app": 8,
+  "flagged": 9,
+  "verbs": 90,
+  "endpoints": 257,
+  "sinks": 80
+ },
+ "gaps": [
+  "recap share.endpoint + public-URL token shape live in server-injected recapConfig (not the bundle) -> need live recap page-state (seasonal); Burp down this pass so not fetchable",
+  "supportThread resolve-variables network endpoint is handled in a PARENT component, not in this bundle -> endpoint URL + param contract uncaptured",
+  "supportThread window.markdownMediaHandlers pathPattern allowlist + IG_CDN_URL are server-injected page globals -> image-path allowlist not assessable from bundle alone",
+  "currentPlayersStats action2 is sourced from an INLINE page script (inline/beautified/8c190f1b3643.js), not one of the 45 bundles -> not re-derived this pass",
+  "ALL verdicts are static/desk only; zero target traffic (Burp down) -> every flagged shape is a HYPOTHESIS requiring an operator-fired live oracle, none confirmed",
+  "bundled marked v15.0.12 + jQuery 3.6.3 are current (no off-the-shelf library-CVE) -> surface rests entirely on IG custom renderers + sanitizer ordering, which only a live probe can settle"
+ ],
+ "net_new": [
+  {
+   "item": "Two-level dispatcher process(controller)+action2(sub-action) — THE missed shape",
+   "kind": "verb",
+   "disposition": "confirmed-new",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/verbs.tsv",
+   "note": "Prior literal-only `process:` parse missed 16 action2 sub-actions (sendReply/getReplies/rateThread/checkReply/submit_review/review_vote/review_load_more/productFeedback/archive/...), the formData.append('action2','X') form, hidden-input name=action2 form, and dynamic/ternary process values (followIg/followPartner/set-cookie-neon). Rebuilt grammar = 90 tokens vs prior 91 (I resolved 2 extra setTimeParam* variants; the 'missing' ones are inline-sourced or dynamic placeholders).",
+   "ceiling": "methodology completeness — unlocks the sub-action write surface"
+  },
+  {
+   "item": "supportThread markdown `post` -> igRenderMarkdownBlock -> el.innerHTML stored render",
+   "kind": "sink",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-supportThread.js",
+   "note": "Rank 1. Stored via sendReply (L1751-1756 post). DEFENDED on desk (igSanitizeHtml pre-strip L335; link renderer ^(https?:|#) scheme+quote-encode L28-31; image needs server allowlist pathPattern L48-63; class/align/alert regex-constrained; marked v15.0.12). Net-new: bundle 12->52KB on 12-12, post-dates the 12-10 client-XSS audit. Residual = sanitizer-skip path or custom-extension/marked interaction. Single variable: the reply markdown body. Oracle: benign DOM marker renders as HTML in another participant (incl IG support staff) view.",
+   "ceiling": "stored XSS -> IG support-staff ticket context (High ceiling, Low current exploitability)"
+  },
+  {
+   "item": "getFriends nickname/avatar/profile_url -> unescaped template-literal -> jQuery append DOM-XSS",
+   "kind": "sink",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-userFriends.js",
+   "note": "Rank 2 (highest-value net-new). L116-131: `${friend.nickname}` into HTML text, href=\"${friend.profile_url}\" and data-src=\"${friend.avatar}\" with NO escaping, appended to victim DOM on 'load more friends' (page>=2). DISTINCT from the refuted 12-09 nickname test (that was server-rendered Twig-escaped profile + update_nickname echo; this client JSON->template-literal path bypasses server template escaping). Single variable: attacker's own nickname (or avatar/profile_url). Same code in user_profile.js twin.",
+   "ceiling": "stored/2nd-order friend->friend XSS (High ceiling, Medium exploitability — nickname server-strips tags but attribute-breakout via avatar/profile_url may survive)"
+  },
+  {
+   "item": "getUserGames hide_games privacy-enforcement bypass",
+   "kind": "verb",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-userFriends.js",
+   "note": "THE net-new verb of the 12-12 delta (userFriends+user_profile). L78-95: POST {process:getUserGames,page,usid} to a target profile /en/user/<handle>. hide_games tested only as a valid mass-assign setting (12-10); whether the paging endpoint re-enforces the privacy flag is untested. Single variable: page=2 against a profile whose owner set hide_games=1. Oracle: response.html carries that user's game cards despite page 1 hiding them.",
+   "ceiling": "cross-user private game-library/preference disclosure (Medium)"
+  },
+  {
+   "item": "backoffice_markdown_media_upload.json file upload (file + handler)",
+   "kind": "endpoint",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-supportThread.js",
+   "note": "Rank 4. uploadMedia L1266-1308, Symfony Routing.generate('backoffice_markdown_media_upload.json'), multipart {file, handler}. Net-new 'backoffice_'-prefixed route shipped in customer bundle. Single variable: uploaded file MIME/extension/filename, or the handler selector. Oracle: disallowed MIME (SVG/HTML) or traversal filename accepted + served inline under CDN /images/.",
+   "ceiling": "content-type confusion -> stored HTML/SVG XSS if served inline (Medium)"
+  },
+  {
+   "item": "recap public share-link mint (getShareUrl)",
+   "kind": "endpoint",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-recap.js",
+   "note": "Rank 5. L516-534: POST recapConfig.share.endpoint {usid} -> {url} public recap link. NEW seasonal bundle (12-12), undispositioned. Single variable: the minted URL token (entropy/sequential?) + the unauth public recap view. Oracle: enumerable token -> other users' year spend/library recaps (PII). GAP: share.endpoint+token shape live in recapConfig server page-state, not the bundle.",
+   "ceiling": "cross-user recap PII if token enumerable (Medium)"
+  },
+  {
+   "item": "supportThread resolve-variables (keys[]+parameters{} -> server values)",
+   "kind": "endpoint",
+   "disposition": "blocked",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-supportThread.js",
+   "note": "Rank 6. L1349-1383 $emit('resolve-variables',{keys,parameters}) -> values — a staff/agent canned-variable composer feature leaked in the CUSTOMER bundle. Blocked: the network endpoint handler is in a parent component not in this bundle (need host page-state to capture URL+contract). Oracle: a customer resolving a staff variable key returns customer PII/order fields.",
+   "ceiling": "info-disclosure (Medium, endpoint uncaptured)"
+  },
+  {
+   "item": "toggle_feedback_ban privileged-moderation authz",
+   "kind": "verb",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/analysis/www/beautified/ig-igv2-js-en-userFriends.js",
+   "note": "Rank 7. L386-416 POST {process:toggle_feedback_ban,usid} on a target /en/user/<handle>; confirm text says 'revertible from the BO' (backoffice tool in customer bundle). Net-new verb; sibling tested only delete_feedback_admin/delete_review_admin (server-authz'd, finding-01) — this is a distinct, untested verb in that family. Single variable: fire from a non-staff session. Oracle: is_banned flips for a target the attacker cannot moderate.",
+   "ceiling": "abuse others' feedback ability (Medium; family precedent = likely server-authz)"
+  },
+  {
+   "item": "/user/connect/discord?context=discord_bot&redirect_to= (param renamed redirect->redirect_to 12-12)",
+   "kind": "param",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/www/js/DELTA/discordBot.strings.diff.txt",
+   "note": "Rank 8. discordBot L4587 server-side OAuth initiator; client no longer builds the discord.com URL. f07/SSO-redirect work covered auth/news hosts + www login redirect=; this www /user/connect/discord endpoint + renamed redirect_to param is not dispositioned. guild_id also now a client query param. Single variable: redirect_to off-origin/host-confusion value. Oracle: off-origin honored post-OAuth -> discord code/token leak.",
+   "ceiling": "OAuth-code leak -> discord-link ATO (Medium; estate redirect-coercion -> likely coerced)"
+  },
+  {
+   "item": "obh8 first-party Google-tag reverse-proxy (/obh8/, /obh8/debug/bootstrap?id=, SW)",
+   "kind": "route",
+   "disposition": "needs-live-probe",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/www/js/DELTA/delta-summary.json",
+   "note": "Rank 9. NEW 12-12 infra on main www host: /obh8/ proxies Google measurement endpoints (sGTM/Tag Gateway); SW at /obh8/_/service_worker/66u0/sw.js is origin-checked (failureType:18 'Cross-origin command'). Single variable: ?id= container param / proxied upstream path. Oracle: proxy forwards to attacker-chosen upstream (open-proxy/SSRF). Google-managed, upstream normally pinned.",
+   "ceiling": "infra open-proxy/SSRF if upstream unpinned (Low-Medium)"
+  },
+  {
+   "item": "Net-new endpoint grammar: /discord/bot/{callback,guilds/%s,me}/ + /tools/twitch_oauth_callback.php",
+   "kind": "endpoint",
+   "disposition": "confirmed-new",
+   "evidence_path": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/endpoints.tsv",
+   "note": "Discord-bot integration routes (guild_id in path) + Twitch OAuth callback PHP endpoint, surfaced from discordBot/userFriends. Twitch client_id 4gqjaizyhlijnkr34dfefm8dvko02f = public OAuth id (not a secret). No exposed secret keys in any new bundle (matches hardened picture).",
+   "ceiling": "attack-surface map expansion"
+  }
+ ],
+ "raw_persisted": [
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/flagged.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/verbs.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/endpoints.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/params.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/sinks.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/redirects.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/postmessage.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/tokens.tsv",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/summary.json",
+  "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-14/redrive/www/MANIFEST.txt",
+  "/tmp/claude-1000/s/216586581354/scratchpad/redrive_parse.py"
+ ],
+ "summary": "RIGOROUS re-derivation of the 2026-12-12 www JS corpus (45 files / 32 first-party app bundles, ?v=9ce43c62), desk-only, ZERO target traffic (Burp down). I re-parsed the raw bundle bytes independently and did NOT trust the prior verbs.tsv. THE MISSED SHAPE: this app uses a TWO-LEVEL dispatcher — `process` (controller) + `action2` (sub-action) — and the prior literal-`process:` parse missed the entire action2 sub-action class plus the formData.append('action2','X'), hidden-input (name=action2 value=X), and dynamic/ternary process forms. My rebuilt grammar = 90 dispatch tokens (68 process + 16 action2 + 6 action). Bidirectional diff vs the prior TSV is clean: the only prior tokens I 'lack' are inline-page-sourced (currentPlayersStats, not one of the 45 bundles) or dynamic placeholders I captured as <dyn>, and I actually resolved 2 EXTRA setTimeParam* variants. Cross-routing every shape against TRIGGERS + the arsenal and against notes.md/fingerprint.md dispositions yielded 9 ranked untested/under-dispositioned shapes, all CONFIRMED undispositioned (the 12-10 client-XSS audit predates the 12-12 bundle changes). Top leads, all concentrated in the 12-12 new/changed bundles: (1) supportThread markdown `post`->innerHTML stored render (defended on desk — igSanitizeHtml pre-strip + scheme/path allowlists + marked v15.0.12 — but net-new and never fired; High ceiling / Low exploitability); (2) getFriends nickname/avatar/profile_url -> unescaped template-literal -> jQuery append DOM-XSS, DISTINCT from the refuted server-render nickname test (highest-value net-new); (3) getUserGames hide_games privacy-paging bypass (the delta's one net-new verb); (4) backoffice_markdown_media_upload.json file upload (file+handler); (5) recap public share-link mint; plus resolve-variables staff-composer leak, toggle_feedback_ban backoffice-moderation authz, discord /user/connect/discord redirect_to (renamed 12-12), and the obh8 first-party Google-tag proxy. Every verdict is static — no live oracle fired — so each flagged shape is a hypothesis needing an operator-fired probe. No exposed secret keys in any new bundle (Twitch client_id is public OAuth), consistent with the hardened picture. All outputs persisted to recon/deep-recon-2026-12-14/redrive/www/ (flagged.json is the deliverable)."
+}

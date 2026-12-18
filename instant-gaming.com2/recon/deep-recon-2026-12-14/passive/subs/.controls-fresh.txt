@@ -1,0 +1,10 @@
+zzctl-cb5aa078.instant-gaming.com
+zzctl-cb5aa078.staging.instant-gaming.com
+zzctl-cb5aa078.igstaff.com
+zzctl-cb5aa078.staging.igstaff.com
+zzctl-cb5aa078.ig.team
+zzctl-cb5aa078.staging.ig.team
+zzctl-cb5aa078.gaming-cdn.com
+zzctl-cb5aa078.staging.gaming-cdn.com
+zzctl-cb5aa078.fb-analytics.com
+zzctl-cb5aa078.staging.fb-analytics.com

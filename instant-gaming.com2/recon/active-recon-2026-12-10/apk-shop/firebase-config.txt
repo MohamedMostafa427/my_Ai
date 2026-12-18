@@ -1,0 +1,35 @@
+# Firebase / Google / Facebook config extracted from com.instantgaming.android (shop.apk v10.0.33 / vc 1211)
+# Source: resources/res/values/strings.xml (jadx --no-src decode)
+# FULL VALUES — operator copy. Redacted copies are in the structured return.
+
+[Firebase / Google]
+project_id                     = instant-gaming
+gcm_defaultSenderId            = 838762527992   (= project_number)
+google_app_id (mobilesdk)      = 1:838762527992:android:f1cbbe7fc6d3a0cb
+google_api_key                 = AIzaSyA8PDaNR-Kn-GppijwKnATlOf2OP_lDGyw
+google_crash_reporting_api_key = AIzaSyA8PDaNR-Kn-GppijwKnATlOf2OP_lDGyw   (same key)
+firebase_database_url          = https://instant-gaming.firebaseio.com
+google_storage_bucket          = instant-gaming.appspot.com
+default_web_client_id (OAuth)  = 838762527992-s9ulag33b2i33c1grrmu9nvmk37g33cn.apps.googleusercontent.com
+google_web_client_id  (OAuth)  = 838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com
+
+[Firebase Crashlytics]
+crashlytics.mapping_file_id        = 4f5e8fee767a4a47802fdba9819e8373
+crashlytics.version_control_info   = GIT revision 5ad95b6c9f813c5deb9eba645f950854dc8fd9b6 (local_root_path "$PROJECT_DIR")
+
+[Facebook SDK]
+facebook_app_id       = 252070411609330
+facebook_client_token = e34b01d572c7bd2bd3f4db7a228172aa
+fb_login_protocol_scheme = fb252070411609330
+
+[Notes]
+- No google-services.json present on disk; config is inlined into strings.xml (standard Gradle behaviour).
+- google_api_key is an Android Firebase/GCP client key (restricted by SHA-1 + package in theory). Not one of the two
+  Google Play web-infra keys to ignore. Classify as client identifier; check API/referer restrictions server-side.
+- facebook_client_token: app|clienttoken = app-access-token for some FB Graph calls. Semi-sensitive, embedded in every app.
+
+[STAGED PROBES — DO NOT FIRE; operator decision]
+- RTDB public read:   GET https://instant-gaming.firebaseio.com/.json         (expect 401 Permission denied if locked)
+- Firestore public:   project instant-gaming default (default) database rules
+- Storage public read: gs://instant-gaming.appspot.com  / firebasestorage.googleapis.com/v0/b/instant-gaming.appspot.com/o
+- Firebase config validity: identitytoolkit signUp with google_api_key (anonymous-auth-enabled check) — passive config test only

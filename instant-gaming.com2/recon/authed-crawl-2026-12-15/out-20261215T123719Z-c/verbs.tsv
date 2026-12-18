@@ -1,0 +1,7 @@
+verb	host	route	body_keys
+lostpassword	www.instant-gaming.com	/en/lost-password/	email,g-recaptcha-response,usid
+newpassword	www.instant-gaming.com	/en/lost-password/	
+newpassword	www.instant-gaming.com	/en/lost-password/	hash,password,password2,user_id,usid
+passkey_options	www.instant-gaming.com	/en/	usid
+prelogin	www.instant-gaming.com	/en/	usid
+register	www.instant-gaming.com	/en/create-an-account/	agreement,birthdate,country,did,email,firstname,g-recaptcha-response,is_ajax_response,lastname,password,usid

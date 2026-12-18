@@ -1,0 +1,22 @@
+HTTP/2 302 
+date: Thu, 10 Dec 2026 16:22:02 GMT
+content-type: text/html; charset=UTF-8
+location: https://auth.instant-gaming.com/en/?showLoginBox=true&redirect=b%3AaHR0cHM6Ly9leGFtcGxlLmNvbS9VTklRQkI%3D
+server: cloudflare
+x-ig-cacheable: 0
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+vary: Accept-Encoding
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+set-cookie: ig_tz=Africa%2FCairo; expires=Fri, 10 Dec 2027 16:22:02 GMT; Max-Age=31536000; path=/; secure; HttpOnly; SameSite=Lax
+set-cookie: ig_location=en; expires=Sat, 09 Jan 2027 16:22:02 GMT; Max-Age=2592000; path=/; secure; HttpOnly; SameSite=Lax
+set-cookie: PHPSESSID=f4d168ce5a1028052b3285e59da39bf6; path=/; secure; HttpOnly
+set-cookie: ig_pid=f9a328a293461fcc; path=/
+set-cookie: __cf_bm=Sx3aUj1TXchU2YIlaOll4iMc17IzJcnoqJy3JMF4OfA-1796919722.4409435-1.0.1.1-0SFPGxdFL4qez8G08PTC0_os7IsZoTWSqoiMo1L2pO7D3KL0qnHnwI4yAy83zsqZx73jRuxBafVaxzO9wBBpnJcXm214_t9BJ5kNbItrI9G0hk1eDIKGmbMyN16xd38Z; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=instant-gaming.com; Expires=Thu, 10 Dec 2026 16:52:02 GMT
+cf-ray: a67d96093df0e22e-MRS
+

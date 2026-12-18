@@ -1,0 +1,3 @@
+file	url	status	bytes	sha256	vs_prior	last-modified	etag	note
+tag_50326_1.js	https://tk.instant-gaming.com/50326/tag_50326_1.js	200	32598	d497af27ae0061dd06a632330ae37bbc621a9c174d3450468c1f7393a44c178e	changed	Wed, 19 Aug 2026 13:46:27 GMT	"6a85b3b3-7f56"	vs 2026-08-03 corpus copy (32498 B, sha 81220187...) = pre-patch build; identical except a leading UTF-8 BOM (EF BB BF, +3 B) - the CDP capture stripped it
+_debug.js	https://tk.instant-gaming.com/50326/_debug.js	404	3464		absent			archive-only path (IA); nginx 'The page is not found' -> dead / crawler-resolved

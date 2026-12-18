@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/app_widget_description"
+    android:minWidth="350dp"
+    android:minHeight="150dp"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/list_news_widget"
+    android:previewImage="@drawable/example_appwidget_preview"
+    android:resizeMode="vertical|horizontal"
+    android:initialKeyguardLayout="@layout/list_news_widget"
+    android:widgetCategory="home_screen"
+    android:maxResizeWidth="450dp"
+    android:maxResizeHeight="320dp"
+    android:targetCellWidth="5"
+    android:targetCellHeight="5"/>

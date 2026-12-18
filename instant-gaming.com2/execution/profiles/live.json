@@ -1,0 +1,37 @@
+{
+  "engagement": "instant-gaming.com2",
+  "confirmed": true,
+  "confirmed_by": "operator (in-session instruction, 2026-12-10)",
+  "confirmed_at": "2026-12-10",
+  "authorization_basis": "Scope inherited verbatim from the verified sibling ~/Targets/instant-gaming.com/scope.md (IG self-hosted Bug Bounty Program, safe-harbour YES). This profile only transcribes that already-authorized boundary; it does not widen scope. See scope.md for the full boundary, submission holds and caveats.",
+  "in_scope": [
+    "instant-gaming.com and every PUBLICLY DISCOVERABLE subdomain (passive/CT/DNS-discoverable) — includes news.instant-gaming.com",
+    "Public APIs reachable without privileged/internal access",
+    "Mobile apps (Instant Gaming, Instant Gaming News) + their backends",
+    "igstaff.com (+ staging.igstaff.com, backoffice.php) — safe-harbour ticket 12889489",
+    "ig.team (+ gitlab./rancher2./metabase.) — IN SCOPE but SUBMISSIONS HELD pending program-reply ticket ID",
+    "tk.instant-gaming.com, email.n.instant-gaming.com, fb-analytics.com, gaming-cdn.com — archive support ticket ID before submitting; minimal + strictly non-destructive",
+    "Clutch Windows desktop client (downloadable unauth via clutch.instant-gaming.com/v1/updates) — IG support confirmed in scope 2026-12-15 (operator-relayed); client-side analysis of the extracted build + clutch:// handler + updater/IPC; benign-marker RCE proof only; submission ticket ID pending; authenticated /v1 API still blocked (no invite code issued)"
+  ],
+  "forbidden": [
+    "DoS/DDoS/resource-exhaustion (ReDoS-as-impact, zip/XML bombs, crash payloads)",
+    "Spamming/brute-force/automated abuse — MANUAL, low-volume, surgical only (hard fan-out constraint)",
+    "Social engineering/phishing/physical access",
+    "Exfiltration / dumping other-user PII / secrets beyond a minimal existence proof; no lateral movement",
+    "DO-NOT-TEST: instant-gaming.fr, press-start.com, abonnement-xbox-live.com (unless reactivated/per-domain confirmed), defensive-registration TLD cluster"
+  ],
+  "rules": {
+    "controlled_accounts_only": true,
+    "operator_fires": true,
+    "proxy_required_for_authenticated_traffic": true,
+    "stop_on_third_party_pii_after_one_redacted_record": true,
+    "intake_channel": "support contact form only (https://www.instant-gaming.com/en/support/)",
+    "rce_proof": "benign markers only (id/whoami/hostname, OOB DNS with unique non-sensitive token)"
+  },
+  "active_session": {
+    "date": "2026-12-10",
+    "task": "ACTIVE RECON pass (recon/active-recon-2026-12-10/MANIFEST.md): passive subdomain/archive enum + JS mine + first mobile APK static analysis + live host liveness/fingerprint",
+    "method": "5 passive/local workflow streams with ZERO target traffic + 1 operator-fired live pass (one read-only GET per host, ~0.7s apart, generic UA). Firebase passive permission-check (read-only single GET, IG-owned cloud). No scanners/fuzzers/crawlers aimed at the target. Raw captured to recon/active-recon-2026-12-10/.",
+    "result": "net-new: POST /api/download-tokens SSRF lead; staging estate 401-IG-ACP-gated (distinct origins); search/clutch JSON APIs; WebViewActivity+IGABridge mobile surface. Refuted: Firebase (RTDB deactivated/Storage 404). Leads staged for operator-fires."
+  }
+}

@@ -1,0 +1,646 @@
+{
+ "meta": {
+  "run_start": "2026-12-12T18:12:21.448Z",
+  "run_end": "2026-12-12T18:12:21.461Z",
+  "queries_sent_this_invocation": 0,
+  "cache_hits_this_invocation": 1070,
+  "queries_total_on_disk": 1058,
+  "query_window_utc": [
+   "2026-12-12T18:06:04.964Z",
+   "2026-12-12T18:10:54.812Z"
+  ],
+  "resolvers": [
+   "1.1.1.1",
+   "8.8.8.8"
+  ],
+  "min_interval_s": 0.125,
+  "names": 113,
+  "zones": [
+   "fb-analytics.com",
+   "gaming-cdn.com",
+   "ig.team",
+   "igstaff.com",
+   "instant-gaming.com"
+  ],
+  "cut_names": [
+   "fb-analytics.com",
+   "gaming-cdn.com",
+   "ig.team",
+   "igstaff.com",
+   "instant-gaming.com"
+  ],
+  "ns_hosts": [
+   "bob.ns.cloudflare.com",
+   "gail.ns.cloudflare.com"
+  ],
+  "mx_targets": [
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "aspmx.l.google.com",
+   "aspmx2.googlemail.com",
+   "aspmx3.googlemail.com",
+   "mxa.mailgun.org",
+   "mxb.mailgun.org",
+   "rx1.sparkpostmail.com",
+   "rx2.sparkpostmail.com",
+   "rx3.sparkpostmail.com"
+  ],
+  "hops": [
+   "ghs.googlehosted.com",
+   "gitlab.ig.team",
+   "mailgun.org",
+   "tk-instant-gaming-com.wizaly.net"
+  ],
+  "registrable_checked": [
+   "cloudflare.com",
+   "google.com",
+   "googlehosted.com",
+   "googlemail.com",
+   "mailgun.org",
+   "sparkpostmail.com",
+   "wizaly.net"
+  ],
+  "mail_vendor_names": [
+   "email.email.instant-gaming.com",
+   "email.instant-gaming.com",
+   "email.n.instant-gaming.com",
+   "email.news.instant-gaming.com",
+   "email.test-email.instant-gaming.com",
+   "n.instant-gaming.com",
+   "news.instant-gaming.com",
+   "test-email.instant-gaming.com"
+  ],
+  "mail_sending_domains": [
+   "email.instant-gaming.com",
+   "n.instant-gaming.com",
+   "news.instant-gaming.com",
+   "test-email.instant-gaming.com"
+  ],
+  "dkim_selectors_probed": [
+   "mx",
+   "smtp",
+   "k1",
+   "krs",
+   "pic",
+   "mailo",
+   "email"
+  ],
+  "dkim_hits": {
+   "n.instant-gaming.com": [
+    "k1"
+   ],
+   "email.instant-gaming.com": [
+    "krs"
+   ],
+   "test-email.instant-gaming.com": [
+    "krs"
+   ],
+   "news.instant-gaming.com": [
+    "pic"
+   ]
+  },
+  "inputs": {
+   "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/passive/subs/baseline-names.txt": 109,
+   "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/passive/subs/all-names.txt": 96,
+   "/home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/subs/resolved.txt": 97
+  },
+  "prior": "/home/turb0/Targets/instant-gaming.com2/recon/active-recon-2026-12-10/subs/resolved.txt",
+  "rejected": [],
+  "dig": "DiG 9.18.39-0ubuntu0.24.04.3-Ubuntu"
+ },
+ "flagged": [
+  {
+   "host": "consent-api.instant-gaming.com",
+   "class": "takeover-suffix-cname",
+   "provider": "Google custom-domain front (ghs.googlehosted.com)",
+   "chain": "consent-api.instant-gaming.com > ghs.googlehosted.com",
+   "reason": "CNAME into takeover-prone suffix via hop ghs.googlehosted.com; currently 1.1.1.1:CNAME->RESOLVES A=192.178.204.121;AAAA=2a00:1450:4025:2403::79; 8.8.8.8:CNAME->RESOLVES A=192.178.204.121;AAAA=2a00:1450:4025:2405::79 (not NXDOMAIN - takeover only if the service-side resource is unclaimed)",
+   "resolvers": "1.1.1.1/8.8.8.8",
+   "confirm_get": "https://consent-api.instant-gaming.com/"
+  },
+  {
+   "host": "consent-api.staging.instant-gaming.com",
+   "class": "takeover-suffix-cname",
+   "provider": "Google custom-domain front (ghs.googlehosted.com)",
+   "chain": "consent-api.staging.instant-gaming.com > ghs.googlehosted.com",
+   "reason": "CNAME into takeover-prone suffix via hop ghs.googlehosted.com; currently 1.1.1.1:CNAME->RESOLVES A=192.178.203.121;AAAA=2a00:1450:4025:2401::79; 8.8.8.8:CNAME->RESOLVES A=192.178.204.121;AAAA=2a00:1450:4025:2405::79 (not NXDOMAIN - takeover only if the service-side resource is unclaimed)",
+   "resolvers": "1.1.1.1/8.8.8.8",
+   "confirm_get": "https://consent-api.staging.instant-gaming.com/"
+  },
+  {
+   "host": "email.email.instant-gaming.com",
+   "class": "takeover-suffix-cname",
+   "provider": "Mailgun",
+   "chain": "email.email.instant-gaming.com > mailgun.org",
+   "reason": "CNAME into takeover-prone suffix via hop mailgun.org; currently 1.1.1.1:CNAME->RESOLVES A=34.102.239.211; 8.8.8.8:CNAME->RESOLVES A=34.110.180.34 (not NXDOMAIN - takeover only if the service-side resource is unclaimed); sending domain email.instant-gaming.com: SPF v=spf1 include:mailgun.org include:sparkpostmail.com -all (mailgun include: yes), MX 15 mxa.mailgun.org.,15 mxb.mailgun.org.,20 rx1.sparkpostmail.com.,20 rx2.sparkpostmail.com.,20 rx3.sparkpostmail.com., Mailgun DKIM selectors found (of mx/smtp/k1/krs/pic/mailo/email): krs",
+   "resolvers": "1.1.1.1/8.8.8.8",
+   "confirm_get": "https://email.email.instant-gaming.com/"
+  },
+  {
+   "host": "email.n.instant-gaming.com",
+   "class": "takeover-suffix-cname",
+   "provider": "Mailgun",
+   "chain": "email.n.instant-gaming.com > mailgun.org",
+   "reason": "CNAME into takeover-prone suffix via hop mailgun.org; currently 1.1.1.1:CNAME->RESOLVES A=34.102.239.211; 8.8.8.8:CNAME->RESOLVES A=34.110.180.34 (not NXDOMAIN - takeover only if the service-side resource is unclaimed); sending domain n.instant-gaming.com: SPF v=spf1 include:mailgun.org -all (mailgun include: yes), MX 15 mxa.mailgun.org.,15 mxb.mailgun.org., Mailgun DKIM selectors found (of mx/smtp/k1/krs/pic/mailo/email): k1",
+   "resolvers": "1.1.1.1/8.8.8.8",
+   "confirm_get": "https://email.n.instant-gaming.com/"
+  },
+  {
+   "host": "email.news.instant-gaming.com",
+   "class": "takeover-suffix-cname",
+   "provider": "Mailgun",
+   "chain": "email.news.instant-gaming.com > mailgun.org",
+   "reason": "CNAME into takeover-prone suffix via hop mailgun.org; currently 1.1.1.1:CNAME->RESOLVES A=34.102.239.211; 8.8.8.8:CNAME->RESOLVES A=34.110.180.34 (not NXDOMAIN - takeover only if the service-side resource is unclaimed); sending domain news.instant-gaming.com: SPF v=spf1 include:mailgun.org -all (mailgun include: yes), MX 10 mxa.mailgun.org.,10 mxb.mailgun.org., Mailgun DKIM selectors found (of mx/smtp/k1/krs/pic/mailo/email): pic",
+   "resolvers": "1.1.1.1/8.8.8.8",
+   "confirm_get": "https://email.news.instant-gaming.com/"
+  },
+  {
+   "host": "email.test-email.instant-gaming.com",
+   "class": "takeover-suffix-cname",
+   "provider": "Mailgun",
+   "chain": "email.test-email.instant-gaming.com > mailgun.org",
+   "reason": "CNAME into takeover-prone suffix via hop mailgun.org; currently 1.1.1.1:CNAME->RESOLVES A=34.102.239.211; 8.8.8.8:CNAME->RESOLVES A=34.110.180.34 (not NXDOMAIN - takeover only if the service-side resource is unclaimed); sending domain test-email.instant-gaming.com: SPF v=spf1 include:mailgun.org include:sparkpostmail.com ~all (mailgun include: yes), MX 10 mxa.mailgun.org.,10 mxb.mailgun.org., Mailgun DKIM selectors found (of mx/smtp/k1/krs/pic/mailo/email): krs",
+   "resolvers": "1.1.1.1/8.8.8.8",
+   "confirm_get": "https://email.test-email.instant-gaming.com/"
+  },
+  {
+   "host": "tk.instant-gaming.com",
+   "class": "takeover-suffix-cname",
+   "provider": "Wizaly",
+   "chain": "tk.instant-gaming.com > tk-instant-gaming-com.wizaly.net",
+   "reason": "CNAME into takeover-prone suffix via hop tk-instant-gaming-com.wizaly.net; currently 1.1.1.1:CNAME->RESOLVES A=15.188.0.5,15.188.148.84; 8.8.8.8:CNAME->RESOLVES A=15.188.0.5,15.188.148.84 (not NXDOMAIN - takeover only if the service-side resource is unclaimed)",
+   "resolvers": "1.1.1.1/8.8.8.8",
+   "confirm_get": "https://tk.instant-gaming.com/"
+  }
+ ],
+ "ns_mx_issues": [],
+ "origin_changes": [
+  {
+   "host": "consent-api.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "192.178.203.121"
+   ],
+   "now_a": [
+    "192.178.204.121"
+   ],
+   "prior_class": [
+    "VENDOR:Google custom-domain front (ghs.googlehosted.com)"
+   ],
+   "now_class": [
+    "VENDOR:Google custom-domain front (ghs.googlehosted.com)"
+   ]
+  },
+  {
+   "host": "consent-api.staging.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "192.178.202.121"
+   ],
+   "now_a": [
+    "192.178.203.121",
+    "192.178.204.121"
+   ],
+   "prior_class": [
+    "VENDOR:Google custom-domain front (ghs.googlehosted.com)"
+   ],
+   "now_class": [
+    "VENDOR:Google custom-domain front (ghs.googlehosted.com)"
+   ]
+  },
+  {
+   "host": "dev-8266-show-sales-previous-days.staging.igstaff.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.26.6.4",
+    "104.26.7.4",
+    "172.67.74.124"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "email.email.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "34.102.239.211"
+   ],
+   "now_a": [
+    "34.102.239.211",
+    "34.110.180.34"
+   ],
+   "prior_class": [
+    "VENDOR:Mailgun"
+   ],
+   "now_class": [
+    "VENDOR:Mailgun"
+   ]
+  },
+  {
+   "host": "email.n.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "34.110.180.34"
+   ],
+   "now_a": [
+    "34.102.239.211",
+    "34.110.180.34"
+   ],
+   "prior_class": [
+    "VENDOR:Mailgun"
+   ],
+   "now_class": [
+    "VENDOR:Mailgun"
+   ]
+  },
+  {
+   "host": "email.news.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "34.110.180.34"
+   ],
+   "now_a": [
+    "34.102.239.211",
+    "34.110.180.34"
+   ],
+   "prior_class": [
+    "VENDOR:Mailgun"
+   ],
+   "now_class": [
+    "VENDOR:Mailgun"
+   ]
+  },
+  {
+   "host": "email.test-email.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "34.110.180.34"
+   ],
+   "now_a": [
+    "34.102.239.211",
+    "34.110.180.34"
+   ],
+   "prior_class": [
+    "VENDOR:Mailgun"
+   ],
+   "now_class": [
+    "VENDOR:Mailgun"
+   ]
+  },
+  {
+   "host": "fb-analytics.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.21.90.200",
+    "172.67.161.19"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "gaming-cdn.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.18.14.72",
+    "104.18.15.72"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "gitlab.igstaff.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "193.19.211.29"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "IG"
+   ]
+  },
+  {
+   "host": "ig.team",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "89.149.243.151"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "IG"
+   ]
+  },
+  {
+   "host": "igstaff.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.26.6.4",
+    "104.26.7.4",
+    "172.67.74.124"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "img.fb-analytics.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.21.90.200",
+    "172.67.161.19"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "instant-gaming.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.18.4.124",
+    "104.18.5.124"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "node-staging.staging.igstaff.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.26.6.4",
+    "104.26.7.4",
+    "172.67.74.124"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "prometheus.staging.igstaff.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.26.6.4",
+    "104.26.7.4",
+    "172.67.74.124"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "qq91zz-control.staging.gaming-cdn.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.18.14.72",
+    "104.18.15.72"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "qqzz-nope-8821.staging.igstaff.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.26.6.4",
+    "104.26.7.4",
+    "172.67.74.124"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "tk.instant-gaming.com",
+   "delta": "IPS-CHANGED-SAME-CLASS",
+   "prior_a": [
+    "15.188.0.5",
+    "15.224.97.64"
+   ],
+   "now_a": [
+    "15.188.0.5",
+    "15.188.148.84"
+   ],
+   "prior_class": [
+    "VENDOR:Wizaly"
+   ],
+   "now_class": [
+    "VENDOR:Wizaly"
+   ]
+  },
+  {
+   "host": "zq7v3x-nope.staging.gaming-cdn.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.18.14.72",
+    "104.18.15.72"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  },
+  {
+   "host": "zq7x9-control.staging.igstaff.com",
+   "delta": "NOT-IN-PRIOR(resolves)",
+   "prior_a": [],
+   "now_a": [
+    "104.26.6.4",
+    "104.26.7.4",
+    "172.67.74.124"
+   ],
+   "prior_class": [],
+   "now_class": [
+    "CF"
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "zone": "fb-analytics.com",
+   "resolver": "1.1.1.1",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "fb-analytics.com",
+   "resolver": "8.8.8.8",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "gaming-cdn.com",
+   "resolver": "1.1.1.1",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "gaming-cdn.com",
+   "resolver": "8.8.8.8",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "ig.team",
+   "resolver": "1.1.1.1",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "ig.team",
+   "resolver": "8.8.8.8",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "igstaff.com",
+   "resolver": "1.1.1.1",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "igstaff.com",
+   "resolver": "8.8.8.8",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "instant-gaming.com",
+   "resolver": "1.1.1.1",
+   "rcode": "NOERROR",
+   "addrs": []
+  },
+  {
+   "zone": "instant-gaming.com",
+   "resolver": "8.8.8.8",
+   "rcode": "NOERROR",
+   "addrs": []
+  },
+  {
+   "zone": "staging-news.instant-gaming.com",
+   "resolver": "1.1.1.1",
+   "rcode": "NOERROR",
+   "addrs": [
+    "104.18.4.124",
+    "104.18.5.124"
+   ]
+  },
+  {
+   "zone": "staging-news.instant-gaming.com",
+   "resolver": "8.8.8.8",
+   "rcode": "NOERROR",
+   "addrs": [
+    "104.18.4.124",
+    "104.18.5.124"
+   ]
+  },
+  {
+   "zone": "staging.fb-analytics.com",
+   "resolver": "1.1.1.1",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "staging.fb-analytics.com",
+   "resolver": "8.8.8.8",
+   "rcode": "NXDOMAIN",
+   "addrs": []
+  },
+  {
+   "zone": "staging.gaming-cdn.com",
+   "resolver": "1.1.1.1",
+   "rcode": "NOERROR",
+   "addrs": [
+    "104.18.14.72",
+    "104.18.15.72"
+   ]
+  },
+  {
+   "zone": "staging.gaming-cdn.com",
+   "resolver": "8.8.8.8",
+   "rcode": "NOERROR",
+   "addrs": [
+    "104.18.14.72",
+    "104.18.15.72"
+   ]
+  },
+  {
+   "zone": "staging.igstaff.com",
+   "resolver": "1.1.1.1",
+   "rcode": "NOERROR",
+   "addrs": [
+    "104.26.6.4",
+    "104.26.7.4",
+    "172.67.74.124"
+   ]
+  },
+  {
+   "zone": "staging.igstaff.com",
+   "resolver": "8.8.8.8",
+   "rcode": "NOERROR",
+   "addrs": [
+    "104.26.6.4",
+    "104.26.7.4",
+    "172.67.74.124"
+   ]
+  },
+  {
+   "zone": "staging.instant-gaming.com",
+   "resolver": "1.1.1.1",
+   "rcode": "NOERROR",
+   "addrs": [
+    "104.18.4.124",
+    "104.18.5.124"
+   ]
+  },
+  {
+   "zone": "staging.instant-gaming.com",
+   "resolver": "8.8.8.8",
+   "rcode": "NOERROR",
+   "addrs": [
+    "104.18.4.124",
+    "104.18.5.124"
+   ]
+  }
+ ],
+ "class_counts": {
+  "1.1.1.1": {
+   "NODATA": 25,
+   "NXDOMAIN": 39,
+   "RESOLVES": 41,
+   "CNAME->RESOLVES": 8
+  },
+  "8.8.8.8": {
+   "NODATA": 25,
+   "NXDOMAIN": 39,
+   "RESOLVES": 41,
+   "CNAME->RESOLVES": 8
+  }
+ }
+}

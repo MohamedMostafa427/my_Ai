@@ -1,0 +1,56 @@
+utc	source	root	url	curl_rc	http	bytes	note
+2026-12-12T15:17:40Z	anubis-jldc	instant-gaming.com	https://jldc.me/anubis/subdomains/instant-gaming.com	0	301	167	
+2026-12-12T15:17:40Z	hackertarget	instant-gaming.com	https://api.hackertarget.com/hostsearch/?q=instant-gaming.com	0	200	824	
+2026-12-12T15:17:40Z	anubis-anubisdb	instant-gaming.com	https://anubisdb.com/anubis/subdomains/instant-gaming.com	0	200	2	
+2026-12-12T15:17:41Z	urlscan	instant-gaming.com	https://urlscan.io/api/v1/search/?q=domain:instant-gaming.com&size=1000	0	200	111245	
+2026-12-12T15:17:41Z	rapiddns	instant-gaming.com	https://rapiddns.io/subdomain/instant-gaming.com?full=1	0	200	97510	
+2026-12-12T15:17:42Z	certspotter	instant-gaming.com	https://api.certspotter.com/v1/issuances?domain=instant-gaming.com&include_subdomains=true&expand=dns_names	0	200	44127	
+2026-12-12T15:17:43Z	anubis-jldc	igstaff.com	https://jldc.me/anubis/subdomains/igstaff.com	0	301	167	
+2026-12-12T15:17:43Z	anubis-anubisdb	igstaff.com	https://anubisdb.com/anubis/subdomains/igstaff.com	0	200	2	
+2026-12-12T15:17:44Z	hackertarget	igstaff.com	https://api.hackertarget.com/hostsearch/?q=igstaff.com	0	200	171	
+2026-12-12T15:17:44Z	certspotter	instant-gaming.com	https://api.certspotter.com/v1/issuances?domain=instant-gaming.com&include_subdomains=true&expand=dns_names&after=18907834340	0	200	7023	
+2026-12-12T15:17:45Z	rapiddns	igstaff.com	https://rapiddns.io/subdomain/igstaff.com?full=1	0	200	54330	
+2026-12-12T15:17:45Z	anubis-jldc	ig.team	https://jldc.me/anubis/subdomains/ig.team	0	301	167	
+2026-12-12T15:17:45Z	urlscan	igstaff.com	https://urlscan.io/api/v1/search/?q=domain:igstaff.com&size=1000	0	200	102	
+2026-12-12T15:17:46Z	anubis-anubisdb	ig.team	https://anubisdb.com/anubis/subdomains/ig.team	0	200	2	
+2026-12-12T15:17:47Z	certspotter	instant-gaming.com	https://api.certspotter.com/v1/issuances?domain=instant-gaming.com&include_subdomains=true&expand=dns_names&after=18966158117	0	200	3	
+2026-12-12T15:17:48Z	hackertarget	ig.team	https://api.hackertarget.com/hostsearch/?q=ig.team	0	200	116	
+2026-12-12T15:17:48Z	anubis-jldc	gaming-cdn.com	https://jldc.me/anubis/subdomains/gaming-cdn.com	0	301	167	
+2026-12-12T15:17:48Z	anubis-anubisdb	gaming-cdn.com	https://anubisdb.com/anubis/subdomains/gaming-cdn.com	0	200	2	
+2026-12-12T15:17:48Z	rapiddns	ig.team	https://rapiddns.io/subdomain/ig.team?full=1	0	200	72164	
+2026-12-12T15:17:49Z	urlscan	ig.team	https://urlscan.io/api/v1/search/?q=domain:ig.team&size=1000	0	200	101	
+2026-12-12T15:17:49Z	certspotter	igstaff.com	https://api.certspotter.com/v1/issuances?domain=igstaff.com&include_subdomains=true&expand=dns_names	0	200	29312	
+2026-12-12T15:17:50Z	anubis-jldc	fb-analytics.com	https://jldc.me/anubis/subdomains/fb-analytics.com	0	301	167	
+2026-12-12T15:17:51Z	anubis-anubisdb	fb-analytics.com	https://anubisdb.com/anubis/subdomains/fb-analytics.com	0	200	2	
+2026-12-12T15:17:51Z	hackertarget	gaming-cdn.com	https://api.hackertarget.com/hostsearch/?q=gaming-cdn.com	0	200	32	
+2026-12-12T15:17:52Z	certspotter	igstaff.com	https://api.certspotter.com/v1/issuances?domain=igstaff.com&include_subdomains=true&expand=dns_names&after=18751189470	0	200	3	
+2026-12-12T15:17:52Z	rapiddns	gaming-cdn.com	https://rapiddns.io/subdomain/gaming-cdn.com?full=1	0	200	70209	
+2026-12-12T15:17:53Z	crtsh	instant-gaming.com	https://crt.sh/?q=%25.instant-gaming.com&output=json	0	200	86184	
+2026-12-12T15:17:53Z	urlscan	gaming-cdn.com	https://urlscan.io/api/v1/search/?q=domain:gaming-cdn.com&size=1000	0	200	122573	
+2026-12-12T15:17:54Z	certspotter	ig.team	https://api.certspotter.com/v1/issuances?domain=ig.team&include_subdomains=true&expand=dns_names	0	200	4330	
+2026-12-12T15:17:55Z	hackertarget	fb-analytics.com	https://api.hackertarget.com/hostsearch/?q=fb-analytics.com	0	200	35	
+2026-12-12T15:17:56Z	rapiddns	fb-analytics.com	https://rapiddns.io/subdomain/fb-analytics.com?full=1	0	200	45788	
+2026-12-12T15:17:57Z	certspotter	ig.team	https://api.certspotter.com/v1/issuances?domain=ig.team&include_subdomains=true&expand=dns_names&after=18880103847	0	200	3	
+2026-12-12T15:17:59Z	urlscan	fb-analytics.com	https://urlscan.io/api/v1/search/?q=domain:fb-analytics.com&size=1000	0	200	1945	
+2026-12-12T15:17:59Z	certspotter	gaming-cdn.com	https://api.certspotter.com/v1/issuances?domain=gaming-cdn.com&include_subdomains=true&expand=dns_names	0	200	13033	
+2026-12-12T15:18:02Z	certspotter	gaming-cdn.com	https://api.certspotter.com/v1/issuances?domain=gaming-cdn.com&include_subdomains=true&expand=dns_names&after=18921709403	0	200	3	
+2026-12-12T15:18:04Z	certspotter	fb-analytics.com	https://api.certspotter.com/v1/issuances?domain=fb-analytics.com&include_subdomains=true&expand=dns_names	0	200	2268	
+2026-12-12T15:18:07Z	certspotter	fb-analytics.com	https://api.certspotter.com/v1/issuances?domain=fb-analytics.com&include_subdomains=true&expand=dns_names&after=18853970939	0	429	253	
+2026-12-12T15:18:10Z	subfinder	gaming-cdn.com	subfinder -d gaming-cdn.com -all -silent -oJ -cs	0	-	6	lines
+2026-12-12T15:18:10Z	subfinder	igstaff.com	subfinder -d igstaff.com -all -silent -oJ -cs	0	-	18	lines
+2026-12-12T15:18:10Z	subfinder	instant-gaming.com	subfinder -d instant-gaming.com -all -silent -oJ -cs	0	-	41	lines
+2026-12-12T15:18:23Z	subfinder	ig.team	subfinder -d ig.team -all -silent -oJ -cs	0	-	21	lines
+2026-12-12T15:18:30Z	subfinder	fb-analytics.com	subfinder -d fb-analytics.com -all -silent -oJ -cs	0	-	2	lines
+2026-12-12T15:18:56Z	crtsh	igstaff.com	https://crt.sh/?q=%25.igstaff.com&output=json	0	502	150	
+2026-12-12T15:19:06Z	crtsh	igstaff.com	https://crt.sh/?q=%25.igstaff.com&output=json	0	502	150	
+2026-12-12T15:19:45Z	crtsh	igstaff.com	https://crt.sh/?q=%25.igstaff.com&output=json	0	200	96531	
+2026-12-12T15:20:17Z	crtsh	ig.team	https://crt.sh/?q=%25.ig.team&output=json	0	200	335070	
+2026-12-12T15:20:23Z	crtsh	gaming-cdn.com	https://crt.sh/?q=%25.gaming-cdn.com&output=json	0	404	253	
+2026-12-12T15:21:03Z	crtsh	gaming-cdn.com	https://crt.sh/?q=%25.gaming-cdn.com&output=json	0	200	109906	
+2026-12-12T15:21:06Z	crtsh	fb-analytics.com	https://crt.sh/?q=%25.fb-analytics.com&output=json	0	502	150	
+2026-12-12T15:22:53Z	crtsh-psql	instant-gaming.com	psql crt.sh:5432 certwatch (name,first_nb,last_nb,certs)	0	-	1743	33 names
+2026-12-12T15:22:59Z	crtsh	fb-analytics.com	https://crt.sh/?q=%25.fb-analytics.com&output=json	0	200	114518	
+2026-12-12T15:23:14Z	crtsh-psql	igstaff.com	psql crt.sh:5432 certwatch (name,first_nb,last_nb,certs)	0	-	655	15 names
+2026-12-12T15:23:19Z	crtsh-psql	ig.team	psql crt.sh:5432 certwatch (name,first_nb,last_nb,certs)	0	-	880	21 names
+2026-12-12T15:23:41Z	crtsh-psql	gaming-cdn.com	psql crt.sh:5432 certwatch (name,first_nb,last_nb,certs)	0	-	307	7 names
+2026-12-12T15:23:55Z	crtsh-psql	fb-analytics.com	psql crt.sh:5432 certwatch (name,first_nb,last_nb,certs)	0	-	183	4 names

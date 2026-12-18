@@ -1,0 +1,218 @@
+[
+ {
+  "page": "news_en",
+  "idx": 0,
+  "line": 19,
+  "attrs": "type=\"text/javascript\"",
+  "len": 28856,
+  "file": "news_en_00_e737837c56ec.js"
+ },
+ {
+  "page": "news_en",
+  "idx": 1,
+  "line": 20,
+  "attrs": "type=\"importmap\"",
+  "len": 43,
+  "file": "news_en_01_85df4343f723.json"
+ },
+ {
+  "page": "news_en",
+  "idx": 2,
+  "line": 20,
+  "attrs": "data-hid=\"init\"",
+  "len": 239,
+  "file": "news_en_02_5d22c2a79c9b.js"
+ },
+ {
+  "page": "news_en",
+  "idx": 3,
+  "line": 25,
+  "attrs": "type=\"text/javascript\" data-hid=\"gtm\"",
+  "len": 626,
+  "file": "news_en_03_5fce61afdc07.js"
+ },
+ {
+  "page": "news_en",
+  "idx": 4,
+  "line": 33,
+  "attrs": "type=\"module\" src=\"/_nuxt/BkUBPHdH.js\" crossorigin",
+  "len": 0,
+  "file": null
+ },
+ {
+  "page": "news_en",
+  "idx": 5,
+  "line": 33,
+  "attrs": "",
+  "len": 98,
+  "file": "news_en_05_855b0ec93c90.js"
+ },
+ {
+  "page": "news_en",
+  "idx": 6,
+  "line": 299,
+  "attrs": "",
+  "len": 1372,
+  "file": "news_en_06_6d415e775de6.js"
+ },
+ {
+  "page": "news_en",
+  "idx": 7,
+  "line": 299,
+  "attrs": "type=\"text/javascript\"",
+  "len": 279,
+  "file": "news_en_07_cbccdb25e9b9.js"
+ },
+ {
+  "page": "news_en",
+  "idx": 8,
+  "line": 299,
+  "attrs": "",
+  "len": 1097,
+  "file": "news_en_08_d1fd161780bd.js"
+ },
+ {
+  "page": "news_en",
+  "idx": 9,
+  "line": 299,
+  "attrs": "",
+  "len": 41455,
+  "file": "news_en_09_91a76daa23c7.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 0,
+  "line": 3,
+  "attrs": "type=\"text/javascript\"",
+  "len": 28852,
+  "file": "auth_en_showLoginBox_00_f5f6e824e6b3.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 1,
+  "line": 36,
+  "attrs": "defer src=\"/themes/igv2/js/jquery-3.6.3.min.js\"",
+  "len": 0,
+  "file": null
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 2,
+  "line": 37,
+  "attrs": "defer src=\"/themes/igv2/js/vue.min.js\"",
+  "len": 0,
+  "file": null
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 3,
+  "line": 41,
+  "attrs": "type='text/javascript'",
+  "len": 272,
+  "file": "auth_en_showLoginBox_03_015fd2c62bc9.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 4,
+  "line": 50,
+  "attrs": "",
+  "len": 6340,
+  "file": "auth_en_showLoginBox_04_e3251621e801.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 5,
+  "line": 118,
+  "attrs": "defer src=\"/min/ig-igv2-js-en.js?v=9ce43c62\"",
+  "len": 0,
+  "file": null
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 6,
+  "line": 118,
+  "attrs": "defer src=\"/min/ig-igv2-js-en-home.js?v=9ce43c62\"",
+  "len": 0,
+  "file": null
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 7,
+  "line": 120,
+  "attrs": "",
+  "len": 690,
+  "file": "auth_en_showLoginBox_07_1293708879bd.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 8,
+  "line": 156,
+  "attrs": "type=\"application/ld+json\"",
+  "len": 3135,
+  "file": "auth_en_showLoginBox_08_fd8d267bec49.json"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 9,
+  "line": 383,
+  "attrs": "",
+  "len": 1215,
+  "file": "auth_en_showLoginBox_09_c1283c6a2c18.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 10,
+  "line": 690,
+  "attrs": "",
+  "len": 482,
+  "file": "auth_en_showLoginBox_10_1e0a8b0d53f0.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 11,
+  "line": 2628,
+  "attrs": "",
+  "len": 601,
+  "file": "auth_en_showLoginBox_11_50b6ae0feb77.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 12,
+  "line": 2640,
+  "attrs": "",
+  "len": 477,
+  "file": "auth_en_showLoginBox_12_d14300404a22.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 13,
+  "line": 3254,
+  "attrs": "",
+  "len": 226,
+  "file": "auth_en_showLoginBox_13_e7767d2a031c.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 14,
+  "line": 3263,
+  "attrs": "",
+  "len": 126,
+  "file": "auth_en_showLoginBox_14_2f3a9e140de6.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 15,
+  "line": 3398,
+  "attrs": "type=\"text/javascript\"",
+  "len": 273,
+  "file": "auth_en_showLoginBox_15_e0585f254f66.js"
+ },
+ {
+  "page": "auth_en_showLoginBox",
+  "idx": 16,
+  "line": 3398,
+  "attrs": "",
+  "len": 1097,
+  "file": "auth_en_showLoginBox_16_5779bb795e81.js"
+ }
+]

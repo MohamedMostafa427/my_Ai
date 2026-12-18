@@ -1,0 +1,5 @@
+/min/ig-igv2-js-en-contact.js?v=c60f23d9
+/min/ig-igv2-js-en-home.js?v=c60f23d9
+/min/ig-igv2-js-en.js?v=c60f23d9
+/min/ig-igv2-js-en-lostpassword.js?v=c60f23d9
+/min/ig-igv2-js-en-product.js?v=c60f23d9

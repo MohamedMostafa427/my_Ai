@@ -1,0 +1,13 @@
+route	trigger_text	observable	lead
+card:vuln/domain-subdomain-takeover	"""NS delegation to a provider with no active zone (Sitting Ducks): REFUSED/SERVFAIL"""	instant-gaming.gg: parent NS -> DNSimple x4, all REFUSED, no DS	A2-01
+arsenal:M-0002	CRUD family authz-solid + per-object action subpath	/my-orders/{id}/reveal-image/?i&k (siblings giftcard/activate closed by finding-13)	A2-05
+arsenal:T-0010	validate-/check- twin of a create endpoint	check_rname (twin of live change_rname); xRealm gameservers/validate/?hostname (vendor)	observation (low)
+arsenal:T-0011	paid/guarded action greyed in UI, API may accept	payment p_verified client gate (plat_id 5)	A2-14
+arsenal:T-0005	tag_<AID>_<TID>.js / wiztrack	tk archive: _debug.js has no 200	A2-15 (already refuted/filed)
+card:vuln/ssrf-server-side-request-forgery	URL-taking param (url=,path=,...)	partner_url (contact verify_*_partner); fetch_media_from_s3 path= (404)	A2-04
+card:vuln/idor	object-referencing params / profile handle	getLinks on /user/{handle}/; reveal-image {order}	A2-05, A2-06
+card:vuln/referer-header-and-referrer-policy	tokens in URL query/path	newsletter_unsubscribe email+uSid; session=; verify-device/{token}	A2-07, A2-08
+card:vuln/some-same-origin-method-execution + reflected-file-download	JSONP callback param	/sixpack//participate?callback=	A2-12
+card:vuln/oauth-to-account-takeover	oauth_token/oauth_verifier callback; client-supplied access_token	giveaway auth_twitter_cb; verify_youtube_follow access_token, verify_fb_like fbtoken	A2-11, A2-13
+card:vuln/business-logic-vulnerabilities	checkout composition params	buypack / offer_to / promocode	A2-09
+card:vuln/open-redirect	redirect params	r_url, redirect, external_browser_redirect (known class)	known (round-1)

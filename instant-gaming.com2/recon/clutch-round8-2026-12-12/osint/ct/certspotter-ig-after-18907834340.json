@@ -1,0 +1,194 @@
+[
+	{
+		"id": "18908521266",
+		"tbs_sha256": "8d39671b001ab5b73308ef665b97d5aaa7b42dd97012ff7309943419499f69a6",
+		"cert_sha256": "47fde2364a75c2b624bd19620f991b078697e9d65adad1a7202ef6d08aa67969",
+		"dns_names": [
+			"news.instant-gaming.com"
+		],
+		"pubkey_sha256": "defc657261c641a8b3df1911f6530d3a95b6ea48eebd9d225dde6cbb5152a98d",
+		"not_before": "2026-12-09T04:26:24Z",
+		"not_after": "2027-03-09T05:24:16Z",
+		"revoked": false
+	},
+	{
+		"id": "18908522278",
+		"tbs_sha256": "a7c26f950d79119cab17e58dfe01dce072d38486400aeac981fd48c4b68372b6",
+		"cert_sha256": "dc03ae0cd2336d4fca297a59475f82132960c5b3c6046ecf5f7d476dca62ee85",
+		"dns_names": [
+			"news.instant-gaming.com"
+		],
+		"pubkey_sha256": "c922ceb91e7b6e73883585471599f622d6c6963359fe9f88dae4ada08d2cd700",
+		"not_before": "2026-12-09T04:26:33Z",
+		"not_after": "2027-03-09T05:26:30Z",
+		"revoked": false
+	},
+	{
+		"id": "18910377510",
+		"tbs_sha256": "888ad4675d820f28d4c70660a7157bbd7ef7892cb525583db74b2002fd79a162",
+		"cert_sha256": "093d9a4cdd6efa22108aa0a10ad9401048918801c8b06d30ef5a555dce86587d",
+		"dns_names": [
+			"news.instant-gaming.com"
+		],
+		"pubkey_sha256": "f4e9d9092f830bdf0e241290dac0962c09de763102e79ee33dc998f1b53fabe4",
+		"not_before": "2026-12-09T06:48:14Z",
+		"not_after": "2027-03-09T07:48:05Z",
+		"revoked": false
+	},
+	{
+		"id": "18910380381",
+		"tbs_sha256": "df6d33748308ce52fe559b8ceb3a834836719ff55f9bf699eec0a28d34ee4b74",
+		"cert_sha256": "f98ea0b5261b6e29f77ad58cfd67a5a7793d41a177ff9d5ba809534497c22368",
+		"dns_names": [
+			"news.instant-gaming.com"
+		],
+		"pubkey_sha256": "6776cdf34edce84413ceab0789cfc40b2aa73980cbf89701a46a917b4cd6be8e",
+		"not_before": "2026-12-09T06:48:24Z",
+		"not_after": "2027-03-09T07:48:21Z",
+		"revoked": false
+	},
+	{
+		"id": "18945782433",
+		"tbs_sha256": "37624d5dbb99c66a6eef4626427d39107066f733e56a2be9b59e85b07bb8116d",
+		"cert_sha256": "f5c49e039d46572ca13f7e1611a8de9c8d889d5295f388714b8f3dec5ac8d5e6",
+		"dns_names": [
+			"ig-httpd.ig.ig-prod.instant-gaming.com"
+		],
+		"pubkey_sha256": "54293978dc461db3121a26993a6ab9ca8cb0ab33ce0c8d26d0afd3e8602f674f",
+		"not_before": "2026-12-11T00:51:59Z",
+		"not_after": "2027-02-08T23:51:56Z",
+		"revoked": false
+	},
+	{
+		"id": "18945782780",
+		"tbs_sha256": "189554a018fff732a3e4938c18a0b4b19d1eab6e11d3daa91815a8411ff0f3ef",
+		"cert_sha256": "2e676658485292ffb67219b0322547a223d07647f509fe1dbd053997c9afb81b",
+		"dns_names": [
+			"ig-httpd.ig.ig-prod.instant-gaming.com"
+		],
+		"pubkey_sha256": "34013e2c6afd2e3fcc1b0c44aa4e32c385f6e34bebc838c604bb00d386b2e0ee",
+		"not_before": "2026-12-11T00:51:50Z",
+		"not_after": "2027-03-11T01:49:41Z",
+		"revoked": false
+	},
+	{
+		"id": "18949145988",
+		"tbs_sha256": "62a4f66f95bbe2c0a938059ac1e22c76f4fffed5a8d5a8ee63eef85d539563b7",
+		"cert_sha256": "926d0fa30ec4676532fc22f092039d1dd3447695a16cfa800dc8e3fedb621512",
+		"dns_names": [
+			"ig-httpd.ig.ig-prod.instant-gaming.com"
+		],
+		"pubkey_sha256": "8f84e17ffc903ffe348fff6a91bda9052159e7242871d84b256fc3b2e4a0345f",
+		"not_before": "2026-12-11T05:09:54Z",
+		"not_after": "2027-03-11T06:09:52Z",
+		"revoked": false
+	},
+	{
+		"id": "18949147767",
+		"tbs_sha256": "4855cbc904c4079d706d070cb97a63f3108b805bb1835da69bf17c49159eadfc",
+		"cert_sha256": "0991336e9c5de8bbdc488d63caddeeffa00df8b9ec08291ff380755eb6e75b24",
+		"dns_names": [
+			"ig-httpd.ig.ig-prod.instant-gaming.com"
+		],
+		"pubkey_sha256": "79f514db5558947d99bd27c9ab382da92422715abb9f6601a528b00213314d3d",
+		"not_before": "2026-12-11T05:10:04Z",
+		"not_after": "2027-02-09T04:10:00Z",
+		"revoked": false
+	},
+	{
+		"id": "18959110306",
+		"tbs_sha256": "343904bd154e7c88291b0746a0edb4985ceb9c752f5e0c6eea1fe727a9089c42",
+		"cert_sha256": "3ecaccc746a645ae50075cfd5d0bb6315f91efdd3208c8bbc7c712a7344d5298",
+		"dns_names": [
+			"*.staging.instant-gaming.com"
+		],
+		"pubkey_sha256": "abcaeefd895c86e2497c3f7dc2943653073f7fa7b98963594acf9558bc9e9c8f",
+		"not_before": "2026-12-11T16:11:09Z",
+		"not_after": "2027-03-11T17:09:03Z",
+		"revoked": false
+	},
+	{
+		"id": "18959112995",
+		"tbs_sha256": "56bf6cd56403d20a1257398fd6076860fb6619fc5edad5ff5075febc617e08f5",
+		"cert_sha256": "d7eb63dc5b60c444d8497711acca60344e386c158521b8089ef605ef50c7a273",
+		"dns_names": [
+			"*.staging.instant-gaming.com"
+		],
+		"pubkey_sha256": "6596e47395ed345b6b43d56cb1e7a4edb7381197eec4f5a3893271e45bab5bbc",
+		"not_before": "2026-12-11T16:11:18Z",
+		"not_after": "2027-02-09T15:11:15Z",
+		"revoked": false
+	},
+	{
+		"id": "18961994474",
+		"tbs_sha256": "885bf6eea60516d2cfe7c5168dc2572ace63f6e592f6a56ec0a77a125236761d",
+		"cert_sha256": "0d2157e1d1e265e666ad8e9208b7a304792de756b9ecdda58ece2072a4cdb651",
+		"dns_names": [
+			"instant-gaming.com"
+		],
+		"pubkey_sha256": "19b9da83937fa9a420629d4d43e511c3cc99ebf4751415314cdcfa0ea0f4a37d",
+		"not_before": "2026-12-11T19:26:13Z",
+		"not_after": "2027-03-11T20:25:00Z",
+		"revoked": false
+	},
+	{
+		"id": "18962013940",
+		"tbs_sha256": "9b29ab6993d07bc8aa15ddad1fb7ab968e92df51c537f1a8d94e12b47ca64fd9",
+		"cert_sha256": "686f664e3dbf254687e871ea4b68a66110ae5daa519ee7483ec91cb52ca0e92d",
+		"dns_names": [
+			"instant-gaming.com"
+		],
+		"pubkey_sha256": "2f627b619197a1e19ab4fb2ac147059af83a2c572fcd75eff1b3003db450e43d",
+		"not_before": "2026-12-11T19:26:57Z",
+		"not_after": "2027-02-09T18:26:54Z",
+		"revoked": false
+	},
+	{
+		"id": "18963426791",
+		"tbs_sha256": "8d2e0151c9b29f4e0304f720859e41ec7e5fe182c24c48e3761db040470501ae",
+		"cert_sha256": "b23e698bda53895a6bc29fb450b971cfec3945ad91b2470cfb98718cf16de309",
+		"dns_names": [
+			"*.staging.instant-gaming.com"
+		],
+		"pubkey_sha256": "befcf1d750254f5cfff6970a1fc3f80b41eed5334e35f723630723e16d05f970",
+		"not_before": "2026-12-11T21:08:09Z",
+		"not_after": "2027-03-11T22:08:06Z",
+		"revoked": false
+	},
+	{
+		"id": "18963427940",
+		"tbs_sha256": "3376ab66e5d9aeab744643c2bbf931aa6d43bee6a2195aebc7f5e5bd6505ad76",
+		"cert_sha256": "2f606a1ff66d61b8f40025fa749e6ce6eec6974a82b0d2b6eddc6ca2b1f9e339",
+		"dns_names": [
+			"*.staging.instant-gaming.com"
+		],
+		"pubkey_sha256": "c88344a79f3a07899ab49b32dd38ef0d5689a3bf35d5d125ac3fa763dd1903a4",
+		"not_before": "2026-12-11T21:08:18Z",
+		"not_after": "2027-02-09T20:08:15Z",
+		"revoked": false
+	},
+	{
+		"id": "18966157300",
+		"tbs_sha256": "0a91603812d4f0505a8568738bc6057df51ed2eb7e06d09014c8bab9ed9ba879",
+		"cert_sha256": "75c3f77ba91d8b09d80b16ecf63fcc600742183e78bc908c481c26b070a2e130",
+		"dns_names": [
+			"instant-gaming.com"
+		],
+		"pubkey_sha256": "30662e75e1ec7b4abf1b56ab2a476c3a66af5bcd5d772509acdb04ba66161826",
+		"not_before": "2026-12-12T00:20:58Z",
+		"not_after": "2027-03-12T01:20:54Z",
+		"revoked": false
+	},
+	{
+		"id": "18966158117",
+		"tbs_sha256": "635d77475bda7c41469b47581101a60a3a3fe2b79388222a03aba740d3aa7b02",
+		"cert_sha256": "35e67de4a12953537b4385ded6428570a9de7e3934c1a09910fb379aa92a8303",
+		"dns_names": [
+			"instant-gaming.com"
+		],
+		"pubkey_sha256": "d470679148866d5677705dc6b13428fcb8e7f4b4dc261e5dbf3aff4ac85ce249",
+		"not_before": "2026-12-12T00:21:08Z",
+		"not_after": "2027-02-09T23:21:05Z",
+		"revoked": false
+	}
+]

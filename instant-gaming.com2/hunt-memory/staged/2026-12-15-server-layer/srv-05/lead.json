@@ -1,0 +1,14 @@
+{"id":"srv-05","class":"htaccess-bypass via nginx static serving","endpoint":"GET www.instant-gaming.com /themes/igv2/modules/<module>/",
+"evidence":"recon/authed-crawl-2026-12-15 endpoints.tsv: /themes/igv2/modules/{categoryMenu,footer,home,payment}/images/* (Smarty module layout); gate = srv-03 M5",
+"capability":"unauthenticated",
+"hypothesis":"if nginx serves /themes itself (M5=200), Apache .htaccess denies (e.g. *.tpl) are not enforced, so module directories list or templates are served raw",
+"variable":"request a module directory / a .tpl under it",
+"expected_signal":"nginx autoindex listing or 200 text for .tpl",
+"rank":{"impact":"M","exploitability":"L","evidence":"L"},
+"staged_dir":"hunt-memory/staged/2026-12-15-server-layer/srv-05/","confirm_req":"requests.http#H2",
+"ladder":[
+ {"rung":1,"req":"requests.http#H1","oracle":"autoindex listing (names only)","stop_if":"403/404 -> go to H2 with guessed name"},
+ {"rung":2,"req":"requests.http#H2","oracle":"HEAD .tpl 200 text with Content-Length","stop_if":"404 -> REFUTED"}],
+"on_block":{"likely_control":"nginx passes /themes to Apache (M5 = Apache 404)","next_experiment":"none - lead is void unless M5=200"},
+"unfired_preconditions":["srv-03 M5 must return 200 JS (nginx static /themes); otherwise do not fire"],
+"floor_notes":"Conditional lead; at most 2 requests + one 64-byte Range on positive."}

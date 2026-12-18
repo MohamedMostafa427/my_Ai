@@ -1,0 +1,22 @@
+# ig-igv2-js-en-contact.js vs sib-0803/www-contact.js [secondary(historical; newer prior already in baseline)]
+# lines added 47 removed 17; security-keyword lines: +8 -7
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++5: const urlParams = new URLSearchParams(window.location.search);
++79: $articles.append($('<div class="header-support only-header header-back"><div class="button button-secondary button-round button-m button-back"><div class="icon-arrow icon-xs"></div></div>' + window.contact_back_word + '</div>'));
++171: $articles.append($('<div class="header-support only-header header-back"><div class="button button-secondary button-round button-m button-back"><div class="icon-arrow icon-xs"></div></div>' + window.contact_back_word + '</div><hr>'));
++174: var $li = $('<li>').addClass('header-support').data('parent-id', art_id).data('article-id', article.id).data('show-form', article.show_form).data('has-order-selection', article.has_order_selection).data('has-pending-verification-order-selection', article.has_pending_verification_order_selection).dat
++190: $li.append($('<div class="align">')).append($('<a class="button button-secondary button-round button-m" href="javascript:void(null);"><div class="icon-arrow icon-xs">'));
++220: if (this.files.length > 0 && this.files[0].size > window.attachmentMaxSize) {
++274: $articles.append($('<div class="header-support only-header header-back"><div class="button button-secondary button-round button-m button-back"><div class="icon-arrow icon-xs"></div></div>' + window.contact_back_word + '</div><hr>'));
++279: const $li = $('<li class="latest">').data('parent-id', parent_id).data('article-id', article.id).data('show-form', article.show_form).data('has-order-selection', article.has_order_selection).data('has-pending-verification-order-selection', article.has_pending_verification_order_selection).data('has-
+
+## REMOVED (security-keyword lines)
+-6: const urlParams = new URLSearchParams(window.location.search);
+-74: $articles.append($('<div class="header-support only-header header-back"><div class="button button-secondary previous"></div>' + window.contact_back_word + '</div>'));
+-157: $articles.append($('<div class="header-support only-header header-back"><div class="button button-secondary previous"></div>' + window.contact_back_word + '</div>'));
+-160: var $li = $('<li>').addClass('header-support').data('parent-id', art_id).data('article-id', article.id).data('show-form', article.show_form).data('has-order-selection', article.has_order_selection).data('has-high-response-time', article.has_high_response_time).data('contact-type', article.contact_ty
+-176: $li.append($('<div class="align">')).append($('<a href="javascript:void(null);"><div class="icon-search icon-xs">'));
+-249: $articles.append($('<div class="header-support only-header header-back"><div class="button button-secondary previous"></div>' + window.contact_back_word + '</div>'));
+-254: const $li = $('<li class="latest">').data('parent-id', parent_id).data('article-id', article.id).data('show-form', article.show_form).data('has-order-selection', article.has_order_selection).data('has-high-response-time', article.has_high_response_time).data('contact-type', article.contact_type).dat

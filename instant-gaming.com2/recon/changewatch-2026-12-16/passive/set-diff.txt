@@ -1,0 +1,26 @@
+# SET-DIFF vs baseline-union-113.txt — 2026-12-16 delta pass
+# Merged union of certspotter(5) + hackertarget(5) + rapiddns + urlscan, deduped,
+# then subtracted from the 113-name baseline.
+
+NET-NEW IN-SCOPE RESOLVABLE HOSTNAMES: 0
+
+Non-host / out-of-scope items that appeared but are NOT net-new testable assets:
+
+Wildcard cert SANs (not concrete hosts; baseline already carries wildcard.* markers):
+  *.instant-gaming.com
+  *.staging.instant-gaming.com
+  *.staging-news.instant-gaming.com   <- only shape not explicitly in baseline, still a wildcard, not a host; concrete staging-news.instant-gaming.com already in baseline
+  *.igstaff.com
+  *.int.igstaff.com
+  *.staging.igstaff.com
+  *.ig.team
+  *.gaming-cdn.com
+  *.staging.gaming-cdn.com
+  *.fb-analytics.com
+
+Shared-certificate SAN co-tenants on an instant-gaming.com cert (DIFFERENT apexes, OUT OF SCOPE):
+  pockethost.app / *.pockethost.app / *.demo.pockethost.app
+  xrealm.com / *.xrealm.com / *.demo.xrealm.com
+  derhauge-servers.de
+
+DANGLING / TAKEOVER CANDIDATES: 0 (no net-new concrete hostnames to resolve)

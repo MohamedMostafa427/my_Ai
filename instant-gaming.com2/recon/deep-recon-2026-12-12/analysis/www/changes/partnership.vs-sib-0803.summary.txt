@@ -1,0 +1,9 @@
+# ig-igv2-js-en-partnership.js vs sib-0803/www-partnership.js [secondary(historical; newer prior already in baseline)]
+# lines added 17 removed 11; security-keyword lines: +1 -1
+# line numbers: + = live beautified line, - = prior beautified line
+
+## ADDED (security-keyword lines)
++692: return null === this.getErrorMessage && !this.isStringEmpty(this.choosenMethod) && !this.isStringEmpty(this.methods[this.choosenMethod].account) && amount >= this.methods[this.choosenMethod].min && amount <= parseFloat(this.affiliationBalance) && this.affiliationBalance - amount >= 0 && (this.isAgen
+
+## REMOVED (security-keyword lines)
+-687: return null === this.getErrorMessage && !this.isStringEmpty(this.amount) && !this.isStringEmpty(this.choosenMethod) && !this.isStringEmpty(this.methods[this.choosenMethod].account) && parseFloat(this.amount) >= this.methods[this.choosenMethod].min && parseFloat(this.amount) <= parseFloat(this.affili

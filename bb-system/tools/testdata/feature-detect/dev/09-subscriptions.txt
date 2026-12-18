@@ -1,0 +1,8 @@
+# SYNTHETIC dev surface — subscription SaaS (app.subs.example.test)
+GET https://app.subs.example.test/billing -> 200 "Manage subscription" Free/Pro/Enterprise, seats stepper
+POST https://app.subs.example.test/api/subscription/upgrade {"plan":"pro","seats":5}
+GET https://app.subs.example.test/api/me -> 200 {"plan":"free","features":{"sso":false,"audit_log":false},"isPro":false}
+"Upgrade to Pro to unlock exports" locked button with Pro badge
+POST https://app.subs.example.test/api/account/delete -> 200 "Delete account" in settings
+GET https://app.subs.example.test/login -> 200
+Cookie: subs_sid=...

@@ -1,0 +1,82 @@
+{
+ "summary": "A8 completeness-critic over the 6 zero-traffic streams (ZERO IG-host traffic; Burp down; clutch untouched). Stream integrity spot-checked on disk: subs net-new files genuinely EMPTY, archive leads (7 files) + redrive/www/flagged.json + sinks-SUMMARY.json present, all 6 MANIFESTs present, live.json confirmed:true. HONEST HEADLINE: this pass found NO net-new attack surface vs the 12-12 baseline. A1=0 net-new names/0 dangling; A2=0 net-new in-scope hosts/0 new app bundles (the ~798k \"net-new URLs\" is catalog/i18n/Cloudflare-noise inflation; the honest functional delta is a handful of params on known routes: offer_to gift-flow, preselectOrderId, order-view hash params, legacy action-dispatcher, ajax-registration, giveaway Twitter-OAuth); A4=0 net-new vs 12-12 (independent re-derivation that CONFIRMS the 12-12 round-2 dormant-verb census was complete). The pass's real value = confirmed completeness + a clean inventory + a sharpened RANKED lead-set re-derived from the 12-12 corpus (9 www shapes in redrive/www/flagged.json: getFriends template-literal DOM-XSS, supportThread markdown stored-render, getUserGames privacy-paging bypass, backoffice_markdown_media_upload, recap share-link mint, toggle_feedback_ban, discord redirect_to, obh8 proxy; + 3 under-dispositioned no-CSP news innerHTML sinks in redrive/other/). CRITIC FLAGS: (1) every desk lead rests on the 12-12 ?v=9ce43c62 corpus still being live -> the JS drift check is the precondition that validates the whole lead-set, not a routine change-watch; (2) A2 \"re-confirms\" ig.team devops endpoints FROM ARCHIVE (historical) but notes.md shows rancher2/metabase went NXDOMAIN and ig.team/gitlab are firewalled from our egress + submissions HELD -> not reachable now; (3) A2's recency slice 504'd so \"since-12-12\" is a set-diff not a true recency delta -> the live drift check is the only reliable recency signal; (4) A6 correctly RE-OPENS the 2026-12-10 \"news client-XSS clean-negative,\" which rested on an incomplete 10-chunk bundle (13 chunks in DeRZWLsq.js first harvested 12-12 were never audited) -> the no-CSP comment-nickname innerHTML sink is a legitimate under-dispositioned lead. Nothing here is a finding; every net-new item is needs-live-probe and operator-gated. Deliverables written: critic/MANIFEST.md and live-staged/runsheet-js-drift-check-2026-12-14.md.",
+ "live_step_needed": "The www JS-bundle DRIFT CHECK (change-watch): re-fetch the www /min/ app bundles unauthenticated and diff the live ?v= cachebuster + <script> ref-set against the 12-12 ?v=9ce43c62 / 45-row INVENTORY.tsv baseline to detect new/changed/removed bundles. It is the single live-traffic step this zero-traffic pass could not perform (Burp down), and it is the precondition that tells us whether the 9 www redrive leads + 3 news sinks + the dormant-verb census still rest on a current corpus or must be re-mined before firing.",
+ "drift_check_plan": "All GET-only, no cookies, no auth, generic UA, >=2s spacing, via Burp, raw to recon/deep-recon-2026-12-14/verify/js-drift/. STOP on any Cloudflare challenge; never request /en/user/* (known to challenge); www.instant-gaming.com only; never touch clutch. (S1) Fetch the entry + one URL per page-type to surface page-specific <script> refs: GET /en/ (home), GET a product page, GET /en/support/ (supportThread), GET /en/giveaway/ or the seasonal recap page, GET /en/lost-password/ — one at a time, STOP that URL on challenge. (S2 desk) Extract every src=\"/min/ig-igv2-js-*?v=<HASH>\" (plus /themes/igv2, /obh8, /tools, /api/banner/partner/loader.js) from the S1 HTML; record the live ?v= and COMPARE to 9ce43c62. If unchanged and the ref logical-names match INVENTORY.tsv -> no app-bundle drift, skip to S4 (still spot-check main in S3). If changed -> build CHANGED (name present, ?v= differs) and NEW (name/path absent from the 45 rows) lists. (S3) Re-fetch ONLY the CHANGED/NEW bundles with the live ?v= (never the full 45 blindly); minimum spot-check even when the cachebuster is unchanged = re-fetch main + supportThread + userFriends + recap and hash them; do not request the _absent/ names unless a live ref appears. (S4 desk) sha256 each re-fetched bundle and diff vs the 12-12 byte copy in recon/deep-recon-2026-12-12/live/www/js/ and its INVENTORY sha; classify identical/changed-bytes/new-bundle/removed; for every changed/new bundle beautify and re-run the A5/A6 verb/endpoint/sink extractors and route net-new observables through TRIGGERS + the arsenal. (S5) Write-back: verify/js-drift/MANIFEST.md + one line to MEMORY.md/notes.md recording the live cachebuster and whether the desk lead-set is still current (if drifted, flag the affected leads \"re-mine before fire\"). Full skeleton: recon/deep-recon-2026-12-14/live-staged/runsheet-js-drift-check-2026-12-14.md.",
+ "unharvested": [
+  {
+   "area": "www JS-bundle drift check (the one live step) — whether the 12-12 ?v=9ce43c62 corpus that ALL desk leads derive from is still live",
+   "status": "not-attempted",
+   "how_to_reach": "By design this zero-traffic pass skipped it (Burp down). Operator brings Burp up, then fires live-staged/runsheet-js-drift-check-2026-12-14.md: GET-only, no cookies, generic UA, >=2s spacing, diff live ?v= vs 9ce43c62, re-fetch only changed/new bundles, STOP on CF challenge, never clutch."
+  },
+  {
+   "area": "Authenticated per-role browser AUTH-CRAWL + firing the 9 ranked www redrive leads (getFriends DOM-XSS, supportThread markdown stored-render, getUserGames privacy bypass, backoffice_markdown_media_upload, recap share-link, toggle_feedback_ban, discord redirect_to, obh8 proxy) — all need a live authed oracle; ~35 authed-only verbs never live-mapped",
+   "status": "blocked-on-operator",
+   "how_to_reach": "Operator routes Chrome->Burp (FoxyProxy target-only pattern per MEMORY browser-burp-routing, NOT proxy-all which broke the Claude extension bridge) and logs in controlled A + B; then run execution/runsheet-authed-pack-2026-12-13.md. Leads staged in recon/deep-recon-2026-12-14/redrive/www/flagged.json."
+  },
+  {
+   "area": "SSO mint lane M1/M2/M3 — client-side-only 2FA gate sso_token-body leak (source-proven High/Critical ceiling) + raw-Google-access_token OAuth audience-confusion at registration/login",
+   "status": "blocked-on-operator",
+   "how_to_reach": "Operator provisions real Google/FB test identities linked to controlled A/B with 2FA enrolled on B, Burp-routed Chrome. Forged-token slice already REFUTED 2026-12-12 (26 anon POSTs); only the real-token audience/2FA-body paths remain. Shapes in redrive/other/sinks-auth_ig-igv2-js-en.js.json + execution/runsheet-news-sso-2026-12-10.md."
+  },
+  {
+   "area": "news authenticated comment post — the no-CSP comment-author-nickname and listing text_preview innerHTML sinks (A6 re-opened the 12-10 clean-negative that rested on an incomplete 10-chunk bundle)",
+   "status": "blocked-on-operator",
+   "how_to_reach": "Operator logs in controlled A, posts a benign DOM-marker comment (state-change, operator-gated), observes whether the server returns the nickname raw/weakly-stripped and whether it renders as HTML in B's reader view. Can fold into the AUTH-CRAWL session. Evidence: redrive/other/sinks-news_DeRZWLsq.js.json."
+  },
+  {
+   "area": "clutch.instant-gaming.com authed JVM surface (rank-1 channel concat-identity SQLi, strict-decoder field census) — entire creds-free surface already exhausted/hardened",
+   "status": "blocked-on-operator",
+   "how_to_reach": "Operator sends execution/ig-support-request-clutch-2026-12-12.md (CF-allowlist our egress + a test invite code + desktop/gaming-cdn scope); our egress is CF-blocked there (source-keyed + host-scoped, waiting will NOT clear it) so do NOT re-probe. Resume via execution/runsheet-clutch-round9-2026-12-12.md after IG replies."
+  },
+  {
+   "area": "instant-gaming.gg (separate domain, ownership unconfirmed; .gg lame NS noted 12-12)",
+   "status": "blocked-on-operator",
+   "how_to_reach": "Operator asks IG support to confirm ownership + scope. Out of scope until an explicit operator/program say-so; do not test meanwhile."
+  },
+  {
+   "area": "iOS app binary com.instantgaming.igapp v11.0.9 (in-binary secrets, pinned certs, private endpoints) — net-new vs the Android APKs already done",
+   "status": "blocked-on-tool",
+   "how_to_reach": "ipatool absent + App Store IPA is FairPlay-encrypted; needs operator-provided Apple ID + a physical/jailbroken iOS device to decrypt (floor forbids untrusted IPA mirrors). Catalogue fully enumerated (exactly 2 apps) at passive/ios-whois-github/ios/."
+  },
+  {
+   "area": "Staging estate behind 401 IG-ACP (staging./auth.staging./staging-news.instant-gaming.com, staging.igstaff.com) — wildcard DNS makes CT-sourced staging hostnames ambiguous as distinct live services",
+   "status": "blocked-by-control",
+   "how_to_reach": "Disambiguation needs a live HTTP probe (operator, once Burp up) against each CT-sourced *.staging name vs a wildcard control; content behind the gate needs IG-ACP credentials or an allowlisted IP (not available). In scope but gated."
+  },
+  {
+   "area": "ig.team devops estate (metabase/gitlab/airflow/rancher2/n8n/prometheus/node) — archive-attested endpoints only",
+   "status": "blocked-by-control",
+   "how_to_reach": "CRITIC FLAG: archive is HISTORICAL; rancher2/metabase went NXDOMAIN and ig.team/gitlab are conn-refused/firewalled from operator egress (notes.md 2026-12-10). Needs a live probe from an allowlisted IP AND the program-reply ticket ID logged before any submission (submissions HELD). Endpoints list: passive/archive/leads/devops-estate-endpoints.txt."
+  },
+  {
+   "area": "CDX capture-date recency slice (true since-12-12 delta) + the 340 www CDX pages never page-mined (80/420)",
+   "status": "partially-done",
+   "how_to_reach": "Internet Archive from=20261212 filter 504'd every attempt (server-side scan too heavy; transient IA load-shedding). Retry later serialized. LOW value: collapsed-stream pulls already superseded page-sampling for functional routes (0 net-new routes lost); the product/user catalog tail collapses to known templates."
+  },
+  {
+   "area": "otx/alienvault passive-DNS (all 5 zones) + viewdns whois-history / pre-GDPR registrant email",
+   "status": "blocked-on-tool",
+   "how_to_reach": "OTX now 403 auth-required; viewdns whois-history 404 (free-tier gated); no whoxy/SecurityTrails key. Operator supplies an identity-scrubbed API key. LOW coverage impact — crt.sh/subfinder/certspotter already cover the CT ground (net-new names = 0)."
+  },
+  {
+   "area": "servers-flutter main.dart.js (8.7MB compiled Dart) deep verb/API analysis",
+   "status": "not-attempted",
+   "how_to_reach": "Desk — scanned for URLs/secrets only (FastSpring RSA + Chatwoot HMAC already filed report-only at findings/flutter-vendor-secrets-2026-12-13). LOW value: backend is vendor-owned (xRealm/pockethost), live testing out of scope; not worth a verb scan."
+  },
+  {
+   "area": "Live server-side acceptance of the dormant archive verbs (getLinks profile-privacy leak, verify_youtube_follow/verify_yt_subscribe/verify_fb_like/verify_partner_fb_like oauth-token-audience, check_rname change_rname twin)",
+   "status": "blocked-on-operator",
+   "how_to_reach": "One operator-fired live probe each (post drift-check, so they are fired against a confirmed-current corpus). Evidence + exact request shapes in archive-js/beautified/ and archive-js/extract/verbs-dormant-2026-12-14.tsv."
+  }
+ ],
+ "ranked_next": [
+  "1. Bring Burp up and fire the www JS-bundle drift check (live-staged/runsheet-js-drift-check-2026-12-14.md). The only live step not blocked on operator-provisioned identities/tickets: zero-auth, GET-only, cheap. It validates (or invalidates) the entire desk lead-set by confirming whether the 12-12 ?v=9ce43c62 corpus is still live — do this FIRST; it gates the value of everything below.",
+  "2. Route Chrome->Burp (FoxyProxy target-only) + log in controlled A/B, then run the authed AUTH-CRAWL and fire the top www redrive leads — getFriends nickname/avatar/profile_url template-literal DOM-XSS (highest-value net-new), supportThread markdown stored-render (High ceiling -> IG support-staff context), getUserGames hide_games privacy-paging bypass, toggle_feedback_ban, recap share-link mint. This is where proven-ceiling findings would come from.",
+  "3. News authed comment post as A, observe render in B — tests the no-CSP comment-author-nickname innerHTML sink A6 re-opened. Same authed-A/B precondition as #2, so fold it into that session; cheaper than SSO.",
+  "4. Provision Google/FB test identities linked to A/B (2FA on B) for SSO mint M1/M2/M3 — the 2FA-response-body sso_token leak is the single highest SEVERITY ceiling of any open lane (source-proven High/Critical), but needs the most operator setup, so it ranks below the cheaper authed cluster.",
+  "5. Send the drafted clutch IG-support request (execution/ig-support-request-clutch-2026-12-12.md) — operator action is just sending the ticket; unblocks the entire authed clutch JVM surface once IG allowlists our egress + supplies a test invite code. Then wait on IG; do NOT re-probe the CF-blocked egress.",
+  "6. Ask IG support to confirm instant-gaming.gg ownership/scope — cheap ticket that either opens a whole domain or closes it; no testing until the reply.",
+  "7. (Lower) iOS binary analysis of com.instantgaming.igapp — operator provides an Apple ID + device (or ipatool). Net-new vs Android, but the apps are thin WebView wrappers already refuted app-level on Android, so low marginal yield.",
+  "8. (Lowest) Retry the CDX recency slice later (transient IA 504) and, if an identity-scrubbed OTX/whoxy key appears, extend passive-DNS/whois-history. Both are completeness-only — net-new surface this pass was already 0."
+ ]
+}

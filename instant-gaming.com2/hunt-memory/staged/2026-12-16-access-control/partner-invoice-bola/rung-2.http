@@ -1,0 +1,11 @@
+# RUNG 2 — role-gate variant with fresh throwaway (only if rung 1 ambiguous).
+# Identity: D = gamer-26e8c53, uid 33301295 (fresh throwaway, never a partner)
+# Fire as in-page fetch in Chrome profile logged in as D (credentials:'include').
+GET /en/partnership/?process=downloadPartnerInvoice&paymentId=32900&v=1797400000002 HTTP/2
+Host: www.instant-gaming.com
+Cookie: {{D_COOKIE}}
+Accept: application/pdf,*/*
+Referer: https://www.instant-gaming.com/en/partnership/
+
+# ORACLE: same as rung 1 (200 + application/pdf for B's doc from a wholly unprivileged account).
+# STOP: controlled doc (B's own); stop once role gate shown absent.

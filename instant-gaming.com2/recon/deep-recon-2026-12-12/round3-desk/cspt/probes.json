@@ -1,0 +1,37 @@
+{
+  "lane": "cspt",
+  "target_host": "news.instant-gaming.com",
+  "verdict": "gadget mechanically viable; no reflecting endpoint demonstrated on disk - decisive probe required",
+  "fire_order": ["cspt-p1", "cspt-p2", "cspt-p3"],
+  "probes": [
+    {
+      "id": "cspt-p1",
+      "method": "GET",
+      "url": "https://news.instant-gaming.com/en/api/articles/search?query=cspt7h3n%3Cb%3Em%3C%2Fb%3E&page=1",
+      "auth": "none",
+      "purpose": "DECISIVE. Read the search endpoint JSON and determine whether the query is reflected into any hits[] field that the B0BJBb9y card renders via v-html (text_preview), and whether it is HTML-escaped. This is the only same-origin endpoint that echoes attacker input into the content.hits shape the sink reads.",
+      "vulnerable_signal": "response JSON contains the marker with RAW markup, e.g. hits[].text_preview (or any hits[] field consumed at B0BJBb9y:1162) contains literal cspt7h3n<b>m</b> or wraps the query term in unescaped markup (<mark>cspt7h3n...). => reflecting+unescaped gadget confirmed.",
+      "kill_signal": "marker appears HTML-escaped (cspt7h3n&lt;b&gt;m&lt;/b&gt;) OR query is absent from every hits[] field OR content.hits is [] OR non-200. => search does not reflect raw into the rendered key; categories-CSPT gadget is dead."
+    },
+    {
+      "id": "cspt-p2",
+      "method": "GET",
+      "url": "https://news.instant-gaming.com/en/api/categories/nonexistent-cspt7h3n?page=1",
+      "auth": "none",
+      "purpose": "Baseline the categories endpoint JSON shape and confirm an unknown slug still returns content.hits (so the categories page mounts the SearchContainer card). Confirms hits[].text_preview is the rendered field and documents the real key names.",
+      "vulnerable_signal": "200 JSON with content.hits present (card mounts); confirms text_preview is the v-html field.",
+      "kill_signal": "404/5xx or no content.hits key => shape differs from assumption; re-map before relying on the categories vector."
+    },
+    {
+      "id": "cspt-p3",
+      "method": "GET",
+      "url": "https://news.instant-gaming.com/en/categories/..%2Farticles%2Fsearch%3Fquery%3Dcspt7h3n",
+      "auth": "none",
+      "contingent_on": "cspt-p1 vulnerable_signal",
+      "note": "BROWSER-OBSERVED victim URL (orchestrator fires in a logged-out browser with network capture). Only fire if cspt-p1 shows raw reflection. Benign marker only - no executing payload at desk stage.",
+      "purpose": "Prove the CSPT: a logged-out victim navigation to this categories route makes the SPA fetch a DIFFERENT same-origin API path (the search endpoint) via dot-segment normalization of the attacker-controlled slug.",
+      "vulnerable_signal": "DevTools/network shows an XHR to https://news.instant-gaming.com/en/api/articles/search?query=cspt7h3n (NOT /en/api/categories/...), AND a result card renders with text_preview derived from that response => CSPT redirect of app-controlled fetch confirmed.",
+      "kill_signal": "router 404s the slug (page never mounts), OR the XHR still targets /en/api/categories/..%2F... without normalization, OR no card renders => CSPT delivery blocked."
+    }
+  ]
+}

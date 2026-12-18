@@ -1,0 +1,5 @@
+metabase.igstaff.com,172.67.74.124
+node.igstaff.com,172.67.74.124
+node-staging.igstaff.com,104.26.7.4
+staging.igstaff.com,104.26.7.4
+cftest.staging.igstaff.com,104.26.6.4

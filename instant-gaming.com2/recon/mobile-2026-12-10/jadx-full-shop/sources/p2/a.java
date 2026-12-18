@@ -1,0 +1,44 @@
+package p2;
+
+import androidx.work.t;
+import java.util.Iterator;
+import java.util.List;
+import kotlin.collections.k;
+import kotlin.jvm.internal.j;
+import n2.b0;
+import n2.m0;
+import n2.r;
+import n2.s;
+import n2.s1;
+import n2.u1;
+
+/* JADX INFO: compiled from: r8-map-id-77eeec36c51623496f03e31b2911a7230b7c895a75907ab14cee8adc2b4a3c83 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class a {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static final String f16576a;
+
+    static {
+        String strI = t.i("DiagnosticsWrkr");
+        j.e(strI, "tagWithPrefix(...)");
+        f16576a = strI;
+    }
+
+    private static final String c(m0 m0Var, String str, Integer num, String str2) {
+        return '\n' + m0Var.f15723a + "\t " + m0Var.f15725c + "\t " + num + "\t " + m0Var.f15724b.name() + "\t " + str + "\t " + str2 + '\t';
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final String d(b0 b0Var, u1 u1Var, s sVar, List list) {
+        StringBuilder sb = new StringBuilder();
+        sb.append("\n Id \t Class Name\t Job Id\t State\t Unique Name\t Tags\t");
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            m0 m0Var = (m0) it.next();
+            r rVarC = sVar.c(s1.a(m0Var));
+            sb.append(c(m0Var, k.U(b0Var.b(m0Var.f15723a), ",", null, null, 0, null, null, 62, null), rVarC != null ? Integer.valueOf(rVarC.f15791c) : null, k.U(u1Var.b(m0Var.f15723a), ",", null, null, 0, null, null, 62, null)));
+        }
+        return sb.toString();
+    }
+}

@@ -1,0 +1,5 @@
+# topsales  new=/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/www/js/ig-igv2-js-en-topsales.js
+# prior=/home/turb0/Targets/instant-gaming.com/recon/live-collect/corpus-2026-08-03/www/www-topsales.js
+# string-literal set diff: + added in live, - removed vs prior
++ ).toggle(value.discount>0);$prod.find(
+- );$prod.find(

@@ -1,0 +1,12 @@
+source	cmd	exit	lines	bytes	ts
+wb-igteam	waybackurls ig.team	0	0	0	2026-12-14T13:59:56Z
+cdx-igteam-domain	http://web.archive.org/cdx/search/cdx?url=ig.team&matchType=domain&collapse=urlkey&fl=original,timestamp,statuscode,mimetype&output=text	0	14	11832	2026-12-14T14:00:01Z
+cdx-ig-domain-since1212	http://web.archive.org/cdx/search/cdx?url=instant-gaming.com&matchType=domain&collapse=urlkey&from=20261212&fl=original,timestamp,statuscode,mimetype&output=text	0	14	11832	2026-12-14T14:00:01Z
+cdx-igstaff-domain	http://web.archive.org/cdx/search/cdx?url=igstaff.com&matchType=domain&collapse=urlkey&fl=original,timestamp,statuscode,mimetype&output=text	0	14	11832	2026-12-14T14:00:01Z
+cdx-ig-domain-collapsed	http://web.archive.org/cdx/search/cdx?url=instant-gaming.com&matchType=domain&collapse=urlkey&fl=original,timestamp,statuscode,mimetype&output=text	0	14	11832	2026-12-14T14:00:01Z
+wb-igstaff	waybackurls igstaff.com	0	0	0	2026-12-14T14:00:06Z
+wb-ig	waybackurls instant-gaming.com	0	0	0	2026-12-14T14:00:06Z
+gau-igteam	gau  ig.team	0	3	108	2026-12-14T14:01:33Z
+gau-igstaff	gau  igstaff.com	0	352	24693	2026-12-14T14:01:35Z
+gau-ig-subs	gau --subs instant-gaming.com	124	0	0	2026-12-14T14:04:16Z
+cdx-www-host-collapsed	http://web.archive.org/cdx/search/cdx?url=www.instant-gaming.com&matchType=host&collapse=urlkey&fl=original,timestamp,statuscode,mimetype&output=text	124	787859	97443840	2026-12-14T14:04:56Z

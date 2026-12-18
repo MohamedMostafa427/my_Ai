@@ -1,0 +1,40 @@
+file	handler	context
+ig-igv2-js-en-discordBot.js	addEventListener_message	ripts&&h&&"file:"!==h.protocol&&!a(C)?(i=C,s.addEventListener("message",_,!1)):i=x in l("script")?function(t){u.appendChild(l("script"))[x]=f
+ig-igv2-js-en-discordBot.js	onmessage	.now(O(t))}:b&&!d?(r=new b,o=r.port2,r.port1.onmessage=_,i=c(o.postMessage,o,1)):s.addEventListener&&"function"==typeof post
+ig-igv2-js-en-discordBot.js	postMessage	t)}},_=function(t){w(t.data)},C=function(t){s.postMessage(t+"",h.protocol+"//"+h.host)};p&&v||(p=function(t){var e=[],n=1;while(
+ig-igv2-js-en-discordBot.js	postMessage	his.$el.querySelector("iframe").contentWindow.postMessage('{"event":"command","func":"playVideo","args":""}',"*"):this.$el.query
+ig-igv2-js-en-discordBot.js	postMessage	his.$el.querySelector("iframe").contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}',"*"):this.$el.quer
+ig-igv2-js-en-discordBot.js	MessageChannel	Immediate,v=s.clearImmediate,g=s.process,b=s.MessageChannel,y=s.Dispatch,m=0,S={},x="onreadystatechange",w=function(t){if(S.hasOw
+ig-igv2-js-en.js	postMessage	.contentWindow){return;} iframe.contentWindow.postMessage(JSON.stringify({event:'command',func:'pauseVideo',args:[]}),'*');}});;
+ig-igv2-js-en.js	postMessage	idge){window.webkit.messageHandlers.IGABridge.postMessage(message);}else if(window.IGABridge!==undefined){window.IGABridge.sendM
+obh8___service_worker_66u0_sw.js	addEventListener_message	a.waitUntil(this.g.clients.claim())});this.g.addEventListener("message",a=>{var b=a.source;if(b){var c=a.data,d=new Promise(e=>{this.h.K(c,f=
+obh8___service_worker_66u0_sw.js	postMessage	r c=a.data,d=new Promise(e=>{this.h.K(c,f=>{b.postMessage(f);e(void 0)})});a.waitUntil(d)}})}}(self)).init(); 
+obh8___service_worker_66u0_sw.js	event.origin	(a.g.location.href),e=new URL(c,d.origin);if(e.origin!==d.origin)return{failureType:18, command:0,data:"Cross-origin comman
+obh8_gtm.js	addEventListener_message	nction(){c.X=e.contentWindow;d.contentWindow.addEventListener("message", function(n){n.origin===a.origin&&c.N.pq(n.data)});c.initialize()})};
+obh8_gtm.js	postMessage	);var g=++a.ka;a.aa[g]=c;if(a.H){var h={};a.H.postMessage((h.__tcfapiCall={command:b,version:2,callId:g,parameter:d},h),"*")}}el
+obh8_gtm.js	postMessage	=function(a,b,c){try{var d=this.H.active;d?(d.postMessage({type:1,command:a}),b({data:""})):c({failureType:13,data:""})}catch(e)
+obh8_gtm.js	postMessage	Um(c),persistent:b==="addEventListener"});a.H.postMessage(e.Qj(c,f),"*")}}},kG=function(a){a.U||(a.U=function(b){if(b.source===a
+obh8_gtm.js	postMessage	s))return a.messageHandlers.CWVWebViewMessage.postMessage({command:b,payload:c}),!0;var d=a.messageHandlers[b];return d?(d.postM
+obh8_gtm.js	postMessage	c}),!0;var d=a.messageHandlers[b];return d?(d.postMessage(c),!0):!1};var RH={},SH=(RH.awb={notFound:178},RH.ytb={notFound:194},R
+obh8_gtm.js	postMessage	d.next();try{for(;!e.done;e=d.next())b.opener.postMessage({action:"gcl_setup"}, e.value)}finally{z(d,e)}R(174)}else R(175)}}}; v
+obh8_gtm.js	postMessage	=this,c=pO(function(d){var e;(e=b.X)==null||e.postMessage(d,a.origin)},{Zm:function(){b.P=!0;b.K.K(c.getState(),c.stats)},fn:fun
+obh8_gtm.js	event.origin	.origin)+b}try{var e=new URL(c);return a===2?e.origin:e.origin+e.pathname}catch(f){}},yl=new wl; function Bl(a){switch(a){c
+obh8_gtm.js	event.origin	b}try{var e=new URL(c);return a===2?e.origin:e.origin+e.pathname}catch(f){}},yl=new wl; function Bl(a){switch(a){case "scri
+obh8_gtm.js	event.origin	urn}var f=b?1:0,g=Math.round(Wb()),h,k=(h=sO(e.origin))==null?void 0:h.initTime,m=k?g-k:void 0,n={commandType:0,params:{url
+obh8_gtm.js	event.origin	.href,strict:!0,allowObfuscation:O(634)}};uO(e.origin,n,function(){},function(q){var r="_is_sw=f"+q.failureType,t,u=(t=sO(e
+obh8_gtm.js	event.origin	(q){var r="_is_sw=f"+q.failureType,t,u=(t=sO(e.origin))==null?void 0: t.getState();u!==void 0&&(r+="s"+u);d(m?r+("t"+m):r+"
+obh8_loader_id-empty.js	addEventListener_message	nction(){c.X=e.contentWindow;d.contentWindow.addEventListener("message", function(n){n.origin===a.origin&&c.N.pq(n.data)});c.initialize()})};
+obh8_loader_id-empty.js	postMessage	);var g=++a.ka;a.aa[g]=c;if(a.H){var h={};a.H.postMessage((h.__tcfapiCall={command:b,version:2,callId:g,parameter:d},h),"*")}}el
+obh8_loader_id-empty.js	postMessage	=function(a,b,c){try{var d=this.H.active;d?(d.postMessage({type:1,command:a}),b({data:""})):c({failureType:13,data:""})}catch(e)
+obh8_loader_id-empty.js	postMessage	Um(c),persistent:b==="addEventListener"});a.H.postMessage(e.Qj(c,f),"*")}}},kG=function(a){a.U||(a.U=function(b){if(b.source===a
+obh8_loader_id-empty.js	postMessage	s))return a.messageHandlers.CWVWebViewMessage.postMessage({command:b,payload:c}),!0;var d=a.messageHandlers[b];return d?(d.postM
+obh8_loader_id-empty.js	postMessage	c}),!0;var d=a.messageHandlers[b];return d?(d.postMessage(c),!0):!1};var RH={},SH=(RH.awb={notFound:178},RH.ytb={notFound:194},R
+obh8_loader_id-empty.js	postMessage	d.next();try{for(;!e.done;e=d.next())b.opener.postMessage({action:"gcl_setup"}, e.value)}finally{z(d,e)}R(174)}else R(175)}}}; v
+obh8_loader_id-empty.js	postMessage	=this,c=pO(function(d){var e;(e=b.X)==null||e.postMessage(d,a.origin)},{Zm:function(){b.P=!0;b.K.K(c.getState(),c.stats)},fn:fun
+obh8_loader_id-empty.js	event.origin	.origin)+b}try{var e=new URL(c);return a===2?e.origin:e.origin+e.pathname}catch(f){}},yl=new wl; function Bl(a){switch(a){c
+obh8_loader_id-empty.js	event.origin	b}try{var e=new URL(c);return a===2?e.origin:e.origin+e.pathname}catch(f){}},yl=new wl; function Bl(a){switch(a){case "scri
+obh8_loader_id-empty.js	event.origin	urn}var f=b?1:0,g=Math.round(Wb()),h,k=(h=sO(e.origin))==null?void 0:h.initTime,m=k?g-k:void 0,n={commandType:0,params:{url
+obh8_loader_id-empty.js	event.origin	.href,strict:!0,allowObfuscation:O(634)}};uO(e.origin,n,function(){},function(q){var r="_is_sw=f"+q.failureType,t,u=(t=sO(e
+obh8_loader_id-empty.js	event.origin	(q){var r="_is_sw=f"+q.failureType,t,u=(t=sO(e.origin))==null?void 0: t.getState();u!==void 0&&(r+="s"+u);d(m?r+("t"+m):r+"
+themes_igv2_js_rollbar.js	MessageChannel	,IDBTransaction,KeyOperation,MediaController,MessagePort,ModalWindow,Notification,SVGElementInstance,Screen,TextTrack,TextTrac
+tools_twitch-js-2.0.0.b42.js	onmessage	+a),n._ws.onopen=n._handleOpen.bind(n),n._ws.onmessage=n._handleMessage.bind(n),n._ws.onerror=n._handleError.bind(n),n._ws.o

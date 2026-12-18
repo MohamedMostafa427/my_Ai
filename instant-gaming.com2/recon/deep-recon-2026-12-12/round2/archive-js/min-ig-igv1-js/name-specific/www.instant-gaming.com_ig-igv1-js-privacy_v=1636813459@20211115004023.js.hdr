@@ -1,0 +1,46 @@
+# wayback id_ fetch: https://web.archive.org/web/20211115004023id_/https://www.instant-gaming.com/min/ig-igv1-js-privacy.js?v=1636813459
+# final: https://web.archive.org/web/20211115004023id_/https://www.instant-gaming.com/min/ig-igv1-js-privacy.js?v=1636813459
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:11:19 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Content-Length: 31008
+Connection: close
+x-archive-orig-date: Mon, 15 Nov 2021 00:40:23 GMT
+x-archive-orig-content-length: 31008
+x-archive-orig-connection: keep-alive
+x-archive-orig-expires: Mon, 15 Nov 2021 01:10:23 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-cache-control: max-age=2678400
+content-encoding: gzip
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Sat, 13 Nov 2021 14:23:49 GMT
+x-archive-orig-etag: "pub1636813429;gz"
+x-archive-orig-cf-cache-status: MISS
+x-archive-orig-accept-ranges: bytes
+x-archive-orig-expect-ct: max-age=604800, report-uri="https://report-uri.cloudflare.com/cdn-cgi/beacon/expect-ct"
+x-archive-orig-server: cloudflare
+x-archive-orig-cf-ray: 6ae46d896f781f9b-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Mon, 15 Nov 2021 00:40:23 GMT
+link: <https://www.instant-gaming.com/min/ig-igv1-js-privacy.js?v=1636813459>; rel="original", <https://web.archive.org/web/timemap/link/https://www.instant-gaming.com/min/ig-igv1-js-privacy.js?v=1636813459>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.instant-gaming.com/min/ig-igv1-js-privacy.js?v=1636813459>; rel="timegate", <https://web.archive.org/web/20211115004023/https://www.instant-gaming.com/min/ig-igv1-js-privacy.js?v=1636813459>; rel="first memento"; datetime="Mon, 15 Nov 2021 00:40:23 GMT", <https://web.archive.org/web/20211115004023/https://www.instant-gaming.com/min/ig-igv1-js-privacy.js?v=1636813459>; rel="memento"; datetime="Mon, 15 Nov 2021 00:40:23 GMT", <https://web.archive.org/web/20211115004023/https://www.instant-gaming.com/min/ig-igv1-js-privacy.js?v=1636813459>; rel="last memento"; datetime="Mon, 15 Nov 2021 00:40:23 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: spn2-20211115010511/spn2-20211114235749-wwwb-spn13.us.archive.org-8001.warc.gz
+server-timing: captures_list;dur=0.591469, exclusion.robots;dur=0.079385, exclusion.robots.policy;dur=0.066793, esindex;dur=0.009995, cdx.remote;dur=15.861140, LoadShardBlock;dur=749.024904, PetaboxLoader3.datanode;dur=459.126533, Locations.resolve;dur=237.284340, load_resource;dur=337.386003
+x-app-server: wwwb-app263-dc8
+x-ts: 200
+x-tr: 1126
+server-timing: TR;dur=0,Tw;dur=1174,Tc;dur=1027
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

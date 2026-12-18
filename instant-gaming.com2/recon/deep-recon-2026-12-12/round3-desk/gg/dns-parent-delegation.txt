@@ -1,0 +1,32 @@
+## parent delegation at .gg TLD (c.ci-servers.org) 2026-12-13T03:54:32Z
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.3-Ubuntu <<>> +norecurse NS instant-gaming.gg @c.ci-servers.org
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 13537
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 4, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 604ccd413a4307f3010000006b1e16f8fe38bcda2346de90 (good)
+;; QUESTION SECTION:
+;instant-gaming.gg.		IN	NS
+
+;; AUTHORITY SECTION:
+instant-gaming.gg.	86400	IN	NS	ns2.dnsimple-edge.net.
+instant-gaming.gg.	86400	IN	NS	ns4.dnsimple-edge.org.
+instant-gaming.gg.	86400	IN	NS	ns1.dnsimple.com.
+instant-gaming.gg.	86400	IN	NS	ns3.dnsimple.com.
+
+;; Query time: 68 msec
+;; SERVER: 194.146.106.86#53(c.ci-servers.org) (UDP)
+;; WHEN: Sun Dec 13 05:54:32 EET 2026
+;; MSG SIZE  rcvd: 192
+
+== TLD NS list for gg ==
+c.ci-servers.org.
+e.ci-servers.net.
+dns1.nominetdns.uk.
+dns2.nominetdns.uk.
+dns3.nominetdns.uk.
+dns4.nominetdns.uk.

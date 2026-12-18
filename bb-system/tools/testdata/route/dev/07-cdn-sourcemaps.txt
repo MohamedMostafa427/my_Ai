@@ -1,0 +1,7 @@
+# SYNTHETIC dev — SPA on CloudFront with blocked source maps (www.r7.example.test)
+GET https://www.r7.example.test/static/js/main.4f2a.js -> 200   //# sourceMappingURL=main.4f2a.js.map
+GET https://www.r7.example.test/static/js/main.4f2a.js.map -> 403   (919 bytes "Request blocked" CloudFront)
+GET https://www.r7.example.test/static/css/app.css -> 200
+Server: CloudFront
+GET https://www.r7.example.test/static/js/vendor.11aa.js.map -> 200
+localStorage.setItem("access_token", t)

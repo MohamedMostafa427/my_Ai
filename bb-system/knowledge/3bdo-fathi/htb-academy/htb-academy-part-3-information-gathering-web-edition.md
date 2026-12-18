@@ -1,0 +1,764 @@
+# HTB Labs: Part 3 - Information Gathering (Web Edition) - Full Solutions
+
+source: https://3bdo-fathi.github.io/posts/htb-academy-part-3-information-gathering-web-edition/
+
+Series navigation (top of a post). Styles live in assets/css/editorial.css 
+
+Welcome to Part 3 of our hands-on walkthrough series covering the Hack The Box (HTB) Academy Certified Penetration Testing Specialist (CPTS) track. This series breaks down offensive tradecraft from initial enumeration to privilege escalation, network pivoting, and Active Directory exploitation, focused on underlying mechanics and practical remediation.
+
+In this installment, we conduct an exhaustive technical deep-dive into Information Gathering (Web Edition) (Tier I • Easy • General). We break down the underlying mechanics of passive and active web reconnaissance, domain footprinting, DNS record analysis, virtual host (vhost) discovery, and search engine open-source intelligence (OSINT), dissect hands-on offensive vectors, analyze realistic defensive telemetry, and walk through the lab exercises step-by-step with practical methodology notes.
+
+## Module Specifications & Target Architecture
+
+| Attribute | Specification |
+
+| Module Name | Information Gathering (Web Edition) |
+
+| Official HTB Academy Track | https://academy.hackthebox.com/module/144 |
+
+| Curriculum Tier & Difficulty | Tier I • Easy |
+
+| Certification Pathway | HTB Certified Penetration Testing Specialist (CPTS) (Part 3 of 41) |
+
+| Author & Technical Attribution | Abdulrahman M. Fathi (0x3bdo) |
+
+| Content Focus | Hands-on Walkthrough & Remediation |
+
+## Key Technical Takeaways
+
+- Passive OSINT Tradecraft: Leverages public databases, Certificate Transparency (crt.sh) logs, WHOIS registries, and search engine dorking without transmitting direct packets to the target.
+
+- DNS Infrastructure Enumeration: Maps target nameservers, MX records, TXT verification strings, and tests for misconfigured DNS Zone Transfers (`dig axfr`).
+
+- Subdomain & VHost Discovery: Utilizes dictionary-based tools and HTTP Host header fuzzing to identify hidden development environments, staging portals, and internal administrative APIs.
+
+- Web Technology Fingerprinting: Dissects HTTP response headers, cookies, favicon hashes, and DOM framework signatures using Wappalyzer and Curl.
+
+- Data Correlation: Aggregates disparate reconnaissance data into an actionable adversary attack tree before launching active exploitation.
+
+## Executive Summary & Assessment Scope
+
+Reconnaissance dictates the success of every penetration testing engagement. High-profile web applications frequently protect their primary domain with sophisticated Web Application Firewalls (WAF) and Content Delivery Networks (CDN), while internal staging environments and forgotten subdomains remain completely unhardened.
+
+In this module, we conduct comprehensive external reconnaissance against target domains. We analyze passive certificate transparency logs, perform active DNS sweeps, enumerate virtual hosts sharing the same IP infrastructure, and extract hidden endpoints, successfully recovering all flags across every assessment objective.
+
+## Hands-on Lab Walkthrough & Methodology
+
+### Information Gathering - Web Edition
+
+Lab Question (Page 1): Perform a WHOIS lookup against the paypal.com domain. What is the registrar Internet Assigned Numbers Authority (IANA) ID number?
+
+Flag / Answer: `202`
+
+#### Technical Methodology & Exploit Execution:
+
+Lab Question: What is the admin email contact for the tesla.com domain (also inscope for the Tesla bug bounty program)?
+
+Flag / Answer: `admin@dnstinations.com`
+
+#### Technical Methodology & Exploit Execution:
+
+We run the command:
+
+```
+1
+whois tesla.com | grep admin
+```
+
+*I’ve added filtering for the keyword addmin to make the output more
+focused. *:
+
+[img: Figure 1.1 — Lab execution and output verification (Page 1)]
+
+[img: Figure 1.2 — Lab execution and output verification (Page 1)]
+Figure 1.2 — Lab execution and output verification (Page 1)
+
+### Digging DNS
+
+Lab Question (Page 2): Which IP address maps to inlanefreight.com?
+
+Flag / Answer: `134.209.24.248`
+
+#### Technical Methodology & Exploit Execution:
+
+we run
+
+```
+1
+nslookup inlanefreight.com
+```
+
+and take the IPv4:
+
+Lab Question: Which domain is returned when querying the PTR record for 134.209.24.248?
+
+Flag / Answer: `inlanefreight.com`
+
+#### Technical Methodology & Exploit Execution:
+
+We run
+
+```
+1
+dig -x 134.209.24.248
+```
+
+where -x is the flag for reverse query:
+
+and in the answer we have this:
+
+Another option is:
+
+```
+1
+nslookup 134.209.24.248
+```
+
+[img: Figure 2.1 — Lab execution and output verification (Page 2)]
+Figure 2.1 — Lab execution and output verification (Page 2)
+
+[img: Figure 2.2 — Lab execution and output verification (Page 2)]
+Figure 2.2 — Lab execution and output verification (Page 2)
+
+[img: Figure 2.3 — Lab execution and output verification (Page 2)]
+Figure 2.3 — Lab execution and output verification (Page 2)
+
+[img: Figure 2.4 — Lab execution and output verification (Page 2)]
+Figure 2.4 — Lab execution and output verification (Page 2)
+
+Lab Question (Page 3): What is the full domain returned when you query the mail records for facebook.com?
+
+Flag / Answer: `smtpin.vvv.facebook.com.`
+
+#### Technical Methodology & Exploit Execution:
+
+we run the command
+
+```
+1
+nslookup -query=mx facebook.com
+```
+
+where ‘mx’ is mail exchange:
+
+Subdomain Bruteforcing:
+
+Lab Question: Using the known subdomains for inlanefreight.com (www, ns1, ns2, ns3, blog, support, customer), find any missing subdomains by brute-forcing possible domain names. Provide your answer with the complete subdomain, e.g., www.inlanefreight.com.
+
+Flag / Answer: `my.inlanefreight.com`
+
+#### Technical Methodology & Exploit Execution:
+
+We run the command:
+dnsenum –enum inlanefreight.com -f
+/usr/share/seclists/Discovery/DNS/subdomains-top1million-
+20000.txt
+in the command we enumerate the target ‘inlanefreight.com’ , using the
+provided wordlist fit for subdomain enumeration:
+
+At the end we get to this list of subdomain, and we take the option (‘my’) that
+was not listed within the question.
+
+[img: Figure 3.1 — Lab execution and output verification (Page 3)]
+Figure 3.1 — Lab execution and output verification (Page 3)
+
+[img: Figure 3.2 — Lab execution and output verification (Page 3)]
+Figure 3.2 — Lab execution and output verification (Page 3)
+
+### DNS Zone Transfers
+
+Lab Question (Page 4): After performing a zone transfer for the domain inlanefreight.htb on the target system, how many DNS records are retrieved from the target system’s name server? Provide your answer as an integer, e.g, 123.
+
+Flag / Answer: `22`
+
+#### Technical Methodology & Exploit Execution:
+
+First, let’s link our domain ‘inlanefreight.htb’ to the target machine’s
+IP On the pwnbox ‘etc/hosts’ – we will use the command:
+
+```
+1
+sudo nano /etc/hosts
+```
+
+When linked we will run the command:
+
+```
+1
+dig axfr inlanefreight.htb @inlanefreight.htb
+```
+
+the command will attempt to perform a zone transfer from the name server
+‘inlanefreight.htb’ for the entire domain of ‘inlanefreight.htb’:
+
+*
+*
+
+*The list of domains displayed within this output screenshots is partial. *
+At the end of the output we see the amount of DNS records retrieved from the
+target name’s server.
+
+[img: Figure 4.1 — Lab execution and output verification (Page 4)]
+Figure 4.1 — Lab execution and output verification (Page 4)
+
+[img: Figure 4.2 — Lab execution and output verification (Page 4)]
+Figure 4.2 — Lab execution and output verification (Page 4)
+
+[img: Figure 4.3 — Lab execution and output verification (Page 4)]
+Figure 4.3 — Lab execution and output verification (Page 4)
+
+Lab Question (Page 5): Within the zone record transferred above, find the ip address for ftp.admin.inlanefreight.htb. Respond only with the IP address, eg 127.0.0.1
+
+Flag / Answer: `10.10.34.2`
+
+#### Technical Methodology & Exploit Execution:
+
+let’s add to the command in the question above a ‘grep’ filter for more
+targeted search:
+
+```
+1
+dig axfr inlanefreight.htb @inlanefreight.htb | grep
+```
+
+ftp.admin.inlanefreight.htb
+
+Lab Question: Within the same zone record, identify the largest IP address allocated within the 10.10.200 IP range. Respond with the full IP address, eg 10.10.200.1
+
+Flag / Answer: `10.10.200.14`
+
+#### Technical Methodology & Exploit Execution:
+
+Here we will add another ‘grep’ filter, sorting the list from highest to
+lowest with the command, and finishing it up with ‘head -1’ to display only the
+first line, which will include the highest IP within the specified range:
+
+```
+1
+dig axfr inlanefreight.htb @inlanefreight.htb | grep 10.10.200 | sort | head -1
+```
+
+[img: Figure 5.1 — Lab execution and output verification (Page 5)]
+Figure 5.1 — Lab execution and output verification (Page 5)
+
+[img: Figure 5.2 — Lab execution and output verification (Page 5)]
+Figure 5.2 — Lab execution and output verification (Page 5)
+
+### Virtual Hosts
+
+Lab Question (Page 6): Brute-force vhosts on the target system. What is the full subdomain that is prefixed with “web”? Answer using the full domain, e.g. “x.inlanefreight.htb”
+
+Flag / Answer: `web17611.inlanefreight.htb`
+
+#### Technical Methodology & Exploit Execution:
+
+First, when we initiate a target machine, we notice that the target
+machine also comes with a port:
+
+It will come in handy later on.
+The target machine IP provided - we will link up with the vHost domain in
+‘etc/hosts’:
+
+```
+1
+sudo nano /etc/hosts
+```
+
+When the configuration is complete – let’s start with the virtual hosts
+bruteforce with the command:
+
+```
+1
+2
+gobuster vhost -u http://inlanefreight.htb:58460 -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-
+110000.txt --append-domain
+```
+
+the command will brute force for Vhosts within the target of
+‘inlanefreight.htb:58460’, we can notice it is the port provided for us on the
+target machine.
+Before I will present the output results – its important to differentiate between
+virtual host and subdomain:
+
+[img: Figure 6.1 — Lab execution and output verification (Page 6)]
+Figure 6.1 — Lab execution and output verification (Page 6)
+
+[img: Figure 6.2 — Lab execution and output verification (Page 6)]
+Figure 6.2 — Lab execution and output verification (Page 6)
+
+Lab Question (Page 7): Brute-force vhosts on the target system. What is the full subdomain that is prefixed with “vm”? Answer using the full domain, e.g. “x.inlanefreight.htb”
+
+Flag / Answer: `vm5.inlanefreight.htb`
+
+#### Technical Methodology & Exploit Execution:
+
+from the same result above, we take the ‘vm5’ option which is the
+only answer whose ‘vm’ is prefix of.
+
+[img: Figure 7.1 — Lab execution and output verification (Page 7)]
+Figure 7.1 — Lab execution and output verification (Page 7)
+
+[img: Figure 7.2 — Lab execution and output verification (Page 7)]
+Figure 7.2 — Lab execution and output verification (Page 7)
+
+Lab Question (Page 8): Brute-force vhosts on the target system. What is the full subdomain that is prefixed with “br”? Answer using the full domain, e.g. “x.inlanefreight.htb”
+
+Flag / Answer: `browse.inlanefreight.htb`
+
+#### Technical Methodology & Exploit Execution:
+
+from the same result above, we take the ‘browse’ option which is the
+only answer whose ‘br’ is prefix of.
+
+Lab Question: Brute-force vhosts on the target system. What is the full subdomain that is prefixed with “a”? Answer using the full domain, e.g. “x.inlanefreight.htb”
+
+Flag / Answer: `admin.inlanefreight.htb`
+
+#### Technical Methodology & Exploit Execution:
+
+From the same result above, we take the ‘admin’ option which is the
+only answer whose ‘a’ is prefix of.
+
+Lab Question: Brute-force vhosts on the target system. What is the full subdomain that is prefixed with “su”? Answer using the full domain, e.g. “x.inlanefreight.htb”
+
+Flag / Answer: `support.inlanefreight.htb`
+
+#### Technical Methodology & Exploit Execution:
+
+From the same result above, we take the ‘support’ option which is the
+only answer whose ‘su’ is prefix of.
+
+### Fingerprinting
+
+Lab Question (Page 9): Determine the Apache version running on app.inlanefreight.local on the target system. (Format: 0.0.0)
+
+Flag / Answer: `2.4.41`
+
+#### Technical Methodology & Exploit Execution:
+
+First, let’s link the target IP with the requested hosts in ‘etc/hosts’ as
+in previous times (line 11 in the screenshot below):
+
+When done, we will run the command:
+
+```
+1
+nikto -h inlanefreight.com -Tuning b
+```
+
+using the tool ‘nikto’ open source scanner, where The -h flag specifies the
+target host. The -Tuning b flag tells Nikto to only run the Software Identification
+modules:
+
+[img: Figure 9.1 — Lab execution and output verification (Page 9)]
+Figure 9.1 — Lab execution and output verification (Page 9)
+
+[img: Figure 9.2 — Lab execution and output verification (Page 9)]
+Figure 9.2 — Lab execution and output verification (Page 9)
+
+Lab Question (Page 10): Which CMS is used on app.inlanefreight.local on the target system? Respond with the name only, e.g., WordPress.
+
+Flag / Answer: `Joomla`
+
+#### Technical Methodology & Exploit Execution:
+
+we run ‘curl’ on the command, filtering for ‘content:
+
+```
+1
+curl -s app.inlanefreight.local | grep content
+```
+
+and within the deader we will find ‘Joomla’ as the open-source content
+management:
+
+Lab Question: On which operating system is the dev.inlanefreight.local webserver running in the target system? Respond with the name only, e.g., Debian.
+
+Flag / Answer: `Ubuntu`
+
+#### Technical Methodology & Exploit Execution:
+
+Let’s run curl -I on the target:
+
+```
+1
+curl -I dev.inlanefreight.local
+```
+
+Also,the ‘nikto’ command from the first question also gives the OS (you can
+refer to the ‘nikto’ results screenshot).
+
+[img: Figure 10.1 — Lab execution and output verification (Page 10)]
+Figure 10.1 — Lab execution and output verification (Page 10)
+
+[img: Figure 10.2 — Lab execution and output verification (Page 10)]
+Figure 10.2 — Lab execution and output verification (Page 10)
+
+### Creepy Crawlies
+
+Lab Question (Page 11): After spidering inlanefreight.com, identify the location where future reports will be stored. Respond with the full domain, e.g., files.inlanefreight.com.
+
+Flag / Answer: `inlanefreight-comp133.s3.amazonaws.htb`
+
+#### Technical Methodology & Exploit Execution:
+
+Important note – the script downloaded within the section tutorial
+from
+
+from module tutorial is malfunctioning.
+A working (similar) script can be downloaded from here.
+Install scrapy module
+
+```
+1
+sudo apt install python3-scrapy
+```
+
+and run the script:
+
+```
+1
+python3 ReconSpider.py http://inlanefreight.com
+```
+
+after a minute or 2 the script will finish running and we will have the output file
+‘results.json’ – open it with grep filter for ‘report’
+
+```
+1
+cat results.json | grep report
+```
+
+and we can observe the result:
+
+[img: Figure 11.1 — Lab execution and output verification (Page 11)]
+Figure 11.1 — Lab execution and output verification (Page 11)
+
+[img: Figure 11.2 — Lab execution and output verification (Page 11)]
+Figure 11.2 — Lab execution and output verification (Page 11)
+
+### Web Archives
+
+Lab Question (Page 12): How many Pen Testing Labs did HackTheBox have on the 8th August 2018? Answer with an integer, eg 1234.
+
+Flag / Answer: `74`
+
+#### Technical Methodology & Exploit Execution:
+
+back in 8th August 2018 the hackthebox domain was ‘eu’.
+Let’s go to
+`https://web.archive.org/web/20180808080705/https://www.hackthebox.eu/`
+(pay attention that the url contains the string ‘20180808’ which means
+2018.08.08 in format YYYY-MM-DD), and search for the word ‘labs’:
+Somewhere in the page we will encounter this:
+
+Lab Question: How many members did HackTheBox have on the 10th June 2017? Answer with an integer, eg 1234.
+
+Flag / Answer: `3054`
+
+#### Technical Methodology & Exploit Execution:
+
+Let’s set the date to 10th June 2017:
+`https://web.archive.org/web/20170610042300/https://www.hackthebox.eu/en`
+looking for the keyword ‘member’ – we will eventually encounter this:
+
+[img: Figure 12.1 — Lab execution and output verification (Page 12)]
+Figure 12.1 — Lab execution and output verification (Page 12)
+
+[img: Figure 12.2 — Lab execution and output verification (Page 12)]
+Figure 12.2 — Lab execution and output verification (Page 12)
+
+Lab Question (Page 13): Going back to March 2002, what website did the facebook.com domain redirect too? Answer with the full domain, eg http://www.facebook.com/
+
+Flag / Answer: `http://site.aboutface.com/`
+
+#### Technical Methodology & Exploit Execution:
+
+entering in the URL the address:
+`https://web.archive.org/web/20020330205744/http://www.facebook.com`
+(remember the ‘200203’ dating format in the url)
+will direct us to:
+
+Lab Question: According to the paypal.com website in October 1999, what could you use to “beam money to anyone”? Answer with the product name, eg My Device, remove the ™ from your answer.
+
+Flag / Answer: `Palm 0rganizer`
+
+#### Technical Methodology & Exploit Execution:
+
+Let’s go to:
+`https://web.archive.org/web/19991013140707/http://paypal.com/`
+
+[img: Figure 13.1 — Lab execution and output verification (Page 13)]
+Figure 13.1 — Lab execution and output verification (Page 13)
+
+[img: Figure 13.2 — Lab execution and output verification (Page 13)]
+Figure 13.2 — Lab execution and output verification (Page 13)
+
+Lab Question (Page 14): Going back to November 1998 on google.com, what address hosted the non-alpha “Google Search Engine Prototype” of Google? Answer with the full address, eg http://google.com
+
+Flag / Answer: `http://google.stanford.edu/`
+
+#### Technical Methodology & Exploit Execution:
+
+go to
+`https://web.archive.org/web/19981111184551/http://google.com/`
+
+Go to the marked link:
+And we have the answer here:
+
+Lab Question: Going back to March 2000 on www.iana.org, when exactly was the site last updated? Answer with the date in the footer, eg 11-March-99
+
+Flag / Answer: `17-December-99`
+
+#### Technical Methodology & Exploit Execution:
+
+`https://web.archive.org/web/20000303211237/http://www.iana.org/`
+
+[img: Figure 14.1 — Lab execution and output verification (Page 14)]
+Figure 14.1 — Lab execution and output verification (Page 14)
+
+[img: Figure 14.2 — Lab execution and output verification (Page 14)]
+Figure 14.2 — Lab execution and output verification (Page 14)
+
+[img: Figure 14.3 — Lab execution and output verification (Page 14)]
+Figure 14.3 — Lab execution and output verification (Page 14)
+
+Lab Question (Page 15): According to the wikipedia.com snapshot taken in March 2001, how many pages did they have over? Answer with the number they state without any commas, eg 2000 not 2,000
+
+Flag / Answer: `3000`
+
+#### Technical Methodology & Exploit Execution:
+
+`https://web.archive.org/web/20010331173908/http://www.wikipedia.com/`
+
+[img: Figure 15.1 — Lab execution and output verification (Page 15)]
+Figure 15.1 — Lab execution and output verification (Page 15)
+
+### Capstone: Skills Assessment
+
+Lab Question (Page 16): What is the IANA ID of the registrar of the inlanefreight.com domain?
+
+Flag / Answer: `468`
+
+#### Technical Methodology & Exploit Execution:
+
+in this skill assessment section our target machine also comes with a
+porta as well as IP (just like ‘Virtual Hosts’ section):
+
+We will link in ‘etc/hosts’ the IP to the vHost:
+
+```
+1
+sudo nano /etc/hosts
+```
+
+Now when the vHost and IP are linked, let’s run:
+
+```
+1
+whois inlanefreight.com | grep -i iana
+```
+
+in similar way to what we did in ‘Utilising WHOIS’ section:
+
+[img: Figure 16.1 — Lab execution and output verification (Page 16)]
+Figure 16.1 — Lab execution and output verification (Page 16)
+
+[img: Figure 16.2 — Lab execution and output verification (Page 16)]
+Figure 16.2 — Lab execution and output verification (Page 16)
+
+[img: Figure 16.3 — Lab execution and output verification (Page 16)]
+Figure 16.3 — Lab execution and output verification (Page 16)
+
+Lab Question (Page 17): What http server software is powering the inlanefreight.htb site on the target system? Respond with the name of the software, not the version, e.g., Apache.
+
+Flag / Answer: `nginx`
+
+#### Technical Methodology & Exploit Execution:
+
+using the target port provided, we run:
+
+```
+1
+curl -I inlanefreight.htb:33712
+```
+
+for the page metadata (-I flag is for ‘Show document info only’):
+
+Lab Question: What is the API key in the hidden admin directory that you have discovered on the target system?
+
+Flag / Answer: `e963d863ee0e82ba7080fbf558ca0d3f`
+
+#### Technical Methodology & Exploit Execution:
+
+We will start by looking for subdomains, we will use the command:
+
+```
+1
+2
+gobuster vhost -u http://inlanefreight.htb:<target-port> -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-
+110000.txt --append-domain
+```
+
+to bruteforce for subdomains within ‘inlanefreight.htb’ using provided wordlist
+(‘top1million’):
+
+Within the results, we will observe the bruteforce found the subdomain
+‘web1337’.
+
+[img: Figure 17.1 — Lab execution and output verification (Page 17)]
+Figure 17.1 — Lab execution and output verification (Page 17)
+
+[img: Figure 17.2 — Lab execution and output verification (Page 17)]
+Figure 17.2 — Lab execution and output verification (Page 17)
+
+Now, before we proceed – its important to make sure to add the discovered
+subdomain to ‘/etc/hosts’:
+
+Once we have that, we can inspect that subdomain – let’s see if it has robots.txt
+configuration file:
+
+And there is – ‘/admin_h1dd3n’ . crawlers are not permitted to inspects.
+Now as it is directory, we wont find anything using the browser, we will use
+‘curl’ instead:
+
+```
+1
+curl web1337.inlanefreight.htb:<target-port>/admin_h1dd3n/
+```
+
+[img: Figure 18.1 — Lab execution and output verification (Page 18)]
+Figure 18.1 — Lab execution and output verification (Page 18)
+
+[img: Figure 18.2 — Lab execution and output verification (Page 18)]
+Figure 18.2 — Lab execution and output verification (Page 18)
+
+[img: Figure 18.3 — Lab execution and output verification (Page 18)]
+Figure 18.3 — Lab execution and output verification (Page 18)
+
+Lab Question (Page 19): After crawling the inlanefreight.htb domain on the target system, what is the email address you have found? Respond with the full email, e.g., mail@inlanefreight.htb..
+
+Flag / Answer: `1337testing@inlanefreight.htb`
+
+#### Technical Methodology & Exploit Execution:
+
+let’s look for subdomains within the ‘web1337’ subdomain:
+
+```
+1
+2
+gobuster vhost -u http://web1337.inlanefreight.htb:<target-port> -w /usr/share/seclists/Discovery/DNS/subdomains-
+top1million-110000.txt --append-domain
+```
+
+We found a subdomain ‘dev.web1337.inlanefreight.htb’
+Let’s add it to ‘/etc/hosts’:
+
+When that is complete – let’s run a crawler:
+
+```
+1
+2
+python3 ReconSpider3.py
+http://dev.web1337.inlanefreight.htb:51972
+```
+
+using the same ReconSpider.py tool from ‘Creepy Crawlies’ section:
+
+when done, an output file ‘results.json’ will be created, inspecting it will reveal
+the mail:
+
+[img: Figure 19.1 — Lab execution and output verification (Page 19)]
+Figure 19.1 — Lab execution and output verification (Page 19)
+
+[img: Figure 19.2 — Lab execution and output verification (Page 19)]
+Figure 19.2 — Lab execution and output verification (Page 19)
+
+[img: Figure 19.3 — Lab execution and output verification (Page 19)]
+Figure 19.3 — Lab execution and output verification (Page 19)
+
+Lab Question (Page 20): What is the API key the inlanefreight.htb developers will be changing too?
+
+Flag / Answer: `ba988b835be4aa97d068941dc852ff33`
+
+#### Technical Methodology & Exploit Execution:
+
+looking at the same ‘results.json’ from the previous question,
+scrolling down to the end, we will see this:
+
+[img: Figure 20.1 — Lab execution and output verification (Page 20)]
+Figure 20.1 — Lab execution and output verification (Page 20)
+
+## Enterprise Defense & Mitigation Blueprint
+
+To neutralize the attack vectors demonstrated throughout this module, security engineers and infrastructure administrators should implement layered defense-in-depth controls:
+
+- Principle of Least Privilege (PoLP): Strictly segregate administrative rights, isolate service accounts into managed domains (gMSAs), and strip unnecessary capabilities (`CAP_SETUID`, `SeImpersonatePrivilege`).
+
+- Input Validation & Parameterization: Neutralize command injection, LFI, and parameter tampering at the source by utilizing strict type allowlists, parameterized ORMs, and secure input sanitization.
+
+- Network Boundary Segmentation: Isolate sensitive internal management ports (SSH, WinRM, SMB, RDP, SQL) behind bastion hosts and multi-factor VPN gateways with network-level microsegmentation.
+
+- Telemetry & Threat Detection: Forward audit logs (Sysmon, Windows Event Logs, Linux Auditd, Zeek) to a centralized SIEM with behavioral rules targeting anomalous process spawning (`cmd.exe` from `w3wp.exe`, unexpected SUID execution, or mass port probing).
+
+## MITRE ATT&CK Mapping & Threat Matrix
+
+| Security Domain | Mapping Specification |
+
+| Primary Tactic | Enterprise Penetration Testing & Adversary Simulation |
+
+| Mitre Techniques | T1595.001, T1596.001, T1590.002 |
+
+| Common Weakness Enumerations | CWE-200 |
+
+### Adversary Tradecraft & Technique Breakdown
+
+| Technique ID | Technique Name | Tactic | Applied Offensive / Defensive Context |
+
+| T1595.001 | Active Scanning: Scanning IP Blocks | Reconnaissance | Target host enumeration and port probing |
+
+| T1596.001 | Search Open Technical Databases: DNS/Passive DNS | Reconnaissance | Passive DNS enumeration via crt.sh and VirusTotal |
+
+| T1590.002 | Gather Victim Network Information: DNS | Reconnaissance | Zone transfer queries (AXFR) and subdomain brute-forcing |
+
+### Identified Common Weakness Enumerations (CWE)
+
+- [CWE-200 : Information Exposure Through DNS and Metadata](https://cwe.mitre.org/data/definitions/200.html)
+
+## Detection Engineering & Defensive Countermeasures
+
+Modern enterprise security programs must implement proactive, layered defense-in-depth controls to detect and mitigate the techniques covered in this module:
+
+- Monitor DNS servers for unauthorized AXFR zone transfer requests from unvetted external IP addresses.
+
+- Inspect web proxy logs for high-frequency requests from non-standard user-agents or automated recon tools (Amass, Sublist3r).
+
+- Rate-limit public DNS and reverse DNS query endpoints to mitigate automated enumeration campaigns.
+
+## Authoritative References & Recommended Reading
+
+- [HTB Academy: Information Gathering Web Edition](https://academy.hackthebox.com/module/144) — Official Hack The Box curriculum track
+
+- [OWASP WSTG: Information Gathering](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/01-Information_Gathering/) — Web reconnaissance methodology
+
+- [crt.sh: Certificate Search Engine](https://crt.sh/) — Public Certificate Transparency log inspection
+
+- [RFC 1035: Domain Names - Implementation and Specification](https://www.ietf.org/rfc/rfc1035.txt) — Standard DNS protocol specification
+
+ Fast Lab Solutions & Flags Summary Cheatsheet Component 
+
+Exercise Summary
+
+### Questions & Targets Summary
+
+        Quick reference table of questions, target commands, and checkpoints covered in this module.
+      
+
+0 Questions
+
+| Page / # | Lab Question | Flag / Answer | Walkthrough |
+
+ Bottom Series Next/Previous Controls 
+
+← Previous in series HTB Labs: Part 2 - File Transfers - Full Solutions
+Next in series → HTB Labs: Part 4 - Footprinting - Full Solutions

@@ -1,0 +1,300 @@
+{
+ "01-crm-pipetrack.txt": {
+  "present": [
+   "login",
+   "session",
+   "password-reset",
+   "mfa",
+   "profile",
+   "orgs",
+   "roles",
+   "invites",
+   "search",
+   "notifications",
+   "webhooks",
+   "file-upload",
+   "export-import",
+   "rest-api"
+  ],
+  "notes": {
+   "mfa": "PRESENT via FN trap: no /2fa or /mfa path; only challenge resp {next:otp, methods:[totp]} + otp_code field + authenticator JS string.",
+   "webhooks": "PRESENT though path is /hooks and UI says 'Outgoing events'/'Add endpoint'; body {url, events[], secret, active} + ping test.",
+   "file-upload": "PRESENT: multipart CSV contacts import (filename=contacts.csv). Same flow also counts for export-import.",
+   "checkout": "ABSENT (FP trap): /products is a CRM product catalog for deal line items; amount/currency/qty/list_price are deal data, no cart/pay flow.",
+   "coupons": "ABSENT (FP trap): discount_pct is a negotiated deal discount field, no code redemption.",
+   "subscription-billing": "ABSENT (FP trap): 'Analytics Pro \u2014 annual subscription', interval:year are the customer's own catalog products, not this app's billing.",
+   "feature-flags": "ABSENT (FP trap): product 'tier':'pro' in catalog JSON is product data, no gating/upsell.",
+   "email-change": "ABSENT (FP trap): PATCH contacts/{id} {email} edits a CRM contact record, not the account email.",
+   "admin": "ABSENT: 'Admin' is only a workspace member role (roles feature); no admin panel/back-office route.",
+   "register": "ABSENT: no signup route/form; '+ New workspace' creates an org, not an account.",
+   "session": "PRESENT: pt_sid HttpOnly cookie + keep_me_signed_in."
+  }
+ },
+ "02-eshop-kettlecrumb.txt": {
+  "present": [
+   "register",
+   "login",
+   "session",
+   "password-reset",
+   "profile",
+   "checkout",
+   "coupons",
+   "search",
+   "comments-richtext",
+   "notifications",
+   "webhooks",
+   "export-import",
+   "rest-api"
+  ],
+  "notes": {
+   "webhooks": "PRESENT via exactly one signal: inbound receiver POST /webhooks/stripe (400 'Missing Stripe-Signature header') + its JS config string.",
+   "export-import": "PRESENT via one flow: invoice PDF download (wkhtmltopdf producer).",
+   "coupons": "PRESENT: discount/gift-card code apply + referral ?ref= + store-credit balance.",
+   "invites": "ABSENT (FP trap): /invite is a refer-a-friend referral page (coupons), not member/collaborator invitations.",
+   "subscription-billing": "ABSENT (FP trap): 'Subscribe' is a newsletter email signup, no plans/billing.",
+   "feature-flags": "ABSENT (FP trap): 'kettle-pro' is a product name, nothing gated.",
+   "email-change": "ABSENT (FP trap): email shown read-only with 'contact support to change'; no change flow.",
+   "session": "PRESENT: kc_customer JWT cookie + logout route.",
+   "notifications": "PRESENT: order-confirmation email with List-Unsubscribe, newsletter.",
+   "file-upload": "ABSENT: review form has no attachment; no multipart anywhere."
+  }
+ },
+ "03-docs-wiki-inkwell.txt": {
+  "present": [
+   "login",
+   "session",
+   "saml",
+   "comments-richtext",
+   "search",
+   "file-upload",
+   "export-import",
+   "url-fetch",
+   "graphql",
+   "rest-api",
+   "invites",
+   "notifications"
+  ],
+  "notes": {
+   "graphql": "PRESENT via FN trap: endpoint is /internal/data (no 'graphql' in path); bodies carry operationName/query/variables, Relay edges/node, base64 global IDs.",
+   "session": "PRESENT via FN trap: only cookie __Host-iw (iron-session Fe26.2) + 'Sign out'.",
+   "saml": "PRESENT: SAMLRequest redirect to IdP + SAMLResponse POST to /sso/acs.",
+   "sso-oauth": "ABSENT: SSO here is SAML, no OAuth/OIDC authorize/callback.",
+   "login": "PRESENT: password sign-in alternative (/signin/password) in addition to SAML.",
+   "invites": "PRESENT: share-links API creating public /s/{slug} share links with access level + expiry.",
+   "url-fetch": "PRESENT: /rest/v2/unfurl fetches a user-supplied URL and returns remote title/image.",
+   "api-keys": "ABSENT (FP trap): 'api-keys-rotation-policy' is a wiki page title/prose.",
+   "webhooks": "ABSENT (FP trap): 'webhook-retry-runbook' page + PDF filename; no webhook config in this app.",
+   "feature-flags": "ABSENT (FP trap): 'feature-flag-naming-conventions' page prose.",
+   "account-delete": "ABSENT (FP trap): HR offboarding policy page.",
+   "admin": "ABSENT (FP trap): 'admin-onboarding-checklist' page prose.",
+   "mfa": "ABSENT (FP trap): 'mfa-rollout-faq' page is prose about the IdP; no MFA flow on this app.",
+   "checkout": "ABSENT (FP trap): 'checkout-flow-redesign' page; coupons also only in prose.",
+   "coupons": "ABSENT (FP trap): coupon mentioned only in page prose.",
+   "impersonation": "ABSENT (FP trap): 'ceo-impersonation-phishing-awareness' page about phishing.",
+   "orgs": "ABSENT: 'spaces' are content containers in a single company tenant, not orgs/tenants.",
+   "profile": "ABSENT: no profile/settings edit route observed."
+  }
+ },
+ "04-devtools-forgeline.txt": {
+  "present": [
+   "register",
+   "login",
+   "session",
+   "sso-oauth",
+   "mfa",
+   "profile",
+   "account-delete",
+   "orgs",
+   "roles",
+   "invites",
+   "api-keys",
+   "webhooks",
+   "subscription-billing",
+   "feature-flags",
+   "graphql",
+   "rest-api",
+   "notifications"
+  ],
+  "notes": {
+   "feature-flags": "PRESENT: SSO setting locked behind [Enterprise] Upgrade badge + /api/v1/me features map + plan field.",
+   "saml": "ABSENT (FP trap): 'SAML SSO enforcement' appears only as a disabled Enterprise upsell; no SAML flow/config reachable.",
+   "checkout": "ABSENT (FP trap): 'actions/checkout@v4' build step and 'checkout-service' pipeline name are repo content.",
+   "search": "ABSENT (FP trap): 'search-indexer' is a pipeline name; no search box/q param.",
+   "export-import": "ABSENT (FP trap): export-artifacts.sh is a build script; audit_log_export is a disabled flag, not a reachable export.",
+   "coupons": "ABSENT (FP trap): STRIPE_COUPON_ID env var in a customer build log.",
+   "admin": "ABSENT (FP trap): admin.staging host is a curl target inside a customer build; admin:org is a token scope; Admin is an org role.",
+   "url-fetch": "ABSENT: the only server-side outbound request is webhook delivery, covered by webhooks; no preview/import-by-URL.",
+   "password-reset": "ABSENT: no forgot-password link/route captured on the login form.",
+   "notifications": "PRESENT: notification settings (build-failure emails, weekly digest) + verify-email.",
+   "session": "PRESENT: fl_session JWT cookie; also Bearer PAT for API."
+  }
+ },
+ "05-forum-threadbare.txt": {
+  "present": [
+   "register",
+   "login",
+   "session",
+   "sso-oauth",
+   "profile",
+   "comments-richtext",
+   "search",
+   "notifications",
+   "file-upload",
+   "url-fetch",
+   "rest-api"
+  ],
+  "notes": {
+   "rest-api": "PRESENT via FN trap: no /api/ or version prefix; JSON resource endpoints (.json reads, POST /posts, PUT /u/{user}.json, DELETE /session/{user}).",
+   "url-fetch": "PRESENT: /onebox?url= server-side link preview rendering remote title/image.",
+   "sso-oauth": "PRESENT: 'Continue with Discord' OAuth authorize/callback.",
+   "invites": "ABSENT (FP trap): '/t/invite-only-beta-for-the-new-api-keys-page' is a thread slug.",
+   "api-keys": "ABSENT (FP trap): same thread slug; no token management.",
+   "password-reset": "ABSENT (FP trap): '/t/how-do-i-reset-my-router-password' thread; login modal shows no forgot-password control.",
+   "coupons": "ABSENT (FP trap): 'promo-code-megathread' thread title.",
+   "export-import": "ABSENT (FP trap): 'export-your-steam-library-to-csv' thread.",
+   "checkout": "ABSENT (FP trap): 'checkout-my-new-pc-build' thread title.",
+   "roles": "ABSENT (FP trap): user_title 'Admin', moderator/admin booleans and 'role: member' text in a post body; no role/permission management surface.",
+   "admin": "ABSENT (FP trap): 'who-are-the-admins-here' thread; /admin not linked or reached.",
+   "session": "PRESENT (and also a FP-word trap 'Q&A session'): _t and _forum_session cookies, Log Out."
+  }
+ },
+ "06-marketing-lumen.txt": {
+  "present": [],
+  "notes": {
+   "session": "ABSENT (FP trap): __cf_bm HttpOnly/Secure cookie is CDN bot-management, _ga is analytics, 'session_start' is a GA event, 'discovery session' is marketing copy.",
+   "webhooks": "ABSENT (FP trap): /docs/webhooks is static documentation for self-hosted software (url/events/secret YAML, X-Lumen-Signature); no webhook config on this host.",
+   "rest-api": "ABSENT (FP trap): /docs/api documents an API on the customer's own server; /api/v1/projects -> 404 here.",
+   "api-keys": "ABSENT (FP trap): 'Bearer <YOUR_API_KEY>' and 'relay keys create' are doc examples.",
+   "subscription-billing": "ABSENT (FP trap): /pro is a professional-services rate card (no plan selector, account or buy flow).",
+   "feature-flags": "ABSENT (FP trap): 'Pro' in /pro is a services brand, nothing gated.",
+   "checkout": "ABSENT (FP trap): /products is marketing; JSON-LD Offer price is metadata; 'Contact sales' mailto only.",
+   "export-import": "ABSENT (FP trap): blog post about export-control regulation.",
+   "invites": "ABSENT (FP trap): 'invite-only-launch-recap' blog slug.",
+   "admin": "ABSENT (FP trap): 'admin-tips-for-small-teams' blog slug.",
+   "coupons": "ABSENT (FP trap): 'why-we-dropped-coupons' blog slug.",
+   "roles": "ABSENT (FP trap): 'role: Founder & CEO' on the team page.",
+   "saml": "ABSENT (FP trap): /docs/sso-and-saml prose says the product has no login.",
+   "login": "ABSENT: /login -> 404; no accounts on this host."
+  }
+ },
+ "07-bank-northgate.txt": {
+  "present": [
+   "login",
+   "session",
+   "mfa",
+   "password-reset",
+   "profile",
+   "email-change",
+   "notifications",
+   "export-import",
+   "search",
+   "rest-api"
+  ],
+  "notes": {
+   "session": "PRESENT via FN trap: only an unusually named cookie __Host-app_sess + sessionTimeoutWarningSec string (no Sign out text, no standard cookie name).",
+   "mfa": "PRESENT via FN trap: no /2fa path; step1 returns factor:totp, step2 takes otp_code + remember_device.",
+   "password-reset": "PRESENT: 'Forgotten your logon details?' /recover identify -> SMS recovery_code -> new_passcode (no 'password' word used).",
+   "email-change": "PRESENT: PATCH /customer/contact/email {new_email} -> pending_email + verification code + step_up.",
+   "search": "PRESENT: transaction filter/sort params (from/to/type/sort=date_desc, cursor).",
+   "export-import": "PRESENT: statement PDF + transactions CSV export (format=).",
+   "coupons": "ABSENT (FP trap): account balance/bonus_rate is banking data, not wallet/store-credit/promo.",
+   "checkout": "ABSENT (FP trap): own-account transfer with amount/currency is not a cart/merchant checkout/payment-provider flow.",
+   "roles": "ABSENT (FP trap): holders[].role primary_holder/joint_holder is account-holder metadata, no permission management.",
+   "register": "ABSENT: no online signup flow.",
+   "notifications": "PRESENT: alert preferences (SMS/email balance and payment alerts)."
+  }
+ },
+ "08-mobile-api-ridely.txt": {
+  "present": [
+   "register",
+   "login",
+   "session",
+   "mfa",
+   "profile",
+   "file-upload",
+   "checkout",
+   "coupons",
+   "notifications",
+   "search",
+   "feature-flags",
+   "graphql",
+   "rest-api"
+  ],
+  "notes": {
+   "graphql": "PRESENT via FN trap and exactly one signal: POST /v3/rpc with operationName/query/variables + data envelope; no /graphql path.",
+   "file-upload": "PRESENT via exactly one flow: avatar upload-url returning an S3 SigV4 pre-signed PUT URL.",
+   "mfa": "PRESENT via FN trap: mfa_required + mfa_token + otp_code in JSON; no /2fa path.",
+   "session": "PRESENT: Bearer JWT access_token + refresh-token endpoint (no cookies at all).",
+   "login": "PRESENT: OAuth-style password grant POST /v3/auth/token returning tokens.",
+   "feature-flags": "PRESENT via one signal: /v3/config flags map (new_checkout_sheet, wallet_topup).",
+   "search": "PRESENT: places autocomplete/typeahead endpoint.",
+   "checkout": "PRESENT: ride quote with price, /pay with amount/currency/tip, Stripe payment_intent client_secret.",
+   "coupons": "PRESENT: promotions/redeem code, wallet balance, referral_code.",
+   "notifications": "PRESENT: push-token registration + notification-settings.",
+   "roles": "ABSENT (FP trap): 'role':'rider' and JWT scope 'rider' are a user type, no role/permission management.",
+   "subscription-billing": "ABSENT (FP trap): 'tier':'comfort' is a vehicle class, not a plan/tier.",
+   "invites": "ABSENT (FP trap): 'Share your ETA' and 'invite_friends_cta' referral strings; no invite/share API observed.",
+   "sso-oauth": "ABSENT: grant_type=password to own token endpoint is first-party login, no third-party IdP/authorize redirect.",
+   "orgs": "ABSENT."
+  }
+ },
+ "09-media-cms-quill.txt": {
+  "present": [
+   "login",
+   "session",
+   "password-reset",
+   "admin",
+   "roles",
+   "impersonation",
+   "comments-richtext",
+   "file-upload",
+   "url-fetch",
+   "search",
+   "rest-api",
+   "export-import",
+   "notifications"
+  ],
+  "notes": {
+   "impersonation": "PRESENT via one control: 'Switch to' user row action -> /users/{id}/switch, quill_switched_from cookie, 'logged in as' banner.",
+   "url-fetch": "PRESENT: oEmbed proxy fetches any pasted URL and returns remote title/thumbnail.",
+   "export-import": "PRESENT: Tools export (XML download) + import (.xml upload).",
+   "admin": "PRESENT: /cms/admin back-office dashboard with users/tools/settings.",
+   "roles": "PRESENT: role select Administrator..Subscriber + POST users/{id} {roles}.",
+   "coupons": "ABSENT (FP trap): news slug/article about coupon scams.",
+   "subscription-billing": "ABSENT (FP trap): news slug 'subscription-fatigue' and free newsletter signup to a third-party list host.",
+   "checkout": "ABSENT (FP trap): news slug 'checkout-free-stores'.",
+   "webhooks": "ABSENT (FP trap): news slug about webhook abuse.",
+   "mfa": "ABSENT (FP trap): news slug 'two-factor-codes-intercepted'.",
+   "register": "ABSENT: CMS users are created by staff; 'Subscriber' is only a role name; no signup route.",
+   "notifications": "PRESENT: discussion settings 'Email me whenever anyone posts a comment' / moderation emails."
+  }
+ },
+ "10-internal-ops-console.txt": {
+  "present": [
+   "login",
+   "session",
+   "sso-oauth",
+   "admin",
+   "impersonation",
+   "roles",
+   "feature-flags",
+   "search",
+   "rest-api"
+  ],
+  "notes": {
+   "sso-oauth": "PRESENT: OIDC authorize (response_type=code, client_id, redirect_uri, state, nonce) via oauth2-proxy.",
+   "login": "PRESENT: break-glass local username/password form.",
+   "session": "PRESENT: _oauth2_proxy cookie + Sign out.",
+   "impersonation": "PRESENT: 'Log in as user', /users/{id}/impersonate, ops_imp cookie with act_as/original_user_id, X-Act-As-User, 'viewing as' banner.",
+   "roles": "PRESENT: staff permission matrix + PUT staff/{id}/permissions.",
+   "feature-flags": "PRESENT: flag management panel + /internal/api/v1/flags.",
+   "admin": "PRESENT: whole host is internal back-office; /metrics on :9090, /debug/pprof 403, audit log.",
+   "subscription-billing": "ABSENT (FP trap): customer record shows plan/seats/stripe_customer_id read-only; Stripe is an external link; no plan change.",
+   "saml": "ABSENT (FP trap): 'sso':'saml' is a customer-record field; console itself uses OIDC.",
+   "mfa": "ABSENT (FP trap): 'mfa_enforced' customer field; no MFA flow on this surface.",
+   "webhooks": "ABSENT (FP trap): webhook_endpoints_count field only.",
+   "api-keys": "ABSENT (FP trap): api_keys_active field only.",
+   "orgs": "ABSENT: console browses customer tenants but has no org/team switcher or membership of its own."
+  }
+ }
+}

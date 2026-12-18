@@ -1,0 +1,16 @@
+{"id":"srv-04","class":"nginx-alias-traversal (off-by-slash) -> source disclosure","endpoint":"GET www.instant-gaming.com /<static-prefix>../",
+"evidence":"sibling notes.md:4014 (per-prefix routing split: /themes/assets/store/ does not normalise while assets/, igv2/js/ do); static prefixes from recon/authed-crawl-2026-12-15 endpoints.tsv (/themes, /themes/assets/store, /images, /min); nginx hop inferred (srv-03)",
+"capability":"unauthenticated",
+"hypothesis":"an nginx location without trailing slash uses alias with trailing slash, so <prefix>../ maps one directory above the alias target; if /themes is aliased, /themes../lib/classUsers.php is served by nginx as a static file (raw PHP source)",
+"variable":"append '..' to the location prefix",
+"expected_signal":"<prefix>../ differs from control /igqactl<N>../ (nginx 403 / autoindex / 301); confirm P../=403 vs P.../=404; HEAD of a .php under it returns octet-stream/text with Content-Length (vs 500 executed canonically)",
+"rank":{"impact":"H","exploitability":"L","evidence":"L"},
+"staged_dir":"hunt-memory/staged/2026-12-15-server-layer/srv-04/","confirm_req":"requests.http#A1c",
+"ladder":[
+ {"rung":1,"req":"requests.http#A0..A4","oracle":"prefix response != control","stop_if":"all == control -> REFUTED"},
+ {"rung":2,"req":"requests.http#A1c","oracle":"P../ 403 vs P.../ 404","stop_if":"no differential -> stop"},
+ {"rung":3,"req":"requests.http#A5","oracle":"HEAD /themes../lib/classUsers.php -> 200 static content-type + length","stop_if":"500/404 -> stop"},
+ {"rung":4,"req":"requests.http#A6","oracle":"Range bytes=0-15 starts with <?php","stop_if":"oracle fires -> STOP; never fetch full file or any config/secret file"}],
+"on_block":{"likely_control":"no alias on these prefixes / CF rejects","next_experiment":"/tools/fancybox3../ once, then abandon"},
+"unfired_preconditions":["A5/A6 only meaningful for a positive /themes../"],
+"floor_notes":"Proof is HEAD + 16-byte Range only (existence + raw-serving), no source read beyond '<?php'. No secrets read."}

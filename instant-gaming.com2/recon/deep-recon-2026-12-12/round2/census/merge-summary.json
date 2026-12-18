@@ -1,0 +1,37 @@
+{
+ "baseline_urls": 140342,
+ "baseline_keys": 135094,
+ "baseline_templates": 4404,
+ "census_rows_by_family": {
+  "ia-retry": 102,
+  "ia-www-pages": 280816,
+  "ia-gcdn-pages": 33660,
+  "ia-igdomain-tail": 42937,
+  "ia-pageindex": 2355
+ },
+ "census_unique_urls_by_family": {
+  "ia-retry": 102,
+  "ia-www-pages": 195421,
+  "ia-gcdn-pages": 33660,
+  "ia-igdomain-tail": 38083,
+  "ia-pageindex": 634
+ },
+ "census_unique_urls": 267824,
+ "net_new_urls": 212864,
+ "census_templates": 2770,
+ "net_new_templates_all": 1203,
+ "net_new_templates_functional": 1048,
+ "net_new_templates_artifact": 155,
+ "hosts": 30,
+ "net_new_hosts": [
+  "divi.instant-gaming.com",
+  "ts.instant-gaming.com"
+ ],
+ "off_estate_dropped": {},
+ "top_interesting": 339,
+ "net_new_process_action2_values": [
+  "action2=abandoned_cart_unsubscribe",
+  "action2=newsletter_unsubscribe",
+  "action2=weekly_promotions_unsubscribe"
+ ]
+}

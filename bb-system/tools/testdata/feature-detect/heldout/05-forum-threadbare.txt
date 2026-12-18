@@ -1,0 +1,67 @@
+# surface — forum.threadbare.heldout.example.test (community discussion forum)
+# pass: logged-out + member A (controlled, trust level 1)  2026-12-14
+
+## routes
+GET  https://forum.threadbare.heldout.example.test/ -> 200
+GET  https://forum.threadbare.heldout.example.test/latest.json?page=1 -> 200
+GET  https://forum.threadbare.heldout.example.test/t/invite-only-beta-for-the-new-api-keys-page/4411 -> 200
+GET  https://forum.threadbare.heldout.example.test/t/how-do-i-reset-my-router-password/88 -> 200
+GET  https://forum.threadbare.heldout.example.test/t/promo-code-megathread-december/912 -> 200
+GET  https://forum.threadbare.heldout.example.test/t/export-your-steam-library-to-csv/1201 -> 200
+GET  https://forum.threadbare.heldout.example.test/t/who-are-the-admins-here/77 -> 200
+GET  https://forum.threadbare.heldout.example.test/t/checkout-my-new-pc-build/1302 -> 200
+GET  https://forum.threadbare.heldout.example.test/search?q=ssd%20firmware&order=latest -> 200
+GET  https://forum.threadbare.heldout.example.test/search/query.json?term=ssd&include_blurbs=true -> 200
+GET  https://forum.threadbare.heldout.example.test/signup -> 200
+POST https://forum.threadbare.heldout.example.test/u -> 200
+GET  https://forum.threadbare.heldout.example.test/u/activate/e2f1c0 -> 200
+POST https://forum.threadbare.heldout.example.test/session -> 200
+GET  https://forum.threadbare.heldout.example.test/auth/discord -> 302 Location: https://discord.heldout.example.test/oauth2/authorize?response_type=code&client_id=10442&redirect_uri=https%3A%2F%2Fforum.threadbare.heldout.example.test%2Fauth%2Fdiscord%2Fcallback&scope=identify%20email&state=a91f
+GET  https://forum.threadbare.heldout.example.test/auth/discord/callback?code=Qx8&state=a91f -> 302 Location: /
+POST https://forum.threadbare.heldout.example.test/posts -> 200
+POST https://forum.threadbare.heldout.example.test/uploads.json -> 200
+GET  https://forum.threadbare.heldout.example.test/onebox?url=https%3A%2F%2Fblog.vendor.heldout.example.test%2Ffirmware-2-1&refresh=false -> 200
+GET  https://forum.threadbare.heldout.example.test/u/opa -> 200
+PUT  https://forum.threadbare.heldout.example.test/u/opa.json -> 200
+GET  https://forum.threadbare.heldout.example.test/u/opa/preferences/emails -> 200
+GET  https://forum.threadbare.heldout.example.test/notifications.json?recent=true -> 200
+DELETE https://forum.threadbare.heldout.example.test/session/opa -> 200
+
+## response headers
+POST /session
+  HTTP/1.1 200 OK
+  Set-Cookie: _t=ZEJxM2...redacted; path=/; expires=Mon, 14 Feb 2027 00:00:00 GMT; secure; HttpOnly; SameSite=Lax
+  Set-Cookie: _forum_session=bXlzZXNz...redacted; path=/; secure; HttpOnly; SameSite=Lax
+captured digest email (member A test inbox)
+  Subject: [Threadbare] Summary — 12 new topics
+  List-Unsubscribe: <https://forum.threadbare.heldout.example.test/email/unsubscribe/9f1e...>
+
+## form fields
+login modal : login (username or email), password ; button "Log In" ; button "Continue with Discord"
+signup      : email, username, name, password ; button "Create your account"
+composer    : title, category, raw (Markdown, live preview pane; toolbar B / I / link / quote / image / emoji) ; "Upload" (image)
+/u/opa prefs: name, bio_raw, website, location ; avatar picker "Upload a different picture"
+email prefs : [x] Send me an email when someone @mentions me ; digest frequency: daily / weekly / never
+
+## JSON bodies
+POST /posts req {"raw":"Has anyone flashed **2.1**? https://blog.vendor.heldout.example.test/firmware-2-1 @opb","topic_id":1302,"reply_to_post_number":3}
+     resp {"post":{"id":88210,"cooked":"<p>Has anyone flashed <strong>2.1</strong>? <aside class=\"onebox\">…Firmware 2.1 release notes…</aside> <a class=\"mention\" href=\"/u/opb\">@opb</a></p>"}}
+POST /uploads.json  content-type: multipart/form-data
+  Content-Disposition: form-data; name="file"; filename="bench.png"  Content-Type: image/png
+  resp {"url":"/uploads/default/original/2X/9/9a1f0c.png","short_url":"upload://mZ3a.png"}
+GET  /onebox?url=... resp (text/html) <aside class="onebox"><h3>Firmware 2.1 release notes</h3><img src="https://blog.vendor.heldout.example.test/og.png">…</aside>
+PUT  /u/opa.json req {"name":"Op A","bio_raw":"PC builder. *Mostly* SFF.","website":"https://opa.heldout.example.test"}
+GET  /t/who-are-the-admins-here/77.json (excerpt)
+  {"post_stream":{"posts":[{"username":"mod_kim","user_title":"Admin","moderator":true,"admin":false,"trust_level":4,
+     "cooked":"<p>The staff list is on the About page. Members with role: member can't see the staff category.</p>"}]}}
+GET  /notifications.json?recent=true resp {"notifications":[{"notification_type":1,"read":false,"data":{"display_username":"opb","topic_title":"Checkout my new PC build"}}]}
+GET  /t/promo-code-megathread-december/912.json (excerpt) {"title":"Promo code megathread — December","posts_count":341}
+GET  /t/invite-only-beta-for-the-new-api-keys-page/4411.json (excerpt) {"title":"Invite-only beta for the new API keys page (vendor X)","category":"Software"}
+
+## UI text
+header: "Search", bell icon, avatar menu -> "Preferences", "Log Out"
+topic list: "Q&A session with the SSD vendor tonight — ask anything!"
+about page: "Staff: mod_kim (moderator) …"   (no admin console reachable by member A; /admin not linked)
+
+## JS bundle excerpts (/assets/application-41c2.js)
+"/session" "/u/activate/" "/uploads.json" "/onebox" "/search/query.json" "notification_type" "markdown-it"

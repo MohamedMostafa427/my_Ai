@@ -1,0 +1,5 @@
+token	key	reason
+add-friend	process	CSS class literal misresolved from ternary ($(this).hasClass(...)) -> real verbs add_friend/remove_friend (live)
+friend-added	process	same as above (ig-js 2018 user_profile:3276)
+wishlist-added	action2	CSS class literal -> real verbs addToWishlist/removeFromWishlist (live)
+addObject/partialUpdateObject/updateObject	action	Algolia vendor client internals, not IG dispatch

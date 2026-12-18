@@ -1,0 +1,26 @@
+[2026-12-16T17:48:20Z] dnsx -l in_scope.txt -a -cname -resp -json -rl 2 -t 2 -silent -o p4/dnsx.jsonl
+exit=0 [2026-12-16T17:48:38Z]
+[2026-12-16T17:49:55Z] httpx -l p4/probe.txt -json -o p4/httpx.jsonl -sr -srd p4/responses -status-code -title -server -content-type -location -tech-detect -cdn -websocket -method -rl 2 -threads 2 -timeout 15 -retries 0 -no-color -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36' -silent
+exit=2 [2026-12-16T17:49:55Z]
+[2026-12-16T17:50:08Z] /home/turb0/go/bin/httpx -l p4/probe.txt -json -o p4/httpx.jsonl -sr -srd p4/responses -status-code -title -web-server -content-type -location -tech-detect -cdn -method -rl 2 -threads 2 -timeout 15 -retries 0 -no-color -H UA -silent
+exit=124 [2026-12-16T17:55:08Z]
+[2026-12-16T17:55:35Z] curl GET https://ads.instant-gaming.com/ (no-redirect, one GET)
+exit=0 [2026-12-16T17:55:35Z] https://ads.instant-gaming.com/
+[2026-12-16T17:55:36Z] curl GET https://api.instant-gaming.com/ (no-redirect, one GET)
+exit=0 [2026-12-16T17:55:37Z] https://api.instant-gaming.com/
+[2026-12-16T17:55:38Z] curl GET https://search.instant-gaming.com/ (no-redirect, one GET)
+exit=0 [2026-12-16T17:55:38Z] https://search.instant-gaming.com/
+[2026-12-16T17:55:39Z] curl GET https://node.igstaff.com/ (no-redirect, one GET)
+exit=28 [2026-12-16T17:55:54Z] https://node.igstaff.com/
+[2026-12-16T17:55:55Z] curl GET http://node.igstaff.com/ (no-redirect, one GET)
+exit=0 [2026-12-16T17:55:55Z] http://node.igstaff.com/
+[2026-12-16T17:55:56Z] curl GET https://o1.n3.instant-gaming.com/ (no-redirect, one GET)
+exit=28 [2026-12-16T17:56:11Z] https://o1.n3.instant-gaming.com/
+[2026-12-16T17:56:12Z] curl GET http://o1.n3.instant-gaming.com/ (no-redirect, one GET)
+exit=28 [2026-12-16T17:56:27Z] http://o1.n3.instant-gaming.com/
+[2026-12-16T17:56:29Z] curl GET https://o1.news.instant-gaming.com/ (no-redirect, one GET)
+exit=28 [2026-12-16T17:56:44Z] https://o1.news.instant-gaming.com/
+[2026-12-16T17:56:45Z] curl GET http://o1.news.instant-gaming.com/ (no-redirect, one GET)
+exit=28 [2026-12-16T17:57:00Z] http://o1.news.instant-gaming.com/
+[2026-12-16T17:57:43Z] curl GET https://node.igstaff.com:8443/ (single permitted redirect-hop classify)
+exit=0 [2026-12-16T17:58:02Z] https://node.igstaff.com:8443/

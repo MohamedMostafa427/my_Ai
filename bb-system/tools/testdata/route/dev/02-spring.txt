@@ -1,0 +1,8 @@
+# SYNTHETIC dev — Spring Boot service (svc.r2.example.test)
+GET https://svc.r2.example.test/actuator/env -> 200 {"activeProfiles":["prod"]}
+GET https://svc.r2.example.test/actuator/heapdump -> 401
+X-Application-Context: billing:prod:8080
+GET https://svc.r2.example.test/error -> 500 "Whitelabel Error Page"
+POST https://svc.r2.example.test/ws/billing -> 200   Content-Type: text/xml; SOAPAction: "getInvoice"
+GET https://svc.r2.example.test/ws/billing?wsdl -> 200
+GET https://svc.r2.example.test/api/v1/invoices/9921/download -> 200 {"invoice_id":9921}

@@ -1,0 +1,42 @@
+# Firebase / Google / Facebook config extracted from com.instantgaming.android.news (news.apk v1.1.4 / vc 1206)
+# Source: jadx-full-news/resources/res/values/strings.xml + META-INF/version-control-info.textproto
+# FULL VALUES — operator copy. Redacted copies are in the structured return.
+# LOCAL-FILE ANALYSIS ONLY — no live Firebase/Google endpoint was queried.
+
+[Firebase / Google]  (shared Firebase project with the SHOP app — same project/key/bucket)
+project_id                     = instant-gaming
+gcm_defaultSenderId            = 838762527992   (= project_number)
+google_app_id (mobilesdk)      = 1:838762527992:android:25d94a3a73b90631224f0d   <-- NET-NEW (news android app id; shop app id = ...:f1cbbe7fc6d3a0cb)
+google_api_key                 = AIzaSyA8PDaNR-Kn-GppijwKnATlOf2OP_lDGyw          (SAME as shop)
+google_crash_reporting_api_key = AIzaSyA8PDaNR-Kn-GppijwKnATlOf2OP_lDGyw          (same key)
+firebase_database_url          = https://instant-gaming.firebaseio.com           (SAME as shop)
+google_storage_bucket          = instant-gaming.appspot.com                       (SAME as shop)
+default_web_client_id (OAuth)  = 838762527992-s9ulag33b2i33c1grrmu9nvmk37g33cn.apps.googleusercontent.com   (SAME as shop)
+google_web_client_id  (OAuth)  = 838762527992-af3vk70ipe4m8501kl7695adctrm1vc7.apps.googleusercontent.com   (SAME as shop)
+
+[Firebase Crashlytics]  (NET-NEW values vs shop — news build)
+crashlytics.mapping_file_id        = 6034719bc5754d4abb9782dc2a401eea
+crashlytics.version_control_info   = GIT revision 4600995dbf591df475403c0defe88967a2806fe5 (local_root_path "$PROJECT_DIR")
+  (shop revision was 5ad95b6c9f813c5deb9eba645f950854dc8fd9b6 — distinct repo/commit)
+
+[Facebook SDK]  (SAME as shop)
+facebook_app_id       = 252070411609330
+facebook_client_token = e34b01d572c7bd2bd3f4db7a228172aa
+fb_login_protocol_scheme = fb252070411609330
+
+[Notes]
+- No google-services.json on disk; config inlined into strings.xml (standard Gradle behaviour).
+- Firebase project 'instant-gaming' is SHARED between shop + news apps. The firebaseio.com / appspot.com
+  hosts were ALREADY surfaced by the sibling shop-apk analysis (apk-shop/firebase-config.txt). Not net-new
+  relative to that sibling pass; net-new only relative to the web-recon known-host list.
+- Only net-new Firebase-side items for the NEWS app: its distinct google_app_id suffix and crashlytics
+  mapping/git-revision.
+- google_api_key is an Android Firebase/GCP client key (restricted by SHA-1 + package in theory).
+  Only ONE AIza key present in the whole app; it is IG's own key, NOT one of the two Google Play
+  web-infra keys the task said to ignore (those two do not appear in this app at all).
+
+[STAGED PROBES — DO NOT FIRE; operator decision] (identical to shop; same project)
+- RTDB public read:    GET https://instant-gaming.firebaseio.com/.json   (expect 401 if rules locked)
+- Firestore public:    project instant-gaming (default) database rules
+- Storage public read:  gs://instant-gaming.appspot.com  / firebasestorage.googleapis.com/v0/b/instant-gaming.appspot.com/o
+- Firebase config validity: identitytoolkit signUp with google_api_key (anonymous-auth-enabled check)

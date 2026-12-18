@@ -1,0 +1,25 @@
+# Hosts referenced by com.instantgaming.android (shop.apk v10.0.33 / vc1211)
+# Source: classes.dex/classes2.dex string pool + resources.arsc + strings.xml. Static only, no traffic sent.
+# K=already in known list, NEW=net-new backend host, 3P=third-party SDK infra
+
+# ---- TARGET ESTATE ----
+www.instant-gaming.com            K   primary host; WebView base_url, host_service_api, host_service_auth_api, host_website; App Link autoVerify target
+news.instant-gaming.com           K   news feed host (GET /api/articles/latest)
+gaming-cdn.com                    K   CDN for news article images (https://gaming-cdn.com/images/news/articles)
+
+# ---- FIREBASE / GCP BACKEND (derived from project_id=instant-gaming) ----
+instant-gaming.firebaseio.com     NEW Firebase Realtime Database (firebase_database_url)
+instant-gaming.appspot.com        NEW Firebase/Cloud Storage bucket (google_storage_bucket)
+
+# ---- THIRD-PARTY SDK INFRA (not target; standard Google/FB/analytics) ----
+app-measurement.com               3P  Google/Firebase Analytics (app-measurement.com/a, /s/d)
+firebaseremoteconfig.googleapis.com 3P Firebase Remote Config
+firebaseremoteconfigrealtime.googleapis.com 3P
+fcmregistrations.googleapis.com   3P  FCM
+firebase-settings.crashlytics.com 3P  Crashlytics settings
+accounts.google.com / *.googleapis.com / console.firebase.google.com  3P  Google OAuth/APIs
+graph.facebook.com / *.facebook.com / oauth.facebook.com  3P  Facebook SDK/login
+appleid.apple.com                 3P  Apple ID OAuth (allowed in WebView redirect validator a.o.f)
+discord.com                       3P  Discord OAuth (allowed in WebView redirect validator a.o.h)
+x.com                             3P  X/Twitter (allowed in WebView redirect validator a.o.m)
+pagead2.googlesyndication.com / googleadservices.com  3P  Ads

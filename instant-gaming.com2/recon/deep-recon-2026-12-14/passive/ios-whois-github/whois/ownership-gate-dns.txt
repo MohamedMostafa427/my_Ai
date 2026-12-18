@@ -1,0 +1,7 @@
+===== public-resolver (1.1.1.1) NS+A for the 4 NET-NEW domains + 2 known anchors =====
+instant-gaming.mobi        NS=<none> A=<none>
+instantgamingfiable.com    NS=<none> A=<none>
+presstart.co               NS=ns67.domaincontrol.com.;ns68.domaincontrol.com.; A=3.33.130.190,15.197.148.33,
+xbox-gift.com              NS=ns35.domaincontrol.com.;ns36.domaincontrol.com.; A=3.33.130.190,15.197.148.33,
+gaming-cdn.com             NS=bob.ns.cloudflare.com.;gail.ns.cloudflare.com.; A=104.18.14.72,104.18.15.72,
+press-start.com            NS=bob.ns.cloudflare.com.;gail.ns.cloudflare.com.; A=188.114.96.6,188.114.97.6,

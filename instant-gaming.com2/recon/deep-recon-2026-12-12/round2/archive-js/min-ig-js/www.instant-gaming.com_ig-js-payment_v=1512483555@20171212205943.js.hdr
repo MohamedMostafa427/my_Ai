@@ -1,0 +1,43 @@
+# wayback id_ fetch: https://web.archive.org/web/20171212205943id_/https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555
+# final: https://web.archive.org/web/20171212205943id_/https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555
+# status: 200
+Server: nginx
+Date: Sat, 12 Dec 2026 18:09:51 GMT
+Content-Type: application/x-javascript; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+x-archive-orig-date: Tue, 12 Dec 2017 20:59:43 GMT
+x-archive-orig-connection: close
+x-archive-orig-set-cookie: [REDACTED]
+x-archive-orig-expires: Fri, 12 Jan 2018 20:59:43 GMT
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-cache-control: public, max-age=2678400
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-last-modified: Tue, 12 Dec 2017 17:39:11 GMT
+x-archive-orig-etag: W/"pub1513100351;gz"
+x-archive-orig-cf-cache-status: MISS
+x-archive-orig-server: cloudflare-nginx
+x-archive-orig-cf-ray: 3cc39bea8b96516a-SJC
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Tue, 12 Dec 2017 20:59:43 GMT
+link: <https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555>; rel="original", <https://web.archive.org/web/timemap/link/https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555>; rel="timegate", <https://web.archive.org/web/20171212205943/https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555>; rel="first memento"; datetime="Tue, 12 Dec 2017 20:59:43 GMT", <https://web.archive.org/web/20171212205943/https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555>; rel="memento"; datetime="Tue, 12 Dec 2017 20:59:43 GMT", <https://web.archive.org/web/20171212205943/https://www.instant-gaming.com/min/ig-js-payment.js?v=1512483555>; rel="last memento"; datetime="Tue, 12 Dec 2017 20:59:43 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: WIDE-20171212194125-crawl424/WIDE-20171212202603-00931.warc.gz
+server-timing: captures_list;dur=0.567588, exclusion.robots;dur=0.064777, exclusion.robots.policy;dur=0.051175, esindex;dur=0.008799, cdx.remote;dur=31.694419, LoadShardBlock;dur=376.938211, PetaboxLoader3.datanode;dur=370.791674, Locations.resolve;dur=157.724341, load_resource;dur=200.842897
+x-app-server: wwwb-app219-dc8
+x-ts: 200
+x-tr: 632
+server-timing: TR;dur=0,Tw;dur=551,Tc;dur=3
+set-cookie: [REDACTED]
+cache-control: private
+X-location: All
+X-AS: 24835
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: Vodafone Data
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0

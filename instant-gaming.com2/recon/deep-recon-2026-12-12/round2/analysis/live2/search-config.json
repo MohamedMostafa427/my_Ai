@@ -1,0 +1,46 @@
+{
+ "products": {
+  "canCache": true,
+  "country": "EG",
+  "facets": [
+   "tag_labels.label",
+   "langs_audio",
+   "langs_subtitle"
+  ],
+  "language": "en",
+  "paginationLimit": 30000,
+  "sorts": {
+   "avail_date_asc": "avail_date:asc,_text_match:desc,_trending_score:desc",
+   "avail_date_desc": "avail_date:desc,_text_match:desc,_trending_score:desc",
+   "bestsellers_desc": "_nb_orders:desc,_text_match:desc,_trending_score:desc",
+   "discount_desc": "discount:desc,_text_match:desc,_trending_score:desc",
+   "price_asc": "price:asc,_text_match:desc,_trending_score:desc",
+   "price_desc": "price:desc,_text_match:desc,_trending_score:desc",
+   "reviews_avg_asc": "reviews_avg:asc,_text_match:desc,_trending_score:desc",
+   "reviews_avg_desc": "reviews_avg:desc,_text_match:desc,_trending_score:desc"
+  },
+  "tagLabelFacet": "tag_labels.label",
+  "typedFields": [
+   "prod_id",
+   "name",
+   "fullname",
+   "type",
+   "region",
+   "platform",
+   "country_whitelist",
+   "country_blacklist",
+   "cat_ids",
+   "platforms",
+   "avail_date",
+   "price",
+   "discount",
+   "reviews_avg",
+   "is_dlc",
+   "is_prepaid",
+   "preorder",
+   "has_stock",
+   "is_free_to_play"
+  ],
+  "url": "https://search.instant-gaming.com/search/products"
+ }
+}

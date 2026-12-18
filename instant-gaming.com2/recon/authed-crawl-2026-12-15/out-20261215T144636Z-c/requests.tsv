@@ -1,0 +1,111 @@
+time	method	status	url	type
+2026-12-15T14:46:39.107304+00:00	GET	200	https://www.instant-gaming.com/en/	
+2026-12-15T14:46:39.485391+00:00	GET	200	https://gaming-cdn.com/images/news/articles/23594/cover/350x197/blizzard-will-revise-its-patch-release-schedule-for-world-of-warcraft-cover6b214b73c14ef.jpg	
+2026-12-15T14:46:39.485166+00:00	GET	200	https://gaming-cdn.com/images/news/articles/23595/cover/350x197/until-dawn-2-will-run-at-only-30-fps-on-ps5-and-ps5-pro-cover6b214dcddaef3.jpg	
+2026-12-15T14:46:39.565020+00:00	GET	302	https://www.instant-gaming.com/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a63d2ea8ebe246	
+2026-12-15T14:46:39.521991+00:00	GET	304	https://www.instant-gaming.com/obh8/?id=	
+2026-12-15T14:46:39.485613+00:00	GET	200	https://gaming-cdn.com/images/news/articles/23593/cover/350x197/metroid-ravenous-will-have-its-own-direct-on-january-7-2027-cover6b2147bb3b639.jpg	
+2026-12-15T14:46:39.484923+00:00	GET	200	https://gaming-cdn.com/images/marketing/banners/421/homepage/en/1000x350/homepage-en.jpg?v=1797345999	
+2026-12-15T14:46:39.484541+00:00	GET	200	https://gaming-cdn.com/images/marketing/banners/419/homepage/en/1000x350/homepage-en.jpg?v=1797345999	
+2026-12-15T14:46:39.701790+00:00	GET	200	https://tk.instant-gaming.com/p/v.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=89de10f3&esvts=1797345999699&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797345999698&url=https://www.instant-gaming.com/en/&gt_ms=929&action_name=Buy your video games cheaper for PC and consoles - Instant Gaming&uid=33301295&exuid_esvcv=33301295&customerStatus_esvcv=Visitor&countryCode_esvcv=***&hasConsent_esvcv=1&consentRequired_esvcv=0	
+2026-12-15T14:46:39.713221+00:00	GET	200	https://www.instant-gaming.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/9bc446e81c12/main.js?ray=a6a63d2ea8ebe246	
+2026-12-15T14:46:39.862746+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=ef29607f&esvts=1797345999850&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797345999850&exuid=283e909a292be2df006f47608b2fc399	
+2026-12-15T14:46:39.863210+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=9cd1f2bc&esvts=1797345999851&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797345999851&exuid=33301295	
+2026-12-15T14:46:39.863472+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=0d411cbd&esvts=1797345999852&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797345999852&customerStatus=Visitor	
+2026-12-15T14:46:39.823367+00:00	GET	200	https://www.instant-gaming.com/obh8/Y29KuO3Cw30TtWEM9zw5AW1AEyzJnr7ER26iox2ykpWlqKT2	
+2026-12-15T14:46:40.009702+00:00	POST	200	https://www.instant-gaming.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.6317054334831648:1797341728:YKlROXI1Jw98BUybwUdUieoKgfzvnboqV9K-Y3uA2Og/a6a63d2ea8ebe246	
+2026-12-15T14:46:40.857153+00:00	POST	204	https://www.instant-gaming.com/obh8/ag/g/c?v=2&tid=G-GQL10ZG0DF&gtm=45g92e6cb1v888486115z876054797za20kzb76054797zd76054797xf4&_p=1797345999376&_gaz=1&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dNzQzZD&ecid=1038609184&_eu=EAAAAGQC&_uip=::&are=1&cid=730575803.1797338243&fp=1&frm=0&ir=1&pscdl=noapi&rcb=8&sr=1563x1042&uaa=x86&uab=64&uafvl=Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=EG-C&_gsid=RklO2BmbvBnyhzePqnROjfzWbEefAqjJ3A&gaf=2&_s=1&tag_exp=115616986~115938466~115938468~120213116~120385423~124411063~124706729~124706737~&sid=1797342592&sct=2&seg=1&dl=https://www.instant-gaming.com/en/&dt=Buy your video games cheaper for PC and consoles - Instant Gaming&gtb=2&_tu=CA&en=view_promotion&gap.gtb=2&ep.creative_name=creative_name&ep.creative_slot=creative_slot&ep.promotion_name=promotion_name&tfd=2113	
+2026-12-15T14:46:42.793553+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:46:43.039806+00:00	GET	200	https://www.instant-gaming.com/min/ig-igv2-js-en-account.js?v=0bb4744f	
+2026-12-15T14:46:43.059748+00:00	GET	200	https://tk.instant-gaming.com/p/v.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=7ed89104&esvts=1797346003056&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346003056&url=https://www.instant-gaming.com/en/settings/&gt_ms=0&action_name=Settings - Instant Gaming&uid=33301295&exuid_esvcv=33301295&customerStatus_esvcv=Visitor&countryCode_esvcv=***&hasConsent_esvcv=1&consentRequired_esvcv=0	
+2026-12-15T14:46:43.027685+00:00	POST	204	https://www.instant-gaming.com/obh8/ag/g/c?v=2&tid=G-GQL10ZG0DF&gtm=45g92e6cb1v888486115z876054797za20kzb76054797zd76054797xf4&_p=1797345999376&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dNzQzZD&ecid=1038609184&_eu=EAAAAGQC&_uip=::&are=1&cid=730575803.1797338243&fp=1&frm=0&ir=1&pscdl=noapi&rcb=8&sr=1563x1042&uaa=x86&uab=64&uafvl=Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=EG-C&_gsid=RklO2BmbvBnyhzePqnROjfzWbEefAqjJ3A&gaf=2&tag_exp=115616986~115938466~115938468~120213116~120385423~124411063~124706729~124706737~&sid=1797342592&sct=2&seg=1&dl=https://www.instant-gaming.com/en/&dt=Buy your video games cheaper for PC and consoles - Instant Gaming&gtb=2&_tu=CA&_s=2&tfd=4282	
+2026-12-15T14:46:43.096462+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/icon-stm.svg	
+2026-12-15T14:46:43.096904+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/icon-uplay.svg	
+2026-12-15T14:46:43.097171+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/icon-ea-app.svg	
+2026-12-15T14:46:43.097770+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/icon-user.svg	
+2026-12-15T14:46:43.098039+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/icon-communication.svg	
+2026-12-15T14:46:43.098264+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/icon-privacy.svg	
+2026-12-15T14:46:43.098491+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/icon-photo.svg	
+2026-12-15T14:46:43.110568+00:00	GET	200	https://www.instant-gaming.com/themes/igv2/images/avatar2.svg	
+2026-12-15T14:46:43.142734+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/fr.svg	
+2026-12-15T14:46:43.142366+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/gb.svg	
+2026-12-15T14:46:43.153384+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/es.svg	
+2026-12-15T14:46:43.153000+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/de.svg	
+2026-12-15T14:46:43.153651+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/it.svg	
+2026-12-15T14:46:43.154182+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/br.svg	
+2026-12-15T14:46:43.153887+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/pt.svg	
+2026-12-15T14:46:43.154641+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/nl.svg	
+2026-12-15T14:46:43.154415+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/da.svg	
+2026-12-15T14:46:43.154868+00:00	GET	200	https://www.instant-gaming.com/themes/assets/store/pl.svg	
+2026-12-15T14:46:43.274262+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=2b17ec9b&esvts=1797346003270&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346003270&exuid=283e909a292be2df006f47608b2fc399	
+2026-12-15T14:46:43.274640+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=9ebee2bf&esvts=1797346003270&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346003270&exuid=33301295	
+2026-12-15T14:46:43.277533+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=7a2c37f4&esvts=1797346003271&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346003271&customerStatus=Visitor	
+2026-12-15T14:46:48.757931+00:00	POST	204	https://www.instant-gaming.com/obh8/ag/g/c?v=2&tid=G-GQL10ZG0DF&gtm=45g92e6cb1v888486115z876054797za20kzb76054797zd76054797xf4&_p=1797346003045&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dNzQzZD&ecid=1038609184&_eu=EAAAAGQC&_uip=::&are=1&cid=730575803.1797338243&fp=1&frm=0&ir=1&pscdl=noapi&rcb=9&sr=1563x1042&uaa=x86&uab=64&uafvl=Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=EG-C&_gsid=RklO2BmbvBnyhzePqnROjfzWbEefAqjJ3A&gaf=2&tag_exp=115938465~115938469~120213116~120385423~124411062~124706729~124706737~124843771&sid=1797342592&sct=2&seg=1&dl=https://www.instant-gaming.com/en/settings/&dt=Settings - Instant Gaming&gtb=2&_tu=CA&_s=1&tfd=5960	
+2026-12-15T14:47:27.210397+00:00	POST	302	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:27.368325+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:27.781066+00:00	POST	302	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:27.906689+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:28.322212+00:00	POST	302	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:28.461570+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:28.903076+00:00	POST	302	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:29.018620+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:36.638677+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:46.140901+00:00	POST	302	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:46.274181+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:54.663788+00:00	POST	302	https://www.instant-gaming.com/en/settings/?oldpassword=***	
+2026-12-15T14:47:54.789917+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:47:55.023224+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:48:28.032324+00:00	GET	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/	
+2026-12-15T14:48:28.275692+00:00	GET	200	https://tk.instant-gaming.com/p/v.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=2cf5fd61&esvts=1797346108273&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346108273&url=https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-20&gt_ms=237&action_name=The highest-rated video games of 2026&uid=33301295&exuid_esvcv=33301295&customerStatus_esvcv=Visitor&countryCode_esvcv=***&hasConsent_esvcv=1&consentRequired_esvcv=0	
+2026-12-15T14:48:28.397321+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=f16b7274&esvts=1797346108393&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346108393&exuid=283e909a292be2df006f47608b2fc399	
+2026-12-15T14:48:28.397703+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=6211e4be&esvts=1797346108393&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346108393&exuid=33301295	
+2026-12-15T14:48:28.397960+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=0ed9c942&esvts=1797346108394&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346108394&customerStatus=Visitor	
+2026-12-15T14:48:28.855027+00:00	POST	204	https://www.instant-gaming.com/obh8/ag/g/c?v=2&tid=G-GQL10ZG0DF&gtm=45g92e6cb1v888486115z876054797za20kzb76054797zd76054797xf4&_p=1797346108204&_gaz=1&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dNzQzZD&ecid=1038609184&_eu=EAAAAGQC&_uip=::&are=1&cid=730575803.1797338243&fp=1&frm=0&ir=1&pscdl=noapi&rcb=7&sr=1563x1042&uaa=x86&uab=64&uafvl=Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=EG-C&_gsid=RklO2BmbvBnyhzePqnROjfzWbEefAqjJ3A&gaf=2&_s=1&tag_exp=115616986~115938466~115938468~120213116~120385423~124706729~124706737&sid=1797342592&sct=2&seg=1&dl=https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-20&dt=The highest-rated video games of 2026&gtb=2&_tu=CA&en=view_item&gap.gtb=2&tfd=823	
+2026-12-15T14:48:37.345657+00:00	POST	201	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/reactions/	
+2026-12-15T14:48:37.463076+00:00	GET	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/	
+2026-12-15T14:48:37.784637+00:00	POST	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/reactions/	
+2026-12-15T14:48:37.900655+00:00	GET	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/	
+2026-12-15T14:48:38.168200+00:00	POST	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/reactions/	
+2026-12-15T14:48:38.294688+00:00	GET	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/	
+2026-12-15T14:48:38.581412+00:00	POST	201	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/reactions/	
+2026-12-15T14:48:38.712154+00:00	GET	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/	
+2026-12-15T14:48:38.983988+00:00	POST	400	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/reactions/	
+2026-12-15T14:48:39.108786+00:00	GET	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/	
+2026-12-15T14:48:50.218981+00:00	POST	401	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/	
+2026-12-15T14:48:50.482762+00:00	POST	204	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/reactions/	
+2026-12-15T14:48:50.615937+00:00	GET	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/	
+2026-12-15T14:49:13.582580+00:00	GET	200	https://www.instant-gaming.com/en/partnership/?process=downloadPartnerInvoice&paymentId=32900&v=1797346153580	
+2026-12-15T14:50:20.267735+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:50:20.658377+00:00	GET	200	https://tk.instant-gaming.com/p/v.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=8622b8f1&esvts=1797346220655&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346220654&url=https://www.instant-gaming.com/en/settings/&gt_ms=0&action_name=Settings - Instant Gaming&uid=33301295&exuid_esvcv=33301295&customerStatus_esvcv=Visitor&countryCode_esvcv=***&hasConsent_esvcv=1&consentRequired_esvcv=0	
+2026-12-15T14:50:20.801001+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=3f14ba90&esvts=1797346220798&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346220798&exuid=283e909a292be2df006f47608b2fc399	
+2026-12-15T14:50:20.803195+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=f57b3c06&esvts=1797346220799&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346220799&exuid=33301295	
+2026-12-15T14:50:20.803535+00:00	GET	200	https://tk.instant-gaming.com/t/i.gif?esvid=A50326&esvtid=1&esvlv=5&esvtv=15&esvr=c8f799d4&esvts=1797346220799&esvuid=d02314f71a279b51c33&esvccid=a5d7c441e6606b214778&tsid=1797346220799&customerStatus=Visitor	
+2026-12-15T14:50:21.294674+00:00	POST	204	https://www.instant-gaming.com/obh8/ag/g/c?v=2&tid=G-GQL10ZG0DF&gtm=45g92e6cb1v888486115z876054797za20kzb76054797zd76054797xf4&_p=1797346220644&_gaz=1&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dNzQzZD&ecid=1038609184&_eu=EAAAAGQC&_uip=::&are=1&cid=730575803.1797338243&fp=1&frm=0&ir=1&pscdl=noapi&rcb=15&sr=1563x1042&uaa=x86&uab=64&uafvl=Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=EG-C&_gsid=RklO2BmbvBnyhzePqnROjfzWbEefAqjJ3A&gaf=2&_s=1&tag_exp=115938466~115938468~120213116~120385422~124706729~124706737~124843770&sid=1797342592&sct=2&seg=1&dl=https://www.instant-gaming.com/en/settings/&dt=Settings - Instant Gaming&gtb=2&_tu=CA&en=view_item&gap.gtb=2&tfd=1027	
+2026-12-15T14:50:26.310494+00:00	POST	204	https://www.instant-gaming.com/obh8/ag/g/c?v=2&tid=G-GQL10ZG0DF&gtm=45g92e6cb1v888486115z876054797za20kzb76054797zd76054797xf4&_p=1797346220644&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dNzQzZD&ecid=1038609184&_eu=EAAAAGQC&_uip=::&are=1&cid=730575803.1797338243&fp=1&frm=0&ir=1&pscdl=noapi&rcb=15&sr=1563x1042&uaa=x86&uab=64&uafvl=Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=EG-C&_gsid=RklO2BmbvBnyhzePqnROjfzWbEefAqjJ3A&gaf=2&_s=2&tag_exp=115938466~115938468~120213116~120385422~124706729~124706737~124843770&sid=1797342592&sct=2&seg=1&dl=https://www.instant-gaming.com/en/settings/&dt=Settings - Instant Gaming&gtb=2&_tu=CA&en=scroll_to_10&gap.gtb=2&tfd=6043	
+2026-12-15T14:50:45.731971+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:50:46.163803+00:00	POST	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:50:46.294963+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:50:47.035504+00:00	POST	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:50:47.164526+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:50:58.910023+00:00	POST	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:50:59.062439+00:00	GET	200	https://www.instant-gaming.com/en/settings/	
+2026-12-15T14:51:15.042956+00:00	POST	201	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/	
+2026-12-15T14:51:15.308679+00:00	POST	204	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067/votes	
+2026-12-15T14:51:15.691255+00:00	POST	404	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067%20AND%201=1/votes	
+2026-12-15T14:51:15.923674+00:00	POST	404	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067%20AND%201=2/votes	
+2026-12-15T14:51:16.154084+00:00	POST	404	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/028067/votes	
+2026-12-15T14:51:16.388273+00:00	POST	404	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067.0/votes	
+2026-12-15T14:51:16.617320+00:00	POST	404	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067abc/votes	
+2026-12-15T14:51:32.676339+00:00	POST	400	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067/votes	
+2026-12-15T14:51:32.931555+00:00	POST	400	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067/votes	
+2026-12-15T14:51:33.175610+00:00	POST	400	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/reactions/	
+2026-12-15T14:51:33.405916+00:00	POST	400	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/reactions/	
+2026-12-15T14:51:33.656447+00:00	POST	400	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/reactions/	
+2026-12-15T14:51:33.911593+00:00	PUT	405	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067	
+2026-12-15T14:51:34.138835+00:00	PATCH	405	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067	
+2026-12-15T14:51:34.370568+00:00	POST	404	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067	
+2026-12-15T14:51:34.327754+00:00	POST	204	https://www.instant-gaming.com/obh8/ag/g/c?v=2&tid=G-GQL10ZG0DF&gtm=45g92e6cb1v888486115z876054797za20kzb76054797zd76054797xf4&_p=1797346220644&_gaz=1&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dNzQzZD&ecid=1038609184&_eu=EAAAAGQC&_uip=::&are=1&cid=730575803.1797338243&fp=1&frm=0&ir=1&pscdl=noapi&rcb=15&sr=1563x1042&uaa=x86&uab=64&uafvl=Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=EG-C&_gsid=RklO2BmbvBnyhzePqnROjfzWbEefAqjJ3A&gaf=2&_s=3&tag_exp=115938466~115938468~120213116~120385422~124706729~124706737~124843770&sid=1797342592&sct=2&seg=1&dl=https://www.instant-gaming.com/en/settings/&dt=Settings - Instant Gaming&gtb=2&_tu=CA&en=scroll_to_25&gap.gtb=2&_et=2549&tfd=74059	
+2026-12-15T14:51:34.615419+00:00	GET	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/	
+2026-12-15T14:51:39.336885+00:00	POST	204	https://www.instant-gaming.com/obh8/ag/g/c?v=2&tid=G-GQL10ZG0DF&gtm=45g92e6cb1v888486115z876054797za20kzb76054797zd76054797xf4&_p=1797346220644&gcs=G111&gcd=13t3t3t3t5l1&npa=0&dma=0&gdid=dNzQzZD&ecid=1038609184&_eu=EAAAAGQC&_uip=::&are=1&cid=730575803.1797338243&fp=1&frm=0&ir=1&pscdl=noapi&rcb=15&sr=1563x1042&uaa=x86&uab=64&uafvl=Chromium;148.0.7778.96|Google%20Chrome;148.0.7778.96|Not%2FA)Brand;99.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&ur=EG-C&_gsid=RklO2BmbvBnyhzePqnROjfzWbEefAqjJ3A&gaf=2&_s=4&tag_exp=115938466~115938468~120213116~120385422~124706729~124706737~124843770&sid=1797342592&sct=2&seg=1&dl=https://www.instant-gaming.com/en/settings/&dt=Settings - Instant Gaming&gtb=2&_tu=CA&en=scroll_to_50&gap.gtb=2&_et=3&tfd=79069	
+2026-12-15T14:51:48.518583+00:00	DELETE	204	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/28067	
+2026-12-15T14:51:49.026940+00:00	GET	200	https://www.instant-gaming.com/en/blog/23568-the-highest-rated-video-games-of-2026/comments/	

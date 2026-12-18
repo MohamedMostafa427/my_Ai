@@ -1,0 +1,42 @@
+[
+  {
+    "label": "A-attacker",
+    "address": "bb0dffff4f896b@euploading.com",
+    "password": "AUh3z5Vo_MhKaXDo0-6b-qGQ",
+    "account_id": "6b198c0b7eb17f769c06a39c",
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE3OTY4MzYzNjMsInJvbGVzIjpbIlJPTEVfVVNFUiJdLCJhZGRyZXNzIjoiYmIwZGZmZmY0Zjg5NmJAZXVwbG9hZGluZy5jb20iLCJpZCI6IjZiMTk4YzBiN2ViMTdmNzY5YzA2YTM5YyIsIm1lcmN1cmUiOnsic3Vic2NyaWJlIjpbIi9hY2NvdW50cy82YjE5OGMwYjdlYjE3Zjc2OWMwNmEzOWMiXX19.MHILc7sn6kurxWAg793bp461kLwAqTtyxRDJmdjYripBgMSJ_5hxVTBVwoqr6Ej0kZkr5ULg0kk6uU6GDjwsNA",
+    "created_at": "2026-12-09T17:12:43Z"
+  },
+  {
+    "label": "B-victim",
+    "address": "bb7ec237c741b3@euploading.com",
+    "password": "tnOiR80abrBUHVb35xplb1g0",
+    "account_id": "6b198c0c100b9a662d063a65",
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE3OTY4MzYzNjQsInJvbGVzIjpbIlJPTEVfVVNFUiJdLCJhZGRyZXNzIjoiYmI3ZWMyMzdjNzQxYjNAZXVwbG9hZGluZy5jb20iLCJpZCI6IjZiMTk4YzBjMTAwYjlhNjYyZDA2M2E2NSIsIm1lcmN1cmUiOnsic3Vic2NyaWJlIjpbIi9hY2NvdW50cy82YjE5OGMwYzEwMGI5YTY2MmQwNjNhNjUiXX19.f7cuDeDreJB6Uk52Lra5ZDxzieaaG8Rwh4RZyjPQYGHOYwH-K0Y_VmSDW-ZUiaXspEL-HBqOQ3IWhm1J3IHkSA",
+    "created_at": "2026-12-09T17:12:44Z"
+  },
+  {
+    "label": "C-recon",
+    "address": "bb09f41b8521e3@euploading.com",
+    "password": "6SdTMT5_bgSLk4ojMqHPQstn",
+    "account_id": "6b1ac9b64a149aee5e021a17",
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE3OTY5MTc2ODYsInJvbGVzIjpbIlJPTEVfVVNFUiJdLCJhZGRyZXNzIjoiYmIwOWY0MWI4NTIxZTNAZXVwbG9hZGluZy5jb20iLCJpZCI6IjZiMWFjOWI2NGExNDlhZWU1ZTAyMWExNyIsIm1lcmN1cmUiOnsic3Vic2NyaWJlIjpbIi9hY2NvdW50cy82YjFhYzliNjRhMTQ5YWVlNWUwMjFhMTciXX19.yMlxJCPAbIrbsD4NK5xL8BNMraw_u54rTs3PSaEXz3gR75dqWb2NFkXrdM2JgUtHpYk5nbuzbFcBucIq0AMTqg",
+    "created_at": "2026-12-10T15:48:06Z"
+  },
+  {
+    "label": "D-commenter",
+    "address": "bb2642d24e2b1a@euploading.com",
+    "password": "OW0UP9PfFJxCSs2UM5dQu7KC",
+    "account_id": "6b21476d3118be59d80eff64",
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE3OTczNDMwODUsInJvbGVzIjpbIlJPTEVfVVNFUiJdLCJhZGRyZXNzIjoiYmIyNjQyZDI0ZTJiMWFAZXVwbG9hZGluZy5jb20iLCJpZCI6IjZiMjE0NzZkMzExOGJlNTlkODBlZmY2NCIsIm1lcmN1cmUiOnsic3Vic2NyaWJlIjpbIi9hY2NvdW50cy82YjIxNDc2ZDMxMThiZTU5ZDgwZWZmNjQiXX19.5xArumnVlqbhEqjOqpH9YYwjpjwYp4bcDPvMdOxB3oSWM6BKYsfJBnF0h-aUFaxw-3LcppKTiGiGtEZand1vqQ",
+    "created_at": "2026-12-15T13:58:05Z"
+  },
+  {
+    "label": "E-spare",
+    "address": "bbd6e156fe4803@euploading.com",
+    "password": "m3gKOwO9yk_BzYFozb71U9ht",
+    "account_id": "6b21476ea3f3c310210d8446",
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE3OTczNDMwODYsInJvbGVzIjpbIlJPTEVfVVNFUiJdLCJhZGRyZXNzIjoiYmJkNmUxNTZmZTQ4MDNAZXVwbG9hZGluZy5jb20iLCJpZCI6IjZiMjE0NzZlYTNmM2MzMTAyMTBkODQ0NiIsIm1lcmN1cmUiOnsic3Vic2NyaWJlIjpbIi9hY2NvdW50cy82YjIxNDc2ZWEzZjNjMzEwMjEwZDg0NDYiXX19.pq3FXRekyrOlRa63hQT6bMCEfL2ghds0v8ORvB4usb1d9f0yO1BziNtbEAbP6y38OJ3pxeJ6KiPHaDUr4gADBw",
+    "created_at": "2026-12-15T13:58:06Z"
+  }
+]

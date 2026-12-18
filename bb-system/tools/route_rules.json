@@ -1,0 +1,1326 @@
+{
+ "_doc": "Curated structured routing rules for tools/route.py (P2). Sources it complements: (1) FEATURE-PLAYBOOKS card bindings (auto, via testplan.parse_doc), (2) tech-card fingerprint bullets (auto-extracted, strict tokens only), (3) arsenal frontmatter (status read live and enforced; triggers/preconditions/requires/kill_switch text carried into the output for the operator — the executable versions are the curated rules here). Each rule: id (card:/playbook:/arsenal:), signals [{kind, value, w}], min_signals, preconditions [vocab below], absent [signals that must NOT be observed — an observed one rejects the candidate as 'excluded'], kill_switch [signals whose observation rejects as 'kill_switch'], exclude [regexes that veto a signal on a matching line], source (the human text this encodes). Signal kinds: route (whole path-segment sequence, * = one segment), weak_route, param, qparam (URL query only), cookie (regex on cookie name), header (regex on a header line), body (regex on any evidence line), text (whole phrase), status (regex on the HTTP status written as '-> NNN'), feature (P1 feature id emitted). Precondition vocab: ctx:authenticated · ctx:admin_access · ctx:source_available · ctx:controlled_accounts>=N · feature:<id> · signal:<value of a signal in this rule> · flow:<text> (behavioural, never statically verifiable → 'unknown').",
+ "bands": {
+  "high": 0.75,
+  "medium": 0.5,
+  "low": 0.2,
+  "cap_below_min_signals": 0.45
+ },
+ "binding": {
+  "_doc": "feature→card binding weight = factor × (0.5 + 0.5 × feature confidence); factor one_scenario|multi_scenario",
+  "one_scenario": 0.55,
+  "multi_scenario": 0.8
+ },
+ "tech_extract": {
+  "_doc": "weights for tokens auto-extracted from tech-card 'Fire when you see' bullets; a tech card needs >=2 distinct extracted signals unless one is a header_with_value with a non-generic value (single_signal_max caps otherwise); version-number literals, generic cookies and generic route sequences are never extracted",
+  "header_with_value": 0.6,
+  "header_name": 0.45,
+  "cookie": 0.55,
+  "route_multi": 0.5,
+  "route_single": 0.2,
+  "literal": 0.5,
+  "generic_routes": [
+   "login",
+   "logout",
+   "admin",
+   "api",
+   "health",
+   "info",
+   "env",
+   "status",
+   "metrics",
+   "debug",
+   "home",
+   "index",
+   "search",
+   "static",
+   "assets",
+   "js",
+   "css",
+   "images",
+   "img",
+   "uploads",
+   "user",
+   "users",
+   "account",
+   "dashboard",
+   "console",
+   "docs",
+   "v1",
+   "v2",
+   "v3",
+   "auth",
+   "config",
+   "test",
+   "manager",
+   "trace",
+   "dump",
+   "beans",
+   "mappings",
+   "shutdown",
+   "restart",
+   "logfile",
+   "graphql",
+   "swagger",
+   "public",
+   "private",
+   "files",
+   "file",
+   "download",
+   "upload",
+   "app",
+   "web",
+   "src",
+   "lib",
+   "vendor",
+   "node_modules",
+   "wp",
+   "cgi-bin",
+   "server-status"
+  ],
+  "generic_headers": [
+   "content-type",
+   "content-length",
+   "location",
+   "cache-control",
+   "set-cookie",
+   "cookie",
+   "authorization",
+   "host",
+   "accept",
+   "user-agent",
+   "vary",
+   "etag",
+   "date",
+   "connection",
+   "x-frame-options",
+   "content-security-policy",
+   "strict-transport-security"
+  ],
+  "generic_literals": [
+   "error",
+   "admin",
+   "login",
+   "password",
+   "session",
+   "token",
+   "json",
+   "html",
+   "debug",
+   "version",
+   "server"
+  ],
+  "generic_cookies": [
+   "jsessionid",
+   "phpsessid",
+   "asp.net_sessionid",
+   ".aspxauth",
+   "__viewstate",
+   "sessionid",
+   "session",
+   "sid",
+   "csrftoken",
+   "xsrf-token",
+   "_csrf",
+   "cookies",
+   "cookie"
+  ],
+  "generic_header_values": [
+   "basic",
+   "bearer",
+   "true",
+   "false",
+   "none",
+   "negotiate",
+   "ntlm",
+   "digest",
+   "gzip",
+   "close",
+   "keep-alive",
+   "nosniff",
+   "deny",
+   "sameorigin"
+  ],
+  "generic_route_seqs": [
+   "user/register",
+   "rest/v1",
+   "api/v1",
+   "api/v2",
+   "api/auth",
+   "api/auth/signin",
+   "public/plugins",
+   "api/v1/targets",
+   "user/login",
+   "admin/login",
+   "wp-admin",
+   "api/users",
+   "api/user"
+  ],
+  "single_signal_max": 0.45
+ },
+ "rules": [
+  {
+   "id": "card:vuln/mass-assignment-cwe-915",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "\\b(PUT|PATCH|POST)\\s+\\S+\\s[^\\n]*\"(role|is_?admin|isadmin|verified|is_verified|plan|permissions|owner_id|account_type|tenant_id)\"\\s*:",
+     "w": 0.5
+    }
+   ],
+   "source": "TRIGGERS/card: object create/update accepting client-supplied privilege or ownership fields"
+  },
+  {
+   "id": "card:vuln/hacking-jwt-json-web-tokens",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "\\beyJ[A-Za-z0-9_-]{6,}\\.eyJ[A-Za-z0-9_-]{4,}",
+     "w": 0.6
+    },
+    {
+     "kind": "body",
+     "value": "\\b(jwks\\.json|\\.well-known/openid-configuration)\\b",
+     "w": 0.5
+    },
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)authorization:\\s*bearer\\s+eyj",
+     "w": 0.5
+    }
+   ],
+   "exclude": [
+    "your_api_key",
+    "<token>",
+    "\\bexample\\.(com|org|net)\\b",
+    "/docs?/"
+   ],
+   "source": "TRIGGERS: JWT in Authorization/cookies/params; card fingerprints: three base64url segments, jwks endpoints"
+  },
+  {
+   "id": "card:vuln/403-and-401-bypasses",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "status",
+     "value": "40[13]",
+     "w": 0.5
+    },
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)www-authenticate:",
+     "w": 0.35
+    }
+   ],
+   "exclude": [
+    "/docs/",
+    "/blog/"
+   ],
+   "source": "TRIGGERS: Endpoint returns 403 Forbidden or 401 Unauthorized"
+  },
+  {
+   "id": "card:vuln/cors-bypass",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)access-control-allow-origin:",
+     "w": 0.5
+    },
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)access-control-allow-credentials:\\s*true",
+     "w": 0.35
+    }
+   ],
+   "source": "TRIGGERS: ACAO reflecting Origin / credentials true"
+  },
+  {
+   "id": "card:vuln/open-redirect",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "qparam",
+     "value": "next",
+     "w": 0.4
+    },
+    {
+     "kind": "qparam",
+     "value": "next_url",
+     "w": 0.5
+    },
+    {
+     "kind": "qparam",
+     "value": "returnurl",
+     "w": 0.5
+    },
+    {
+     "kind": "qparam",
+     "value": "return_to",
+     "w": 0.5
+    },
+    {
+     "kind": "qparam",
+     "value": "redirect",
+     "w": 0.45
+    },
+    {
+     "kind": "qparam",
+     "value": "redirect_url",
+     "w": 0.5
+    },
+    {
+     "kind": "qparam",
+     "value": "continue",
+     "w": 0.4
+    },
+    {
+     "kind": "qparam",
+     "value": "redirect_uri",
+     "w": 0.35
+    },
+    {
+     "kind": "qparam",
+     "value": "redirect_to",
+     "w": 0.5
+    }
+   ],
+   "source": "TRIGGERS: redirect/next/returnUrl parameters reflected into Location or navigation"
+  },
+  {
+   "id": "card:vuln/ssrf-server-side-request-forgery",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "param",
+     "value": "webhook_url",
+     "w": 0.45
+    },
+    {
+     "kind": "param",
+     "value": "callback_url",
+     "w": 0.45
+    },
+    {
+     "kind": "param",
+     "value": "image_url",
+     "w": 0.45
+    },
+    {
+     "kind": "param",
+     "value": "feed_url",
+     "w": 0.45
+    },
+    {
+     "kind": "param",
+     "value": "import_url",
+     "w": 0.45
+    },
+    {
+     "kind": "body",
+     "value": "\"url\"\\s*:\\s*\"https?://",
+     "w": 0.4
+    }
+   ],
+   "exclude": [
+    "/docs/",
+    "documentation"
+   ],
+   "source": "TRIGGERS: server fetches a user-supplied URL (webhooks, importers, previews)"
+  },
+  {
+   "id": "card:vuln/idor",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "(GET|PUT|PATCH|DELETE|POST)\\s+\\S*/[a-z_-]+/(\\d{2,}|\\{[a-z_]*id\\}|[0-9a-f]{8}-[0-9a-f]{4}-)",
+     "w": 0.45
+    },
+    {
+     "kind": "body",
+     "value": "\"[a-z]+_id\"\\s*:\\s*\"?\\d+",
+     "w": 0.3
+    },
+    {
+     "kind": "qparam",
+     "value": "id",
+     "w": 0.35
+    }
+   ],
+   "preconditions": [
+    "ctx:controlled_accounts>=2"
+   ],
+   "source": "card idor P0.2: two controlled accounts A + B; fingerprints: object-referencing ids in path/query/body"
+  },
+  {
+   "id": "card:vuln/file-upload",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "multipart/form-data",
+     "w": 0.5
+    },
+    {
+     "kind": "body",
+     "value": "<input[^>]+type=.?file",
+     "w": 0.5
+    }
+   ],
+   "source": "TRIGGERS: file upload functionality"
+  },
+  {
+   "id": "card:vuln/xxe-xee-xml-external-entity",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)content-type:\\s*(application|text)/(xml|soap\\+xml)",
+     "w": 0.5
+    },
+    {
+     "kind": "body",
+     "value": "<\\?xml\\s",
+     "w": 0.45
+    },
+    {
+     "kind": "body",
+     "value": "\\.(wsdl|asmx)\\b",
+     "w": 0.4
+    }
+   ],
+   "source": "TRIGGERS: endpoint accepts XML (SOAP, SVG, DOCX, SAML)"
+  },
+  {
+   "id": "card:vuln/graphql",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "feature",
+     "value": "graphql",
+     "w": 0.75
+    }
+   ],
+   "source": "TRIGGERS: /graphql endpoint or GraphQL request bodies"
+  },
+  {
+   "id": "card:vuln/saml-attacks",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "feature",
+     "value": "saml",
+     "w": 0.75
+    }
+   ],
+   "source": "TRIGGERS: SAMLResponse posted to an ACS"
+  },
+  {
+   "id": "card:vuln/special-http-headers",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)x-(forwarded-for|real-ip|original-url|rewrite-url|forwarded-host)\\s*:",
+     "w": 0.5
+    }
+   ],
+   "source": "TRIGGERS: X-Forwarded-*/X-Original-URL style headers honoured by the stack"
+  },
+  {
+   "id": "card:vuln/cookie-jar-overflow",
+   "min_signals": 2,
+   "signals": [
+    {
+     "kind": "cookie",
+     "value": "^__(host|secure)-",
+     "w": 0.35
+    },
+    {
+     "kind": "text",
+     "value": "samesite",
+     "w": 0.15
+    }
+   ],
+   "source": "card fingerprints: __Host-/__Secure- prefixed session cookies"
+  },
+  {
+   "id": "playbook:http-verb-tampering",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)www-authenticate:\\s*basic",
+     "w": 0.5
+    },
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)allow\\s*:",
+     "w": 0.45
+    },
+    {
+     "kind": "status",
+     "value": "405",
+     "w": 0.45
+    }
+   ],
+   "source": "TRIGGERS supplementary: Basic 401 on GET to an admin/staging/action path; 403/405 differing by method; Allow from OPTIONS"
+  },
+  {
+   "id": "playbook:default-credentials",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)www-authenticate:\\s*basic\\s+realm=\"?[^\"]*(tomcat|manager|jenkins|netgear|router|admin)",
+     "w": 0.6
+    },
+    {
+     "kind": "route",
+     "value": "manager/html",
+     "w": 0.6
+    },
+    {
+     "kind": "route",
+     "value": "jmx-console",
+     "w": 0.6
+    },
+    {
+     "kind": "route",
+     "value": "phpmyadmin",
+     "w": 0.5
+    }
+   ],
+   "source": "TRIGGERS supplementary: vendor Basic realm; product login pages (/manager/html, /jmx-console/)"
+  },
+  {
+   "id": "playbook:bfla-role-matrix-forced-browsing",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "feature",
+     "value": "roles",
+     "w": 0.5
+    },
+    {
+     "kind": "feature",
+     "value": "admin",
+     "w": 0.5
+    }
+   ],
+   "preconditions": [
+    "ctx:controlled_accounts>=2"
+   ],
+   "source": "TRIGGERS supplementary: more than one role or plan tier, /admin /manage; needs a low-priv and a higher-priv controlled account"
+  },
+  {
+   "id": "playbook:session-management-lifecycle",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "feature",
+     "value": "session",
+     "w": 0.55
+    }
+   ],
+   "source": "TRIGGERS supplementary: session cookie / bearer issued at login, logout, remember-me"
+  },
+  {
+   "id": "playbook:browser-storage-review",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "\\b(localstorage|sessionstorage)\\.(setitem|getitem)\\b",
+     "w": 0.55
+    },
+    {
+     "kind": "body",
+     "value": "\\bindexeddb\\b",
+     "w": 0.4
+    }
+   ],
+   "source": "TRIGGERS supplementary: tokens or PII written to localStorage/sessionStorage/IndexedDB"
+  },
+  {
+   "id": "playbook:weak-tls-cleartext-transport",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "^\\s*(GET|POST)\\s+http://",
+     "w": 0.5
+    },
+    {
+     "kind": "body",
+     "value": "set-cookie:(?![^\\n]*\\bsecure\\b)[^\\n]*(sess|sid|token)",
+     "w": 0.35
+    }
+   ],
+   "source": "TRIGGERS supplementary: cleartext http:// flows, cookies without Secure"
+  },
+  {
+   "id": "playbook:generic-information-disclosure",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "(traceback \\(most recent call last\\)|exception in thread|\\bat [a-z]+(\\.[a-z0-9_$]+){2,}\\(|stack trace|whitelabel error page|sqlstate\\[)",
+     "w": 0.55
+    },
+    {
+     "kind": "body",
+     "value": "\\b(phpinfo\\(\\)|server-status|\\.git/(head|config))\\b",
+     "w": 0.55
+    }
+   ],
+   "source": "TRIGGERS supplementary: stack traces, debug pages, exposed VCS/config files"
+  },
+  {
+   "id": "playbook:exposed-cicd-consoles",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)x-jenkins\\s*:",
+     "w": 0.6
+    },
+    {
+     "kind": "route",
+     "value": "jenkins",
+     "w": 0.4
+    },
+    {
+     "kind": "route",
+     "value": "argocd",
+     "w": 0.5
+    },
+    {
+     "kind": "route",
+     "value": "users/sign_in",
+     "w": 0.15
+    },
+    {
+     "kind": "text",
+     "value": "teamcity",
+     "w": 0.4
+    }
+   ],
+   "source": "TRIGGERS supplementary: Jenkins/GitLab/ArgoCD/TeamCity consoles on in-scope hosts"
+  },
+  {
+   "id": "arsenal:M-0001",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "param",
+     "value": "webhook_url",
+     "w": 0.45
+    },
+    {
+     "kind": "body",
+     "value": "\\b(PUT|PATCH)\\s+\\S*/(webhooks?|hooks|integrations?)\\b",
+     "w": 0.45
+    },
+    {
+     "kind": "text",
+     "value": "test connection",
+     "w": 0.25
+    }
+   ],
+   "preconditions": [
+    "feature:webhooks",
+    "ctx:authenticated"
+   ],
+   "source": "routing table: webhook_url field, PUT/PATCH config save, cert/comm error on save"
+  },
+  {
+   "id": "arsenal:M-0002",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "route",
+     "value": "xhr/*/*/*",
+     "w": 0.5
+    },
+    {
+     "kind": "body",
+     "value": "/xhr/\\$?\\{?[a-z_]+\\}?/\\$?\\{?[a-z_]*\\}?/[a-z_]+",
+     "w": 0.55
+    }
+   ],
+   "preconditions": [
+    "ctx:authenticated",
+    "ctx:controlled_accounts>=2",
+    "flow:CRUD family returns uniform 404/403 cross-org while action subpaths exist"
+   ],
+   "kill_switch": [
+    {
+     "kind": "text",
+     "value": "action subpath returns cross-org 404",
+     "w": 1
+    }
+   ],
+   "source": "frontmatter triggers: /xhr/{resource}/{id}/{action} template in JS bundles; ~CRUD family 404 cross-org"
+  },
+  {
+   "id": "arsenal:M-0003",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "route",
+     "value": "calculate_quotes",
+     "w": 0.55
+    },
+    {
+     "kind": "param",
+     "value": "contract_id",
+     "w": 0.35
+    },
+    {
+     "kind": "param",
+     "value": "rate_plan_id",
+     "w": 0.35
+    },
+    {
+     "kind": "param",
+     "value": "tariff_id",
+     "w": 0.35
+    }
+   ],
+   "preconditions": [
+    "ctx:authenticated",
+    "ctx:controlled_accounts>=2"
+   ],
+   "source": "frontmatter triggers: calculate_quotes; quote/price endpoint paired with booking; contract_id/rate_plan_id/tariff_id"
+  },
+  {
+   "id": "arsenal:M-0004",
+   "min_signals": 2,
+   "signals": [
+    {
+     "kind": "status",
+     "value": "30[12]",
+     "w": 0.3
+    },
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)location:\\s*\\S*\\?[a-z_]+=",
+     "w": 0.5
+    }
+   ],
+   "preconditions": [
+    "flow:the path-form was killed by normalization, not by the handler"
+   ],
+   "kill_switch": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)location:\\s*/[^?\\s]*\\s*$",
+     "w": 1
+    }
+   ],
+   "source": "frontmatter triggers: ~301/302 from a path-shaped URL; ~Location carries ?param= of an unseen handler"
+  },
+  {
+   "id": "arsenal:M-0005",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)www-authenticate:\\s*basic",
+     "w": 0.45
+    },
+    {
+     "kind": "body",
+     "value": "https?://(admin|staff|backoffice)\\.",
+     "w": 0.25
+    },
+    {
+     "kind": "route",
+     "value": "webhooks",
+     "w": 0.25
+    },
+    {
+     "kind": "route",
+     "value": "ipn",
+     "w": 0.35
+    }
+   ],
+   "preconditions": [
+    "signal:(?:^|\\s{2,}|\\t|\\|\\s*)www-authenticate:\\s*basic"
+   ],
+   "source": "frontmatter triggers: 401 Basic realm on admin host; webhook/IPN controllers behind it"
+  },
+  {
+   "id": "arsenal:M-0006",
+   "min_signals": 2,
+   "signals": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)www-authenticate:\\s*basic",
+     "w": 0.4
+    },
+    {
+     "kind": "status",
+     "value": "404",
+     "w": 0.2
+    }
+   ],
+   "preconditions": [
+    "ctx:source_available"
+   ],
+   "kill_switch": [
+    {
+     "kind": "body",
+     "value": "/nonexistent\\S*\\s*->\\s*401",
+     "w": 1
+    }
+   ],
+   "source": "frontmatter triggers: 401 Basic on existing files, 404 on missing (same host); source-tree inventory on disk"
+  },
+  {
+   "id": "arsenal:M-0007",
+   "min_signals": 2,
+   "signals": [
+    {
+     "kind": "status",
+     "value": "202",
+     "w": 0.35
+    },
+    {
+     "kind": "body",
+     "value": "\"(job_id|task_id|uid|export_id)\"\\s*:",
+     "w": 0.35
+    }
+   ],
+   "preconditions": [
+    "ctx:controlled_accounts>=2",
+    "flow:worker materializes the object; foreign uid readable"
+   ],
+   "source": "routing table: ~create→uid, worker materializes, 200-on-foreign-id"
+  },
+  {
+   "id": "arsenal:T-0001",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "qparam",
+     "value": "filename",
+     "w": 0.5
+    },
+    {
+     "kind": "route",
+     "value": "WEB-INF",
+     "w": 0.55
+    },
+    {
+     "kind": "body",
+     "value": "\\.xhtml\\b",
+     "w": 0.35
+    },
+    {
+     "kind": "route",
+     "value": "faces",
+     "w": 0.3
+    },
+    {
+     "kind": "route",
+     "value": "download",
+     "w": 0.2
+    }
+   ],
+   "kill_switch": [
+    {
+     "kind": "body",
+     "value": "web-inf/\\S*\\s*->\\s*40[34]",
+     "w": 1
+    }
+   ],
+   "source": "frontmatter triggers: /download, ?filename=, /WEB-INF/, .xhtml, /faces/"
+  },
+  {
+   "id": "arsenal:T-0002",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "route",
+     "value": "incident-report",
+     "w": 0.6
+    },
+    {
+     "kind": "route",
+     "value": "support-bundle",
+     "w": 0.6
+    },
+    {
+     "kind": "route",
+     "value": "diagnostics",
+     "w": 0.5
+    },
+    {
+     "kind": "route",
+     "value": "healthdump",
+     "w": 0.6
+    }
+   ],
+   "kill_switch": [
+    {
+     "kind": "body",
+     "value": "(incident-report|support-bundle|diagnostics|healthdump)\\S*\\s*->\\s*40[13]",
+     "w": 1
+    }
+   ],
+   "source": "frontmatter triggers: /incident-report, /support-bundle, /diagnostics, /healthdump; kill: route 401/403 unauthenticated"
+  },
+  {
+   "id": "arsenal:T-0003",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "route",
+     "value": "export_step2.xhtml",
+     "w": 0.6
+    },
+    {
+     "kind": "route",
+     "value": "system/console",
+     "w": 0.6
+    },
+    {
+     "kind": "route",
+     "value": "script",
+     "w": 0.3
+    },
+    {
+     "kind": "text",
+     "value": "script console",
+     "w": 0.45
+    },
+    {
+     "kind": "text",
+     "value": "scriptrunner",
+     "w": 0.5
+    }
+   ],
+   "preconditions": [
+    "ctx:admin_access"
+   ],
+   "source": "frontmatter triggers: export_step2.xhtml, /script, /system/console, script console; requires admin credentials"
+  },
+  {
+   "id": "arsenal:T-0004",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "route",
+     "value": "incident-report",
+     "w": 0.3
+    },
+    {
+     "kind": "route",
+     "value": "logs/export",
+     "w": 0.4
+    },
+    {
+     "kind": "text",
+     "value": "live log",
+     "w": 0.3
+    }
+   ],
+   "preconditions": [
+    "flow:a blind primitive is already held"
+   ],
+   "source": "routing table: ~no output, ~OOB blocked, live log export"
+  },
+  {
+   "id": "arsenal:T-0005",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "\\btag_[a-z0-9]+_[a-z0-9]+\\.js\\b",
+     "w": 0.6
+    },
+    {
+     "kind": "body",
+     "value": "\\b(wiztrack|esvtrack|_eaq\\.push)\\b",
+     "w": 0.55
+    },
+    {
+     "kind": "qparam",
+     "value": "wiz_product",
+     "w": 0.5
+    }
+   ],
+   "kill_switch": [
+    {
+     "kind": "body",
+     "value": "window\\._noeaq\\s*=\\s*true",
+     "w": 1
+    }
+   ],
+   "source": "frontmatter triggers: tag_<AID>_<TID>.js, wiztrack, esvtrack, _eaq.push, wiz_product="
+  },
+  {
+   "id": "arsenal:T-0006",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "\\b(sts|sta)_[A-Za-z0-9]{6,}",
+     "w": 0.5
+    },
+    {
+     "kind": "body",
+     "value": "\"expire_at\"\\s*:\\s*null",
+     "w": 0.45
+    },
+    {
+     "kind": "text",
+     "value": "rotate key",
+     "w": 0.35
+    },
+    {
+     "kind": "text",
+     "value": "rotate",
+     "w": 0.2
+    }
+   ],
+   "preconditions": [
+    "feature:api-keys"
+   ],
+   "source": "routing table: service-key UI w/ Rotate, sts_/sta_ keys, expire_at:null"
+  },
+  {
+   "id": "arsenal:T-0007",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "\\bPOST\\s+\\S+\\s[^\\n]*->\\s*5\\d\\d",
+     "w": 0.4
+    }
+   ],
+   "preconditions": [
+    "ctx:authenticated",
+    "flow:the 5xx create still writes the record"
+   ],
+   "source": "routing table: ~5xx on create but record+email land"
+  },
+  {
+   "id": "arsenal:T-0008",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "route",
+     "value": "analytics/scalar",
+     "w": 0.6
+    },
+    {
+     "kind": "route",
+     "value": "analytics/timeseries",
+     "w": 0.6
+    },
+    {
+     "kind": "body",
+     "value": "\"[a-z_]+_ids\"\\s*:\\s*\\[\\s*\"",
+     "w": 0.3
+    },
+    {
+     "kind": "text",
+     "value": "extra_forbidden",
+     "w": 0.35
+    }
+   ],
+   "preconditions": [
+    "ctx:authenticated"
+   ],
+   "source": "routing table: /analytics/scalar*, *_ids:[str] in body, 500 naming TSDB, keys extra_forbidden"
+  },
+  {
+   "id": "arsenal:T-0009",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "\\.(map|bak)(?=[?#\\s]|$)\\S*\\s+[^\\n]{0,40}->\\s*403",
+     "w": 0.55
+    },
+    {
+     "kind": "body",
+     "value": "sourcemappingurl=",
+     "w": 0.3
+    },
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)server:\\s*cloudfront",
+     "w": 0.15
+    }
+   ],
+   "absent": [
+    {
+     "kind": "body",
+     "value": "\\.map(?=[?#\\s]|$)\\S*\\s+[^\\n]{0,40}->\\s*200",
+     "w": 1
+    }
+   ],
+   "source": "routing table: 919B CF Request blocked on .map/.bak suffix, siblings 200, sourceMappingURL= in JS"
+  },
+  {
+   "id": "arsenal:T-0010",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "\\b(POST|PUT)\\s+\\S*/(validate|test|check)-(?:[a-z]+-)*(source|connection|config|data|webhook|credentials?|integration)\\b",
+     "w": 0.5
+    }
+   ],
+   "source": "routing table: validate-/test-/check- twin of create endpoint"
+  },
+  {
+   "id": "arsenal:T-0011",
+   "min_signals": 2,
+   "signals": [
+    {
+     "kind": "route",
+     "value": "xhr",
+     "w": 0.3
+    },
+    {
+     "kind": "text",
+     "value": "free plan",
+     "w": 0.35
+    },
+    {
+     "kind": "feature",
+     "value": "feature-flags",
+     "w": 0.35
+    },
+    {
+     "kind": "feature",
+     "value": "subscription-billing",
+     "w": 0.3
+    }
+   ],
+   "preconditions": [
+    "flow:paid action greyed in UI but the API returns 200"
+   ],
+   "source": "routing table: /xhr/ creation APIs, ~paid action greyed in UI but API 200, free-plan acct"
+  },
+  {
+   "id": "arsenal:T-0012",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "status",
+     "value": "40[13]",
+     "w": 0.5
+    },
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)www-authenticate:",
+     "w": 0.3
+    }
+   ],
+   "exclude": [
+    "/docs/",
+    "/blog/"
+   ],
+   "source": "routing table: 403/401 resp, proxy≠backend normalize"
+  },
+  {
+   "id": "arsenal:T-0013",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "route",
+     "value": "verify-password",
+     "w": 0.5
+    },
+    {
+     "kind": "route",
+     "value": "confirm-password",
+     "w": 0.5
+    },
+    {
+     "kind": "route",
+     "value": "step-up",
+     "w": 0.5
+    },
+    {
+     "kind": "route",
+     "value": "reauth",
+     "w": 0.5
+    },
+    {
+     "kind": "body",
+     "value": "\\[\\s*\\{\\s*\"(operationname|method)\"",
+     "w": 0.35
+    }
+   ],
+   "preconditions": [
+    "ctx:authenticated",
+    "ctx:controlled_accounts>=2"
+   ],
+   "source": "routing table: step-up flag reused by later action, 2-step id-mismatch, batched RPC"
+  },
+  {
+   "id": "arsenal:T-0014",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "route",
+     "value": "me/accounts",
+     "w": 0.55
+    },
+    {
+     "kind": "route",
+     "value": "add-login",
+     "w": 0.55
+    },
+    {
+     "kind": "route",
+     "value": "link-credential",
+     "w": 0.55
+    }
+   ],
+   "preconditions": [
+    "feature:sso-oauth",
+    "ctx:authenticated"
+   ],
+   "source": "routing table: add-login POST no current-pw, SSO-only acct, bearer readable in page JS"
+  },
+  {
+   "id": "arsenal:T-0015",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "qparam",
+     "value": "next_url",
+     "w": 0.45
+    },
+    {
+     "kind": "qparam",
+     "value": "returnurl",
+     "w": 0.45
+    },
+    {
+     "kind": "qparam",
+     "value": "return_to",
+     "w": 0.4
+    },
+    {
+     "kind": "body",
+     "value": "new url\\([a-z_]+\\s*,[^)]*\\)\\.pathname",
+     "w": 0.55
+    },
+    {
+     "kind": "body",
+     "value": "location\\.(href|assign|replace)",
+     "w": 0.25
+    }
+   ],
+   "source": "routing table: redirect→location.href via new URL().pathname"
+  },
+  {
+   "id": "arsenal:T-0016",
+   "min_signals": 1,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "(?<![\\w])(alert\\(|onerror=|<script|data:[a-z]+/)\\S*\\s+[^\\n]{0,40}->\\s*403",
+     "w": 0.55
+    }
+   ],
+   "kill_switch": [
+    {
+     "kind": "header",
+     "value": "(?:^|\\s{2,}|\\t|\\|\\s*)content-security-policy:[^\\n]*script-src(?![^\\n]*(unsafe-inline|data:|\\*))",
+     "w": 1
+    }
+   ],
+   "source": "routing table: JS/HTML sink blocks alert/(/</data:, WAF decodes then matches"
+  },
+  {
+   "id": "arsenal:T-0017",
+   "min_signals": 2,
+   "signals": [
+    {
+     "kind": "body",
+     "value": "\"rpid\"\\s*:\\s*\"[a-z0-9.-]+\"",
+     "w": 0.5
+    },
+    {
+     "kind": "body",
+     "value": "navigator\\.credentials\\.(get|create)",
+     "w": 0.35
+    },
+    {
+     "kind": "text",
+     "value": "passkey",
+     "w": 0.3
+    },
+    {
+     "kind": "body",
+     "value": "https?://www\\.",
+     "w": 0.15
+    }
+   ],
+   "source": "routing table: passkey rpId=apex, app on www., usernameless"
+  }
+ ],
+ "context_exclude": {
+  "_doc": "evidence on these lines is documentation/example/dead-route context, not application behaviour. 'all' vetoes rule signals; 'feature_evidence' additionally vetoes a feature binding when EVERY observed P1 evidence line of that feature matches",
+  "all": [
+   "/docs?/",
+   "/blog/",
+   "<your[_-]",
+   "your_api_key",
+   "\\bexample\\s*:",
+   "\\bplaceholder\\b(?!\\s*=)",
+   "\\bexample\\.(com|org|net)\\b"
+  ],
+  "feature_evidence": [
+   "->\\s*404\\b"
+  ]
+ },
+ "bridge_aliases": {
+  "_doc": "ARSENAL-BRIDGE.md entries that are free text or globs that match nothing → explicit catalog ids (fnmatch patterns over full ids allowed)",
+  "vuln/*-information-disclosure": [
+   "playbook:generic-information-disclosure"
+  ],
+  "vuln/*ssrf": [
+   "card:vuln/*ssrf*"
+  ],
+  "403/401-bypass cards": [
+   "card:vuln/403-and-401-bypasses"
+  ],
+  "IDOR/BOLA cards": [
+   "card:vuln/idor"
+  ],
+  "webhook-security": [
+   "card:vuln/webhook-security"
+  ],
+  "fetcher/SSRF cards": [
+   "card:vuln/ssrf-server-side-request-forgery",
+   "card:vuln/ssrf-vulnerable-platforms"
+  ],
+  "open-redirect / proxy-WAF cards": [
+   "card:vuln/open-redirect",
+   "card:vuln/proxy-waf-protections-bypass"
+  ],
+  "2FA/step-up cards": [
+   "card:vuln/2fa-bypass"
+  ],
+  "auth-gate cards": [
+   "card:vuln/403-and-401-bypasses"
+  ],
+  "vuln/csp-bypass-*": [
+   "card:vuln/content-security-policy-csp-bypass"
+  ]
+ }
+}

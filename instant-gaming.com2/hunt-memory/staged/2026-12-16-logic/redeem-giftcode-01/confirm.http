@@ -1,0 +1,29 @@
+# RUNG 1 / CONFIRM — single benign probe, read the INVALID-code response oracle.
+# Single variable vs baseline: giftcode value -> a bogus, well-formed-looking string (no real code).
+# Fire AS A (owner session). Controlled account. ONE request only - do NOT iterate (iteration = brute, forbidden).
+#
+# Operator in-browser equivalent (reads live usid from the meta tag, credentials included):
+#   (async()=>{const U=document.querySelector('meta[name="ig-usid"]').content;
+#    const r=await fetch('/en/redeem/',{method:'POST',credentials:'include',
+#      headers:{'Content-Type':'application/x-www-form-urlencoded'},
+#      body:new URLSearchParams({giftcode:'IG-TEST-0000-0000-0000',action:'verify_giftcard',usid:U})});
+#    const h=await r.text();
+#    const msg=(h.match(/class="[^"]*(error|alert|warning|success|notice)[^"]*"[^>]*>\s*([^<]{0,200})/i)||[])[2]||null;
+#    return {status:r.status, ct:r.headers.get('content-type'), len:h.length,
+#            rl_limit:r.headers.get('x-ratelimit-limit'), rl_remaining:r.headers.get('x-ratelimit-remaining'),
+#            retry_after:r.headers.get('retry-after'), msg};})()
+#
+# ORACLE: the invalid-code outcome. Capture (a) the user-facing message string, (b) status/redirect,
+#   (c) any rate-limit / Retry-After response headers. This characterizes whether the endpoint
+#   exposes a VALIDITY oracle (distinct "invalid format" vs "already used" vs "not found" wording)
+#   and whether redemption is rate-limited at all.
+# STOP: after this one request. Reading the oracle is the whole rung. Do not re-fire with variants.
+
+POST /en/redeem/ HTTP/2
+Host: www.instant-gaming.com
+Cookie: {{A_COOKIE}}
+Content-Type: application/x-www-form-urlencoded
+Origin: https://www.instant-gaming.com
+Referer: https://www.instant-gaming.com/en/redeem/
+
+giftcode=IG-TEST-0000-0000-0000&action=verify_giftcard&usid={{A_USID}}

@@ -1,0 +1,33 @@
+qname	resolver	rcode	present	record_prefix_or_chain
+email._domainkey.email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+email._domainkey.n.instant-gaming.com	1.1.1.1	NOERROR	no	-
+email._domainkey.news.instant-gaming.com	1.1.1.1	NOERROR	no	-
+email._domainkey.test-email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+k1._domainkey.email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+k1._domainkey.n.instant-gaming.com	1.1.1.1	NOERROR	YES	v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNAD...
+k1._domainkey.n.instant-gaming.com	8.8.8.8	NOERROR	YES	v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNAD...
+k1._domainkey.news.instant-gaming.com	1.1.1.1	NOERROR	no	-
+k1._domainkey.test-email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+krs._domainkey.email.instant-gaming.com	1.1.1.1	NOERROR	YES	v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNAD...
+krs._domainkey.email.instant-gaming.com	8.8.8.8	NOERROR	YES	v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNAD...
+krs._domainkey.n.instant-gaming.com	1.1.1.1	NOERROR	no	-
+krs._domainkey.news.instant-gaming.com	1.1.1.1	NOERROR	no	-
+krs._domainkey.test-email.instant-gaming.com	1.1.1.1	NOERROR	YES	v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNAD...
+krs._domainkey.test-email.instant-gaming.com	8.8.8.8	NOERROR	YES	v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNAD...
+mailo._domainkey.email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+mailo._domainkey.n.instant-gaming.com	1.1.1.1	NOERROR	no	-
+mailo._domainkey.news.instant-gaming.com	1.1.1.1	NOERROR	no	-
+mailo._domainkey.test-email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+mx._domainkey.email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+mx._domainkey.n.instant-gaming.com	1.1.1.1	NOERROR	no	-
+mx._domainkey.news.instant-gaming.com	1.1.1.1	NOERROR	no	-
+mx._domainkey.test-email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+pic._domainkey.email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+pic._domainkey.n.instant-gaming.com	1.1.1.1	NOERROR	no	-
+pic._domainkey.news.instant-gaming.com	1.1.1.1	NOERROR	YES	v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNAD...
+pic._domainkey.news.instant-gaming.com	8.8.8.8	NOERROR	YES	v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNAD...
+pic._domainkey.test-email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+smtp._domainkey.email.instant-gaming.com	1.1.1.1	NOERROR	no	-
+smtp._domainkey.n.instant-gaming.com	1.1.1.1	NOERROR	no	-
+smtp._domainkey.news.instant-gaming.com	1.1.1.1	NOERROR	no	-
+smtp._domainkey.test-email.instant-gaming.com	1.1.1.1	NOERROR	no	-

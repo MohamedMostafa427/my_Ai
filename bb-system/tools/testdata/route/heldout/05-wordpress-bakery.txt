@@ -1,0 +1,17 @@
+# surface: www.crumbandco.blind.example.test — unauthenticated, no accounts
+GET https://www.crumbandco.blind.example.test/ -> 200
+  Server: Apache/2.4.57 (Debian)
+  html: <meta name="generator" content="WordPress 6.4.3" />
+  html: <link rel="stylesheet" href="/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.8.4">
+  nav: Home · Menu · Blog · Careers · Contact · Login (/login)
+GET https://www.crumbandco.blind.example.test/login -> 404  "Page not found – Crumb & Co"
+GET https://www.crumbandco.blind.example.test/wp-json/wp/v2/users -> 200 [{"id":1,"name":"Crumb Admin","slug":"crumbadmin"}]
+GET https://www.crumbandco.blind.example.test/contact -> 200
+  form: POST /contact  fields [your-name, your-email, your-subject, your-message]  (Contact Form 7 — "we'll email you back")
+GET https://www.crumbandco.blind.example.test/2024/03/how-we-survived-our-sql-injection-scare/ -> 200  (blog post; prose only, no query params)
+GET https://www.crumbandco.blind.example.test/careers -> 200
+  prose: "Backend engineer — Java/Spring Boot, Actuator & Micrometer experience a plus."
+GET https://www.crumbandco.blind.example.test/gallery/cakes/wedding-tier.jpg/large -> 301
+  Location: /gallery/thumb.php?file=cakes/wedding-tier.jpg&size=large
+GET https://www.crumbandco.blind.example.test/gallery/thumb.php?file=../../../../etc/hostname&size=large -> 400 "invalid file"
+  note: query-form of this handler already probed by the operator on 2026-12-10 (notes.md)

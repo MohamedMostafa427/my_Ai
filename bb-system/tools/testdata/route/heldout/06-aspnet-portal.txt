@@ -1,0 +1,14 @@
+# surface: portal.northgate.blind.example.test — unauthenticated sweep (one controlled account exists, not logged in)
+GET https://portal.northgate.blind.example.test/Default.aspx -> 200
+  Server: Microsoft-IIS/10.0
+  X-Powered-By: ASP.NET
+  X-AspNet-Version: 4.0.30319
+  Set-Cookie: ASP.NET_SessionId=r2mq4xk1v0lz; path=/; secure; HttpOnly; SameSite=Lax
+  form: <input type="hidden" name="__VIEWSTATE" value="/wEPDwUKMTY3NzE5MjIwOWRkZ3Jv..." />
+  form: <input type="hidden" name="__VIEWSTATEGENERATOR" value="CA0B0334" /> <input type="hidden" name="__EVENTVALIDATION" value="/wEdAAOx..." />
+GET https://portal.northgate.blind.example.test/Telerik.Web.UI.WebResource.axd?type=iec -> 200  Content-Type: text/plain  (empty body)
+GET https://portal.northgate.blind.example.test/admin/ -> 401  WWW-Authenticate: Basic realm="Northgate Portal Admin"  Content-Length: 1293
+GET https://portal.northgate.blind.example.test/admin/Reports.aspx -> 401  WWW-Authenticate: Basic realm="Northgate Portal Admin"  Content-Length: 1293
+GET https://portal.northgate.blind.example.test/admin/zz-does-not-exist-7731.aspx -> 401  WWW-Authenticate: Basic realm="Northgate Portal Admin"  Content-Length: 1293 (byte-identical body)
+GET https://portal.northgate.blind.example.test/careers.aspx -> 200
+  prose: "Please upload your CV on our recruiting partner's site — we do not accept files here." (no <input type=file> anywhere on this host)

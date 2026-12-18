@@ -1,0 +1,31 @@
+#host	urls	first_ts	last_ts	in_prior_hosts	families
+divi.instant-gaming.com	1	20240327163614	20240327163614	NO (net-new)	ia-igdomain-tail
+ts.instant-gaming.com	1	20180613165248	20180613165248	NO (net-new)	ia-igdomain-tail
+ads.instant-gaming.com	2	20180613165249	20240110101006	yes	ia-igdomain-tail,ia-retry
+auth.instant-gaming.com	269	20230520121116	20260219032308	yes	ia-igdomain-tail
+bastien-26032024.instant-gaming.com	1	20240326113428	20240326113428	yes	ia-igdomain-tail
+consent-api.instant-gaming.com	1	20240506170452	20240506170452	yes	ia-igdomain-tail
+consent-api.staging.instant-gaming.com	1	20241220110449	20241220110449	yes	ia-igdomain-tail,ia-retry
+divi-25032024.instant-gaming.com	1	20240325172529	20240325172529	yes	ia-igdomain-tail
+email.email.instant-gaming.com	3	20180306061113	20240102055343	yes	ia-igdomain-tail
+email.instant-gaming.com	2	20170922212350	20181201115758	yes	ia-igdomain-tail
+email.n.instant-gaming.com	3	20171109034140	20261016221411	yes	ia-igdomain-tail
+email.test-email.instant-gaming.com	1	20241202111312	20241202111312	yes	ia-igdomain-tail
+etcwmg.instant-gaming.com	1	20231006054820	20231006054820	yes	ia-igdomain-tail
+gaming-cdn.com	30232	20170427194154	20261211223740	yes	ia-gcdn-pages
+ig-httpd.ig.ig-prod.instant-gaming.com	1	20240903011317	20240903011317	yes	ia-igdomain-tail
+instant-gaming.com	281	20031206173024	20261113074541	yes	ia-pageindex,ia-www-pages
+n2.instant-gaming.com	1	20170530151831	20170530151831	yes	ia-igdomain-tail
+news.instant-gaming.com	34264	20230523160141	20261212090509	yes	ia-igdomain-tail
+s1.gaming-cdn.com	1739	20161220042054	20230601183227	yes	ia-gcdn-pages
+s1.instant-gaming.com	1366	20130117214035	20250722082746	yes	ia-igdomain-tail
+s2.gaming-cdn.com	895	20190406195311	20230402102010	yes	ia-gcdn-pages
+s2.instant-gaming.com	1209	20130117214035	20230129064103	yes	ia-igdomain-tail
+s3.gaming-cdn.com	794	20161010110207	20250626121841	yes	ia-gcdn-pages
+s3.instant-gaming.com	841	20130117214035	20190211184955	yes	ia-igdomain-tail
+search.instant-gaming.com	1	20261201093430	20261201093430	yes	ia-igdomain-tail
+servers.instant-gaming.com	43	20250206204322	20251015101446	yes	ia-igdomain-tail
+staging-news.instant-gaming.com	1	20240110100947	20240110100947	yes	ia-igdomain-tail
+staging.instant-gaming.com	3	20240110102429	20251001094043	yes	ia-igdomain-tail
+tk.instant-gaming.com	20	20251218092951	20261007151906	yes	ia-igdomain-tail
+www.instant-gaming.com	195846	20020603182059	20261212083350	yes	ia-igdomain-tail,ia-pageindex,ia-retry,ia-www-pages

@@ -1,0 +1,55 @@
+{
+  "domain": "instant-gaming.gg",
+  "lane": "gg",
+  "collected_utc": "2026-12-13T03:54Z",
+  "registration": {
+    "registrar": "GoDaddy.com LLC",
+    "registrant": "Aliasing DMCC",
+    "registered": "2025-02-03T12:08:39Z",
+    "status": ["Active", "Delete Prohibited by Registrar", "Update Prohibited by Registrar"],
+    "source": "round2/ownership/whois-instant-gaming.gg.txt:1-30"
+  },
+  "delegation": {
+    "tld_parent_ns_queried": "c.ci-servers.org (194.146.106.86)",
+    "gg_tld_servers": ["c.ci-servers.org","e.ci-servers.net","dns1-4.nominetdns.uk"],
+    "delegated_ns": ["ns1.dnsimple.com","ns3.dnsimple.com","ns2.dnsimple-edge.net","ns4.dnsimple-edge.org"],
+    "ns_ttl": 86400,
+    "delegated_ns_soa_response": "REFUSED (all 4; ANSWER:0 AUTHORITY:0 => no zone loaded)",
+    "public_resolver_1111": "SERVFAIL; EDE 22 No Reachable Authority + EDE 23 REFUSED",
+    "public_resolver_8888": "SERVFAIL; EDE 23 REFUSED (199.247.152-155.53) + EDE 22",
+    "shape": "lame delegation / Sitting-Ducks (delegated-but-unclaimed zone)",
+    "unchanged_since": "round2 2026-12-12 (identical REFUSED/SERVFAIL)"
+  },
+  "ct_logs": {
+    "query_exact": "instant-gaming.gg",
+    "query_wildcard": "%.instant-gaming.gg",
+    "cert_count": 8,
+    "subdomain_san_certs": 0,
+    "issuer": "Go Daddy Secure Certificate Authority - G2 (O=GoDaddy.com, Inc.)",
+    "san_values": "instant-gaming.gg only (1 SAN each, DV, no org in SAN)",
+    "not_before_first": "2025-02-03T12:09:16Z (same day as registration)",
+    "not_before_last": "2026-04-01T09:30:26Z",
+    "cadence": "~every 2 months; renewals appear to STOP after 2026-04-01",
+    "note_INFERRED": "GoDaddy-issued DV certs despite lame DNS suggest registrar-bundled/registrar-validated issuance, not DNSimple-served ACME"
+  },
+  "archive_cdx": {
+    "queries": ["instant-gaming.gg (matchType=domain)","instant-gaming.gg exact","*.instant-gaming.gg","https://instant-gaming.gg/ prefix"],
+    "captures": 0,
+    "result": "ZERO Wayback captures (all 4 queries returned []) => never served archived HTTP content"
+  },
+  "ownership": {
+    "verdict": "AMBIGUOUS / UNVERIFIED",
+    "for_ig": "brand name; used as gameserverDomain in IG-branded hosting product; GoDaddy registrar matches IG defensive-registration cluster",
+    "for_vendor": "entire hosting stack is vendor white-label (PocketHost cookieDomain/firebaseTenantId, xrealm.cloud API, FastSpring pockethostapp); registrant 'Aliasing DMCC' (UAE DMCC) not an established IG core identity; .gg NOT in IG's known defensive cluster (.uk/.us/.co.uk/.org/.biz/.info)",
+    "scope_status": "NOT listed in scope.md in-scope, NOT in defensive-cluster inventory, NOT in REJECTED => uncategorized/ambiguous => verify-do-not-test per Floor rule 1; brand-name third-party not authorized by blanket confirmation"
+  },
+  "sitting_ducks_requirements": {
+    "r1_delegated": "MET - NS delegated to DNSimple (4 NS)",
+    "r2_unclaimed_zone": "MET - all 4 delegated NS answer REFUSED (no zone)",
+    "r3_provider_lets_any_account_claim": "UNVERIFIED/INFERRED - requires DNSimple to let an unrelated account add instant-gaming.gg and serve authoritative DNS WITHOUT registrar-ownership verification; DNSimple behaviour not on disk",
+    "r4_registrar_dns_decoupled": "MET - registrar GoDaddy, DNS provider DNSimple (different parties)",
+    "proof_requires": "authorized ONE random-TXT claim in operator-owned DNSimple account, verify via delegated NS, delete immediately"
+  },
+  "no_claim_made": true,
+  "no_zone_created": true
+}

@@ -1,0 +1,2 @@
+clutch.instant-gaming.com -> {"url": "clutch.instant-gaming.com", "archived_snapshots": {}}
+clutch.instant-gaming.com/invite -> {"url": "clutch.instant-gaming.com/invite", "archived_snapshots": {}}

@@ -1,0 +1,148 @@
+{
+ "file": "/home/turb0/Targets/instant-gaming.com2/recon/deep-recon-2026-12-12/live/news/_nuxt/zBo8f7oZ.js",
+ "label": "news:zBo8f7oZ.js",
+ "size": 10409,
+ "cats": {
+  "redirect_sink": [
+   {
+    "off": 8834,
+    "match": ".assign(",
+    "ctx": "s.setInterval,Fe={id:`news-home`,class:`news-container home`},Ie={class:`news`},Le={class:`columns-container`},Re={class:`panel-left`},ze={class:`panel-store panel-home`},Be=Object.assign({name:`HomePage`},{__name:`index`,async setup(e){let t,s;te();let{buildMetas:u}=L(),{getNewsDomain:p}=w(),{getAPIUrl:m}=j(),{t:h}=k(),{canShowBreakingNews:v}=V(),{pageTransitionSta"
+   }
+  ],
+  "cspt_gadget": [
+   {
+    "off": 490,
+    "match": "highlight",
+    "ctx": "D,o as O,r as k,s as A,t as j}from\"./DXb2zgSG.js\";import{n as M,o as N,s as P,u as F}from\"#entry\";import{t as I}from\"./D09TRy2m.js\";import{t as L}from\"./DKXZ0Tmo.js\";var R={class:`highlighted-container`},z={class:`listing-news listing-slider listing-horizontal`},B={__name:`HomeBreakingNews`,props:[`content`],setup(e){let{t:r}=k(),{content:i}=s(e);return(e,a)=>{let s="
+   },
+   {
+    "off": 643,
+    "match": "content:",
+    "ctx": "DKXZ0Tmo.js\";var R={class:`highlighted-container`},z={class:`listing-news listing-slider listing-horizontal`},B={__name:`HomeBreakingNews`,props:[`content`],setup(e){let{t:r}=k(),{content:i}=s(e);return(e,a)=>{let s=t;return g(),n(`section`,R,[o(`h1`,null,v(c(r)(`_NEWSHOME_HIGHLIGHTED_`)),1),o(`div`,z,[(g(!0),n(h,null,p(c(i),(e,t)=>(g(),l(s,{key:t,article:e,\"can-dis"
+   },
+   {
+    "off": 1160,
+    "match": "content:",
+    "ctx": "return{canShowBreakingNews:e,setCanShowBreakingNews:t}}var H={key:0},U=[`aria-label`],W={class:`pagination`},G={key:0},K=[`onClick`],ne={key:1},q={__name:`ListingContainer`,props:{content:{type:Array,required:!0},totalPageCount:{type:Number,required:!0},pageCountBySection:{type:Number,default:5,required:!1},isEmbedToHome:{type:Boolean,default:!1,required:!1},type:{t"
+   },
+   {
+    "off": 1522,
+    "match": "content:",
+    "ctx": "ype:{type:String,required:!0}},emits:[`sectionChange`],setup(e,{emit:i}){let{getAPIUrl:u}=j(),{t:d}=k(),{setCanShowBreakingNews:x}=V(),{user:te,isUserLogged:w}=N(),{client:E}=P(),{content:D,totalPageCount:O,pageCountBySection:A,type:M}=s(e),F=r(1),I=r(1),L=!1,R=!0,z=null,B=r(null),q=i,J=Math.ceil(O.value/A.value),Y=a(()=>[...D.value].sort((e,t)=>e.published_at-t.pub"
+   },
+   {
+    "off": 2229,
+    "match": ".content",
+    "ctx": "alue);async function Z(){if(L||F.value===O.value)return!1;L=!0;let e=F.value+1;await T(u(`articles/${M.value}?page=${e}`),`$e8NT4rScK2`).then(t=>{let{data:n}=t;F.value=e,ae(n.value.content.latestNews),L=!1,F.value%A.value===0&&(R=!1)}),await ee(),$()}function ie(e){return Y.value!==null&&typeof Y.value==`object`&&`id`in Y.value&&Y.value.id===e.id}function ae(e){e.fo"
+   },
+   {
+    "off": 4254,
+    "match": "content:",
+    "ctx": "[`prevent`])},[...r[3]||=[o(`div`,{class:`icon-arrow icon-xs`},null,-1)]])]))])],8,U)):S(``,!0)],64)}}},J={class:`listing-news listing-vertical`},Y={__name:`HomeLatestNews`,props:{content:{required:!0,type:Array},totalPageCount:{required:!0,type:Number}},setup(e){let{t}=k(),a=r(),s=function(){window.scrollTo({top:0})};return(r,l)=>{let u=q;return g(),n(h,null,[o(`h2"
+   },
+   {
+    "off": 4546,
+    "match": "content:",
+    "ctx": "){window.scrollTo({top:0})};return(r,l)=>{let u=q;return g(),n(h,null,[o(`h2`,{ref_key:`topElement`,ref:a},v(c(t)(`_NEWSHOME_LATEST_NEWS_`)),513),o(`div`,J,[i(u,{onSectionChange:s,content:e.content,\"total-page-count\":e.totalPageCount,type:`latest`},null,8,[`content`,`total-page-count`])])],64)}}},X={key:0,class:`reviews`},re={class:`headline`},Z={class:`listing-news"
+   },
+   {
+    "off": 4555,
+    "match": ".content",
+    "ctx": "scrollTo({top:0})};return(r,l)=>{let u=q;return g(),n(h,null,[o(`h2`,{ref_key:`topElement`,ref:a},v(c(t)(`_NEWSHOME_LATEST_NEWS_`)),513),o(`div`,J,[i(u,{onSectionChange:s,content:e.content,\"total-page-count\":e.totalPageCount,type:`latest`},null,8,[`content`,`total-page-count`])])],64)}}},X={key:0,class:`reviews`},re={class:`headline`},Z={class:`listing-news`},ie={__"
+   },
+   {
+    "off": 4810,
+    "match": "content:",
+    "ctx": "t`,`total-page-count`])])],64)}}},X={key:0,class:`reviews`},re={class:`headline`},Z={class:`listing-news`},ie={__name:`PanelReviews`,props:[`content`],setup(e){let{t:r}=k(),a=A(),{content:d}=s(e);return(e,s)=>{let f=F,m=t;return c(d)&&c(d).length?(g(),n(`section`,X,[o(`div`,re,[o(`h3`,null,v(c(r)(`_NEWSHOME_LAST_REVIEWS_`)),1),i(f,{to:c(a)({name:`reviews`}),transiti"
+   },
+   {
+    "off": 5396,
+    "match": "content:",
+    "ctx": ":!1},null,8,[`article`]))),128))])])):S(``,!0)}}},ae={class:`headline`},oe={class:`listing-news articles`},se={__name:`PanelStories`,props:[`content`],setup(e){let{t:r}=k(),a=A(),{content:d}=s(e);return(e,s)=>{let f=F,m=t;return g(),n(`section`,null,[o(`div`,ae,[o(`h3`,null,v(c(r)(`_NEWSHOME_LAST_STORIES_`)),1),i(f,{to:c(a)({name:`stories`})+`?page=1`,transition:{na"
+   },
+   {
+    "off": 9152,
+    "match": ".content",
+    "ctx": "k(),{canShowBreakingNews:v}=V(),{pageTransitionState:b}=M(),{isDesktop:ee}=I(),{isMobileLayout:x}=je(),{setTrending:C}=Me(),{setMostAwaited:E}=Ne(),D=window.appData&&window.appData.content.homeDataPreloaded,O=D?window.appData:([t,s]=d(()=>T(m(`home`),`$CO2zFxphyd`)),t=await t,s(),t).data.value,A=r(O.content.latestNews),N=r(O.content.latestBreakingNews),P=r(O.content"
+   },
+   {
+    "off": 9272,
+    "match": ".content",
+    "ctx": "e(),{setMostAwaited:E}=Ne(),D=window.appData&&window.appData.content.homeDataPreloaded,O=D?window.appData:([t,s]=d(()=>T(m(`home`),`$CO2zFxphyd`)),t=await t,s(),t).data.value,A=r(O.content.latestNews),N=r(O.content.latestBreakingNews),P=r(O.content.latestStories),F=r(O.content.latestReviews),R=O.content.totalPageCount;C(O.content.trendingProducts),E(O.content.mostAw"
+   },
+   {
+    "off": 9298,
+    "match": ".content",
+    "ctx": "),D=window.appData&&window.appData.content.homeDataPreloaded,O=D?window.appData:([t,s]=d(()=>T(m(`home`),`$CO2zFxphyd`)),t=await t,s(),t).data.value,A=r(O.content.latestNews),N=r(O.content.latestBreakingNews),P=r(O.content.latestStories),F=r(O.content.latestReviews),R=O.content.totalPageCount;C(O.content.trendingProducts),E(O.content.mostAwaitedProducts);let z=r(0),"
+   },
+   {
+    "off": 9332,
+    "match": ".content",
+    "ctx": ".content.homeDataPreloaded,O=D?window.appData:([t,s]=d(()=>T(m(`home`),`$CO2zFxphyd`)),t=await t,s(),t).data.value,A=r(O.content.latestNews),N=r(O.content.latestBreakingNews),P=r(O.content.latestStories),F=r(O.content.latestReviews),R=O.content.totalPageCount;C(O.content.trendingProducts),E(O.content.mostAwaitedProducts);let z=r(0),H=a(()=>`index`in b.value&&b.value"
+   },
+   {
+    "off": 9361,
+    "match": ".content",
+    "ctx": "D?window.appData:([t,s]=d(()=>T(m(`home`),`$CO2zFxphyd`)),t=await t,s(),t).data.value,A=r(O.content.latestNews),N=r(O.content.latestBreakingNews),P=r(O.content.latestStories),F=r(O.content.latestReviews),R=O.content.totalPageCount;C(O.content.trendingProducts),E(O.content.mostAwaitedProducts);let z=r(0),H=a(()=>`index`in b.value&&b.value.index),U=null;function W(){l"
+   },
+   {
+    "off": 9388,
+    "match": ".content",
+    "ctx": ")=>T(m(`home`),`$CO2zFxphyd`)),t=await t,s(),t).data.value,A=r(O.content.latestNews),N=r(O.content.latestBreakingNews),P=r(O.content.latestStories),F=r(O.content.latestReviews),R=O.content.totalPageCount;C(O.content.trendingProducts),E(O.content.mostAwaitedProducts);let z=r(0),H=a(()=>`index`in b.value&&b.value.index),U=null;function W(){let e=0;U=Pe(()=>{e>=1e3&&cl"
+   },
+   {
+    "off": 9415,
+    "match": ".content",
+    "ctx": "`)),t=await t,s(),t).data.value,A=r(O.content.latestNews),N=r(O.content.latestBreakingNews),P=r(O.content.latestStories),F=r(O.content.latestReviews),R=O.content.totalPageCount;C(O.content.trendingProducts),E(O.content.mostAwaitedProducts);let z=r(0),H=a(()=>`index`in b.value&&b.value.index),U=null;function W(){let e=0;U=Pe(()=>{e>=1e3&&clearInterval(U),e+=10,H.valu"
+   },
+   {
+    "off": 9445,
+    "match": ".content",
+    "ctx": "e,A=r(O.content.latestNews),N=r(O.content.latestBreakingNews),P=r(O.content.latestStories),F=r(O.content.latestReviews),R=O.content.totalPageCount;C(O.content.trendingProducts),E(O.content.mostAwaitedProducts);let z=r(0),H=a(()=>`index`in b.value&&b.value.index),U=null;function W(){let e=0;U=Pe(()=>{e>=1e3&&clearInterval(U),e+=10,H.value&&G()},10)}function G(){U!==n"
+   },
+   {
+    "off": 9849,
+    "match": ".content",
+    "ctx": ".state.forward===null&&z.value>0&&K()}function K(){setTimeout(()=>{window.scrollTo(0,z.value)},30)}return _(()=>{ee.value?G():W()}),f(()=>{z.value=window.scrollY}),y(()=>{K()}),u(O.content.meta.title,O.content.meta.description,`Instant, gaming, news, video, games`,p(!0)),D&&(window.appData.content.homeDataPreloaded=!1),(e,t)=>{let r=B,a=Y,s=ie,u=se,d=ve,f=Ae;return "
+   },
+   {
+    "off": 9870,
+    "match": ".content",
+    "ctx": "&&z.value>0&&K()}function K(){setTimeout(()=>{window.scrollTo(0,z.value)},30)}return _(()=>{ee.value?G():W()}),f(()=>{z.value=window.scrollY}),y(()=>{K()}),u(O.content.meta.title,O.content.meta.description,`Instant, gaming, news, video, games`,p(!0)),D&&(window.appData.content.homeDataPreloaded=!1),(e,t)=>{let r=B,a=Y,s=ie,u=se,d=ve,f=Ae;return g(),n(`main`,Fe,[o(`d"
+   },
+   {
+    "off": 9959,
+    "match": ".content",
+    "ctx": "=>{ee.value?G():W()}),f(()=>{z.value=window.scrollY}),y(()=>{K()}),u(O.content.meta.title,O.content.meta.description,`Instant, gaming, news, video, games`,p(!0)),D&&(window.appData.content.homeDataPreloaded=!1),(e,t)=>{let r=B,a=Y,s=ie,u=se,d=ve,f=Ae;return g(),n(`main`,Fe,[o(`div`,Ie,[c(v)?(g(),l(r,{key:0,content:c(N)},null,8,[`content`])):S(``,!0),o(`div`,Le,[o(`s"
+   },
+   {
+    "off": 10087,
+    "match": "content:",
+    "ctx": "aming, news, video, games`,p(!0)),D&&(window.appData.content.homeDataPreloaded=!1),(e,t)=>{let r=B,a=Y,s=ie,u=se,d=ve,f=Ae;return g(),n(`main`,Fe,[o(`div`,Ie,[c(v)?(g(),l(r,{key:0,content:c(N)},null,8,[`content`])):S(``,!0),o(`div`,Le,[o(`section`,Re,[i(a,{content:c(A),\"total-page-count\":c(R)},null,8,[`content`,`total-page-count`])]),t[0]||=o(`hr`,null,null,-1),o(`s"
+   },
+   {
+    "off": 10164,
+    "match": "content:",
+    "ctx": "d=!1),(e,t)=>{let r=B,a=Y,s=ie,u=se,d=ve,f=Ae;return g(),n(`main`,Fe,[o(`div`,Ie,[c(v)?(g(),l(r,{key:0,content:c(N)},null,8,[`content`])):S(``,!0),o(`div`,Le,[o(`section`,Re,[i(a,{content:c(A),\"total-page-count\":c(R)},null,8,[`content`,`total-page-count`])]),t[0]||=o(`hr`,null,null,-1),o(`section`,ze,[i(s,{content:c(F)},null,8,[`content`]),i(u,{content:c(P)},null,8,"
+   },
+   {
+    "off": 10292,
+    "match": "content:",
+    "ctx": "ntent`])):S(``,!0),o(`div`,Le,[o(`section`,Re,[i(a,{content:c(A),\"total-page-count\":c(R)},null,8,[`content`,`total-page-count`])]),t[0]||=o(`hr`,null,null,-1),o(`section`,ze,[i(s,{content:c(F)},null,8,[`content`]),i(u,{content:c(P)},null,8,[`content`]),i(d),i(f)])])])])}}});export{Be as default};"
+   },
+   {
+    "off": 10331,
+    "match": "content:",
+    "ctx": "on`,Re,[i(a,{content:c(A),\"total-page-count\":c(R)},null,8,[`content`,`total-page-count`])]),t[0]||=o(`hr`,null,null,-1),o(`section`,ze,[i(s,{content:c(F)},null,8,[`content`]),i(u,{content:c(P)},null,8,[`content`]),i(d),i(f)])])])])}}});export{Be as default};"
+   }
+  ],
+  "url_scheme": [
+   {
+    "off": 2199,
+    "match": "data:",
+    "ctx": "F.value===A.value&&F.value<O.value);async function Z(){if(L||F.value===O.value)return!1;L=!0;let e=F.value+1;await T(u(`articles/${M.value}?page=${e}`),`$e8NT4rScK2`).then(t=>{let{data:n}=t;F.value=e,ae(n.value.content.latestNews),L=!1,F.value%A.value===0&&(R=!1)}),await ee(),$()}function ie(e){return Y.value!==null&&typeof Y.value==`object`&&`id`in Y.value&&Y.va"
+   }
+  ]
+ }
+}

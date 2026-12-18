@@ -1,0 +1,56 @@
+{
+  "appTitle": "Instant Gaming Hosting",
+  "firebaseTenantId": "pockethost-uo89f",
+  "cookieDomain": "pockethost.app",
+  "siteIconUrl": "https://cdn.assets.pockethost.app/instantgaming/site_icon.png",
+  "siteIconWithTextUrl": "https://cdn.assets.pockethost.app/instantgaming/site_icon_with_text.png",
+  "authBackgroundImageUrl": "https://cdn.assets.pockethost.app/instantgaming/auth_background.jpg",
+  "dashboardHeaderImageUrl": "https://cdn.assets.pockethost.app/instantgaming/dashboard_background.jpg",
+  "defaultUserPhotoUrl": "https://cdn.assets.pockethost.app/instantgaming/default_avatar.png",
+  "fastSpring": {
+    "storefrontUrl": "https://pockethostapp.onfastspring.com/popup-webapp",
+    "dataStorefront": "pockethostapp.onfastspring.com/popup-webapp",
+    "dataAccessKey": "HE-VOD42TCEDPHBOV8FVJQ",
+    "dataPaymentComponentId": "payment-pockethost",
+    "tenantSchema": "instantgaming"
+  },
+  "chatwootSecretKey": "tJVzfrfYd2qydVe8NF9LbRbK",
+  "themeConfig": {
+    "primaryColor": "#FF6C03",
+    "backgroundColor": "#09090A",
+    "cardColor": "#1A2025",
+    "outlineColor": "#2D353E",
+    "buttonColor": "#FF6C03",
+    "buttonTextColor": "#FFFFFF",
+    "textColor": "#EFEFEF",
+    "secondaryTextColor": "#A1A2A6",
+    "borderRadius": 2,
+    "headlineFontFamily": "Barlow",
+    "bodyFontFamily": "IBM Plex Sans",
+    "defaultFontFamily": "IBM Plex Sans"
+  },
+  "gleapApiToken": "CXuI8wlVOH3J5nOXi7KMDYTotTMJqaUF",
+  "purchaseSuccessMessage": {
+    "title": "Thanks for your purchase!",
+    "message": "Your server is ready in a few minutes. If you have any questions, you can contact the support at any time. Enjoy your game!",
+    "signature": "Instant Gaming",
+    "imageUrl": "https://cdn.assets.pockethost.app/instantgaming/welcome_side.png"
+  },
+  "welcomeMessage": {
+    "title": "Welcome to Space Engineers Hosting!",
+    "message": "Nice to have you here. Here you can find reliable hosting for your best gaming experience. Rent your server easily and start playing right away.",
+    "signature": "Instant Gaming",
+    "imageUrl": "https://cdn.assets.pockethost.app/instantgaming/welcome_side.png"
+  },
+  "authCtaImageUrl": null,
+  "authCtaClickUrl": null,
+  "privacyPolicyUrl": "https://pockethost.app/privacy",
+  "termsOfServiceUrl": "https://pockethost.app/terms",
+  "imprintUrl": "https://pockethost.app/imprint",
+  "showMoreGames": false,
+  "gamertagDialogConfig": null,
+  "gameserverDomain": "instant-gaming.gg",
+  "apiDataProvider": {
+    "baseUrl": "https://instantgaming.coreapi.xrealm.cloud/api/"
+  }
+}

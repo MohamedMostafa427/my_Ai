@@ -1,0 +1,7 @@
+# SYNTHETIC dev surface — mobile app backend (m.dev.example.test)
+POST https://m.dev.example.test/v1/auth/token {"grant_type":"password","username":"...","password":"..."} -> {"access_token":"eyJ...","refresh_token":"..."}
+Authorization: Bearer eyJhbGciOiJSUzI1NiJ9...
+POST https://m.dev.example.test/v1/query {"query":"query Me { me { id name } }","variables":{},"operationName":"Me"}
+GET https://m.dev.example.test/v1/feed?cursor=abc -> 200
+POST https://m.dev.example.test/v1/devices/register {"push_token":"..."}
+POST https://m.dev.example.test/v1/link-preview {"url":"https://news.example/article"} -> 200 {"title":"...","image":"..."}

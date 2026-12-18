@@ -1,0 +1,4 @@
+host	count	scope
+www.instant-gaming.com	20	in
+tk.instant-gaming.com	8	in
+gaming-cdn.com	4	in

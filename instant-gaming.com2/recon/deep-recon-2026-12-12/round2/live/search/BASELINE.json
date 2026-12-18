@@ -1,0 +1,70 @@
+{
+ "request": "https://search.instant-gaming.com/search/products?lang=en&country=EG&q=elden&facets=tag_labels.label%2Clangs_audio%2Clangs_subtitle&page=1&per_page=60",
+ "built_from": "ig-igv2-js-en.js buildUrl (beautified 10500-10534) + search() results request (11187-11195); inline searchEngineConfig (analysis/www/inline/beautified/856051a396b9.js) + searchSort.value=\"\" + searchConfig.withFilters=true -> pageFilter=[], filter=null (group() collapses empty), no sort_by, facets=3, page=1, per_page=60",
+ "status": "200",
+ "bytes": "69819",
+ "sha256": "bb1da0dc73a06f33a1c14665c51901ba0a8a1f297157672637019d78962d32cb",
+ "cf_ray": "a68f21ad3f9d1221-MRS",
+ "response_headers_of_note": [
+  "access-control-allow-methods: GET, OPTIONS",
+  "access-control-allow-origin: https://www.instant-gaming.com",
+  "access-control-max-age: 86400",
+  "cache-control: public, max-age=60, s-maxage=900",
+  "last-modified: Sat, 12 Dec 2026 19:28:20 GMT",
+  "cf-cache-status: MISS",
+  "vary: accept-encoding",
+  "server: cloudflare"
+ ],
+ "top_level_keys": [
+  "facet_counts",
+  "found",
+  "hits"
+ ],
+ "found": 82,
+ "hits_returned": 60,
+ "hit_keys": [
+  "document"
+ ],
+ "document_fields": [
+  "avail_date",
+  "badges",
+  "can_display_video_preview",
+  "cat_ids",
+  "country_whitelist",
+  "currency_prices",
+  "discount",
+  "early_access_date",
+  "fullname",
+  "has_stock",
+  "is_dlc",
+  "is_free_to_play",
+  "is_prepaid",
+  "is_vat_exempt",
+  "name",
+  "platform",
+  "platforms",
+  "preorder",
+  "price",
+  "prod_id",
+  "region",
+  "retail",
+  "retail_currency",
+  "reviews_avg",
+  "seo_name",
+  "similar_prod_id",
+  "type",
+  "updated_at",
+  "video_preview_updated_at"
+ ],
+ "facet_fields": [
+  "tag_labels.label",
+  "langs_audio",
+  "langs_subtitle"
+ ],
+ "observations": [
+  "Proxy reshapes Typesense output: only facet_counts/found/hits[].document; no highlight/text_match/request_params/search_time_ms.",
+  "CORS: static ACAO https://www.instant-gaming.com returned without any Origin request header; no Access-Control-Allow-Credentials; methods GET, OPTIONS.",
+  "Cache: public, max-age=60, s-maxage=900 (CF edge-cacheable 15 min; cf-cache-status MISS on this request).",
+  "Baseline (withFilters page) sends NO is_draft / country_whitelist / country_blacklist filters yet returns results -> proxy applies those server-side by default; developer pages (withFilters:false) send them explicitly as pageFilter [[\"developer_ids\",\"1897\"],[\"country_whitelist\",\"EG,worldwide,WW\"],[\"country_blacklist\",\"!EG\"],[\"is_draft\",\"0\"]] (round2/live/www/pages/en_discover_developers_bloober-team.html)."
+ ]
+}

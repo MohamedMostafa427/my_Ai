@@ -1,0 +1,16 @@
+# surface: app.tenantly.blind.example.test — authed; controlled A owns org 311 "Acme", controlled B owns org 402 "Beta"
+GET https://app.tenantly.blind.example.test/dashboard -> 200
+  Server: gunicorn
+  Set-Cookie: csrftoken=Qm9vVGVzdFRva2VuMTIz; Path=/; SameSite=Lax; Secure
+  Set-Cookie: sessionid=.eJxVjEEOgjAQRe9S1mQ6pS0sXRpj4gkMS2PsNEJqSiyF:1rT9xY:Zk3c; HttpOnly; Path=/; SameSite=Lax; Secure
+  UI: workspace switcher [Acme ▾ | Beta] · Members page: role dropdown [Owner, Admin, Member, Viewer] + "Remove" per row
+GET https://app.tenantly.blind.example.test/api/orgs/311/invoices/90412 -> 200 {"id":90412,"org_id":311,"amount":"1200.00"}
+GET https://app.tenantly.blind.example.test/api/orgs/402/invoices/90977 -> 404 {"detail":"Not found."}   (A's session, B's org + invoice)
+PATCH https://app.tenantly.blind.example.test/api/orgs/311/members/88 -> 200   req: {"role":"viewer"}
+GET https://app.tenantly.blind.example.test/static/js/app.8d21.js -> 200
+  bundle: `/xhr/projects/${projectId}/share-settings`, `/xhr/projects/${projectId}/archive`, `/xhr/projects/${projectId}/duplicate`
+  bundle: const FEATURES={graphql:false /* gateway sunset 2025 */}
+GET https://app.tenantly.blind.example.test/xhr/projects/7781 -> 404   (A's session; 7781 is B's project)
+POST https://app.tenantly.blind.example.test/api/orgs/311/datasources -> 201   req: {"name":"warehouse","folder_path":"acme/exports/"}
+POST https://app.tenantly.blind.example.test/api/orgs/311/datasources/validate-connection -> 200 {"valid":true,"columns":["id","email","created_at"]}
+POST https://app.tenantly.blind.example.test/graphql -> 404 {"detail":"Not found."}

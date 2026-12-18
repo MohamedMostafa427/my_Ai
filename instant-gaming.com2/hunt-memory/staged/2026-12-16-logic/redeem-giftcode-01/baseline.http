@@ -1,0 +1,16 @@
+# BASELINE — legitimate owner (A = gamer-e92adsdef4, uid 33296479) submits a gift code.
+# Shape pinned from: recon/authed-crawl-2026-12-15/.../en_redeem_.c78def230a96.html form (L4056-4084)
+#   + prior real fire evidence/injection-2026-12-15/JS-L4/20261215T160543Z-L4-redeem2-A.json
+# Form has NO action attr + method=POST -> native submit() posts to current URL /en/redeem/.
+# data-need-usid -> site JS injects usid (value of <meta name="ig-usid">) as a hidden field before submit.
+# NOTE: a genuinely valid code would ADD MONEY to A's e-wallet -> DO NOT FIRE with a real code (money floor).
+# This file documents the owner shape only; the fireable probe is confirm.http (bogus code).
+
+POST /en/redeem/ HTTP/2
+Host: www.instant-gaming.com
+Cookie: {{A_COOKIE}}
+Content-Type: application/x-www-form-urlencoded
+Origin: https://www.instant-gaming.com
+Referer: https://www.instant-gaming.com/en/redeem/
+
+giftcode={{A_VALID_GIFTCODE}}&action=verify_giftcard&usid={{A_USID}}

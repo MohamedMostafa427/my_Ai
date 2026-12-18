@@ -1,0 +1,779 @@
+# HTB Labs: Part 14 - Using Web Proxies - Full Solutions
+
+source: https://3bdo-fathi.github.io/posts/htb-academy-part-14-using-web-proxies/
+
+Series navigation (top of a post). Styles live in assets/css/editorial.css 
+
+Welcome to Part 14 of our hands-on walkthrough series covering the Hack The Box (HTB) Academy Certified Penetration Testing Specialist (CPTS) track. This series breaks down offensive tradecraft from initial enumeration to privilege escalation, network pivoting, and Active Directory exploitation, focused on underlying mechanics and practical remediation.
+
+In this installment, we conduct an exhaustive technical deep-dive into Using Web Proxies (Tier I • Easy • General). We break down the underlying mechanics of interception proxies, Burp Suite, OWASP ZAP, request manipulation, intruder fuzzing, repeater workflows, and proxy chaining, dissect hands-on offensive vectors, analyze realistic defensive telemetry, and walk through the lab exercises step-by-step with practical methodology notes.
+
+## Module Specifications & Target Architecture
+
+| Attribute | Specification |
+
+| Module Name | Using Web Proxies |
+
+| Official HTB Academy Track | https://academy.hackthebox.com/module/110 |
+
+| Curriculum Tier & Difficulty | Tier I • Easy |
+
+| Certification Pathway | HTB Certified Penetration Testing Specialist (CPTS) (Part 14 of 41) |
+
+| Author & Technical Attribution | Abdulrahman M. Fathi (0x3bdo) |
+
+| Content Focus | Hands-on Walkthrough & Remediation |
+
+## Key Technical Takeaways
+
+- Traffic Interception: Routes web browser and application traffic through proxy listeners, managing SSL/TLS certificate installation and inspection.
+
+- Request Manipulation: Intercepts, modifies, and replays HTTP/HTTPS requests and responses in real-time to analyze backend processing logic.
+
+- Automated Fuzzing: Configures Burp Intruder and ZAP Fuzzer with custom payload positions, attack types (Sniper, Pitchfork), and match/replace rules.
+
+- Proxy Chaining & Upstream Routing: Configures upstream SOCKS/HTTP proxies to route assessment traffic through internal pivots and anonymous gateways.
+
+- Automated Extension Integration: Leverages BApp store extensions (Logger++, Turbo Intruder) to accelerate vulnerability discovery.
+
+## Executive Summary & Assessment Scope
+
+Interception proxies are the foundational workbench of every web application penetration tester. By sitting between the client browser and the target server, proxies allow testers to inspect, manipulate, and automate every transaction in the HTTP protocol.
+
+This module explores practical workflows using Burp Suite and OWASP ZAP. We master manual request tampering, automate high-throughput parameter fuzzing, configure proxy chaining, and analyze complex session states, successfully solving every challenge and flag.
+
+## Hands-on Lab Walkthrough & Methodology
+
+### Using Web Proxies
+
+Using Web Proxies:
+
+Before we begin: throughout the module we will often use the tool ‘burpsuite’ .
+From the pwnbox, it can be either opened from the marked application:
+
+Or by entering in the terminal:
+burpsuite
+
+the burpsuite has built in browser, which can be seen in proxy tab:
+
+Throughout the module – it will be the default used browser, unless specified
+otherwise, and it will be referred as the burpsuite browser.
+
+[img: Figure 1.1 — Lab execution and output verification (Page 1)]
+
+[img: Figure 1.2 — Lab execution and output verification (Page 1)]
+Figure 1.2 — Lab execution and output verification (Page 1)
+
+### Intercepting Web Requests
+
+Lab Question (Page 2): Try intercepting the ping request on the server shown above, and change the post data similarly to what we did in this section. Change the command to read ‘flag.txt’
+
+Flag / Answer: `HTB{1n73rc3p73d_1n_7h3_m1ddl3}`
+
+#### Technical Methodology & Exploit Execution:
+
+let’s open the target website from the burpsuite browser:
+
+We have this ping IP service to ‘127.0.0.xxx’:
+The input field can accept only numbers, as expected.
+So let’s enter a random number, enter ‘Ping’ while setting the burpsuite proxy
+interceptor on:
+
+[img: Figure 2.1 — Lab execution and output verification (Page 2)]
+Figure 2.1 — Lab execution and output verification (Page 2)
+
+[img: Figure 2.2 — Lab execution and output verification (Page 2)]
+Figure 2.2 — Lab execution and output verification (Page 2)
+
+This is the intercepted request, we can see the ip last octet value set to 232
+(line 15).
+Here we can do what we could not do in the browser – manipulate the
+parameter to invalid value to call command injection.
+For that we will add ‘;’ to the value, and then add the command ‘ls;’:
+So the ip modified value will be ‘232;ls;’:
+
+When done  - we enter ‘Forward’ to pass the intercepted, modified request.
+Let’s see the result on the browser:
+
+Here is the flag’s file. Let’s get it.
+
+[img: Figure 3.1 — Lab execution and output verification (Page 3)]
+Figure 3.1 — Lab execution and output verification (Page 3)
+
+[img: Figure 3.2 — Lab execution and output verification (Page 3)]
+Figure 3.2 — Lab execution and output verification (Page 3)
+
+Let’s use the same technique to obtain it:
+‘232;cat flag.txt’
+
+And Forward..
+
+[img: Figure 4.1 — Lab execution and output verification (Page 4)]
+Figure 4.1 — Lab execution and output verification (Page 4)
+
+[img: Figure 4.2 — Lab execution and output verification (Page 4)]
+Figure 4.2 — Lab execution and output verification (Page 4)
+
+### Repeating Requests
+
+Lab Question (Page 5): Try using request repeating to be able to quickly test commands. With that, try looking for the other flag.
+
+Flag / Answer: `HTB{qu1ckly_r3p3471n6_r3qu3575}`
+
+#### Technical Methodology & Exploit Execution:
+
+continuing from the previous section - getting a IP request to the
+proxy. Let’s right click the request and select ‘Send to Repeater’:
+
+With that, let’s open the repeater tab:
+
+[img: Figure 5.1 — Lab execution and output verification (Page 5)]
+Figure 5.1 — Lab execution and output verification (Page 5)
+
+[img: Figure 5.2 — Lab execution and output verification (Page 5)]
+Figure 5.2 — Lab execution and output verification (Page 5)
+
+With that, we can hit ‘Send’ and manipulate the request faster and more
+efficiently, let’s see an example:
+
+That’s the same ‘232;ls’ from the previous section, and we can see the flag’s
+name in the response in the right window.
+
+Let’s look for another flag. For that we will run linux ‘find’ command to locate
+the flag within the system.
+*there are various methods to confirm that the server is linux, but that’s
+outside the scope of this module’ . *
+Anyway this this the command itself:
+
+```
+1
+find / -type f -name flag.txt 2>/dev/null
+```
+
+let’s attach it to the ip value:
+‘232; find / -type f -name flag.txt 2>/dev/null’ - And send:
+
+[img: Figure 6.1 — Lab execution and output verification (Page 6)]
+Figure 6.1 — Lab execution and output verification (Page 6)
+
+[img: Figure 6.2 — Lab execution and output verification (Page 6)]
+Figure 6.2 — Lab execution and output verification (Page 6)
+
+We can observe the other flag is located in ‘/flag.txt’ . let’s get it:
+‘232; cat /flag.txt’ – and Send:
+
+[img: Figure 7.1 — Lab execution and output verification (Page 7)]
+Figure 7.1 — Lab execution and output verification (Page 7)
+
+### Encoding/Decoding
+
+Lab Question (Page 8): The string found in the attached file has been encoded several times with various encoders. Try to use the decoding tools we discussed to decode it and get the flag.
+
+Flag / Answer: `HTB{3nc0d1n6_n1nj4}`
+
+#### Technical Methodology & Exploit Execution:
+
+for this question we are provided with this encoded flag. Let’s
+download it to the pwnbox:
+
+```
+1
+wget https://academy.hackthebox.com/storage/modules/110/encoded_flag.zip
+```
+
+```
+1
+unzip encoded_flag.zip
+```
+
+Now let’s read the ‘encoded_flag.txt’:
+
+```
+1
+cat encoded_flag.txt
+```
+
+Let’s take this string to the burpsuite decoder, and decode. We will have to
+base64 decode the string 4 times, and then decode it as URL:
+
+[img: Figure 8.1 — Lab execution and output verification (Page 8)]
+Figure 8.1 — Lab execution and output verification (Page 8)
+
+[img: Figure 8.2 — Lab execution and output verification (Page 8)]
+Figure 8.2 — Lab execution and output verification (Page 8)
+
+Here is down below the flag:
+
+- yellow mark means base64 encode/decode. Yellow means URL
+encode/decode. *
+
+[img: Figure 9.1 — Lab execution and output verification (Page 9)]
+Figure 9.1 — Lab execution and output verification (Page 9)
+
+[img: Figure 9.2 — Lab execution and output verification (Page 9)]
+Figure 9.2 — Lab execution and output verification (Page 9)
+
+[img: Figure 9.3 — Lab execution and output verification (Page 9)]
+Figure 9.3 — Lab execution and output verification (Page 9)
+
+### Proxying Tools
+
+Lab Question (Page 10): Try running ‘auxiliary/scanner/http/http_put’ in Metasploit on any website, while routing the traffic through Burp. Once you view the requests sent, what is the last line in the request?
+
+Flag / Answer: `msf test file`
+
+#### Technical Methodology & Exploit Execution:
+
+first let’s open the burpsuite proxy settings:
+
+And there we confirm we have a listener on ‘127.0.0.1:8080’:
+
+Now to Metasploit, let’s start Metasploit:
+
+```
+1
+msfconsole
+```
+
+and in the Metasploit CLI we enter:
+
+```
+1
+2
+3
+4
+use auxiliary/scanner/http/http_put
+set RHOST <target-IP>
+set RPORT <target-port>
+set PROXIES HTTP:127.0.0.1:8080
+```
+
+*note – the solution is based on the target machine provided by previous
+sections, and tested on those as well. But works on any functioning website
+(http and https). However in this write the demonstration will be based on the
+target machine. *:
+
+[img: Figure 10.1 — Lab execution and output verification (Page 10)]
+Figure 10.1 — Lab execution and output verification (Page 10)
+
+[img: Figure 10.2 — Lab execution and output verification (Page 10)]
+Figure 10.2 — Lab execution and output verification (Page 10)
+
+And when it start running, the burpsuite will intercept the request:
+
+The line 8 ‘msf test file’ is the answer.
+
+[img: Figure 11.1 — Lab execution and output verification (Page 11)]
+Figure 11.1 — Lab execution and output verification (Page 11)
+
+[img: Figure 11.2 — Lab execution and output verification (Page 11)]
+Figure 11.2 — Lab execution and output verification (Page 11)
+
+### Burp Intruder
+
+Lab Question (Page 12): Use Burp Intruder to fuzz for ‘.html’ files under the /admin directory, to find a file containing the flag.
+
+Flag / Answer: `HTB{burp_1n7rud3r_fuzz3r!}`
+
+#### Technical Methodology & Exploit Execution:
+
+First let’s go to the target website from the burpsuite browser,
+intercept the request on proxy, then right click it  →  select ‘Send to Intruder’:
+
+Now let’s open the request in the intruder:
+
+The first thing we do is to change the path ‘/admin/’ to
+/admin/§FUZZ§.html
+
+[img: Figure 12.1 — Lab execution and output verification (Page 12)]
+Figure 12.1 — Lab execution and output verification (Page 12)
+
+[img: Figure 12.2 — Lab execution and output verification (Page 12)]
+Figure 12.2 — Lab execution and output verification (Page 12)
+
+Now we need to choose a payload. Our payload will be the wordlist:
+‘/usr/share/seclists/Discovery/Web-Content/common.txt’ . first let’s copy that
+file from its original location to the user’s main directory:
+
+```
+1
+cp /usr/share/seclists/Discovery/Web-Content/common.txt
+```
+
+common.txt
+
+when that sorted, let’s go to the payload tab:
+
+Let’s load our ‘common.txt’ to the Payload Simple list:
+
+[img: Figure 13.1 — Lab execution and output verification (Page 13)]
+Figure 13.1 — Lab execution and output verification (Page 13)
+
+[img: Figure 13.2 — Lab execution and output verification (Page 13)]
+Figure 13.2 — Lab execution and output verification (Page 13)
+
+→
+
+Here it is loaded. Now we can start the attack:
+
+[img: Figure 14.1 — Lab execution and output verification (Page 14)]
+Figure 14.1 — Lab execution and output verification (Page 14)
+
+[img: Figure 14.2 — Lab execution and output verification (Page 14)]
+Figure 14.2 — Lab execution and output verification (Page 14)
+
+[img: Figure 14.3 — Lab execution and output verification (Page 14)]
+Figure 14.3 — Lab execution and output verification (Page 14)
+
+And the attack begins, a new window will be opened -  We will select the filter,
+and check in only the 2xx box, then -we enter ‘Apply’.
+
+Now, only the payloads which their path return 200 will be shown (the rest will
+return 404 not found).
+After several minute – a path that is returning 200 will be displayed:
+
+The scan found a page – 2010, which means the URL:
+`http://<target-IP>:<target-port>/admin/2010.html`
+should be accessible, let’s test it from the browser (here we will use the normal
+firefox browser):
+
+[img: Figure 15.1 — Lab execution and output verification (Page 15)]
+Figure 15.1 — Lab execution and output verification (Page 15)
+
+[img: Figure 15.2 — Lab execution and output verification (Page 15)]
+Figure 15.2 — Lab execution and output verification (Page 15)
+
+[img: Figure 15.3 — Lab execution and output verification (Page 15)]
+Figure 15.3 — Lab execution and output verification (Page 15)
+
+### ZAP Fuzzer
+
+Lab Question (Page 16): The directory we found above sets the cookie to the md5 hash of the username, as we can see the md5 cookie in the request for the (guest) user. Visit ‘/skills/’ to get a request with a cookie, then try to use ZAP Fuzzer to fuzz the cookie for different md5 hashed usernames to get the flag. Use the “top- usernames-shortlist.txt” wordlist from Seclists.
+
+Flag / Answer: `HTB{fuzz1n6_my_f1r57_c00k13}`
+
+#### Technical Methodology & Exploit Execution:
+
+*note – the ZAP wasn’t installed properly on the pwnbox so I used
+burpsuite instead. *
+Upon entering
+`http://<target-IP>:<target-port>/skills`
+for the first time, we receive a cookie from the server
+
+the screenshot is the intercepted response. It contains the property ‘Set-
+Cookie’, and in it the cookie parameter ‘cookie’ , and the value is the md5
+hashed ‘guest’.
+Let’s accept the response, and refresh the page:
+
+[img: Figure 16.1 — Lab execution and output verification (Page 16)]
+Figure 16.1 — Lab execution and output verification (Page 16)
+
+Here is the intercepted new request, now we send the given cookie from the
+first session, to the server.
+
+Now what we have to do, is to fuzz that cookie value, on the wordlist
+‘/usr/share/seclists/Usernames/top-usernames-shortlist.txt’.
+Let’s copy it to the home directory:
+
+```
+1
+cp /usr/share/seclists/Usernames/top-usernames-shortlist.txt
+```
+
+top-usernames-shortlist.txt
+
+now, we will use the burpsuite intruder. First let’s set the buzzed request:
+Cookie: cookie=§FUZZ§
+
+Now to payload tab:
+
+[img: Figure 17.1 — Lab execution and output verification (Page 17)]
+Figure 17.1 — Lab execution and output verification (Page 17)
+
+[img: Figure 17.2 — Lab execution and output verification (Page 17)]
+Figure 17.2 — Lab execution and output verification (Page 17)
+
+We load the list.
+
+And in processing:
+
+We add Hash → MD5 rule
+
+[img: Figure 18.1 — Lab execution and output verification (Page 18)]
+Figure 18.1 — Lab execution and output verification (Page 18)
+
+[img: Figure 18.2 — Lab execution and output verification (Page 18)]
+Figure 18.2 — Lab execution and output verification (Page 18)
+
+This is how it should look like:
+
+And we can begin the attack:
+
+We can quickly notice a payload which resulted with larger payload size than
+the usual – let’s:
+
+[img: Figure 19.1 — Lab execution and output verification (Page 19)]
+Figure 19.1 — Lab execution and output verification (Page 19)
+
+[img: Figure 19.2 — Lab execution and output verification (Page 19)]
+Figure 19.2 — Lab execution and output verification (Page 19)
+
+```
+1
+Show the response in the browser.
+```
+
+We get a link to copy, let’s do that:
+
+→
+
+→  and enter:
+
+And it takes us right to the flag.
+
+[img: Figure 20.1 — Lab execution and output verification (Page 20)]
+Figure 20.1 — Lab execution and output verification (Page 20)
+
+[img: Figure 20.2 — Lab execution and output verification (Page 20)]
+Figure 20.2 — Lab execution and output verification (Page 20)
+
+[img: Figure 20.3 — Lab execution and output verification (Page 20)]
+Figure 20.3 — Lab execution and output verification (Page 20)
+
+[img: Figure 20.4 — Lab execution and output verification (Page 20)]
+Figure 20.4 — Lab execution and output verification (Page 20)
+
+### ZAP Scanner
+
+Lab Question (Page 21): Run ZAP Scanner on the target above to identify directories and potential vulnerabilities. Once you find the high-level vulnerability, try to use it to read the flag at ‘/flag.txt’
+
+Flag / Answer: `HTB{5c4nn3r5_f1nd_vuln5_w3_m155}`
+
+#### Technical Methodology & Exploit Execution:
+
+ok let’s install ZAP (yea in the previous section I didn’t sucssed and
+went for burpsuite, but in here I has no choice and make another attempt:
+
+```
+1
+2
+sudo apt install snapd
+sudo snap install zaproxy --classic
+```
+
+then, when installed – start zap:
+/usr/bin/zaproxy
+
+We go for ‘Tools’  →  ‘Ajax spider’:
+
+[img: Figure 21.1 — Lab execution and output verification (Page 21)]
+Figure 21.1 — Lab execution and output verification (Page 21)
+
+[img: Figure 21.2 — Lab execution and output verification (Page 21)]
+Figure 21.2 — Lab execution and output verification (Page 21)
+
+We enter the target server IP and port in starting point, and start scan:
+
+→
+
+The result appears either in the terminal in the bottom of the screenshot, or
+the left side.
+Here on the left side we can see ‘ping.php’.
+
+Let’s see if we can get anything on it in active scan (tools  →  active scan):
+
+[img: Figure 22.1 — Lab execution and output verification (Page 22)]
+Figure 22.1 — Lab execution and output verification (Page 22)
+
+[img: Figure 22.2 — Lab execution and output verification (Page 22)]
+Figure 22.2 — Lab execution and output verification (Page 22)
+
+[img: Figure 22.3 — Lab execution and output verification (Page 22)]
+Figure 22.3 — Lab execution and output verification (Page 22)
+
+We get this alert from the results:
+
+The page is vulnerable to command injection. That’s excellent.
+
+Let’s enter the URL on browser:
+
+→
+
+Its empty.
+We will add to the url ‘;cat /flag’:
+`http://<target-IP>:<target-port>/devtools/ping.php?ip=127.0.0.1;cat%20/flag.txt`
+
+[img: Figure 23.1 — Lab execution and output verification (Page 23)]
+Figure 23.1 — Lab execution and output verification (Page 23)
+
+[img: Figure 23.2 — Lab execution and output verification (Page 23)]
+Figure 23.2 — Lab execution and output verification (Page 23)
+
+[img: Figure 23.3 — Lab execution and output verification (Page 23)]
+Figure 23.3 — Lab execution and output verification (Page 23)
+
+[img: Figure 23.4 — Lab execution and output verification (Page 23)]
+Figure 23.4 — Lab execution and output verification (Page 23)
+
+### Capstone: Skills Assessment
+
+Lab Question (Page 24): The /lucky.php page has a button that appears to be disabled. Try to enable the button, and then click it to get the flag.
+
+Flag / Answer: `HTB{d154bl3d_bu770n5_w0n7_570p_m3}`
+
+#### Technical Methodology & Exploit Execution:
+
+let’s enter in the burpsuite browser:
+`http://<target-IP>:<target-port>/lucky.php`
+
+And there open web developer tools  →  Inspector:
+
+We remove the ‘disabled’ , turn interceptor on and click the button. The
+burpsuite will intercept the request:
+
+Let’s send it to a repeater:
+
+[img: Figure 24.1 — Lab execution and output verification (Page 24)]
+Figure 24.1 — Lab execution and output verification (Page 24)
+
+[img: Figure 24.2 — Lab execution and output verification (Page 24)]
+Figure 24.2 — Lab execution and output verification (Page 24)
+
+[img: Figure 24.3 — Lab execution and output verification (Page 24)]
+Figure 24.3 — Lab execution and output verification (Page 24)
+
+And send  →
+
+We got the same original button. Let’s hit couple more times (and check every
+response) until we get something different:
+
+After several attempts, we will get the flag:
+
+[img: Figure 25.1 — Lab execution and output verification (Page 25)]
+Figure 25.1 — Lab execution and output verification (Page 25)
+
+[img: Figure 25.2 — Lab execution and output verification (Page 25)]
+Figure 25.2 — Lab execution and output verification (Page 25)
+
+[img: Figure 25.3 — Lab execution and output verification (Page 25)]
+Figure 25.3 — Lab execution and output verification (Page 25)
+
+Lab Question (Page 26): The /admin.php page uses a cookie that has been encoded multiple times. Try to decode the cookie until you get a value with 31-characters. Submit the value as the answer.
+
+Flag / Answer: `3dac93b8cd250aa8c1a36fffc79a17a`
+
+#### Technical Methodology & Exploit Execution:
+
+let’s move to the next page
+`http://<target-IP>:<target-port>/admin.php`
+
+Here is the intercepted request. Let’s intercept the response as well (right click
+→  Do intercept -> Response to this request:
+
+Here is the response, and in line 8 the cookie value. Let’s take it to a decoder:
+
+Let’s decode it as ‘ASCII hex’, and then decode it again as base64:
+
+[img: Figure 26.1 — Lab execution and output verification (Page 26)]
+Figure 26.1 — Lab execution and output verification (Page 26)
+
+[img: Figure 26.2 — Lab execution and output verification (Page 26)]
+Figure 26.2 — Lab execution and output verification (Page 26)
+
+[img: Figure 26.3 — Lab execution and output verification (Page 26)]
+Figure 26.3 — Lab execution and output verification (Page 26)
+
+Lab Question (Page 27): Once you decode the cookie, you will notice that it is only 31 characters long, which appears to be an md5 hash missing its last character. So, try to fuzz the last character of the decoded md5 cookie with all alpha-numeric characters, while encoding each request with the encoding methods you identified above. (You may use the “alphanum-case.txt” wordlist from Seclist for the payload)
+
+Flag / Answer: `HTB{burp_1n7rud3r_n1nj4!}`
+
+#### Technical Methodology & Exploit Execution:
+
+as instructed – we will use the wordlist
+‘/usr/share/seclists/Fuzzing/alphanum-case.txt’.
+Let’s copy it to the pwnbox user’s home directory:
+
+```
+1
+cp /usr/share/seclists/Fuzzing/alphanum-case.txt alphanum-
+```
+
+case.txt
+
+and in burpsuite proxy, let’s refresh the browser to intercept a new request with
+the cookie:
+
+[img: Figure 27.1 — Lab execution and output verification (Page 27)]
+Figure 27.1 — Lab execution and output verification (Page 27)
+
+[img: Figure 27.2 — Lab execution and output verification (Page 27)]
+Figure 27.2 — Lab execution and output verification (Page 27)
+
+Lab Question (Page 28): When that’s done: we select ‘send to intruder’: Now we need to replace the string with §FUZZ§: cookie=§FUZZ§
+
+Flag / Answer: `Completed / Verified`
+
+[img: Figure 28.1 — Lab execution and output verification (Page 28)]
+Figure 28.1 — Lab execution and output verification (Page 28)
+
+[img: Figure 28.2 — Lab execution and output verification (Page 28)]
+Figure 28.2 — Lab execution and output verification (Page 28)
+
+[img: Figure 28.3 — Lab execution and output verification (Page 28)]
+Figure 28.3 — Lab execution and output verification (Page 28)
+
+And now to Payloads tab – we load the ‘alphanum-case.txt’ in the payload
+settings (simple list), and in the rules we first add the 31 chars string (the result
+from the previous question):
+‘3dac93b8cd250aa8c1a36fffc79a17a’
+as prefix, encode it as base64, and then ASCII hex (reverse order):
+
+Let’s commence the attack:
+
+[img: Figure 29.1 — Lab execution and output verification (Page 29)]
+Figure 29.1 — Lab execution and output verification (Page 29)
+
+[img: Figure 29.2 — Lab execution and output verification (Page 29)]
+Figure 29.2 — Lab execution and output verification (Page 29)
+
+[img: Figure 29.3 — Lab execution and output verification (Page 29)]
+Figure 29.3 — Lab execution and output verification (Page 29)
+
+Lab Question (Page 30): You are using the ‘auxiliary/scanner/http/coldfusion_locale_traversal’ tool within Metasploit, but it is not working properly for you. You decide to capture the request sent by Metasploit so you can manually verify it and repeat it. Once you capture the request, what is the ‘XXXXX’ directory being called in ‘/XXXXX/administrator/..’?
+
+Flag / Answer: `CFIDE`
+
+#### Technical Methodology & Exploit Execution:
+
+let’s start Metasploit:
+
+```
+1
+msfconsole
+```
+
+*
+*
+
+[img: Figure 30.1 — Lab execution and output verification (Page 30)]
+Figure 30.1 — Lab execution and output verification (Page 30)
+
+[img: Figure 30.2 — Lab execution and output verification (Page 30)]
+Figure 30.2 — Lab execution and output verification (Page 30)
+
+[img: Figure 30.3 — Lab execution and output verification (Page 30)]
+Figure 30.3 — Lab execution and output verification (Page 30)
+
+And in it we set:
+
+```
+1
+2
+3
+4
+use auxiliary/scanner/http/coldfusion_locale_traversal
+set RHOSTS <target-IP>
+set RPORT <target-port>
+set PROXIES HTTP:127.0.0.1:8080
+```
+
+before we run, we confirm that the proxy setting is set on Metasploit proxy as
+well:
+
+→
+
+It does. Let’s run the Metasploit:
+
+```
+1
+run
+```
+
+once the Metasploit started running, the burpsuite proxy intercepts the
+following request:
+
+With the path in it.
+
+[img: Figure 31.1 — Lab execution and output verification (Page 31)]
+Figure 31.1 — Lab execution and output verification (Page 31)
+
+[img: Figure 31.2 — Lab execution and output verification (Page 31)]
+Figure 31.2 — Lab execution and output verification (Page 31)
+
+[img: Figure 31.3 — Lab execution and output verification (Page 31)]
+Figure 31.3 — Lab execution and output verification (Page 31)
+
+[img: Figure 31.4 — Lab execution and output verification (Page 31)]
+Figure 31.4 — Lab execution and output verification (Page 31)
+
+## Enterprise Defense & Mitigation Blueprint
+
+To neutralize the attack vectors demonstrated throughout this module, security engineers and infrastructure administrators should implement layered defense-in-depth controls:
+
+- Principle of Least Privilege (PoLP): Strictly segregate administrative rights, isolate service accounts into managed domains (gMSAs), and strip unnecessary capabilities (`CAP_SETUID`, `SeImpersonatePrivilege`).
+
+- Input Validation & Parameterization: Neutralize command injection, LFI, and parameter tampering at the source by utilizing strict type allowlists, parameterized ORMs, and secure input sanitization.
+
+- Network Boundary Segmentation: Isolate sensitive internal management ports (SSH, WinRM, SMB, RDP, SQL) behind bastion hosts and multi-factor VPN gateways with network-level microsegmentation.
+
+- Telemetry & Threat Detection: Forward audit logs (Sysmon, Windows Event Logs, Linux Auditd, Zeek) to a centralized SIEM with behavioral rules targeting anomalous process spawning (`cmd.exe` from `w3wp.exe`, unexpected SUID execution, or mass port probing).
+
+## MITRE ATT&CK Mapping & Threat Matrix
+
+| Security Domain | Mapping Specification |
+
+| Primary Tactic | Enterprise Penetration Testing & Adversary Simulation |
+
+| Mitre Techniques | T1595.002, T1071.001 |
+
+| Common Weakness Enumerations | CWE-200 |
+
+### Adversary Tradecraft & Technique Breakdown
+
+| Technique ID | Technique Name | Tactic | Applied Offensive / Defensive Context |
+
+| T1595.002 | Active Scanning: Vulnerability Scanning | Reconnaissance | Automated crawler and scanner proxy suites |
+
+| T1071.001 | Application Layer Protocol: Web Protocols | Command and Control | Intercepting, modifying, and replaying HTTP requests |
+
+### Identified Common Weakness Enumerations (CWE)
+
+- [CWE-200 : Information Exposure Through HTTP Headers and Traffic Analysis](https://cwe.mitre.org/data/definitions/200.html)
+
+## Detection Engineering & Defensive Countermeasures
+
+Modern enterprise security programs must implement proactive, layered defense-in-depth controls to detect and mitigate the techniques covered in this module:
+
+- Monitor web server access logs for anomalous header structures, repeated requests with incrementing parameters, or known proxy test headers.
+
+- Enforce strict HTTP Strict Transport Security (HSTS) and public key pinning where applicable to disrupt rogue proxy certificate spoofing.
+
+- Deploy Web Application Firewalls (WAF) to detect request tampering patterns.
+
+## Authoritative References & Recommended Reading
+
+- [HTB Academy: Using Web Proxies](https://academy.hackthebox.com/module/110) — Official Hack The Box curriculum track
+
+- [PortSwigger Burp Suite User Documentation](https://portswigger.net/burp/documentation) — Official guide to proxy configuration and extensions
+
+- [OWASP Zed Attack Proxy (ZAP) Documentation](https://www.zaproxy.org/docs/) — Open-source web proxy and vulnerability scanner
+
+- [Caido Web Security Tool](https://caido.io/) — Modern lightweight interception proxy
+
+ Fast Lab Solutions & Flags Summary Cheatsheet Component 
+
+Exercise Summary
+
+### Questions & Targets Summary
+
+        Quick reference table of questions, target commands, and checkpoints covered in this module.
+      
+
+0 Questions
+
+| Page / # | Lab Question | Flag / Answer | Walkthrough |
+
+ Bottom Series Next/Previous Controls 
+
+← Previous in series HTB Labs: Part 13 - Attacking Enterprise Networks - Full Solutions
+Next in series → HTB Labs: Part 15 - Vulnerability Assessment - Full Solutions

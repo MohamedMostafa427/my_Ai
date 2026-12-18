@@ -1,0 +1,17 @@
+2026/12/15-14:19:36.963 81ed3 Reusing MANIFEST /home/turb0/Targets/instant-gaming.com2/.crawl-chrome-profile/Default/WebStorage/3/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/12/15-14:19:36.963 81ed3 Recovering log #4
+2026/12/15-14:19:36.963 81ed3 Reusing old log /home/turb0/Targets/instant-gaming.com2/.crawl-chrome-profile/Default/WebStorage/3/IndexedDB/indexeddb.leveldb/000004.log 
+2026/12/15-14:19:36.975 81ed2 Level-0 table #8: started
+2026/12/15-14:19:36.978 81ed2 Level-0 table #8: 694 bytes OK
+2026/12/15-14:19:36.982 81ed2 Delete type=0 #4
+2026/12/15-14:19:36.982 81ed2 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/15-14:19:46.755 81ed3 Level-0 table #10: started
+2026/12/15-14:19:46.757 81ed3 Level-0 table #10: 1547 bytes OK
+2026/12/15-14:19:46.760 81ed3 Delete type=0 #7
+2026/12/15-14:19:46.760 81ed2 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x00\x00\x05' @ 152 : 1
+2026/12/15-14:19:46.760 81ed2 Compacting 1@0 + 1@1 files
+2026/12/15-14:19:46.762 81ed2 Generated table #11@0: 34 keys, 1575 bytes
+2026/12/15-14:19:46.762 81ed2 Compacted 1@0 + 1@1 files => 1575 bytes
+2026/12/15-14:19:46.764 81ed2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/15-14:19:46.765 81ed2 Delete type=2 #10
+2026/12/15-14:19:46.765 81ed2 Manual compaction at level-0 from '\x00\x05\x00\x00\x05' @ 152 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
